@@ -1,5 +1,15 @@
 [
  {
+  "id": "2026-11-29-en",
+  "date": "2026-11-29",
+  "lang": "en",
+  "title": "Your phone rings. You're with a client. AI booking agent",
+  "description": "An AI agent for salons, clinics and restaurants that answers customers 24/7, books appointments and sends reminders. Made by our AI video agent.",
+  "video": "https://benzogamesltd-ops.github.io/va-media/reels/2026-11-29-en.mp4",
+  "cover": "https://benzogamesltd-ops.github.io/va-media/covers/2026-11-29-en.jpg",
+  "duration": 25
+ },
+ {
   "id": "2026-11-27-en",
   "date": "2026-11-27",
   "lang": "en",
