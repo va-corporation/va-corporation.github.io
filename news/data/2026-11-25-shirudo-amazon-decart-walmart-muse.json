@@ -364,5 +364,10 @@
     }
    ]
   }
+ },
+ "links": {
+  "Shirudo": "https://openai.com/index/introducing-shirudo/",
+  "Muse": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
+  "Decart": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/"
  }
 }

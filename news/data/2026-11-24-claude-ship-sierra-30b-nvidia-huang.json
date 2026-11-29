@@ -349,5 +349,8 @@
     }
    ]
   }
+ },
+ "links": {
+  "Claude Ship": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/"
  }
 }

@@ -9,9 +9,11 @@ Articles live in news/data/*.json:
      "en": {"title": "...", "desc": "1-2 sentence summary (<160 chars)",
             "body": [{"h": "Heading"}, {"p": "Paragraph text"}, ...]},
      "de": {...}, ...   # any subset of LANGS; missing languages are simply skipped
-  }
+  },
+  "links": {"Product name": "https://official-page"}   # optional, merged over news/links.json
 }
-Text is plain (HTML is escaped). Run tools/build.py — it calls this module.
+Text is plain (HTML is escaped). Names from news/links.json (+ the article's "links") are linked automatically
+(gold links, first mention per article/language, longest name first, whole words only) — keep names in Latin script. Run tools/build.py — it calls this module.
 """
 import json, os, glob, html, datetime
 
@@ -61,6 +63,37 @@ def fmt_date(d, l):
     return f"{dd}.{m}.{y}"
 
 
+import re as _re
+_GLOBAL_LINKS = None
+def _links(a):
+    global _GLOBAL_LINKS
+    if _GLOBAL_LINKS is None:
+        try:
+            _GLOBAL_LINKS = {k: v for k, v in json.load(open("news/links.json", encoding="utf-8")).items() if not k.startswith("_")}
+        except FileNotFoundError:
+            _GLOBAL_LINKS = {}
+    m = dict(_GLOBAL_LINKS); m.update(a.get("links", {}))
+    return sorted(m.items(), key=lambda kv: -len(kv[0]))
+
+def linkify(text, links, used):
+    """Escape text and turn the first mention of each known name into a gold external link."""
+    out = e(text)
+    for name, url in links:
+        if name in used:
+            continue
+        pat = _re.compile(r"(?<![\w-])" + _re.escape(e(name)) + r"(?![\w-])")
+        parts = _re.split(r"(<a [^>]*>.*?</a>)", out)
+        for i, part in enumerate(parts):
+            if part.startswith("<a "):
+                continue
+            mt = pat.search(part)
+            if mt:
+                parts[i] = part[:mt.start()] + f'<a class="xl" href="{e(url)}" target="_blank" rel="noopener">{mt.group(0)}</a>' + part[mt.end():]
+                used.add(name)
+                break
+        out = "".join(parts)
+    return out
+
 def load():
     arts = []
     for f in glob.glob("news/data/*.json"):
@@ -70,7 +103,26 @@ def load():
     return arts
 
 
-CSS = """@font-face{font-family:Montserrat;src:url(/assets/fonts/montserrat-var.woff) format("woff");font-weight:100 900;font-display:swap}
+VT_CSS = """
+@view-transition{navigation:auto}
+@media (prefers-reduced-motion:no-preference){
+::view-transition-group(root){animation-duration:.55s}
+::view-transition-old(root){animation:va-crumple .5s cubic-bezier(.55,0,.75,.2) both;transform-origin:50% 45%}
+::view-transition-new(root){animation:va-unfold .55s cubic-bezier(.2,.8,.3,1) .12s both;transform-origin:50% 45%}
+}
+@media (prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
+@keyframes va-crumple{
+0%{transform:none;filter:none;border-radius:0;opacity:1}
+35%{transform:scale(.82,.74) rotate(-4deg) skew(6deg,-3deg);filter:brightness(.92) contrast(1.15);border-radius:18px}
+70%{transform:scale(.38,.33) rotate(14deg) skew(-12deg,8deg);filter:brightness(.8) contrast(1.3);border-radius:40%}
+100%{transform:scale(.06) rotate(32deg);filter:brightness(.7);border-radius:50%;opacity:0}}
+@keyframes va-unfold{
+0%{transform:scale(.06) rotate(-28deg) skew(12deg,-8deg);border-radius:50%;opacity:0;filter:brightness(.75) contrast(1.3)}
+40%{transform:scale(.55,.48) rotate(9deg) skew(-8deg,5deg);border-radius:28%;opacity:1;filter:brightness(.88) contrast(1.2)}
+75%{transform:scale(.96,.92) rotate(-2deg) skew(2deg,-1deg);border-radius:8px;filter:brightness(.97)}
+100%{transform:none;border-radius:0;filter:none;opacity:1}}
+"""
+CSS = """*{-webkit-tap-highlight-color:transparent}a:focus:not(:focus-visible),button:focus:not(:focus-visible),select:focus:not(:focus-visible),input:focus:not(:focus-visible),summary:focus:not(:focus-visible){outline:none}:focus-visible{outline:2px solid #E5C46B;outline-offset:2px}a.xl{color:#E5C46B;font-weight:600;text-decoration:underline;text-decoration-color:rgba(201,209,217,.7);text-decoration-thickness:1px;text-underline-offset:3px}a.xl:hover{color:#F3D98B;text-decoration-color:#C9D1D9}@font-face{font-family:Montserrat;src:url(/assets/fonts/montserrat-var.woff) format("woff");font-weight:100 900;font-display:swap}
 @font-face{font-family:Inter;src:url(/assets/fonts/inter-regular.woff) format("woff");font-weight:400;font-display:swap}
 @font-face{font-family:Inter;src:url(/assets/fonts/inter-semibold.woff) format("woff");font-weight:600;font-display:swap}
 @font-face{font-family:Inter;src:url(/assets/fonts/inter-bold.woff) format("woff");font-weight:700;font-display:swap}
@@ -113,7 +165,7 @@ def fit(text, n):
     return cut + "…"
 
 
-def page(lang, title, desc, canon, alternates, body, ld, ogtype="website"):
+def page(lang, title, desc, canon, alternates, body, ld, ogtype="website", news_vt=False):
     u = UI[lang]
     for suf in (" — VA Corporation", " | VA Corporation"):  # drop the brand suffix when the title is too long
         if len(title) > 65 and title.endswith(suf):
@@ -145,7 +197,7 @@ def page(lang, title, desc, canon, alternates, body, ld, ogtype="website"):
 <link rel="apple-touch-icon" href="/assets/logo.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <script>if('serviceWorker' in navigator)addEventListener('load',function(){{navigator.serviceWorker.register('/sw.js').catch(function(){{}})}})</script>
-<style>{CSS}</style>
+<style>{CSS}{VT_CSS if news_vt else ""}</style>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
 <body>
@@ -177,7 +229,8 @@ def build_all(langs):
         alts = [(l, BASE + art_path(a, l)) for l in have]
         for l in have:
             t = a["i18n"][l]
-            blocks = "".join(f"<h2>{e(b['h'])}</h2>" if "h" in b else f"<p>{e(b['p'])}</p>" for b in t["body"])
+            lk, used = _links(a), set()
+            blocks = "".join(f"<h2>{e(b['h'])}</h2>" if "h" in b else f"<p>{linkify(b['p'], lk, used)}</p>" for b in t["body"])
             src = "".join(f'<li><a href="{e(s["url"])}" rel="noopener nofollow" target="_blank">{e(s.get("title") or s["name"])}</a> — {e(s["name"])}</li>' for s in a.get("sources", []))
             switch = '<nav class="langs" aria-label="Language">' + "".join(
                 f'<a href="/{art_path(a, o)}" hreflang="{o}"{" aria-current=\"true\"" if o == l else ""}>{LANG_NAME[o]}</a>' for o in have) + "</nav>"
@@ -194,7 +247,7 @@ def build_all(langs):
                   "publisher": {"@type": "Organization", "name": "VA Corporation", "logo": {"@type": "ImageObject", "url": BASE + "assets/logo.png"}}}
             out = art_path(a, l) + "index.html"
             os.makedirs(os.path.dirname(out), exist_ok=True)
-            open(out, "w", encoding="utf-8").write(page(l, f'{t["title"]} — VA Corporation', t["desc"], canon, alts, body, ld, "article"))
+            open(out, "w", encoding="utf-8").write(page(l, f'{t["title"]} — VA Corporation', t["desc"], canon, alts, body, ld, "article", news_vt=True))
             entries.append((canon, a.get("updated", a["date"]), alts))
     # index pages + RSS
     today = datetime.date.today().isoformat()
@@ -210,7 +263,7 @@ def build_all(langs):
               "blogPost": [{"@type": "BlogPosting", "headline": a["i18n"][l]["title"][:110], "url": BASE + art_path(a, l), "datePublished": a["date"]} for a in mine[:20]]}
         out = prefix(l) + "news/index.html"
         os.makedirs(os.path.dirname(out), exist_ok=True)
-        open(out, "w", encoding="utf-8").write(page(l, f'{u["head"]} — VA Corporation', u["intro"][:158], index_url(l), ialts, body, ld))
+        open(out, "w", encoding="utf-8").write(page(l, f'{u["head"]} — VA Corporation', u["intro"][:158], index_url(l), ialts, body, ld, news_vt=True))
         entries.append((index_url(l), mine[0]["date"] if mine else today, ialts))
         items = "".join(
             f'<item><title>{e(a["i18n"][l]["title"])}</title><link>{BASE + art_path(a, l)}</link><guid>{BASE + art_path(a, l)}</guid>'

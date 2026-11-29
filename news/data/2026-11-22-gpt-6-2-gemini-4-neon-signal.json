@@ -354,5 +354,9 @@
     }
    ]
   }
+ },
+ "links": {
+  "GPT-6.2 Astra": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+  "MAI Code": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/"
  }
 }
