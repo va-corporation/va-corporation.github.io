@@ -1,5 +1,25 @@
 [
  {
+  "id": "2026-11-29-assistant-en",
+  "date": "2026-11-29",
+  "lang": "en",
+  "title": "Your inbox never stops. AI personal assistant",
+  "description": "An AI personal assistant that answers client messages, books calls and sends reminders. Made by our AI video agent.",
+  "video": "https://benzogamesltd-ops.github.io/va-media/reels/2026-11-29-assistant-en.mp4",
+  "cover": "https://benzogamesltd-ops.github.io/va-media/covers/2026-11-29-assistant-en.jpg",
+  "duration": 24
+ },
+ {
+  "id": "2026-11-29-realtor-en",
+  "date": "2026-11-29",
+  "lang": "en",
+  "title": "A buyer writes at 23:47. AI realtor agent",
+  "description": "An AI realtor agent that replies to buyers in seconds, qualifies leads and books viewings. Made by our AI video agent.",
+  "video": "https://benzogamesltd-ops.github.io/va-media/reels/2026-11-29-realtor-en.mp4",
+  "cover": "https://benzogamesltd-ops.github.io/va-media/covers/2026-11-29-realtor-en.jpg",
+  "duration": 24
+ },
+ {
   "id": "2026-11-29-en",
   "date": "2026-11-29",
   "lang": "en",
