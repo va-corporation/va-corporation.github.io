@@ -1,5 +1,15 @@
 [
  {
+  "id": "2026-11-30-xmas-en",
+  "date": "2026-11-30",
+  "lang": "en",
+  "title": "Closed for Christmas? Your AI isn't.",
+  "description": "A Christmas reel: an AI agent keeps answering customers 24/7 while the team celebrates. Made by our AI video agent.",
+  "video": "https://benzogamesltd-ops.github.io/va-media/reels/2026-11-30-xmas-en.mp4",
+  "cover": "https://benzogamesltd-ops.github.io/va-media/covers/2026-11-30-xmas-en.jpg",
+  "duration": 24
+ },
+ {
   "id": "2026-11-29-assistant-en",
   "date": "2026-11-29",
   "lang": "en",
