@@ -1,0 +1,356 @@
+{
+ "date": "2026-12-01",
+ "slug": "anthropic-quantum-lattice-attack-ml-kem",
+ "sources": [
+  {
+   "name": "Al Jazeera",
+   "title": "Anthropic unveils method to theoretically break post-quantum encryption",
+   "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc"
+  },
+  {
+   "name": "DEV Community",
+   "title": "Anthropic's Quantum Lattice Attack: What Changes for Your Post-Quantum Migration",
+   "url": "https://dev.to/jamilxt/anthropics-quantum-lattice-attack-what-changes-for-your-post-quantum-migration-547d"
+  },
+  {
+   "name": "NIST",
+   "title": "NIST Releases First 3 Finalized Post-Quantum Encryption Standards",
+   "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
+  }
+ ],
+ "i18n": {
+  "en": {
+   "title": "Anthropic AI finds theoretical quantum attack on post-quantum encryption",
+   "desc": "Unreleased Claude models found a quantum algorithm against the lattice math behind ML-KEM and ML-DSA. Experts: no practical threat, keep migrating.",
+   "body": [
+    {
+     "h": "What Anthropic published"
+    },
+    {
+     "p": "On November 30, Anthropic released four research papers on lattice cryptography together with machine-checked Lean 4 proofs. According to the company, the results were discovered by unreleased internal Claude models. The headline paper describes a quasi-polynomial quantum algorithm for structured (module) lattices – the mathematics behind ML-KEM and ML-DSA, two post-quantum standards that NIST finalized in 2024."
+    },
+    {
+     "h": "Is encryption broken? No"
+    },
+    {
+     "p": "The attack only beats known methods at key sizes far larger than anything used in practice; cryptographers say running it against real parameters would need astronomical quantum resources. Anthropic itself still counts ML-KEM and ML-DSA among the strongest encryption available, but says its long-term confidence in structured lattices has dropped. The other three papers, by contrast, increase confidence in unstructured lattices. RSA is not affected by this work, although it remains vulnerable to future quantum computers."
+    },
+    {
+     "h": "Why it matters"
+    },
+    {
+     "p": "The release followed days of unfounded online rumours that AI had cracked classic encryption. What actually happened is still notable: an AI model produced a new, formally verified result on a problem that cryptographers have studied for years. Independent experts and a review group of cryptographers advise continuing the move to post-quantum cryptography, using hybrid schemes and keeping systems able to swap algorithms quickly."
+    },
+    {
+     "h": "What it means for business"
+    },
+    {
+     "p": "Do not pause your post-quantum plans – delaying keeps you on RSA and elliptic curves, which quantum computers would break far more easily. Ask vendors about hybrid key exchange and crypto agility, and protect long-lived data first. The bigger signal: AI is now doing real research work, so expect faster progress, and faster surprises, in every technical field."
+    }
+   ]
+  },
+  "de": {
+   "title": "Anthropic-KI findet theoretischen Quantenangriff auf Post-Quanten-Verschlüsselung",
+   "desc": "Unveröffentlichte Claude-Modelle fanden einen Quantenalgorithmus gegen die Gitter-Mathematik von ML-KEM und ML-DSA. Experten: keine praktische Gefahr.",
+   "body": [
+    {
+     "h": "Was Anthropic veröffentlicht hat"
+    },
+    {
+     "p": "Am 30. November veröffentlichte Anthropic vier Forschungsarbeiten zur Gitter-Kryptografie samt maschinell geprüfter Beweise in Lean 4. Laut Unternehmen stammen die Ergebnisse von unveröffentlichten internen Claude-Modellen. Die Hauptarbeit beschreibt einen quasi-polynomiellen Quantenalgorithmus für strukturierte (Modul-)Gitter – die Mathematik hinter ML-KEM und ML-DSA, zwei Post-Quanten-Standards, die NIST 2024 verabschiedet hat."
+    },
+    {
+     "h": "Ist die Verschlüsselung geknackt? Nein"
+    },
+    {
+     "p": "Der Angriff schlägt bekannte Methoden nur bei Schlüsselgrößen, die weit über der Praxis liegen; laut Kryptografen bräuchte er für reale Parameter astronomische Quantenressourcen. Anthropic zählt ML-KEM und ML-DSA weiterhin zu den stärksten Verfahren, hat aber weniger langfristiges Vertrauen in strukturierte Gitter. Die drei anderen Arbeiten stärken dagegen das Vertrauen in unstrukturierte Gitter. RSA ist davon nicht betroffen, bleibt aber gegenüber künftigen Quantencomputern verwundbar."
+    },
+    {
+     "h": "Warum das wichtig ist"
+    },
+    {
+     "p": "Zuvor kursierten tagelang haltlose Gerüchte, KI habe klassische Verschlüsselung geknackt. Bemerkenswert ist das Ergebnis trotzdem: Ein KI-Modell hat ein neues, formal verifiziertes Resultat zu einem seit Jahren erforschten Problem geliefert. Unabhängige Experten und eine Prüfgruppe von Kryptografen raten, die Umstellung auf Post-Quanten-Kryptografie fortzusetzen, hybride Verfahren zu nutzen und Algorithmen schnell austauschbar zu halten."
+    },
+    {
+     "h": "Was das für Unternehmen bedeutet"
+    },
+    {
+     "p": "Stoppen Sie Ihre Post-Quanten-Pläne nicht – wer wartet, bleibt bei RSA und elliptischen Kurven, die Quantencomputer viel leichter brechen würden. Fragen Sie Anbieter nach hybridem Schlüsselaustausch und Krypto-Agilität und schützen Sie langlebige Daten zuerst. Das größere Signal: KI leistet inzwischen echte Forschungsarbeit – rechnen Sie mit schnellerem Fortschritt und schnelleren Überraschungen in jeder technischen Disziplin."
+    }
+   ]
+  },
+  "ru": {
+   "title": "ИИ Anthropic нашёл теоретическую квантовую атаку на постквантовое шифрование",
+   "desc": "Невыпущенные модели Claude нашли квантовый алгоритм против решёточной математики ML-KEM и ML-DSA. Эксперты: практической угрозы нет, переход продолжать.",
+   "body": [
+    {
+     "h": "Что опубликовала Anthropic"
+    },
+    {
+     "p": "30 ноября Anthropic выпустила четыре научные работы по решёточной криптографии вместе с машинно проверенными доказательствами на Lean 4. По словам компании, результаты получили внутренние, ещё не выпущенные модели Claude. Главная статья описывает квазиполиномиальный квантовый алгоритм для структурированных (модульных) решёток — математики, на которой построены ML-KEM и ML-DSA, два постквантовых стандарта, утверждённых NIST в 2024 году."
+    },
+    {
+     "h": "Шифрование взломано? Нет"
+    },
+    {
+     "p": "Атака обгоняет известные методы только на размерах ключей, намного превышающих применяемые на практике; по оценке криптографов, для реальных параметров нужны астрономические квантовые ресурсы. Сама Anthropic по-прежнему считает ML-KEM и ML-DSA одними из самых надёжных схем, но признаёт, что её долгосрочное доверие к структурированным решёткам снизилось. Три другие работы, наоборот, укрепляют доверие к неструктурированным решёткам. RSA эта работа не затрагивает, хотя он остаётся уязвимым перед будущими квантовыми компьютерами."
+    },
+    {
+     "h": "Почему это важно"
+    },
+    {
+     "p": "Публикации предшествовали несколько дней необоснованных слухов о том, что ИИ «взломал» классическое шифрование. На деле событие всё равно заметное: модель ИИ получила новый, формально проверенный результат в задаче, которую криптографы изучают годами. Независимые эксперты и группа криптографов-рецензентов советуют продолжать переход на постквантовую криптографию, использовать гибридные схемы и уметь быстро менять алгоритмы."
+    },
+    {
+     "h": "Что это значит для бизнеса"
+    },
+    {
+     "p": "Не откладывайте постквантовые планы: промедление оставляет вас на RSA и эллиптических кривых, которые квантовый компьютер сломает гораздо легче. Спрашивайте поставщиков о гибридном обмене ключами и криптогибкости, в первую очередь защищайте данные с долгим сроком хранения. Главный сигнал: ИИ уже делает настоящую исследовательскую работу — ждите более быстрого прогресса и неожиданностей во всех технических областях."
+    }
+   ]
+  },
+  "uk": {
+   "title": "ШІ Anthropic знайшов теоретичну квантову атаку на постквантове шифрування",
+   "desc": "Невипущені моделі Claude знайшли квантовий алгоритм проти ґраткової математики ML-KEM і ML-DSA. Експерти: практичної загрози немає.",
+   "body": [
+    {
+     "h": "Що опублікувала Anthropic"
+    },
+    {
+     "p": "30 листопада Anthropic випустила чотири наукові роботи з ґраткової криптографії разом із машинно перевіреними доведеннями на Lean 4. За словами компанії, результати отримали внутрішні, ще не випущені моделі Claude. Головна стаття описує квазіполіноміальний квантовий алгоритм для структурованих (модульних) ґраток — математики, на якій побудовані ML-KEM і ML-DSA, два постквантові стандарти, затверджені NIST у 2024 році."
+    },
+    {
+     "h": "Шифрування зламано? Ні"
+    },
+    {
+     "p": "Атака випереджає відомі методи лише на розмірах ключів, що значно перевищують практичні; за оцінкою криптографів, для реальних параметрів потрібні астрономічні квантові ресурси. Anthropic і далі вважає ML-KEM і ML-DSA одними з найнадійніших схем, але її довгострокова довіра до структурованих ґраток знизилася. Три інші роботи, навпаки, зміцнюють довіру до неструктурованих ґраток. RSA ця робота не стосується, хоча він залишається вразливим до майбутніх квантових комп'ютерів."
+    },
+    {
+     "h": "Чому це важливо"
+    },
+    {
+     "p": "Публікації передували кілька днів безпідставних чуток, що ШІ «зламав» класичне шифрування. Насправді подія все одно помітна: модель ШІ отримала новий, формально перевірений результат у задачі, яку криптографи вивчають роками. Незалежні експерти та група криптографів-рецензентів радять продовжувати перехід на постквантову криптографію, використовувати гібридні схеми й уміти швидко змінювати алгоритми."
+    },
+    {
+     "h": "Що це означає для бізнесу"
+    },
+    {
+     "p": "Не відкладайте постквантові плани: зволікання залишає вас на RSA та еліптичних кривих, які квантовий комп'ютер зламає набагато легше. Питайте постачальників про гібридний обмін ключами та криптогнучкість, насамперед захищайте дані з довгим терміном зберігання. Головний сигнал: ШІ вже виконує справжню дослідницьку роботу — чекайте швидшого прогресу й несподіванок у всіх технічних галузях."
+    }
+   ]
+  },
+  "be": {
+   "title": "ШІ Anthropic знайшоў тэарэтычную квантавую атаку на постквантавае шыфраванне",
+   "desc": "Невыпушчаныя мадэлі Claude знайшлі квантавы алгарытм супраць рашоткавай матэматыкі ML-KEM і ML-DSA. Эксперты: практычнай пагрозы няма.",
+   "body": [
+    {
+     "h": "Што апублікавала Anthropic"
+    },
+    {
+     "p": "30 лістапада Anthropic выпусціла чатыры навуковыя працы па рашоткавай крыптаграфіі разам з машынна праверанымі доказамі на Lean 4. Паводле кампаніі, вынікі атрымалі ўнутраныя, яшчэ не выпушчаныя мадэлі Claude. Галоўны артыкул апісвае квазіпаліномны квантавы алгарытм для структураваных (модульных) рашотак — матэматыкі, на якой пабудаваныя ML-KEM і ML-DSA, два постквантавыя стандарты, зацверджаныя NIST у 2024 годзе."
+    },
+    {
+     "h": "Шыфраванне ўзламана? Не"
+    },
+    {
+     "p": "Атака апярэджвае вядомыя метады толькі на памерах ключоў, значна большых за практычныя; паводле крыптографаў, для рэальных параметраў патрэбныя астранамічныя квантавыя рэсурсы. Anthropic па-ранейшаму лічыць ML-KEM і ML-DSA адными з самых надзейных схем, але яе доўгатэрміновы давер да структураваных рашотак знізіўся. Тры іншыя працы, наадварот, умацоўваюць давер да неструктураваных рашотак. RSA гэтая праца не закранае, хоць ён застаецца ўразлівым перад будучымі квантавымі камп'ютарамі."
+    },
+    {
+     "h": "Чаму гэта важна"
+    },
+    {
+     "p": "Публікацыі папярэднічалі некалькі дзён беспадстаўных чутак, што ШІ «узламаў» класічнае шыфраванне. Насамрэч падзея ўсё роўна прыкметная: мадэль ШІ атрымала новы, фармальна правераны вынік у задачы, якую крыптографы вывучаюць гадамі. Незалежныя эксперты і група крыптографаў-рэцэнзентаў раяць працягваць пераход на постквантавую крыптаграфію, выкарыстоўваць гібрыдныя схемы і ўмець хутка мяняць алгарытмы."
+    },
+    {
+     "h": "Што гэта значыць для бізнесу"
+    },
+    {
+     "p": "Не адкладайце постквантавыя планы: марудзенне пакідае вас на RSA і эліптычных крывых, якія квантавы камп'ютар зломіць значна лягчэй. Пытайцеся ў пастаўшчыкоў пра гібрыдны абмен ключамі і крыптагібкасць, у першую чаргу абараняйце даныя з доўгім тэрмінам захоўвання. Галоўны сігнал: ШІ ўжо робіць сапраўдную даследчую працу — чакайце хутчэйшага прагрэсу і нечаканасцей ва ўсіх тэхнічных галінах."
+    }
+   ]
+  },
+  "pl": {
+   "title": "AI Anthropic znalazło teoretyczny atak kwantowy na szyfrowanie postkwantowe",
+   "desc": "Niewydane modele Claude znalazły algorytm kwantowy przeciw kratowej matematyce ML-KEM i ML-DSA. Eksperci: brak praktycznego zagrożenia.",
+   "body": [
+    {
+     "h": "Co opublikował Anthropic"
+    },
+    {
+     "p": "30 listopada Anthropic udostępnił cztery prace naukowe o kryptografii kratowej wraz z maszynowo sprawdzonymi dowodami w Lean 4. Według firmy wyniki uzyskały wewnętrzne, jeszcze niewydane modele Claude. Główna praca opisuje quasi-wielomianowy algorytm kwantowy dla krat strukturalnych (modułowych) – matematyki stojącej za ML-KEM i ML-DSA, dwoma standardami postkwantowymi zatwierdzonymi przez NIST w 2024 roku."
+    },
+    {
+     "h": "Czy szyfrowanie jest złamane? Nie"
+    },
+    {
+     "p": "Atak wyprzedza znane metody tylko przy kluczach znacznie większych niż stosowane w praktyce; według kryptografów dla realnych parametrów potrzebne byłyby astronomiczne zasoby kwantowe. Anthropic nadal uznaje ML-KEM i ML-DSA za jedne z najsilniejszych schematów, ale jego długoterminowe zaufanie do krat strukturalnych spadło. Pozostałe trzy prace z kolei wzmacniają zaufanie do krat niestrukturalnych. RSA nie jest objęty tą pracą, choć pozostaje podatny na przyszłe komputery kwantowe."
+    },
+    {
+     "h": "Dlaczego to ważne"
+    },
+    {
+     "p": "Publikację poprzedziły dni bezpodstawnych plotek, że AI „złamało” klasyczne szyfrowanie. Mimo to wydarzenie jest istotne: model AI dostarczył nowy, formalnie zweryfikowany wynik w problemie badanym przez kryptografów od lat. Niezależni eksperci i grupa recenzentów-kryptografów radzą kontynuować przejście na kryptografię postkwantową, stosować schematy hybrydowe i umożliwiać szybką wymianę algorytmów."
+    },
+    {
+     "h": "Co to oznacza dla biznesu"
+    },
+    {
+     "p": "Nie wstrzymujcie planów postkwantowych – zwłoka zostawia was przy RSA i krzywych eliptycznych, które komputer kwantowy złamie znacznie łatwiej. Pytajcie dostawców o hybrydową wymianę kluczy i kryptozwinność, a najpierw chrońcie dane przechowywane długo. Najważniejszy sygnał: AI wykonuje już prawdziwą pracę badawczą – spodziewajcie się szybszego postępu i niespodzianek w każdej dziedzinie technicznej."
+    }
+   ]
+  },
+  "es": {
+   "title": "La IA de Anthropic halla un ataque cuántico teórico al cifrado poscuántico",
+   "desc": "Modelos Claude no lanzados hallaron un algoritmo cuántico contra la matemática de retículos de ML-KEM y ML-DSA. Expertos: sin amenaza práctica.",
+   "body": [
+    {
+     "h": "Qué publicó Anthropic"
+    },
+    {
+     "p": "El 30 de noviembre, Anthropic publicó cuatro artículos de investigación sobre criptografía de retículos junto con demostraciones verificadas por máquina en Lean 4. Según la empresa, los resultados los obtuvieron modelos Claude internos aún no lanzados. El artículo principal describe un algoritmo cuántico cuasipolinómico para retículos estructurados (de módulo), la matemática detrás de ML-KEM y ML-DSA, dos estándares poscuánticos que NIST aprobó en 2024."
+    },
+    {
+     "h": "¿Se ha roto el cifrado? No"
+    },
+    {
+     "p": "El ataque solo supera a los métodos conocidos con tamaños de clave muy superiores a los usados en la práctica; según criptógrafos, aplicarlo a parámetros reales requeriría recursos cuánticos astronómicos. Anthropic sigue considerando ML-KEM y ML-DSA entre los cifrados más sólidos, pero su confianza a largo plazo en los retículos estructurados ha bajado. Los otros tres artículos, en cambio, refuerzan la confianza en los retículos no estructurados. RSA no se ve afectado por este trabajo, aunque sigue siendo vulnerable a futuros ordenadores cuánticos."
+    },
+    {
+     "h": "Por qué importa"
+    },
+    {
+     "p": "La publicación llegó tras días de rumores infundados de que la IA había roto el cifrado clásico. Aun así, el hecho es notable: un modelo de IA produjo un resultado nuevo y verificado formalmente en un problema que los criptógrafos estudian desde hace años. Expertos independientes y un grupo revisor de criptógrafos aconsejan seguir migrando a la criptografía poscuántica, usar esquemas híbridos y poder cambiar de algoritmo con rapidez."
+    },
+    {
+     "h": "Qué significa para las empresas"
+    },
+    {
+     "p": "No paralice sus planes poscuánticos: esperar le deja con RSA y curvas elípticas, que un ordenador cuántico rompería con mucha más facilidad. Pregunte a sus proveedores por intercambio de claves híbrido y criptoagilidad, y proteja primero los datos de larga vida. La señal de fondo: la IA ya hace trabajo de investigación real, así que cabe esperar avances, y sorpresas, más rápidos en todos los campos técnicos."
+    }
+   ]
+  },
+  "it": {
+   "title": "L'IA di Anthropic trova un attacco quantistico teorico alla crittografia post-quantistica",
+   "desc": "Modelli Claude non ancora rilasciati hanno trovato un algoritmo quantistico contro la matematica dei reticoli di ML-KEM e ML-DSA. Nessun rischio pratico.",
+   "body": [
+    {
+     "h": "Cosa ha pubblicato Anthropic"
+    },
+    {
+     "p": "Il 30 novembre Anthropic ha pubblicato quattro articoli di ricerca sulla crittografia a reticoli, con dimostrazioni verificate automaticamente in Lean 4. Secondo l'azienda, i risultati sono stati ottenuti da modelli Claude interni non ancora rilasciati. L'articolo principale descrive un algoritmo quantistico quasi-polinomiale per reticoli strutturati (di modulo), la matematica alla base di ML-KEM e ML-DSA, due standard post-quantistici approvati da NIST nel 2024."
+    },
+    {
+     "h": "La crittografia è violata? No"
+    },
+    {
+     "p": "L'attacco supera i metodi noti solo con chiavi molto più grandi di quelle usate nella pratica; secondo i crittografi, sui parametri reali servirebbero risorse quantistiche astronomiche. Anthropic considera ancora ML-KEM e ML-DSA tra gli schemi più robusti, ma la sua fiducia a lungo termine nei reticoli strutturati è diminuita. Gli altri tre articoli, invece, rafforzano la fiducia nei reticoli non strutturati. RSA non è toccato da questo lavoro, pur restando vulnerabile ai futuri computer quantistici."
+    },
+    {
+     "h": "Perché è importante"
+    },
+    {
+     "p": "La pubblicazione è arrivata dopo giorni di voci infondate secondo cui l'IA avrebbe violato la crittografia classica. Il fatto resta comunque notevole: un modello di IA ha prodotto un risultato nuovo e verificato formalmente su un problema studiato da anni. Esperti indipendenti e un gruppo di revisione di crittografi consigliano di proseguire la migrazione alla crittografia post-quantistica, usare schemi ibridi e poter sostituire rapidamente gli algoritmi."
+    },
+    {
+     "h": "Cosa significa per le aziende"
+    },
+    {
+     "p": "Non fermate i piani post-quantistici: aspettare vi lascia su RSA e curve ellittiche, che un computer quantistico violerebbe molto più facilmente. Chiedete ai fornitori scambio di chiavi ibrido e cripto-agilità, e proteggete prima i dati a lunga conservazione. Il segnale più ampio: l'IA svolge ormai vero lavoro di ricerca, quindi aspettatevi progressi e sorprese più rapidi in ogni settore tecnico."
+    }
+   ]
+  },
+  "fr": {
+   "title": "L'IA d'Anthropic trouve une attaque quantique théorique contre le chiffrement post-quantique",
+   "desc": "Des modèles Claude non publiés ont trouvé un algorithme quantique contre les réseaux euclidiens de ML-KEM et ML-DSA. Experts : aucun risque pratique.",
+   "body": [
+    {
+     "h": "Ce qu'Anthropic a publié"
+    },
+    {
+     "p": "Le 30 novembre, Anthropic a publié quatre articles de recherche sur la cryptographie à base de réseaux euclidiens, accompagnés de preuves vérifiées par machine en Lean 4. Selon l'entreprise, les résultats ont été obtenus par des modèles Claude internes non encore publiés. L'article principal décrit un algorithme quantique quasi polynomial pour les réseaux structurés (modules), les mathématiques derrière ML-KEM et ML-DSA, deux standards post-quantiques adoptés par NIST en 2024."
+    },
+    {
+     "h": "Le chiffrement est-il cassé ? Non"
+    },
+    {
+     "p": "L'attaque ne bat les méthodes connues qu'avec des tailles de clé bien supérieures à celles utilisées en pratique ; selon les cryptographes, il faudrait des ressources quantiques astronomiques pour l'appliquer aux paramètres réels. Anthropic range toujours ML-KEM et ML-DSA parmi les chiffrements les plus solides, mais sa confiance à long terme dans les réseaux structurés a baissé. Les trois autres articles renforcent au contraire la confiance dans les réseaux non structurés. RSA n'est pas concerné par ces travaux, même s'il reste vulnérable aux futurs ordinateurs quantiques."
+    },
+    {
+     "h": "Pourquoi c'est important"
+    },
+    {
+     "p": "La publication a suivi plusieurs jours de rumeurs infondées selon lesquelles l'IA aurait cassé le chiffrement classique. L'événement reste notable : un modèle d'IA a produit un résultat nouveau et formellement vérifié sur un problème étudié depuis des années. Des experts indépendants et un groupe de cryptographes conseillent de poursuivre la migration post-quantique, d'utiliser des schémas hybrides et de pouvoir changer d'algorithme rapidement."
+    },
+    {
+     "h": "Ce que cela signifie pour les entreprises"
+    },
+    {
+     "p": "Ne suspendez pas vos projets post-quantiques : attendre vous laisse sur RSA et les courbes elliptiques, qu'un ordinateur quantique casserait bien plus facilement. Interrogez vos fournisseurs sur l'échange de clés hybride et la crypto-agilité, et protégez d'abord les données à longue durée de vie. Le signal de fond : l'IA fait désormais un vrai travail de recherche, attendez-vous à des progrès, et des surprises, plus rapides dans tous les domaines techniques."
+    }
+   ]
+  },
+  "ka": {
+   "title": "Anthropic-ის AI-მ პოსტკვანტურ დაშიფვრაზე თეორიული კვანტური შეტევა იპოვა",
+   "desc": "გამოუშვებელმა Claude მოდელებმა იპოვეს კვანტური ალგორითმი ML-KEM-ისა და ML-DSA-ის მესრების მათემატიკის წინააღმდეგ. ექსპერტები: პრაქტიკული საფრთხე არ არის.",
+   "body": [
+    {
+     "h": "რა გამოაქვეყნა Anthropic-მა"
+    },
+    {
+     "p": "30 ნოემბერს Anthropic-მა მესრული კრიპტოგრაფიის შესახებ ოთხი სამეცნიერო ნაშრომი გამოაქვეყნა, Lean 4-ში მანქანურად შემოწმებულ დამტკიცებებთან ერთად. კომპანიის თქმით, შედეგები შიდა, ჯერ გამოუშვებელმა Claude მოდელებმა მიიღეს. მთავარი ნაშრომი აღწერს კვაზიპოლინომურ კვანტურ ალგორითმს სტრუქტურირებული (მოდულური) მესრებისთვის — მათემატიკისთვის, რომელსაც ეფუძნება ML-KEM და ML-DSA, NIST-ის მიერ 2024 წელს დამტკიცებული ორი პოსტკვანტური სტანდარტი."
+    },
+    {
+     "h": "დაშიფვრა გატეხილია? არა"
+    },
+    {
+     "p": "შეტევა ცნობილ მეთოდებს მხოლოდ ისეთი ზომის გასაღებებზე ჯობნის, რომლებიც პრაქტიკაში გამოყენებულზე ბევრად დიდია; კრიპტოგრაფების შეფასებით, რეალური პარამეტრებისთვის ასტრონომიული კვანტური რესურსები დასჭირდებოდა. Anthropic კვლავ მიიჩნევს ML-KEM-სა და ML-DSA-ს ყველაზე საიმედო სქემებს შორის, თუმცა სტრუქტურირებული მესრების მიმართ მისი გრძელვადიანი ნდობა შემცირდა. დანარჩენი სამი ნაშრომი კი არასტრუქტურირებული მესრების მიმართ ნდობას ზრდის. RSA ამ ნაშრომს არ ეხება, თუმცა მომავალი კვანტური კომპიუტერების მიმართ მოწყვლადი რჩება."
+    },
+    {
+     "h": "რატომ არის ეს მნიშვნელოვანი"
+    },
+    {
+     "p": "გამოქვეყნებას რამდენიმე დღიანი უსაფუძვლო ჭორები უძღოდა, თითქოს AI-მ კლასიკური დაშიფვრა გატეხა. რეალურად მოვლენა მაინც საყურადღებოა: AI მოდელმა ახალი, ფორმალურად შემოწმებული შედეგი მიიღო ამოცანაში, რომელსაც კრიპტოგრაფები წლებია იკვლევენ. დამოუკიდებელი ექსპერტები და კრიპტოგრაფების სარევიზიო ჯგუფი გვირჩევენ, გაგრძელდეს პოსტკვანტურ კრიპტოგრაფიაზე გადასვლა, გამოყენებულ იქნეს ჰიბრიდული სქემები და ალგორითმების სწრაფი ჩანაცვლების შესაძლებლობა."
+    },
+    {
+     "h": "რას ნიშნავს ეს ბიზნესისთვის"
+    },
+    {
+     "p": "ნუ შეაჩერებთ პოსტკვანტურ გეგმებს: დაყოვნება RSA-სა და ელიფსურ მრუდებზე გტოვებთ, რომლებსაც კვანტური კომპიუტერი გაცილებით მარტივად გატეხს. ჰკითხეთ მომწოდებლებს ჰიბრიდული გასაღებების გაცვლისა და კრიპტომოქნილობის შესახებ და პირველ რიგში დიდხანს შესანახი მონაცემები დაიცავით. მთავარი სიგნალი: AI უკვე რეალურ კვლევით სამუშაოს ასრულებს — ელოდეთ უფრო სწრაფ პროგრესსა და მოულოდნელობებს ყველა ტექნიკურ სფეროში."
+    }
+   ]
+  },
+  "hy": {
+   "title": "Anthropic-ի AI-ը գտել է տեսական քվանտային հարձակում հետքվանտային գաղտնագրության վրա",
+   "desc": "Չթողարկված Claude մոդելները գտել են քվանտային ալգորիթմ ML-KEM-ի և ML-DSA-ի ցանցային մաթեմատիկայի դեմ։ Փորձագետներ՝ գործնական վտանգ չկա։",
+   "body": [
+    {
+     "h": "Ինչ է հրապարակել Anthropic-ը"
+    },
+    {
+     "p": "Նոյեմբերի 30-ին Anthropic-ը հրապարակեց ցանցային գաղտնագրության վերաբերյալ չորս գիտական աշխատանք՝ Lean 4-ում մեքենայորեն ստուգված ապացույցներով։ Ընկերության խոսքով՝ արդյունքները ստացել են ներքին, դեռ չթողարկված Claude մոդելները։ Հիմնական աշխատանքը նկարագրում է քվազիբազմանդամային քվանտային ալգորիթմ կառուցվածքային (մոդուլային) ցանցերի համար. դա այն մաթեմատիկան է, որի վրա հիմնված են ML-KEM-ը և ML-DSA-ն՝ NIST-ի կողմից 2024 թվականին հաստատված երկու հետքվանտային ստանդարտները։"
+    },
+    {
+     "h": "Գաղտնագրությունը կոտրվա՞ծ է։ Ոչ"
+    },
+    {
+     "p": "Հարձակումը գերազանցում է հայտնի մեթոդներին միայն այնպիսի բանալիների չափերի դեպքում, որոնք շատ ավելի մեծ են, քան գործնականում օգտագործվողները. գաղտնագրագետների գնահատմամբ՝ իրական պարամետրերի համար կպահանջվեին աստղաբաշխական քվանտային ռեսուրսներ։ Anthropic-ը շարունակում է ML-KEM-ը և ML-DSA-ն համարել ամենահուսալի սխեմաներից, սակայն կառուցվածքային ցանցերի նկատմամբ նրա երկարաժամկետ վստահությունը նվազել է։ Մյուս երեք աշխատանքները, ընդհակառակը, ամրապնդում են վստահությունը ոչ կառուցվածքային ցանցերի նկատմամբ։ RSA-ն այս աշխատանքից չի տուժում, թեև մնում է խոցելի ապագա քվանտային համակարգիչների առջև։"
+    },
+    {
+     "h": "Ինչու է սա կարևոր"
+    },
+    {
+     "p": "Հրապարակմանը նախորդել էին մի քանի օր անհիմն լուրեր, թե AI-ը կոտրել է դասական գաղտնագրությունը։ Իրականում իրադարձությունը միևնույն է ուշագրավ է. AI մոդելը նոր, ձևականորեն ստուգված արդյունք է ստացել մի խնդրում, որը գաղտնագրագետները տարիներ շարունակ ուսումնասիրում են։ Անկախ փորձագետները և գաղտնագրագետների վերանայման խումբը խորհուրդ են տալիս շարունակել անցումը հետքվանտային գաղտնագրության, կիրառել հիբրիդային սխեմաներ և պահպանել ալգորիթմներն արագ փոխելու հնարավորությունը։"
+    },
+    {
+     "h": "Ինչ է սա նշանակում բիզնեսի համար"
+    },
+    {
+     "p": "Մի դադարեցրեք հետքվանտային ծրագրերը. ուշացումը ձեզ թողնում է RSA-ի և էլիպտիկ կորերի վրա, որոնք քվանտային համակարգիչը շատ ավելի հեշտ կկոտրի։ Հարցրեք մատակարարներին հիբրիդային բանալիների փոխանակման և կրիպտոճկունության մասին և առաջին հերթին պաշտպանեք երկար պահվող տվյալները։ Գլխավոր ազդանշանը. AI-ն արդեն իրական հետազոտական աշխատանք է կատարում, ուստի սպասեք ավելի արագ առաջընթացի և անակնկալների բոլոր տեխնիկական ոլորտներում։"
+    }
+   ]
+  }
+ },
+ "links": {
+  "NIST": "https://www.nist.gov/"
+ }
+}
