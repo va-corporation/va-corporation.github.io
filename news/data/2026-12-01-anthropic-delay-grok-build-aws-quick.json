@@ -1,0 +1,368 @@
+{
+ "date": "2026-12-01",
+ "slug": "anthropic-delay-grok-build-aws-quick",
+ "sources": [
+  {
+   "name": "Decrypt",
+   "title": "Anthropic Delays Its Next AI Model’s Training, Puts Speed Limit on Self-Improving AI",
+   "url": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai"
+  },
+  {
+   "name": "explainx.ai",
+   "title": "Anthropic Delays Next Model Six Weeks: Amodei Essay",
+   "url": "https://explainx.ai/blog/dario-amodei-pace-frontier-part-2-six-week-pretraining-delay-november-2026"
+  },
+  {
+   "name": "9to5Mac",
+   "title": "SpaceX gives Cursor a new name and faster interface",
+   "url": "https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/"
+  },
+  {
+   "name": "TechCrunch",
+   "title": "Amazon launches AI-native Docs, Sheets and Slides to challenge Microsoft and Google",
+   "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+  },
+  {
+   "name": "AWS",
+   "title": "AWS Quick, the AI workspace built only for work",
+   "url": "https://aws.amazon.com/quick/"
+  }
+ ],
+ "i18n": {
+  "en": {
+   "title": "AI digest: Anthropic delays its next model, Cursor becomes Grok Build, AWS Quick Docs",
+   "desc": "Anthropic postpones its next training run for safety, SpaceX rebrands Cursor as Grok Build, and AWS adds agent-native Docs, Sheets and Slides.",
+   "body": [
+    {
+     "h": "Anthropic pushes back training of its next frontier model"
+    },
+    {
+     "p": "In an essay published on November 30, Anthropic CEO Dario Amodei said pretraining of the company's next frontier model will start at least six weeks late, in January instead of November. According to Anthropic, no incident caused the pause: the goal is stronger protection of model weights and better alignment, and the date may slip again if progress falls short. The company will also keep new frontier models out of capabilities research for their first 14 days. Amodei asks lawmakers for an industry-wide 60–90 day waiting period and a regulator able to block risky training runs."
+    },
+    {
+     "h": "SpaceX renames Cursor to Grok Build"
+    },
+    {
+     "p": "After completing its purchase of Cursor in August, SpaceX is moving the popular AI code editor under the Grok Build name. SpaceX says the rewritten agents window loads faster, uses less memory and is three times more responsive; it is now in open beta. The Grok Build terminal app adopts Cursor's agent system, supports models from Anthropic, Google and open-weight providers, and can resume sessions started in Claude Code or Codex. The rebrand shows the coding-agent market consolidating around a few large platforms."
+    },
+    {
+     "h": "AWS Quick gets Docs, Sheets and Slides built for agents"
+    },
+    {
+     "p": "Amazon announced Quick Docs, Quick Sheets and Quick Slides inside AWS Quick, its AI workspace for companies. Here AI agents work next to people: they edit, comment, respond to feedback and make tracked changes, with their own visible cursor. Quick Docs enters preview in December, Sheets and Slides follow in January 2027, and AWS Quick starts at $20 per user per month. The move puts Amazon in direct competition with Microsoft and Google for everyday office work."
+    },
+    {
+     "h": "What it means for business"
+    },
+    {
+     "p": "Leading labs now openly slow their own release cycles, so plan around the models available today, not rumoured launch dates. As agents become visible co-workers in code and documents, review rules, change tracking and access rights matter more than the choice of vendor. Keep agent workflows portable between models and tools, because product names and owners change fast. If you are mapping which routine documents or code tasks agents could take over, the VA Corporation team is glad to share what works in practice."
+    }
+   ]
+  },
+  "de": {
+   "title": "KI-Digest: Anthropic verschiebt nächstes Modell, Cursor wird Grok Build, AWS Quick Docs",
+   "desc": "Anthropic verschiebt sein nächstes Training aus Sicherheitsgründen, SpaceX benennt Cursor in Grok Build um, AWS bringt Docs, Sheets und Slides für Agenten.",
+   "body": [
+    {
+     "h": "Anthropic verschiebt das Training seines nächsten Frontier-Modells"
+    },
+    {
+     "p": "In einem am 30. November veröffentlichten Essay kündigte Anthropic-Chef Dario Amodei an, dass das Pretraining des nächsten Frontier-Modells mindestens sechs Wochen später beginnt – im Januar statt im November. Laut Anthropic gab es keinen Vorfall als Auslöser: Ziel sind ein besserer Schutz der Modellgewichte und eine zuverlässigere Ausrichtung, und der Termin kann sich erneut verschieben, wenn die Fortschritte nicht reichen. Zudem sollen neue Frontier-Modelle in ihren ersten 14 Tagen nicht für die Forschung an neuen Fähigkeiten eingesetzt werden. Vom Gesetzgeber fordert Amodei eine branchenweite Wartefrist von 60 bis 90 Tagen und eine Behörde, die riskante Trainingsläufe stoppen kann."
+    },
+    {
+     "h": "SpaceX benennt Cursor in Grok Build um"
+    },
+    {
+     "p": "Nachdem SpaceX die Übernahme von Cursor im August abgeschlossen hat, läuft der beliebte KI-Code-Editor nun unter dem Namen Grok Build. Laut SpaceX lädt das neu geschriebene Agentenfenster schneller, braucht weniger Speicher und reagiert dreimal flotter; es befindet sich in einer offenen Beta. Die Terminal-App von Grok Build übernimmt das Agentensystem von Cursor, unterstützt Modelle von Anthropic, Google und Open-Weight-Anbietern und kann Sitzungen aus Claude Code oder Codex fortsetzen. Die Umbenennung zeigt, dass sich der Markt für Coding-Agenten auf wenige große Plattformen konzentriert."
+    },
+    {
+     "h": "AWS Quick erhält Docs, Sheets und Slides für Agenten"
+    },
+    {
+     "p": "Amazon hat Quick Docs, Quick Sheets und Quick Slides in AWS Quick vorgestellt, seinem KI-Arbeitsbereich für Unternehmen. Dort arbeiten KI-Agenten direkt neben Menschen: Sie bearbeiten Inhalte, kommentieren, reagieren auf Feedback und nehmen nachverfolgbare Änderungen vor – mit einem eigenen sichtbaren Cursor. Quick Docs startet im Dezember als Preview, Sheets und Slides folgen im Januar 2027; AWS Quick kostet ab 20 US-Dollar pro Nutzer und Monat. Damit konkurriert Amazon direkt mit Microsoft und Google um die alltägliche Büroarbeit."
+    },
+    {
+     "h": "Was das für Unternehmen bedeutet"
+    },
+    {
+     "p": "Führende Labore bremsen ihre Release-Zyklen inzwischen offen selbst – planen Sie daher mit den Modellen, die heute verfügbar sind, nicht mit gerüchteweisen Starterminen. Wenn Agenten in Code und Dokumenten zu sichtbaren Kollegen werden, zählen Prüfregeln, Änderungsverfolgung und Zugriffsrechte mehr als die Wahl des Anbieters. Halten Sie Agenten-Workflows zwischen Modellen und Tools übertragbar, denn Produktnamen und Eigentümer ändern sich schnell. Wenn Sie prüfen, welche Routinedokumente oder Code-Aufgaben Agenten übernehmen könnten, teilt das Team von VA Corporation gern seine Praxiserfahrungen."
+    }
+   ]
+  },
+  "es": {
+   "title": "Resumen IA: Anthropic retrasa su próximo modelo, Cursor pasa a ser Grok Build, AWS Quick",
+   "desc": "Anthropic aplaza su próximo entrenamiento por seguridad, SpaceX renombra Cursor como Grok Build y AWS lanza Docs, Sheets y Slides pensados para agentes.",
+   "body": [
+    {
+     "h": "Anthropic aplaza el entrenamiento de su próximo modelo de frontera"
+    },
+    {
+     "p": "En un ensayo publicado el 30 de noviembre, el CEO de Anthropic, Dario Amodei, anunció que el preentrenamiento del próximo modelo de frontera de la compañía empezará al menos seis semanas tarde: en enero en lugar de noviembre. Según Anthropic, ningún incidente motivó la pausa; el objetivo es proteger mejor los pesos del modelo y mejorar su alineación, y la fecha podría volver a retrasarse si los avances no bastan. La empresa también mantendrá los nuevos modelos de frontera fuera de la investigación de capacidades durante sus primeros 14 días. Amodei pide a los legisladores un periodo de espera de 60 a 90 días para todo el sector y un regulador capaz de frenar entrenamientos arriesgados."
+    },
+    {
+     "h": "SpaceX cambia el nombre de Cursor a Grok Build"
+    },
+    {
+     "p": "Tras completar la compra de Cursor en agosto, SpaceX traslada el popular editor de código con IA a la marca Grok Build. Según SpaceX, la ventana de agentes reescrita carga más rápido, usa menos memoria y responde tres veces mejor; ya está en beta abierta. La app de terminal de Grok Build adopta el sistema de agentes de Cursor, admite modelos de Anthropic, Google y proveedores de pesos abiertos, y puede retomar sesiones iniciadas en Claude Code o Codex. El cambio refleja cómo el mercado de agentes de programación se concentra en unas pocas grandes plataformas."
+    },
+    {
+     "h": "AWS Quick estrena Docs, Sheets y Slides para agentes"
+    },
+    {
+     "p": "Amazon presentó Quick Docs, Quick Sheets y Quick Slides dentro de AWS Quick, su espacio de trabajo con IA para empresas. Allí los agentes de IA trabajan junto a las personas: editan, comentan, responden a sugerencias y hacen cambios con control de versiones, con su propio cursor visible. Quick Docs llega en versión preliminar en diciembre, Sheets y Slides en enero de 2027, y AWS Quick cuesta desde 20 dólares por usuario al mes. Con ello Amazon compite directamente con Microsoft y Google en el trabajo de oficina diario."
+    },
+    {
+     "h": "Qué significa para las empresas"
+    },
+    {
+     "p": "Los grandes laboratorios ya frenan abiertamente sus propios lanzamientos, así que conviene planificar con los modelos disponibles hoy y no con fechas rumoreadas. Cuando los agentes se convierten en compañeros visibles en código y documentos, las reglas de revisión, el control de cambios y los permisos de acceso pesan más que la elección del proveedor. Mantenga sus flujos con agentes portables entre modelos y herramientas, porque nombres y propietarios cambian rápido. Si está evaluando qué documentos rutinarios o tareas de código podrían asumir los agentes, el equipo de VA Corporation comparte con gusto lo que funciona en la práctica."
+    }
+   ]
+  },
+  "it": {
+   "title": "Digest IA: Anthropic rinvia il prossimo modello, Cursor diventa Grok Build, AWS Quick Docs",
+   "desc": "Anthropic rinvia il prossimo addestramento per sicurezza, SpaceX ribattezza Cursor in Grok Build e AWS lancia Docs, Sheets e Slides pensati per gli agenti.",
+   "body": [
+    {
+     "h": "Anthropic rinvia l'addestramento del suo prossimo modello di frontiera"
+    },
+    {
+     "p": "In un saggio pubblicato il 30 novembre, il CEO di Anthropic Dario Amodei ha annunciato che il pretraining del prossimo modello di frontiera partirà con almeno sei settimane di ritardo, a gennaio anziché a novembre. Secondo Anthropic nessun incidente ha causato la pausa: l'obiettivo è proteggere meglio i pesi del modello e migliorarne l'allineamento, e la data potrebbe slittare ancora se i progressi non saranno sufficienti. L'azienda terrà inoltre i nuovi modelli di frontiera fuori dalla ricerca sulle capacità per i primi 14 giorni. Amodei chiede ai legislatori un periodo di attesa di 60–90 giorni per tutto il settore e un'autorità in grado di bloccare gli addestramenti rischiosi."
+    },
+    {
+     "h": "SpaceX rinomina Cursor in Grok Build"
+    },
+    {
+     "p": "Dopo aver completato ad agosto l'acquisizione di Cursor, SpaceX porta il popolare editor di codice con IA sotto il marchio Grok Build. Secondo SpaceX, la finestra degli agenti riscritta si carica più in fretta, usa meno memoria ed è tre volte più reattiva; è ora in beta aperta. L'app da terminale di Grok Build adotta il sistema di agenti di Cursor, supporta modelli di Anthropic, Google e fornitori open-weight e può riprendere sessioni avviate in Claude Code o Codex. Il rebranding mostra un mercato degli agenti di programmazione che si concentra su poche grandi piattaforme."
+    },
+    {
+     "h": "AWS Quick si arricchisce di Docs, Sheets e Slides per gli agenti"
+    },
+    {
+     "p": "Amazon ha presentato Quick Docs, Quick Sheets e Quick Slides all'interno di AWS Quick, il suo spazio di lavoro IA per le aziende. Qui gli agenti IA lavorano accanto alle persone: modificano, commentano, rispondono ai feedback e apportano revisioni tracciate, con un proprio cursore visibile. Quick Docs entra in anteprima a dicembre, Sheets e Slides seguono a gennaio 2027, e AWS Quick parte da 20 dollari per utente al mese. Così Amazon sfida direttamente Microsoft e Google nel lavoro d'ufficio quotidiano."
+    },
+    {
+     "h": "Cosa significa per le aziende"
+    },
+    {
+     "p": "I principali laboratori ora rallentano apertamente i propri rilasci: meglio pianificare sui modelli disponibili oggi, non su date di lancio vociferate. Quando gli agenti diventano colleghi visibili nel codice e nei documenti, regole di revisione, tracciamento delle modifiche e permessi di accesso contano più della scelta del fornitore. Mantenete i flussi di lavoro con agenti trasferibili tra modelli e strumenti, perché nomi e proprietari dei prodotti cambiano in fretta. Se state valutando quali documenti di routine o attività di codice affidare agli agenti, il team di VA Corporation condivide volentieri ciò che funziona nella pratica."
+    }
+   ]
+  },
+  "fr": {
+   "title": "Digest IA : Anthropic retarde son prochain modèle, Cursor devient Grok Build, AWS Quick",
+   "desc": "Anthropic repousse son prochain entraînement par sécurité, SpaceX renomme Cursor en Grok Build et AWS lance Docs, Sheets et Slides conçus pour les agents.",
+   "body": [
+    {
+     "h": "Anthropic repousse l'entraînement de son prochain modèle de pointe"
+    },
+    {
+     "p": "Dans un essai publié le 30 novembre, le PDG d'Anthropic, Dario Amodei, a annoncé que le pré-entraînement du prochain modèle de pointe de l'entreprise commencera avec au moins six semaines de retard, en janvier au lieu de novembre. Selon Anthropic, aucun incident n'est à l'origine de cette pause : il s'agit de mieux protéger les poids du modèle et d'améliorer son alignement, et la date pourrait encore glisser si les progrès sont insuffisants. L'entreprise tiendra aussi ses nouveaux modèles de pointe à l'écart de la recherche sur les capacités pendant leurs 14 premiers jours. Amodei demande aux législateurs un délai d'attente de 60 à 90 jours pour tout le secteur et un régulateur capable de bloquer les entraînements risqués."
+    },
+    {
+     "h": "SpaceX renomme Cursor en Grok Build"
+    },
+    {
+     "p": "Après avoir finalisé le rachat de Cursor en août, SpaceX fait passer le célèbre éditeur de code IA sous la marque Grok Build. Selon SpaceX, la fenêtre des agents réécrite se charge plus vite, consomme moins de mémoire et se montre trois fois plus réactive ; elle est en bêta ouverte. L'application terminal de Grok Build reprend le système d'agents de Cursor, prend en charge des modèles d'Anthropic, de Google et de fournisseurs open-weight, et peut reprendre des sessions lancées dans Claude Code ou Codex. Ce changement de nom illustre la concentration du marché des agents de code autour de quelques grandes plateformes."
+    },
+    {
+     "h": "AWS Quick accueille Docs, Sheets et Slides pour les agents"
+    },
+    {
+     "p": "Amazon a présenté Quick Docs, Quick Sheets et Quick Slides au sein d'AWS Quick, son espace de travail IA pour les entreprises. Les agents IA y travaillent aux côtés des humains : ils modifient, commentent, répondent aux retours et proposent des modifications suivies, avec leur propre curseur visible. Quick Docs entre en préversion en décembre, Sheets et Slides suivront en janvier 2027, et AWS Quick démarre à 20 dollars par utilisateur et par mois. Amazon concurrence ainsi directement Microsoft et Google sur la bureautique du quotidien."
+    },
+    {
+     "h": "Ce que cela signifie pour les entreprises"
+    },
+    {
+     "p": "Les grands laboratoires ralentissent désormais ouvertement leurs propres sorties : mieux vaut planifier avec les modèles disponibles aujourd'hui qu'avec des dates de lancement supposées. À mesure que les agents deviennent des collègues visibles dans le code et les documents, les règles de relecture, le suivi des modifications et les droits d'accès comptent davantage que le choix du fournisseur. Gardez vos flux d'agents portables entre modèles et outils, car noms et propriétaires de produits changent vite. Si vous cherchez quels documents routiniers ou tâches de code confier à des agents, l'équipe de VA Corporation partage volontiers ce qui fonctionne en pratique."
+    }
+   ]
+  },
+  "pl": {
+   "title": "Przegląd AI: Anthropic opóźnia kolejny model, Cursor to teraz Grok Build, AWS Quick Docs",
+   "desc": "Anthropic odkłada kolejny trening ze względów bezpieczeństwa, SpaceX zmienia nazwę Cursor na Grok Build, a AWS dodaje Docs, Sheets i Slides dla agentów.",
+   "body": [
+    {
+     "h": "Anthropic odkłada trening kolejnego modelu granicznego"
+    },
+    {
+     "p": "W eseju opublikowanym 30 listopada prezes Anthropic Dario Amodei ogłosił, że wstępny trening kolejnego modelu granicznego firmy ruszy co najmniej sześć tygodni później – w styczniu zamiast w listopadzie. Według Anthropic przerwy nie wywołał żaden incydent: chodzi o lepszą ochronę wag modelu i skuteczniejsze dopasowanie (alignment), a termin może się jeszcze przesunąć, jeśli postępy okażą się niewystarczające. Firma nie będzie też używać nowych modeli granicznych do badań nad zdolnościami przez pierwsze 14 dni. Amodei apeluje do ustawodawców o branżowy okres oczekiwania 60–90 dni i regulatora, który mógłby wstrzymać ryzykowne treningi."
+    },
+    {
+     "h": "SpaceX zmienia nazwę Cursor na Grok Build"
+    },
+    {
+     "p": "Po sfinalizowaniu w sierpniu przejęcia Cursor SpaceX przenosi popularny edytor kodu z AI pod markę Grok Build. Według SpaceX przepisane okno agentów ładuje się szybciej, zużywa mniej pamięci i reaguje trzy razy sprawniej; jest już w otwartej becie. Terminalowa aplikacja Grok Build przejmuje system agentów Cursor, obsługuje modele Anthropic, Google i dostawców open-weight oraz potrafi wznawiać sesje rozpoczęte w Claude Code lub Codex. Zmiana nazwy pokazuje, że rynek agentów programistycznych skupia się wokół kilku dużych platform."
+    },
+    {
+     "h": "AWS Quick zyskuje Docs, Sheets i Slides dla agentów"
+    },
+    {
+     "p": "Amazon zaprezentował Quick Docs, Quick Sheets i Quick Slides w ramach AWS Quick, swojej przestrzeni roboczej z AI dla firm. Agenci AI pracują tam obok ludzi: edytują treści, komentują, odpowiadają na uwagi i wprowadzają śledzone zmiany, mając własny widoczny kursor. Quick Docs trafi do wersji preview w grudniu, Sheets i Slides w styczniu 2027 roku, a AWS Quick kosztuje od 20 dolarów za użytkownika miesięcznie. Tym samym Amazon wprost konkuruje z Microsoft i Google w codziennej pracy biurowej."
+    },
+    {
+     "h": "Co to oznacza dla biznesu"
+    },
+    {
+     "p": "Czołowe laboratoria otwarcie spowalniają własne premiery, dlatego planuj w oparciu o modele dostępne dziś, a nie plotki o datach premier. Gdy agenci stają się widocznymi współpracownikami w kodzie i dokumentach, zasady przeglądu, śledzenie zmian i uprawnienia dostępu znaczą więcej niż wybór dostawcy. Dbaj o to, by procesy z agentami dało się przenosić między modelami i narzędziami, bo nazwy i właściciele produktów szybko się zmieniają. Jeśli analizujesz, które rutynowe dokumenty lub zadania programistyczne mogliby przejąć agenci, zespół VA Corporation chętnie podzieli się praktycznymi doświadczeniami."
+    }
+   ]
+  },
+  "uk": {
+   "title": "AI-дайджест: Anthropic відкладає нову модель, Cursor стає Grok Build, AWS Quick Docs",
+   "desc": "Anthropic відкладає наступне навчання заради безпеки, SpaceX перейменовує Cursor на Grok Build, а AWS додає Docs, Sheets і Slides для агентів.",
+   "body": [
+    {
+     "h": "Anthropic відкладає навчання наступної передової моделі"
+    },
+    {
+     "p": "В есеї, опублікованому 30 листопада, CEO Anthropic Даріо Амодеї повідомив, що попереднє навчання наступної передової моделі компанії почнеться щонайменше на шість тижнів пізніше — у січні замість листопада. За словами Anthropic, жоден інцидент паузу не спричинив: мета — надійніше захистити ваги моделі та покращити її узгодження (alignment), а дату можуть перенести знову, якщо прогрес буде недостатнім. Компанія також не використовуватиме нові передові моделі для досліджень можливостей протягом перших 14 днів. Амодеї закликає законодавців запровадити для всієї галузі період очікування 60–90 днів і регулятора, здатного зупиняти ризиковані навчальні запуски."
+    },
+    {
+     "h": "SpaceX перейменовує Cursor на Grok Build"
+    },
+    {
+     "p": "Завершивши в серпні купівлю Cursor, SpaceX переводить популярний AI-редактор коду під бренд Grok Build. За даними SpaceX, переписане вікно агентів завантажується швидше, споживає менше пам'яті й реагує втричі жвавіше; воно вже у відкритій беті. Термінальний застосунок Grok Build переймає агентну систему Cursor, підтримує моделі Anthropic, Google та постачальників відкритих ваг і вміє продовжувати сесії, розпочаті в Claude Code або Codex. Ребрендинг показує, що ринок агентів для програмування зосереджується навколо кількох великих платформ."
+    },
+    {
+     "h": "AWS Quick отримує Docs, Sheets і Slides для агентів"
+    },
+    {
+     "p": "Amazon представила Quick Docs, Quick Sheets і Quick Slides у межах AWS Quick — свого AI-простору для роботи компаній. Тут AI-агенти працюють поруч із людьми: редагують, коментують, відповідають на зауваження й вносять відстежувані зміни, маючи власний видимий курсор. Quick Docs вийде в preview у грудні, Sheets і Slides — у січні 2027 року, а AWS Quick коштує від 20 доларів за користувача на місяць. Так Amazon напряму конкурує з Microsoft і Google у щоденній офісній роботі."
+    },
+    {
+     "h": "Що це означає для бізнесу"
+    },
+    {
+     "p": "Провідні лабораторії вже відкрито сповільнюють власні релізи, тож плануйте роботу на моделях, доступних сьогодні, а не на чутках про дати запуску. Коли агенти стають видимими колегами в коді й документах, правила перевірки, відстеження змін і права доступу важать більше, ніж вибір постачальника. Робіть агентні процеси переносними між моделями й інструментами, адже назви та власники продуктів змінюються швидко. Якщо ви визначаєте, які рутинні документи чи задачі з кодом можна передати агентам, команда VA Corporation охоче поділиться практичним досвідом."
+    }
+   ]
+  },
+  "ru": {
+   "title": "ИИ-дайджест: Anthropic откладывает новую модель, Cursor стал Grok Build, AWS Quick Docs",
+   "desc": "Anthropic откладывает следующее обучение ради безопасности, SpaceX переименовала Cursor в Grok Build, а AWS добавила Docs, Sheets и Slides для агентов.",
+   "body": [
+    {
+     "h": "Anthropic откладывает обучение следующей передовой модели"
+    },
+    {
+     "p": "В эссе, опубликованном 30 ноября, CEO Anthropic Дарио Амодеи сообщил, что предобучение следующей передовой модели компании начнётся минимум на шесть недель позже — в январе вместо ноября. По словам Anthropic, паузу не вызвал никакой инцидент: цель — надёжнее защитить веса модели и улучшить её согласование (alignment), а срок может сдвинуться снова, если прогресса окажется недостаточно. Кроме того, новые передовые модели первые 14 дней не будут использоваться в исследованиях новых возможностей. Амодеи призывает законодателей ввести для всей отрасли период ожидания 60–90 дней и регулятора, способного останавливать рискованные обучающие запуски."
+    },
+    {
+     "h": "SpaceX переименовала Cursor в Grok Build"
+    },
+    {
+     "p": "Завершив в августе покупку Cursor, SpaceX переводит популярный ИИ-редактор кода под бренд Grok Build. По данным SpaceX, переписанное окно агентов загружается быстрее, расходует меньше памяти и откликается втрое быстрее; оно уже в открытой бете. Терминальное приложение Grok Build получает агентную систему Cursor, поддерживает модели Anthropic, Google и поставщиков открытых весов и умеет продолжать сессии, начатые в Claude Code или Codex. Ребрендинг показывает, что рынок агентов для программирования стягивается к нескольким крупным платформам."
+    },
+    {
+     "h": "AWS Quick получает Docs, Sheets и Slides для агентов"
+    },
+    {
+     "p": "Amazon представила Quick Docs, Quick Sheets и Quick Slides внутри AWS Quick — своего ИИ-пространства для работы компаний. Здесь ИИ-агенты работают рядом с людьми: редактируют, комментируют, отвечают на замечания и вносят отслеживаемые правки, имея собственный видимый курсор. Quick Docs выйдет в preview в декабре, Sheets и Slides — в январе 2027 года, а AWS Quick стоит от 20 долларов за пользователя в месяц. Тем самым Amazon напрямую конкурирует с Microsoft и Google в повседневной офисной работе."
+    },
+    {
+     "h": "Что это значит для бизнеса"
+    },
+    {
+     "p": "Ведущие лаборатории уже открыто притормаживают собственные релизы, поэтому стройте планы на моделях, доступных сегодня, а не на слухах о датах запуска. Когда агенты становятся видимыми коллегами в коде и документах, правила проверки, отслеживание изменений и права доступа важнее выбора поставщика. Делайте агентные процессы переносимыми между моделями и инструментами — названия и владельцы продуктов меняются быстро. Если вы прикидываете, какие рутинные документы или задачи с кодом можно передать агентам, команда VA Corporation охотно поделится практическим опытом."
+    }
+   ]
+  },
+  "be": {
+   "title": "AI-дайджэст: Anthropic адкладвае новую мадэль, Cursor стаў Grok Build, AWS Quick Docs",
+   "desc": "Anthropic адкладвае наступнае навучанне дзеля бяспекі, SpaceX перайменавала Cursor у Grok Build, а AWS дадала Docs, Sheets і Slides для агентаў.",
+   "body": [
+    {
+     "h": "Anthropic адкладвае навучанне наступнай перадавой мадэлі"
+    },
+    {
+     "p": "У эсэ, апублікаваным 30 лістапада, CEO Anthropic Дарыа Амадэі паведаміў, што папярэдняе навучанне наступнай перадавой мадэлі кампаніі пачнецца мінімум на шэсць тыдняў пазней — у студзені замест лістапада. Паводле Anthropic, паўзу не выклікаў ніякі інцыдэнт: мэта — надзейней абараніць вагі мадэлі і палепшыць яе ўзгадненне (alignment), а тэрмін можа зноў зрушыцца, калі прагрэсу акажацца недастаткова. Акрамя таго, новыя перадавыя мадэлі першыя 14 дзён не будуць выкарыстоўвацца ў даследаваннях новых магчымасцей. Амадэі заклікае заканадаўцаў увесці для ўсёй галіны перыяд чакання 60–90 дзён і рэгулятара, здольнага спыняць рызыкоўныя навучальныя запускі."
+    },
+    {
+     "h": "SpaceX перайменавала Cursor у Grok Build"
+    },
+    {
+     "p": "Завяршыўшы ў жніўні куплю Cursor, SpaceX пераводзіць папулярны AI-рэдактар кода пад брэнд Grok Build. Паводле SpaceX, перапісанае акно агентаў загружаецца хутчэй, спажывае менш памяці і адгукаецца ўтрая хутчэй; яно ўжо ў адкрытай беце. Тэрмінальная праграма Grok Build атрымлівае агентную сістэму Cursor, падтрымлівае мадэлі Anthropic, Google і пастаўшчыкоў адкрытых вагаў і ўмее працягваць сесіі, пачатыя ў Claude Code або Codex. Рэбрэндынг паказвае, што рынак агентаў для праграмавання сцягваецца да некалькіх буйных платформаў."
+    },
+    {
+     "h": "AWS Quick атрымлівае Docs, Sheets і Slides для агентаў"
+    },
+    {
+     "p": "Amazon прадставіла Quick Docs, Quick Sheets і Quick Slides унутры AWS Quick — сваёй AI-прасторы для работы кампаній. Тут AI-агенты працуюць побач з людзьмі: рэдагуюць, каментуюць, адказваюць на заўвагі і ўносяць адсочваныя праўкі, маючы ўласны бачны курсор. Quick Docs выйдзе ў preview у снежні, Sheets і Slides — у студзені 2027 года, а AWS Quick каштуе ад 20 долараў за карыстальніка ў месяц. Такім чынам Amazon наўпрост канкуруе з Microsoft і Google у штодзённай офіснай працы."
+    },
+    {
+     "h": "Што гэта значыць для бізнесу"
+    },
+    {
+     "p": "Вядучыя лабараторыі ўжо адкрыта прытармошваюць уласныя рэлізы, таму будуйце планы на мадэлях, даступных сёння, а не на чутках пра даты запуску. Калі агенты становяцца бачнымі калегамі ў кодзе і дакументах, правілы праверкі, адсочванне змяненняў і правы доступу важнейшыя за выбар пастаўшчыка. Рабіце агентныя працэсы пераносімымі паміж мадэлямі і інструментамі — назвы і ўладальнікі прадуктаў мяняюцца хутка. Калі вы вызначаеце, якія руцінныя дакументы ці задачы з кодам можна перадаць агентам, каманда VA Corporation ахвотна падзеліцца практычным досведам."
+    }
+   ]
+  },
+  "ka": {
+   "title": "AI დაიჯესტი: Anthropic ახალ მოდელს აყოვნებს, Cursor ახლა Grok Build-ია, AWS Quick Docs",
+   "desc": "Anthropic უსაფრთხოებისთვის შემდეგ წვრთნას აყოვნებს, SpaceX-მა Cursor Grok Build-ად გადაარქვა, AWS კი აგენტებისთვის Docs-ს, Sheets-ს და Slides-ს ამატებს.",
+   "body": [
+    {
+     "h": "Anthropic შემდეგი წამყვანი მოდელის წვრთნას გადადებს"
+    },
+    {
+     "p": "30 ნოემბერს გამოქვეყნებულ ესეში Anthropic-ის აღმასრულებელმა დირექტორმა დარიო ამოდეიმ განაცხადა, რომ კომპანიის შემდეგი წამყვანი მოდელის წინასწარი წვრთნა სულ მცირე ექვსი კვირით გვიან, ნოემბრის ნაცვლად იანვარში დაიწყება. Anthropic-ის თქმით, პაუზა რაიმე ინციდენტს არ გამოუწვევია: მიზანია მოდელის წონების უკეთ დაცვა და მისი შესაბამისობის (alignment) გაუმჯობესება, ხოლო ვადა შეიძლება კიდევ გადაიწიოს, თუ პროგრესი საკმარისი არ იქნება. ამასთან, ახალი წამყვანი მოდელები პირველი 14 დღის განმავლობაში შესაძლებლობების კვლევაში არ გამოიყენება. ამოდეი კანონმდებლებს სთხოვს, მთელი ინდუსტრიისთვის 60–90-დღიანი მოლოდინის პერიოდი დააწესონ და შექმნან მარეგულირებელი, რომელსაც სარისკო წვრთნების შეჩერება შეეძლება."
+    },
+    {
+     "h": "SpaceX-მა Cursor Grok Build-ად გადაარქვა"
+    },
+    {
+     "p": "აგვისტოში Cursor-ის შეძენის დასრულების შემდეგ SpaceX ამ პოპულარულ AI კოდის რედაქტორს Grok Build-ის ბრენდის ქვეშ გადაიყვანს. SpaceX-ის თქმით, თავიდან დაწერილი აგენტების ფანჯარა უფრო სწრაფად იტვირთება, ნაკლებ მეხსიერებას მოიხმარს და სამჯერ უფრო სწრაფად რეაგირებს; ის უკვე ღია ბეტაშია. Grok Build-ის ტერმინალის აპლიკაცია Cursor-ის აგენტურ სისტემას იღებს, მხარს უჭერს Anthropic-ის, Google-ის და ღია წონების მომწოდებლების მოდელებს და შეუძლია Claude Code-ში ან Codex-ში დაწყებული სესიების გაგრძელება. რებრენდინგი აჩვენებს, რომ პროგრამირების აგენტების ბაზარი რამდენიმე დიდ პლატფორმაზე კონცენტრირდება."
+    },
+    {
+     "h": "AWS Quick-ს აგენტებისთვის Docs, Sheets და Slides ემატება"
+    },
+    {
+     "p": "Amazon-მა წარადგინა Quick Docs, Quick Sheets და Quick Slides AWS Quick-ში — კომპანიებისთვის განკუთვნილ AI სამუშაო სივრცეში. აქ AI აგენტები ადამიანების გვერდით მუშაობენ: არედაქტირებენ, აკომენტარებენ, შენიშვნებს პასუხობენ და თვალყურდევნებად ცვლილებებს შეაქვთ, საკუთარი ხილული კურსორით. Quick Docs დეკემბერში გამოვა preview რეჟიმში, Sheets და Slides — 2027 წლის იანვარში, ხოლო AWS Quick-ის ფასი მომხმარებელზე თვეში 20 დოლარიდან იწყება. ამით Amazon ყოველდღიურ საოფისე სამუშაოში პირდაპირ უწევს კონკურენციას Microsoft-სა და Google-ს."
+    },
+    {
+     "h": "რას ნიშნავს ეს ბიზნესისთვის"
+    },
+    {
+     "p": "წამყვანი ლაბორატორიები უკვე ღიად ანელებენ საკუთარ რელიზებს, ამიტომ გეგმები დღეს ხელმისაწვდომ მოდელებზე ააგეთ და არა გაშვების თარიღებზე გავრცელებულ ჭორებზე. როცა აგენტები კოდსა და დოკუმენტებში ხილულ კოლეგებად იქცევიან, შემოწმების წესები, ცვლილებების აღრიცხვა და წვდომის უფლებები მომწოდებლის არჩევანზე მნიშვნელოვანი ხდება. აგენტური პროცესები მოდელებსა და ინსტრუმენტებს შორის გადატანადი შეინარჩუნეთ, რადგან პროდუქტების სახელები და მფლობელები სწრაფად იცვლება. თუ არკვევთ, რომელი რუტინული დოკუმენტების ან კოდის ამოცანების გადაბარება შეიძლება აგენტებისთვის, VA Corporation-ის გუნდი სიამოვნებით გაგიზიარებთ პრაქტიკულ გამოცდილებას."
+    }
+   ]
+  },
+  "hy": {
+   "title": "AI ամփոփում. Anthropic-ը հետաձգում է մոդելը, Cursor-ը դարձավ Grok Build, AWS Quick",
+   "desc": "Anthropic-ը հետաձգում է հաջորդ ուսուցումը, Cursor-ը դարձավ Grok Build, իսկ AWS-ը գործակալների համար ավելացնում է Docs, Sheets և Slides։",
+   "body": [
+    {
+     "h": "Anthropic-ը հետաձգում է հաջորդ առաջատար մոդելի ուսուցումը"
+    },
+    {
+     "p": "Նոյեմբերի 30-ին հրապարակված էսսեում Anthropic-ի գործադիր տնօրեն Դարիո Ամոդեին հայտարարեց, որ ընկերության հաջորդ առաջատար մոդելի նախնական ուսուցումը կսկսվի առնվազն վեց շաբաթ ուշ՝ նոյեմբերի փոխարեն հունվարին։ Anthropic-ի խոսքով՝ դադարը որևէ միջադեպով պայմանավորված չէ. նպատակը մոդելի կշիռների ավելի հուսալի պաշտպանությունն ու համաձայնեցման (alignment) բարելավումն է, իսկ ժամկետը կարող է կրկին տեղափոխվել, եթե առաջընթացը բավարար չլինի։ Բացի այդ, նոր առաջատար մոդելներն առաջին 14 օրվա ընթացքում չեն օգտագործվի նոր կարողությունների հետազոտության մեջ։ Ամոդեին օրենսդիրներին կոչ է անում ամբողջ ոլորտի համար սահմանել 60–90 օրվա սպասման ժամկետ և ստեղծել կարգավորող մարմին, որը կկարողանա կասեցնել ռիսկային ուսուցումները։"
+    },
+    {
+     "h": "SpaceX-ը Cursor-ը վերանվանեց Grok Build"
+    },
+    {
+     "p": "Օգոստոսին ավարտելով Cursor-ի գնումը՝ SpaceX-ը այս հայտնի AI կոդի խմբագրիչը տեղափոխում է Grok Build ապրանքանիշի ներքո։ SpaceX-ի տվյալներով՝ վերաշարադրված գործակալների պատուհանն ավելի արագ է բեռնվում, ավելի քիչ հիշողություն է ծախսում և երեք անգամ ավելի արագ է արձագանքում. այն արդեն բաց բետայում է։ Grok Build-ի տերմինալային հավելվածը ստանում է Cursor-ի գործակալային համակարգը, աջակցում է Anthropic-ի, Google-ի և բաց կշիռներով մատակարարների մոդելներին և կարող է շարունակել Claude Code-ում կամ Codex-ում սկսված սեսիաները։ Վերաբրենդավորումը ցույց է տալիս, որ ծրագրավորման գործակալների շուկան կենտրոնանում է մի քանի խոշոր հարթակների շուրջ։"
+    },
+    {
+     "h": "AWS Quick-ը ստանում է Docs, Sheets և Slides գործակալների համար"
+    },
+    {
+     "p": "Amazon-ը ներկայացրեց Quick Docs, Quick Sheets և Quick Slides հավելվածները AWS Quick-ում՝ ընկերությունների համար նախատեսված իր AI աշխատանքային տարածքում։ Այստեղ AI գործակալներն աշխատում են մարդկանց կողքին. խմբագրում են, մեկնաբանում, պատասխանում դիտողություններին և կատարում հետագծվող փոփոխություններ՝ ունենալով սեփական տեսանելի կուրսորը։ Quick Docs-ը preview տարբերակով կթողարկվի դեկտեմբերին, Sheets-ն ու Slides-ը՝ 2027 թվականի հունվարին, իսկ AWS Quick-ի գինը սկսվում է ամսական 20 դոլարից՝ մեկ օգտատիրոջ համար։ Այսպիսով Amazon-ը առօրյա գրասենյակային աշխատանքում ուղղակիորեն մրցակցում է Microsoft-ի և Google-ի հետ։"
+    },
+    {
+     "h": "Ինչ է սա նշանակում բիզնեսի համար"
+    },
+    {
+     "p": "Առաջատար լաբորատորիաներն արդեն բացահայտ դանդաղեցնում են իրենց թողարկումները, ուստի պլանավորեք այսօր հասանելի մոդելների հիման վրա, այլ ոչ թե թողարկման ամսաթվերի մասին լուրերով։ Երբ գործակալները կոդում և փաստաթղթերում դառնում են տեսանելի գործընկերներ, ստուգման կանոնները, փոփոխությունների հետագծումը և մուտքի իրավունքներն ավելի կարևոր են, քան մատակարարի ընտրությունը։ Գործակալային գործընթացները պահեք տեղափոխելի մոդելների և գործիքների միջև, քանի որ ապրանքների անուններն ու սեփականատերերը արագ են փոխվում։ Եթե պարզում եք, թե որ առօրյա փաստաթղթերը կամ կոդի առաջադրանքները կարող են ստանձնել գործակալները, VA Corporation-ի թիմը սիրով կկիսվի գործնական փորձով։"
+    }
+   ]
+  }
+ },
+ "links": {
+  "Quick Docs": "https://aws.amazon.com/quick/",
+  "Quick Sheets": "https://aws.amazon.com/quick/",
+  "Quick Slides": "https://aws.amazon.com/quick/"
+ }
+}
