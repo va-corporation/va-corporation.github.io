@@ -194,7 +194,7 @@ def page(lang, title, desc, canon, alternates, body, ld, ogtype="website", news_
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#070A22">
 <link rel="icon" href="/assets/logo.png">
-<link rel="apple-touch-icon" href="/assets/logo.png">
+<link rel="apple-touch-icon" href="/assets/logo.png"><link rel="icon" type="image/png" sizes="512x512" href="/assets/app/tile-512.png"><link rel="icon" type="image/png" sizes="192x192" href="/assets/app/tile-192.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <script>if('serviceWorker' in navigator)addEventListener('load',function(){{navigator.serviceWorker.register('/sw.js').catch(function(){{}})}})</script>
 <style>{CSS}{VT_CSS if news_vt else ""}</style>
