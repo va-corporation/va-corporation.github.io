@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://va-corporation.github.io/sitemap.xml
+Sitemap: https://va-corporation.github.io/sitemap-pages.xml
+Sitemap: https://va-corporation.github.io/sitemap.txt

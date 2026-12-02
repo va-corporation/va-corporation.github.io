@@ -140,6 +140,11 @@ def main():
         urls += f"\n  <url>\n    <loc>{loc}</loc>\n    <lastmod>{mod}</lastmod>{al}\n  </url>"
     open("sitemap.xml", "w", encoding="utf-8").write(
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">{urls}\n</urlset>\n')
+    allurls = [url(l) for l in LANGS] + [loc for loc, _, _ in nentries]
+    open("sitemap.txt", "w", encoding="utf-8").write("\n".join(dict.fromkeys(allurls)) + "\n")  # plain list: some crawlers fetch it more reliably
+    open("sitemap-pages.xml", "w", encoding="utf-8").write(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+        + "".join(f"\n  <url><loc>{u}</loc></url>" for u in dict.fromkeys(allurls)) + "\n</urlset>\n")
     print("built", LANGS, "news pages:", len(nentries))
 
 if __name__ == "__main__":
