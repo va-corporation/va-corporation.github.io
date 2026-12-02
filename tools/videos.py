@@ -70,7 +70,7 @@ def build_all(langs):
     for l in langs:
         t = UI[l]
         canon = BASE + news.prefix(l) + "videos/"
-        cards = "".join(f'<article class="vcard">{tag(v, False)}<div><h2>{e(v["title"])}</h2><time datetime="{v["date"]}">{news.fmt_date(v["date"], l)}</time></div></article>' for v in vids)
+        cards = "".join(f'<article class="vcard">{tag(v, False)}<div><h2><a href="/videos/{e(v["id"])}/">{e(v["title"])}</a></h2><time datetime="{v["date"]}">{news.fmt_date(v["date"], l)}</time></div></article>' for v in vids)
         body = (f'<p class="kicker">VA Corporation</p><h1>{e(t[0])}</h1><p class="lead">{e(t[1])}</p><div class="vgrid">{cards}</div>{news.cta(l)}')
         ld = {"@context": "https://schema.org", "@graph": [ld_video(v, canon) for v in vids[:50]]}
         h = news.page(l, f"{t[0]} — VA Corporation", t[1][:158], canon, alts, body, ld)
@@ -79,4 +79,17 @@ def build_all(langs):
         os.makedirs(os.path.dirname(out), exist_ok=True)
         open(out, "w", encoding="utf-8").write(h)
         entries.append((canon, vids[0]["date"], alts))
+    # one "watch page" per video (English): Google indexes videos only where the video is the main content
+    for v in vids:
+        url = BASE + "videos/" + v["id"] + "/"
+        body = (f'<p class="kicker"><a href="/videos/">{e(UI["en"][0])}</a></p><h1>{e(v["title"])}</h1>'
+                f'<div class="watch">{tag(v, False)}</div><p class="lead">{e(v["description"])}</p>'
+                f'<p><time datetime="{v["date"]}">{news.fmt_date(v["date"], "en")}</time></p>{news.cta("en")}')
+        ld = {"@context": "https://schema.org", **ld_video(v, url)}
+        h = news.page("en", f'{v["title"]} — VA Corporation', v["description"][:158], url, [("en", url)], body, ld)
+        h = h.replace("</style>", ".watch{max-width:420px;margin:22px auto}.watch video{width:100%;aspect-ratio:9/16;border-radius:20px;background:#0B1033;display:block}</style>", 1)
+        out = f"videos/{v['id']}/index.html"
+        os.makedirs(os.path.dirname(out), exist_ok=True)
+        open(out, "w", encoding="utf-8").write(h)
+        entries.append((url, v["date"], [("en", url)]))
     return entries
