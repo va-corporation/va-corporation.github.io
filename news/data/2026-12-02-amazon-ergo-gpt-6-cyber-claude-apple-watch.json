@@ -1,0 +1,368 @@
+{
+ "date": "2026-12-02",
+ "slug": "amazon-ergo-gpt-6-cyber-claude-apple-watch",
+ "sources": [
+  {
+   "name": "ITPro",
+   "title": "AWS re:Invent 2026: All the news, updates, and announcements from the day-one keynote",
+   "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote"
+  },
+  {
+   "name": "Newscord",
+   "title": "Amazon Unveils Ergo Open-Weight AI Model for Agentic Coding at AWS re:Invent Las Vegas",
+   "url": "https://newscord.org/article/amazon-unveils-ergo-open-weight-ai-model-for-agentic-coding-at-aws-reinvent-las--Story_20261202_Amazonentersopenweig349d4ca6"
+  },
+  {
+   "name": "TNW",
+   "title": "OpenAI brings its GPT-6 Cyber hacking model to AWS with $25M in credits",
+   "url": "https://thenextweb.com/news/openai-aws-gpt-6-cyber-bedrock-daybreak-credits"
+  },
+  {
+   "name": "MacRumors",
+   "title": "Anthropic Launches Claude App for Apple Watch",
+   "url": "https://www.macrumors.com/2026/12/01/claude-app-apple-watch/"
+  },
+  {
+   "name": "9to5Mac",
+   "title": "Anthropic just released the first Claude app for Apple Watch",
+   "url": "https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/"
+  }
+ ],
+ "i18n": {
+  "en": {
+   "title": "AI digest: Amazon's open-weight Ergo, GPT-6 Cyber on Bedrock, Claude on Apple Watch",
+   "desc": "AWS re:Invent opens with Amazon's open-weight Ergo model, OpenAI brings GPT-6 Cyber to Bedrock, and Claude gets an Apple Watch app.",
+   "body": [
+    {
+     "h": "Amazon releases Ergo, an open-weight model for coding agents"
+    },
+    {
+     "p": "At the AWS re:Invent keynote in Las Vegas on December 1, Amazon unveiled Amazon Ergo, an open-weight model for agentic coding and long multi-step business tasks. Amazon describes it as a mixture-of-experts model with 1.1 trillion parameters, about 55 billion of them active per token, available in Amazon Bedrock or for self-hosting and fine-tuning. The company claims more than 400 output tokens per second, plus a faster Turbo mode on new Trainium hardware in limited preview. Open weights from a major US cloud give enterprises more control over where their agents run."
+    },
+    {
+     "h": "OpenAI brings GPT-6 Cyber to Amazon Bedrock"
+    },
+    {
+     "p": "At the same event, OpenAI opened GPT-6 Cyber, its security-testing model, to eligible customers on Amazon Bedrock; since last month's launch it had been limited to a few approved teams. According to OpenAI, essential-service operators in areas such as healthcare, banking, energy and water can apply for up to $25 million in AWS credits in total, at most $50,000 per company, valid until March 31, 2027. Defenders get a way to probe their own systems before real attackers do."
+    },
+    {
+     "h": "Claude arrives on Apple Watch"
+    },
+    {
+     "p": "On December 1, Anthropic released its first Claude app for Apple Watch through an update to the Claude iPhone app. It starts in voice mode, lets users change model, voice, language and speed, resume earlier chats, and launch a session from a watch-face complication. Reports say it works on all plans, including free, and Anthropic says it can run without the phone nearby over Wi-Fi or cellular. Assistants are moving to small, always-on devices where quick spoken requests matter most."
+    },
+    {
+     "h": "What it means for business"
+    },
+    {
+     "p": "Agent tooling is spreading in three directions: self-hostable open models, specialised models for sensitive work like security testing, and voice access on wearables. The practical question for companies is shifting from choosing one model to routing tasks between several while keeping cost, data location and permissions under control. Test agents on real workflows, log their actions and require human approval for risky steps. At VA Corporation we recommend a small pilot with clear metrics first, then scaling only what proves its value."
+    }
+   ]
+  },
+  "de": {
+   "title": "KI-Digest: offenes Amazon Ergo, GPT-6 Cyber in Bedrock, Claude auf der Apple Watch",
+   "desc": "AWS re:Invent startet mit Amazons offenem Modell Ergo, OpenAI bringt GPT-6 Cyber zu Bedrock, und Claude kommt auf die Apple Watch.",
+   "body": [
+    {
+     "h": "Amazon veröffentlicht Ergo, ein offenes Modell für Coding-Agenten"
+    },
+    {
+     "p": "In der Keynote der AWS re:Invent in Las Vegas stellte Amazon am 1. Dezember Amazon Ergo vor – ein Modell mit offenen Gewichten für agentisches Programmieren und lange, mehrstufige Geschäftsaufgaben. Laut Amazon handelt es sich um ein Mixture-of-Experts-Modell mit 1,1 Billionen Parametern, von denen pro Token rund 55 Milliarden aktiv sind; es ist in Amazon Bedrock verfügbar oder lässt sich selbst betreiben und feinabstimmen. Das Unternehmen nennt mehr als 400 Ausgabe-Tokens pro Sekunde sowie einen schnelleren Turbo-Modus auf neuer Trainium Hardware, der sich in einer begrenzten Vorschau befindet. Offene Gewichte von einem großen US-Cloudanbieter geben Unternehmen mehr Kontrolle darüber, wo ihre Agenten laufen."
+    },
+    {
+     "h": "OpenAI bringt GPT-6 Cyber in Amazon Bedrock"
+    },
+    {
+     "p": "Auf derselben Veranstaltung öffnete OpenAI sein Sicherheitstest-Modell GPT-6 Cyber für berechtigte Kunden in Amazon Bedrock; seit dem Start im vergangenen Monat war es nur wenigen zugelassenen Teams vorbehalten. Nach Angaben von OpenAI können Betreiber kritischer Dienste etwa aus Gesundheitswesen, Bankwesen, Energie- und Wasserversorgung AWS-Guthaben von insgesamt bis zu 25 Millionen US-Dollar beantragen, höchstens 50.000 US-Dollar pro Unternehmen, gültig bis 31. März 2027. So können Verteidiger ihre eigenen Systeme prüfen, bevor echte Angreifer es tun."
+    },
+    {
+     "h": "Claude kommt auf die Apple Watch"
+    },
+    {
+     "p": "Am 1. Dezember hat Anthropic mit einem Update der Claude-App für iPhone seine erste Claude-App für die Apple Watch veröffentlicht. Sie startet im Sprachmodus, erlaubt den Wechsel von Modell, Stimme, Sprache und Tempo, das Fortsetzen früherer Chats und den Start über eine Komplikation auf dem Zifferblatt. Berichten zufolge steht sie in allen Tarifen zur Verfügung, auch im kostenlosen, und laut Anthropic funktioniert sie per WLAN oder Mobilfunk auch ohne das Telefon in der Nähe. Assistenten wandern auf kleine, ständig verfügbare Geräte, bei denen kurze gesprochene Anfragen zählen."
+    },
+    {
+     "h": "Was das für Unternehmen bedeutet"
+    },
+    {
+     "p": "Agenten-Werkzeuge entwickeln sich in drei Richtungen: selbst hostbare offene Modelle, spezialisierte Modelle für heikle Aufgaben wie Sicherheitstests und Sprachzugang über Wearables. Für Unternehmen lautet die Frage daher immer weniger, welches eine Modell sie wählen, sondern wie sie Aufgaben auf mehrere Modelle verteilen und dabei Kosten, Datenstandort und Berechtigungen im Griff behalten. Testen Sie Agenten an echten Abläufen, protokollieren Sie ihre Aktionen und verlangen Sie bei riskanten Schritten eine menschliche Freigabe. Bei VA Corporation empfehlen wir zuerst ein kleines Pilotprojekt mit klaren Kennzahlen und erst danach die Skalierung dessen, was sich bewährt."
+    }
+   ]
+  },
+  "es": {
+   "title": "Resumen IA: Amazon Ergo de pesos abiertos, GPT-6 Cyber en Bedrock y Claude en Apple Watch",
+   "desc": "AWS re:Invent arranca con Ergo, el modelo abierto de Amazon; OpenAI lleva GPT-6 Cyber a Bedrock y Claude llega al Apple Watch.",
+   "body": [
+    {
+     "h": "Amazon lanza Ergo, un modelo de pesos abiertos para agentes de código"
+    },
+    {
+     "p": "En la keynote de AWS re:Invent en Las Vegas, el 1 de diciembre, Amazon presentó Amazon Ergo, un modelo de pesos abiertos pensado para programación agéntica y tareas empresariales largas de varios pasos. Según Amazon, es un modelo mixture-of-experts con 1,1 billones de parámetros, de los que unos 55.000 millones se activan por token, y puede usarse en Amazon Bedrock o alojarse y ajustarse en infraestructura propia. La compañía asegura más de 400 tokens de salida por segundo y un modo Turbo más rápido sobre nuevo hardware Trainium, en vista previa limitada. Que un gran proveedor de nube estadounidense publique pesos abiertos da a las empresas más control sobre dónde se ejecutan sus agentes."
+    },
+    {
+     "h": "OpenAI lleva GPT-6 Cyber a Amazon Bedrock"
+    },
+    {
+     "p": "En el mismo evento, OpenAI abrió GPT-6 Cyber, su modelo para pruebas de seguridad, a clientes elegibles de Amazon Bedrock; desde su lanzamiento el mes pasado solo lo usaban unos pocos equipos aprobados. Según OpenAI, los operadores de servicios esenciales, como sanidad, banca, energía y agua, pueden solicitar créditos de AWS por hasta 25 millones de dólares en total, con un máximo de 50.000 dólares por empresa y válidos hasta el 31 de marzo de 2027. Así, los defensores pueden poner a prueba sus propios sistemas antes que los atacantes reales."
+    },
+    {
+     "h": "Claude llega al Apple Watch"
+    },
+    {
+     "p": "El 1 de diciembre, Anthropic publicó su primera app de Claude para Apple Watch mediante una actualización de la app de Claude para iPhone. Se abre en modo de voz, permite cambiar de modelo, voz, idioma y velocidad, retomar chats anteriores e iniciar una sesión desde una complicación de la esfera. Según los informes, está disponible en todos los planes, incluido el gratuito, y Anthropic afirma que funciona sin el teléfono cerca mediante Wi-Fi o datos móviles. Los asistentes se trasladan a dispositivos pequeños y siempre disponibles, donde cuentan las peticiones habladas breves."
+    },
+    {
+     "h": "Qué significa para las empresas"
+    },
+    {
+     "p": "Las herramientas de agentes avanzan en tres direcciones: modelos abiertos que se pueden alojar uno mismo, modelos especializados para trabajos sensibles como las pruebas de seguridad y acceso por voz en dispositivos ponibles. Para las empresas, la pregunta ya no es qué modelo único elegir, sino cómo repartir las tareas entre varios sin perder el control de costes, ubicación de los datos y permisos. Pruebe los agentes con flujos reales, registre sus acciones y exija aprobación humana en los pasos de riesgo. En VA Corporation recomendamos empezar con un piloto pequeño con métricas claras y escalar solo lo que demuestre su valor."
+    }
+   ]
+  },
+  "it": {
+   "title": "Digest IA: Amazon Ergo a pesi aperti, GPT-6 Cyber su Bedrock, Claude su Apple Watch",
+   "desc": "AWS re:Invent si apre con Ergo, il modello aperto di Amazon; OpenAI porta GPT-6 Cyber su Bedrock e Claude arriva su Apple Watch.",
+   "body": [
+    {
+     "h": "Amazon presenta Ergo, un modello a pesi aperti per agenti di programmazione"
+    },
+    {
+     "p": "Durante il keynote di AWS re:Invent a Las Vegas, il 1° dicembre, Amazon ha presentato Amazon Ergo, un modello a pesi aperti pensato per la programmazione agentica e per attività aziendali lunghe e in più fasi. Secondo Amazon si tratta di un modello mixture-of-experts da 1,1 trilioni di parametri, di cui circa 55 miliardi attivi per token, disponibile su Amazon Bedrock oppure da ospitare e personalizzare in proprio. L'azienda dichiara oltre 400 token in uscita al secondo e una modalità Turbo più veloce su nuovo hardware Trainium, in anteprima limitata. Pesi aperti da un grande cloud statunitense offrono alle imprese più controllo su dove girano i loro agenti."
+    },
+    {
+     "h": "OpenAI porta GPT-6 Cyber su Amazon Bedrock"
+    },
+    {
+     "p": "Allo stesso evento OpenAI ha aperto GPT-6 Cyber, il suo modello per i test di sicurezza, ai clienti idonei di Amazon Bedrock; dal lancio del mese scorso era riservato a pochi team approvati. Secondo OpenAI, gli operatori di servizi essenziali come sanità, banche, energia e acqua possono richiedere crediti AWS fino a 25 milioni di dollari complessivi, al massimo 50.000 dollari per azienda, validi fino al 31 marzo 2027. I difensori possono così mettere alla prova i propri sistemi prima che lo facciano gli attaccanti reali."
+    },
+    {
+     "h": "Claude arriva su Apple Watch"
+    },
+    {
+     "p": "Il 1° dicembre Anthropic ha rilasciato la sua prima app Claude per Apple Watch con un aggiornamento dell'app Claude per iPhone. L'app parte in modalità vocale, consente di cambiare modello, voce, lingua e velocità, di riprendere chat precedenti e di avviare una sessione da una complicazione del quadrante. Secondo le testate è disponibile con tutti i piani, compreso quello gratuito, e Anthropic afferma che funziona anche senza telefono vicino tramite Wi-Fi o rete cellulare. Gli assistenti si spostano su dispositivi piccoli e sempre attivi, dove contano le richieste vocali rapide."
+    },
+    {
+     "h": "Cosa significa per le aziende"
+    },
+    {
+     "p": "Gli strumenti per agenti si stanno sviluppando in tre direzioni: modelli aperti da ospitare in proprio, modelli specializzati per compiti delicati come i test di sicurezza e accesso vocale dai dispositivi indossabili. Per le aziende la domanda non è più quale singolo modello scegliere, ma come distribuire i compiti tra più modelli tenendo sotto controllo costi, posizione dei dati e permessi. Provate gli agenti su flussi di lavoro reali, registrate le loro azioni e prevedete l'approvazione umana per i passaggi rischiosi. In VA Corporation consigliamo di partire da un piccolo progetto pilota con metriche chiare e di estendere solo ciò che dimostra il proprio valore."
+    }
+   ]
+  },
+  "fr": {
+   "title": "Digest IA : Amazon Ergo à poids ouverts, GPT-6 Cyber sur Bedrock, Claude sur Apple Watch",
+   "desc": "AWS re:Invent s'ouvre avec Ergo, le modèle ouvert d'Amazon ; OpenAI amène GPT-6 Cyber sur Bedrock et Claude arrive sur Apple Watch.",
+   "body": [
+    {
+     "h": "Amazon lance Ergo, un modèle à poids ouverts pour les agents de code"
+    },
+    {
+     "p": "Lors de la keynote d'AWS re:Invent à Las Vegas, le 1er décembre, Amazon a présenté Amazon Ergo, un modèle à poids ouverts conçu pour la programmation agentique et les tâches métier longues et en plusieurs étapes. Selon Amazon, il s'agit d'un modèle mixture-of-experts de 1 100 milliards de paramètres, dont environ 55 milliards actifs par token, disponible dans Amazon Bedrock ou à héberger et affiner soi-même. L'entreprise annonce plus de 400 tokens générés par seconde et un mode Turbo plus rapide sur un nouveau matériel Trainium, en préversion limitée. Des poids ouverts venant d'un grand cloud américain donnent aux entreprises plus de contrôle sur l'endroit où tournent leurs agents."
+    },
+    {
+     "h": "OpenAI amène GPT-6 Cyber sur Amazon Bedrock"
+    },
+    {
+     "p": "Au même événement, OpenAI a ouvert GPT-6 Cyber, son modèle de tests de sécurité, aux clients éligibles d'Amazon Bedrock ; depuis son lancement le mois dernier, il était réservé à quelques équipes approuvées. Selon OpenAI, les opérateurs de services essentiels, par exemple dans la santé, la banque, l'énergie ou l'eau, peuvent demander des crédits AWS jusqu'à 25 millions de dollars au total, 50 000 dollars maximum par entreprise, valables jusqu'au 31 mars 2027. Les défenseurs peuvent ainsi éprouver leurs propres systèmes avant les vrais attaquants."
+    },
+    {
+     "h": "Claude arrive sur l'Apple Watch"
+    },
+    {
+     "p": "Le 1er décembre, Anthropic a publié sa première app Claude pour Apple Watch via une mise à jour de l'app Claude pour iPhone. Elle s'ouvre en mode vocal, permet de changer de modèle, de voix, de langue et de débit, de reprendre d'anciennes conversations et de lancer une session depuis une complication du cadran. Selon la presse, elle est proposée dans toutes les offres, y compris gratuite, et Anthropic indique qu'elle fonctionne sans le téléphone à proximité en Wi-Fi ou en cellulaire. Les assistants gagnent des appareils petits et toujours disponibles, où priment les requêtes vocales courtes."
+    },
+    {
+     "h": "Ce que cela signifie pour les entreprises"
+    },
+    {
+     "p": "Les outils d'agents se développent dans trois directions : des modèles ouverts auto-hébergeables, des modèles spécialisés pour des tâches sensibles comme les tests de sécurité, et l'accès vocal sur les objets connectés. Pour les entreprises, la question n'est plus de choisir un modèle unique, mais de répartir les tâches entre plusieurs en maîtrisant coûts, localisation des données et autorisations. Testez les agents sur des processus réels, journalisez leurs actions et imposez une validation humaine pour les étapes risquées. Chez VA Corporation, nous conseillons de commencer par un petit pilote aux indicateurs clairs, puis de n'étendre que ce qui a fait ses preuves."
+    }
+   ]
+  },
+  "pl": {
+   "title": "Przegląd AI: otwarty Amazon Ergo, GPT-6 Cyber w Bedrock i Claude na Apple Watch",
+   "desc": "AWS re:Invent startuje z otwartym modelem Ergo od Amazon, OpenAI wprowadza GPT-6 Cyber do Bedrock, a Claude trafia na Apple Watch.",
+   "body": [
+    {
+     "h": "Amazon wypuszcza Ergo – otwarty model dla agentów programistycznych"
+    },
+    {
+     "p": "Podczas keynote'u AWS re:Invent w Las Vegas 1 grudnia Amazon zaprezentował Amazon Ergo – model z otwartymi wagami przeznaczony do agentowego programowania i długich, wieloetapowych zadań biznesowych. Według Amazon to model typu mixture-of-experts z 1,1 biliona parametrów, z których na każdy token aktywnych jest ok. 55 mld; jest dostępny w Amazon Bedrock lub do samodzielnego uruchomienia i dostrajania. Firma deklaruje ponad 400 tokenów wyjściowych na sekundę oraz szybszy tryb Turbo na nowym sprzęcie Trainium, w ograniczonej wersji zapoznawczej. Otwarte wagi od dużego amerykańskiego dostawcy chmury dają firmom większą kontrolę nad tym, gdzie działają ich agenci."
+    },
+    {
+     "h": "OpenAI wprowadza GPT-6 Cyber do Amazon Bedrock"
+    },
+    {
+     "p": "Na tym samym wydarzeniu OpenAI udostępniło GPT-6 Cyber, swój model do testów bezpieczeństwa, uprawnionym klientom Amazon Bedrock; od premiery w zeszłym miesiącu korzystało z niego tylko kilka zatwierdzonych zespołów. Według OpenAI operatorzy usług kluczowych, np. z ochrony zdrowia, bankowości, energetyki i wodociągów, mogą ubiegać się o kredyty AWS o łącznej wartości do 25 mln dolarów, maksymalnie 50 tys. dolarów na firmę, ważne do 31 marca 2027 r. Obrońcy mogą dzięki temu sprawdzić własne systemy, zanim zrobią to prawdziwi napastnicy."
+    },
+    {
+     "h": "Claude trafia na Apple Watch"
+    },
+    {
+     "p": "1 grudnia Anthropic wydał pierwszą aplikację Claude na Apple Watch w ramach aktualizacji aplikacji Claude na iPhone. Startuje w trybie głosowym, pozwala zmienić model, głos, język i tempo, wrócić do wcześniejszych rozmów oraz uruchomić sesję z komplikacji na tarczy. Według doniesień jest dostępna we wszystkich planach, także darmowym, a Anthropic podaje, że działa bez telefonu w pobliżu przez Wi-Fi lub sieć komórkową. Asystenci przenoszą się na małe, zawsze dostępne urządzenia, gdzie liczą się krótkie polecenia głosowe."
+    },
+    {
+     "h": "Co to oznacza dla biznesu"
+    },
+    {
+     "p": "Narzędzia agentowe rozwijają się w trzech kierunkach: otwarte modele do samodzielnego hostowania, wyspecjalizowane modele do wrażliwych zadań, takich jak testy bezpieczeństwa, oraz dostęp głosowy na urządzeniach noszonych. Dla firm pytanie brzmi coraz rzadziej „który model wybrać”, a coraz częściej „jak rozdzielać zadania między kilka modeli”, panując nad kosztami, lokalizacją danych i uprawnieniami. Testuj agentów na prawdziwych procesach, rejestruj ich działania i wymagaj zgody człowieka przy ryzykownych krokach. W VA Corporation zalecamy zacząć od małego pilotażu z jasnymi wskaźnikami i skalować tylko to, co się sprawdzi."
+    }
+   ]
+  },
+  "uk": {
+   "title": "AI-дайджест: відкрита модель Amazon Ergo, GPT-6 Cyber у Bedrock, Claude на Apple Watch",
+   "desc": "AWS re:Invent стартує з відкритою моделлю Amazon Ergo, OpenAI додає GPT-6 Cyber у Bedrock, а Claude отримав застосунок для Apple Watch.",
+   "body": [
+    {
+     "h": "Amazon випустила Ergo — відкриту модель для агентів-програмістів"
+    },
+    {
+     "p": "На ключовій презентації AWS re:Invent у Лас-Вегасі 1 грудня Amazon представила Amazon Ergo — модель із відкритими вагами для агентного програмування та довгих багатокрокових бізнес-завдань. За словами Amazon, це модель типу mixture-of-experts на 1,1 трильйона параметрів, з яких на кожен токен активні близько 55 мільярдів; її можна використовувати в Amazon Bedrock або розгортати й донавчати на власній інфраструктурі. Компанія заявляє понад 400 вихідних токенів за секунду, а також швидший режим Turbo на новому обладнанні Trainium в обмеженому попередньому доступі. Відкриті ваги від великого американського хмарного провайдера дають компаніям більше контролю над тим, де працюють їхні агенти."
+    },
+    {
+     "h": "OpenAI додає GPT-6 Cyber до Amazon Bedrock"
+    },
+    {
+     "p": "На тій самій події OpenAI відкрила GPT-6 Cyber — свою модель для тестування безпеки — для відповідних клієнтів Amazon Bedrock; від запуску минулого місяця нею користувалися лише кілька схвалених команд. За даними OpenAI, оператори критично важливих послуг, зокрема в охороні здоров'я, банківській сфері, енергетиці та водопостачанні, можуть подати заявку на кредити AWS загальною сумою до 25 млн доларів, не більше 50 тис. доларів на компанію, дійсні до 31 березня 2027 року. Захисники можуть перевірити власні системи раніше, ніж це зроблять справжні зловмисники."
+    },
+    {
+     "h": "Claude з'явився на Apple Watch"
+    },
+    {
+     "p": "1 грудня Anthropic випустила перший застосунок Claude для Apple Watch разом з оновленням застосунку Claude для iPhone. Він відкривається в голосовому режимі, дозволяє змінювати модель, голос, мову та швидкість мовлення, продовжувати попередні чати й запускати сесію з ускладнення на циферблаті. За повідомленнями, він доступний на всіх тарифах, включно з безкоштовним, а Anthropic стверджує, що він працює без телефона поруч через Wi-Fi або мобільну мережу. Асистенти переходять на маленькі завжди доступні пристрої, де важливі короткі голосові запити."
+    },
+    {
+     "h": "Що це означає для бізнесу"
+    },
+    {
+     "p": "Інструменти для агентів розвиваються у трьох напрямах: відкриті моделі, які можна розгорнути в себе, спеціалізовані моделі для чутливих завдань на кшталт тестування безпеки та голосовий доступ із носимих пристроїв. Для компаній питання дедалі частіше звучить не «яку одну модель обрати», а «як розподіляти завдання між кількома», зберігаючи контроль над витратами, розміщенням даних і правами доступу. Тестуйте агентів на реальних процесах, журналюйте їхні дії та вимагайте схвалення людини для ризикованих кроків. У VA Corporation радимо починати з невеликого пілота з чіткими метриками й масштабувати лише те, що довело свою цінність."
+    }
+   ]
+  },
+  "ru": {
+   "title": "ИИ-дайджест: открытая модель Amazon Ergo, GPT-6 Cyber в Bedrock, Claude на Apple Watch",
+   "desc": "AWS re:Invent открылась моделью Amazon Ergo с открытыми весами, OpenAI выводит GPT-6 Cyber в Bedrock, а Claude пришёл на Apple Watch.",
+   "body": [
+    {
+     "h": "Amazon выпустила Ergo — открытую модель для агентов-программистов"
+    },
+    {
+     "p": "На ключевом выступлении AWS re:Invent в Лас-Вегасе 1 декабря Amazon представила Amazon Ergo — модель с открытыми весами для агентного программирования и длинных многошаговых бизнес-задач. По словам Amazon, это модель типа mixture-of-experts на 1,1 трлн параметров, из которых на каждый токен активны около 55 млрд; её можно использовать в Amazon Bedrock или разворачивать и дообучать на собственной инфраструктуре. Компания заявляет более 400 выходных токенов в секунду и более быстрый режим Turbo на новом оборудовании Trainium в ограниченном предварительном доступе. Открытые веса от крупного американского облачного провайдера дают компаниям больше контроля над тем, где работают их агенты."
+    },
+    {
+     "h": "OpenAI выводит GPT-6 Cyber в Amazon Bedrock"
+    },
+    {
+     "p": "На том же мероприятии OpenAI открыла GPT-6 Cyber — свою модель для тестирования безопасности — для подходящих клиентов Amazon Bedrock; с запуска в прошлом месяце ею пользовались лишь несколько одобренных команд. По данным OpenAI, операторы критически важных услуг, например в здравоохранении, банковской сфере, энергетике и водоснабжении, могут подать заявку на кредиты AWS общей суммой до 25 млн долларов, не более 50 тыс. долларов на компанию, со сроком действия до 31 марта 2027 года. Защитники получают способ проверить собственные системы раньше, чем это сделают настоящие злоумышленники."
+    },
+    {
+     "h": "Claude появился на Apple Watch"
+    },
+    {
+     "p": "1 декабря Anthropic выпустила первое приложение Claude для Apple Watch вместе с обновлением приложения Claude для iPhone. Оно запускается в голосовом режиме, позволяет менять модель, голос, язык и скорость речи, продолжать прежние чаты и начинать сессию с усложнения на циферблате. По сообщениям СМИ, оно доступно на всех тарифах, включая бесплатный, а Anthropic утверждает, что оно работает без телефона рядом через Wi-Fi или сотовую сеть. Ассистенты перебираются на маленькие всегда доступные устройства, где важны короткие голосовые запросы."
+    },
+    {
+     "h": "Что это значит для бизнеса"
+    },
+    {
+     "p": "Инструменты для агентов развиваются в трёх направлениях: открытые модели, которые можно развернуть у себя, специализированные модели для чувствительных задач вроде тестирования безопасности и голосовой доступ с носимых устройств. Для компаний вопрос всё чаще звучит не «какую одну модель выбрать», а «как распределять задачи между несколькими», сохраняя контроль над затратами, размещением данных и правами доступа. Тестируйте агентов на реальных процессах, ведите журнал их действий и требуйте одобрения человека для рискованных шагов. В VA Corporation мы советуем начинать с небольшого пилота с понятными метриками и масштабировать только то, что доказало свою пользу."
+    }
+   ]
+  },
+  "be": {
+   "title": "ШІ-дайджэст: адкрытая мадэль Amazon Ergo, GPT-6 Cyber у Bedrock, Claude на Apple Watch",
+   "desc": "AWS re:Invent адкрылася мадэллю Amazon Ergo з адкрытымі вагамі, OpenAI выводзіць GPT-6 Cyber у Bedrock, а Claude прыйшоў на Apple Watch.",
+   "body": [
+    {
+     "h": "Amazon выпусціла Ergo — адкрытую мадэль для агентаў-праграмістаў"
+    },
+    {
+     "p": "На ключавым выступе AWS re:Invent у Лас-Вегасе 1 снежня Amazon прадставіла Amazon Ergo — мадэль з адкрытымі вагамі для агентнага праграмавання і доўгіх шматкрокавых бізнес-задач. Паводле Amazon, гэта мадэль тыпу mixture-of-experts на 1,1 трлн параметраў, з якіх на кожны токен актыўныя каля 55 млрд; яе можна выкарыстоўваць у Amazon Bedrock або разгортваць і данавучаць на ўласнай інфраструктуры. Кампанія заяўляе больш за 400 выходных токенаў у секунду і хутчэйшы рэжым Turbo на новым абсталяванні Trainium у абмежаваным папярэднім доступе. Адкрытыя вагі ад буйнога амерыканскага воблачнага правайдара даюць кампаніям больш кантролю над тым, дзе працуюць іх агенты."
+    },
+    {
+     "h": "OpenAI выводзіць GPT-6 Cyber у Amazon Bedrock"
+    },
+    {
+     "p": "На тым жа мерапрыемстве OpenAI адкрыла GPT-6 Cyber — сваю мадэль для тэсціравання бяспекі — для адпаведных кліентаў Amazon Bedrock; з запуску ў мінулым месяцы ёй карысталіся толькі некалькі ўхваленых каманд. Паводле OpenAI, аператары крытычна важных паслуг, напрыклад у ахове здароўя, банкаўскай сферы, энергетыцы і водазабеспячэнні, могуць падаць заяўку на крэдыты AWS агульнай сумай да 25 млн долараў, не больш за 50 тыс. долараў на кампанію, з тэрмінам дзеяння да 31 сакавіка 2027 года. Абаронцы атрымліваюць спосаб праверыць уласныя сістэмы раней, чым гэта зробяць сапраўдныя зламыснікі."
+    },
+    {
+     "h": "Claude з'явіўся на Apple Watch"
+    },
+    {
+     "p": "1 снежня Anthropic выпусціла першую праграму Claude для Apple Watch разам з абнаўленнем праграмы Claude для iPhone. Яна запускаецца ў галасавым рэжыме, дазваляе мяняць мадэль, голас, мову і хуткасць маўлення, працягваць ранейшыя чаты і пачынаць сесію з ускладнення на цыферблаце. Паводле СМІ, яна даступная на ўсіх тарыфах, уключна з бясплатным, а Anthropic сцвярджае, што яна працуе без тэлефона побач праз Wi-Fi або сотавую сетку. Асістэнты перабіраюцца на маленькія заўсёды даступныя прылады, дзе важныя кароткія галасавыя запыты."
+    },
+    {
+     "h": "Што гэта значыць для бізнесу"
+    },
+    {
+     "p": "Інструменты для агентаў развіваюцца ў трох кірунках: адкрытыя мадэлі, якія можна разгарнуць у сябе, спецыялізаваныя мадэлі для адчувальных задач накшталт тэсціравання бяспекі і галасавы доступ з носных прылад. Для кампаній пытанне ўсё часцей гучыць не «якую адну мадэль абраць», а «як размяркоўваць задачы паміж некалькімі», захоўваючы кантроль над выдаткамі, размяшчэннем даных і правамі доступу. Тэстуйце агентаў на рэальных працэсах, вядзіце журнал іх дзеянняў і патрабуйце ўхвалы чалавека для рызыкоўных крокаў. У VA Corporation мы раім пачынаць з невялікага пілота з зразумелымі метрыкамі і маштабаваць толькі тое, што даказала сваю карысць."
+    }
+   ]
+  },
+  "ka": {
+   "title": "AI დაიჯესტი: Amazon Ergo ღია წონებით, GPT-6 Cyber Bedrock-ში, Claude Apple Watch-ზე",
+   "desc": "AWS re:Invent Amazon-ის ღია მოდელით Ergo დაიწყო, OpenAI-მ GPT-6 Cyber Bedrock-ში შეიტანა, Claude კი Apple Watch-ზე გამოჩნდა.",
+   "body": [
+    {
+     "h": "Amazon-მა Ergo გამოუშვა — ღია მოდელი კოდის აგენტებისთვის"
+    },
+    {
+     "p": "1 დეკემბერს, ლას-ვეგასში AWS re:Invent-ის მთავარ პრეზენტაციაზე, Amazon-მა წარადგინა Amazon Ergo — ღია წონების მქონე მოდელი აგენტური პროგრამირებისა და გრძელი, მრავალსაფეხურიანი ბიზნეს-ამოცანებისთვის. Amazon-ის თქმით, ეს არის mixture-of-experts ტიპის მოდელი 1,1 ტრილიონი პარამეტრით, რომელთაგან თითოეულ ტოკენზე დაახლოებით 55 მილიარდია აქტიური; მისი გამოყენება შესაძლებელია Amazon Bedrock-ში ან საკუთარ ინფრასტრუქტურაზე გაშვება და დამატებით გაწვრთნა. კომპანია აცხადებს წამში 400-ზე მეტ გამომავალ ტოკენს და უფრო სწრაფ Turbo რეჟიმს ახალ Trainium აპარატურაზე, რომელიც შეზღუდულ წინასწარ ვერსიაშია. დიდი ამერიკული ღრუბლოვანი პროვაიდერის ღია წონები კომპანიებს მეტ კონტროლს აძლევს იმაზე, თუ სად მუშაობს მათი აგენტები."
+    },
+    {
+     "h": "OpenAI-მ GPT-6 Cyber Amazon Bedrock-ში შეიტანა"
+    },
+    {
+     "p": "იმავე ღონისძიებაზე OpenAI-მ უსაფრთხოების ტესტირების მოდელი GPT-6 Cyber Amazon Bedrock-ის შესაბამის კლიენტებს გაუხსნა; გასულ თვეს გაშვების შემდეგ მას მხოლოდ რამდენიმე დამტკიცებული გუნდი იყენებდა. OpenAI-ის თქმით, არსებითი სერვისების ოპერატორებს — მაგალითად, ჯანდაცვის, საბანკო, ენერგეტიკისა და წყალმომარაგების სფეროებიდან — შეუძლიათ მოითხოვონ AWS კრედიტები ჯამში 25 მილიონ დოლარამდე, თითო კომპანიაზე მაქსიმუმ 50 ათასი დოლარი, რომლებიც 2027 წლის 31 მარტამდე მოქმედებს. დამცველებს შეუძლიათ საკუთარი სისტემები რეალურ თავდამსხმელებზე ადრე შეამოწმონ."
+    },
+    {
+     "h": "Claude Apple Watch-ზე გამოჩნდა"
+    },
+    {
+     "p": "1 დეკემბერს Anthropic-მა Claude-ის პირველი აპი Apple Watch-ისთვის გამოუშვა iPhone-ის Claude აპის განახლებასთან ერთად. აპი ხმოვან რეჟიმში იხსნება, საშუალებას იძლევა შეცვალოთ მოდელი, ხმა, ენა და სიჩქარე, გააგრძელოთ წინა საუბრები და სესია ციფერბლატის გართულებიდან დაიწყოთ. ცნობებით, ის ყველა ტარიფზეა ხელმისაწვდომი, უფასოს ჩათვლით, ხოლო Anthropic ამბობს, რომ ის ტელეფონის გარეშეც მუშაობს Wi-Fi-ით ან მობილური ქსელით. ასისტენტები პატარა, მუდმივად ხელმისაწვდომ მოწყობილობებზე გადადიან, სადაც მოკლე ხმოვანი მოთხოვნებია მთავარი."
+    },
+    {
+     "h": "რას ნიშნავს ეს ბიზნესისთვის"
+    },
+    {
+     "p": "აგენტების ინსტრუმენტები სამი მიმართულებით ვითარდება: ღია მოდელები, რომლებიც შეგიძლიათ თავად განათავსოთ, სპეციალიზებული მოდელები მგრძნობიარე ამოცანებისთვის, როგორიცაა უსაფრთხოების ტესტირება, და ხმოვანი წვდომა ტარებად მოწყობილობებზე. კომპანიებისთვის კითხვა სულ უფრო ნაკლებად ეხება ერთი მოდელის არჩევას და სულ უფრო მეტად — ამოცანების რამდენიმე მოდელს შორის განაწილებას ხარჯების, მონაცემების მდებარეობისა და წვდომის უფლებების კონტროლით. გამოსცადეთ აგენტები რეალურ პროცესებზე, ჩაიწერეთ მათი ქმედებები და სარისკო ნაბიჯებისთვის ადამიანის დასტური მოითხოვეთ. VA Corporation-ში გირჩევთ, დაიწყოთ მცირე პილოტით მკაფიო მეტრიკებით და გააფართოვოთ მხოლოდ ის, რაც თავის ღირებულებას დაამტკიცებს."
+    }
+   ]
+  },
+  "hy": {
+   "title": "AI ամփոփում. բաց Amazon Ergo, GPT-6 Cyber-ը Bedrock-ում, Claude-ը Apple Watch-ում",
+   "desc": "AWS re:Invent-ը բացվեց Amazon-ի Ergo բաց մոդելով, OpenAI-ը GPT-6 Cyber-ը բերեց Bedrock, իսկ Claude-ը հասավ Apple Watch։",
+   "body": [
+    {
+     "h": "Amazon-ը թողարկեց Ergo՝ բաց մոդել ծրագրավորող գործակալների համար"
+    },
+    {
+     "p": "Դեկտեմբերի 1-ին Լաս Վեգասում AWS re:Invent-ի հիմնական ելույթում Amazon-ը ներկայացրեց Amazon Ergo՝ բաց կշիռներով մոդել գործակալային ծրագրավորման և երկար, բազմափուլ բիզնես առաջադրանքների համար։ Ըստ Amazon-ի՝ այն mixture-of-experts տիպի մոդել է 1,1 տրիլիոն պարամետրով, որոնցից յուրաքանչյուր թոքենի համար ակտիվ է մոտ 55 միլիարդը. այն կարելի է օգտագործել Amazon Bedrock-ում կամ տեղակայել ու լրացուցիչ ուսուցանել սեփական ենթակառուցվածքում։ Ընկերությունը հայտարարում է վայրկյանում ավելի քան 400 ելքային թոքենի և ավելի արագ Turbo ռեժիմի մասին նոր Trainium սարքավորման վրա, որը սահմանափակ նախնական հասանելիության մեջ է։ Խոշոր ամերիկյան ամպային մատակարարի բաց կշիռները ընկերություններին ավելի շատ վերահսկողություն են տալիս այն բանի վրա, թե որտեղ են աշխատում իրենց գործակալները։"
+    },
+    {
+     "h": "OpenAI-ը GPT-6 Cyber-ը բերում է Amazon Bedrock"
+    },
+    {
+     "p": "Նույն միջոցառմանը OpenAI-ը անվտանգության թեստավորման իր GPT-6 Cyber մոդելը բացեց Amazon Bedrock-ի համապատասխան հաճախորդների համար. անցյալ ամիս գործարկվելուց ի վեր այն հասանելի էր միայն մի քանի հաստատված թիմերի։ Ըստ OpenAI-ի՝ էական ծառայությունների օպերատորները, օրինակ՝ առողջապահության, բանկային, էներգետիկայի և ջրամատակարարման ոլորտներից, կարող են դիմել AWS կրեդիտների՝ ընդհանուր մինչև 25 միլիոն դոլար, մեկ ընկերությանը առավելագույնը 50 հազար դոլար, որոնք գործում են մինչև 2027 թվականի մարտի 31-ը։ Պաշտպանները կարող են ստուգել իրենց համակարգերը իրական հարձակվողներից առաջ։"
+    },
+    {
+     "h": "Claude-ը հասավ Apple Watch"
+    },
+    {
+     "p": "Դեկտեմբերի 1-ին Anthropic-ը թողարկեց Claude-ի առաջին հավելվածը Apple Watch-ի համար՝ iPhone-ի Claude հավելվածի թարմացման հետ միասին։ Այն բացվում է ձայնային ռեժիմում, թույլ է տալիս փոխել մոդելը, ձայնը, լեզուն և արագությունը, շարունակել նախորդ զրույցները և սկսել նոր սեսիա թվահարթակի բարդացումից։ Ըստ հաղորդումների՝ այն հասանելի է բոլոր սակագներում, ներառյալ անվճարը, իսկ Anthropic-ը նշում է, որ այն աշխատում է առանց մոտակա հեռախոսի՝ Wi-Fi-ով կամ բջջային ցանցով։ Օգնականները տեղափոխվում են փոքր, միշտ հասանելի սարքեր, որտեղ կարևոր են կարճ ձայնային հարցումները։"
+    },
+    {
+     "h": "Ինչ է սա նշանակում բիզնեսի համար"
+    },
+    {
+     "p": "Գործակալների գործիքները զարգանում են երեք ուղղությամբ՝ բաց մոդելներ, որոնք կարելի է տեղակայել ինքնուրույն, մասնագիտացված մոդելներ զգայուն առաջադրանքների համար, ինչպիսին է անվտանգության թեստավորումը, և ձայնային հասանելիություն կրելի սարքերից։ Ընկերությունների համար հարցն այլևս այն չէ, թե որ մեկ մոդելն ընտրել, այլ թե ինչպես բաշխել առաջադրանքները մի քանի մոդելների միջև՝ վերահսկելով ծախսերը, տվյալների գտնվելու վայրը և մուտքի իրավունքները։ Փորձարկեք գործակալներին իրական գործընթացներում, գրանցեք նրանց գործողությունները և ռիսկային քայլերի համար պահանջեք մարդու հաստատում։ VA Corporation-ում խորհուրդ ենք տալիս սկսել փոքր փորձնական նախագծից՝ հստակ չափանիշներով, և ընդլայնել միայն այն, ինչն ապացուցել է իր արժեքը։"
+    }
+   ]
+  }
+ },
+ "links": {
+  "Amazon Ergo": "https://www.aboutamazon.com/amazon-ergo",
+  "GPT-6 Cyber": "https://openai.com/index/openai-aws-reinvent-2026/",
+  "re:Invent": "https://reinvent.awsevents.com/"
+ }
+}
