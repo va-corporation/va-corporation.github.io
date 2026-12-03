@@ -1,0 +1,372 @@
+{
+ "date": "2026-12-03",
+ "slug": "openai-dots-plus-discovery-loop-nvidia-spacex-orbit",
+ "sources": [
+  {
+   "name": "OpenAI",
+   "title": "Bringing dots to more people in ChatGPT",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+  },
+  {
+   "name": "TechCrunch",
+   "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+  },
+  {
+   "name": "Discovery Loop",
+   "title": "Our Seed Round",
+   "url": "https://www.discoveryloop.com/blog/our-seed-round/"
+  },
+  {
+   "name": "Reuters via BNN Bloomberg",
+   "title": "Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises US$1.2 billion in seed round",
+   "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/02/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-us12-billion-in-seed-round/"
+  },
+  {
+   "name": "The Next Web",
+   "title": "Jeff Dean's Discovery Loop raises a $1.2B seed to automate research",
+   "url": "https://thenextweb.com/news/discovery-loop-1-2b-seed-jeff-dean-automate-research"
+  },
+  {
+   "name": "NVIDIA Newsroom",
+   "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+  }
+ ],
+ "i18n": {
+  "en": {
+   "title": "AI digest: Dots agents reach ChatGPT Plus, Discovery Loop's $1.2B seed, AI in orbit",
+   "desc": "OpenAI widens access to its always-on Dots agents, Jeff Dean's Discovery Loop raises $1.2B, and Nvidia and SpaceX plan AI data centers in orbit.",
+   "body": [
+    {
+     "h": "OpenAI opens Dots agents to ChatGPT Plus"
+    },
+    {
+     "p": "On December 2, OpenAI made Dots, its always-on agents that run tasks on their own cloud computer, available globally on ChatGPT Plus, Pro, Business Standard and Business Premium plans, and switched them on by default for Enterprise. Access is also expanding to the EEA, the UK and Switzerland, and an activity view now lets users watch and stop running tasks. OpenAI says Dots can sign in through password managers, tap a directory of more than 10,000 plugins and, for US Plus and Pro users, pay via a built-in wallet. Moving from premium tiers to the $20 plan puts autonomous agents in front of a much larger audience."
+    },
+    {
+     "h": "Jeff Dean's Discovery Loop raises a $1.2 billion seed"
+    },
+    {
+     "p": "Discovery Loop, the startup that Jeff Dean co-founded in August after leaving Google, announced a $1.2 billion seed round on December 2, led by Radical Ventures and Khosla Ventures. The 43-person public benefit corporation wants to automate the cycle of proposing, running and analysing experiments, starting with machine learning research. According to the company, its systems have already run more than 5,000 automated improvement loops, and early results went to a small group of companies. No valuation was disclosed."
+    },
+    {
+     "h": "Nvidia and SpaceX plan AI data centers in orbit"
+    },
+    {
+     "p": "At its GTC event in Washington on December 1, Nvidia presented Kyber Galaxy, a space-hardened version of its Vera Rubin NVL72 system with 72 Rubin GPUs and 36 Vera CPUs, co-designed with SpaceX. Nvidia says the solar-powered orbital data centers will be built into SpaceX satellites, shed heat through liquid loops and deployable radiators, and tolerate radiation. The stated uses are inference for agents on Earth and processing satellite imagery in orbit. The release gives no launch date, so this remains a long-term bet on power and cooling beyond Earth."
+    },
+    {
+     "h": "What it means for business"
+    },
+    {
+     "p": "Agents are becoming a standard feature of mainstream subscriptions, so employees will soon bring them to work whether or not IT has a policy. Now is the time to decide which systems agents may access, which actions need human approval and how their activity is logged. Heavy investment in automated research and new compute shows that capability will keep rising quickly, so design workflows that can swap models easily. VA Corporation suggests starting with one well-defined process, measuring time saved and errors, and scaling only what works."
+    }
+   ]
+  },
+  "de": {
+   "title": "KI-Digest: Dots-Agenten für ChatGPT Plus, 1,2 Mrd. $ für Discovery Loop, KI im Orbit",
+   "desc": "OpenAI öffnet seine Dots-Agenten für mehr Nutzer, Jeff Deans Discovery Loop sammelt 1,2 Mrd. $ ein, Nvidia und SpaceX planen KI-Rechenzentren im All.",
+   "body": [
+    {
+     "h": "OpenAI bringt Dots-Agenten zu ChatGPT Plus"
+    },
+    {
+     "p": "Am 2. Dezember hat OpenAI Dots – seine dauerhaft aktiven Agenten, die Aufgaben auf einem eigenen Cloud-Rechner erledigen – weltweit für die Tarife ChatGPT Plus, Pro, Business Standard und Business Premium freigegeben; in Enterprise sind sie nun standardmäßig aktiv. Zugleich kommt der Dienst in den EWR, nach Großbritannien und in die Schweiz, und eine neue Aktivitätsansicht zeigt laufende Aufgaben an und erlaubt, sie zu stoppen. Laut OpenAI können sich Dots über Passwortmanager anmelden, auf mehr als 10.000 Plugins zugreifen und für Plus- und Pro-Nutzer in den USA über eine integrierte Wallet bezahlen. Mit dem Sprung vom Premium- in den 20-Dollar-Tarif erreichen autonome Agenten ein deutlich größeres Publikum."
+    },
+    {
+     "h": "Jeff Deans Discovery Loop erhält 1,2 Milliarden Dollar Seed-Kapital"
+    },
+    {
+     "p": "Discovery Loop, das Start-up, das Jeff Dean im August nach seinem Abschied von Google mitgegründet hat, meldete am 2. Dezember eine Seed-Runde über 1,2 Milliarden Dollar unter Führung von Radical Ventures und Khosla Ventures. Das 43-köpfige Unternehmen, eine Public Benefit Corporation, will den Kreislauf aus Hypothese, Experiment und Auswertung automatisieren – zunächst in der Forschung zu maschinellem Lernen. Nach eigenen Angaben haben seine Systeme bereits über 5.000 automatisierte Verbesserungsschleifen durchlaufen; erste Ergebnisse gingen an eine kleine Gruppe von Firmen. Eine Bewertung wurde nicht genannt."
+    },
+    {
+     "h": "Nvidia und SpaceX planen KI-Rechenzentren im Orbit"
+    },
+    {
+     "p": "Auf der GTC in Washington stellte Nvidia am 1. Dezember Kyber Galaxy vor: eine weltraumtaugliche Variante des Systems Vera Rubin NVL72 mit 72 Rubin-GPUs und 36 Vera-CPUs, gemeinsam mit SpaceX entwickelt. Laut Nvidia sollen die solarbetriebenen Orbit-Rechenzentren in SpaceX-Satelliten integriert werden, Wärme über Flüssigkeitskreisläufe und ausklappbare Radiatoren abgeben und strahlungsresistent sein. Vorgesehen sind Inferenz für Agenten auf der Erde und die Auswertung von Satellitenbildern direkt im All. Ein Starttermin fehlt in der Mitteilung – es bleibt also eine langfristige Wette auf Energie und Kühlung jenseits der Erde."
+    },
+    {
+     "h": "Was das für Unternehmen bedeutet"
+    },
+    {
+     "p": "Agenten werden zum Standard in gängigen Abonnements – Mitarbeitende bringen sie bald mit an den Arbeitsplatz, ob die IT eine Richtlinie hat oder nicht. Jetzt ist der Moment, festzulegen, auf welche Systeme Agenten zugreifen dürfen, welche Aktionen eine menschliche Freigabe brauchen und wie ihre Aktivität protokolliert wird. Die hohen Investitionen in automatisierte Forschung und neue Rechenleistung zeigen, dass die Fähigkeiten schnell weiter wachsen; Abläufe sollten daher einen einfachen Modellwechsel erlauben. VA Corporation empfiehlt, mit einem klar umrissenen Prozess zu beginnen, Zeitersparnis und Fehler zu messen und nur auszubauen, was sich bewährt."
+    }
+   ]
+  },
+  "es": {
+   "title": "Resumen IA: agentes Dots en ChatGPT Plus, 1.200 M$ para Discovery Loop, IA en órbita",
+   "desc": "OpenAI amplía el acceso a sus agentes Dots, Discovery Loop de Jeff Dean capta 1.200 M$ y Nvidia y SpaceX planean centros de datos de IA en órbita.",
+   "body": [
+    {
+     "h": "OpenAI abre los agentes Dots a ChatGPT Plus"
+    },
+    {
+     "p": "El 2 de diciembre, OpenAI puso Dots —sus agentes siempre activos que ejecutan tareas en su propio ordenador en la nube— a disposición de los planes ChatGPT Plus, Pro, Business Standard y Business Premium en todo el mundo, y los activó por defecto en Enterprise. El acceso llega también al EEE, Reino Unido y Suiza, y una nueva vista de actividad permite seguir y detener las tareas en curso. Según OpenAI, Dots puede iniciar sesión mediante gestores de contraseñas, usar un directorio de más de 10.000 plugins y, para usuarios Plus y Pro en EE. UU., pagar con una cartera integrada. Al pasar de los planes premium al de 20 dólares, los agentes autónomos llegan a un público mucho mayor."
+    },
+    {
+     "h": "Discovery Loop, de Jeff Dean, logra una ronda semilla de 1.200 millones"
+    },
+    {
+     "p": "Discovery Loop, la startup que Jeff Dean cofundó en agosto tras dejar Google, anunció el 2 de diciembre una ronda semilla de 1.200 millones de dólares liderada por Radical Ventures y Khosla Ventures. La empresa, una public benefit corporation de 43 personas, quiere automatizar el ciclo de proponer, ejecutar y analizar experimentos, empezando por la investigación en aprendizaje automático. Según la compañía, sus sistemas ya han completado más de 5.000 ciclos automáticos de mejora y los primeros resultados se compartieron con un pequeño grupo de empresas. No se reveló la valoración."
+    },
+    {
+     "h": "Nvidia y SpaceX planean centros de datos de IA en órbita"
+    },
+    {
+     "p": "En su evento GTC de Washington, el 1 de diciembre, Nvidia presentó Kyber Galaxy, una versión preparada para el espacio de su sistema Vera Rubin NVL72 con 72 GPU Rubin y 36 CPU Vera, diseñada junto con SpaceX. Nvidia afirma que estos centros de datos orbitales alimentados por energía solar se integrarán en satélites de SpaceX, disiparán el calor mediante circuitos de líquido y radiadores desplegables y resistirán la radiación. Los usos previstos son la inferencia para agentes en la Tierra y el procesamiento de imágenes de satélite en órbita. El comunicado no da fecha de lanzamiento, así que sigue siendo una apuesta a largo plazo."
+    },
+    {
+     "h": "Qué significa para las empresas"
+    },
+    {
+     "p": "Los agentes se están convirtiendo en una función estándar de las suscripciones populares, por lo que los empleados pronto los traerán al trabajo, tenga o no TI una política. Es el momento de decidir a qué sistemas pueden acceder, qué acciones requieren aprobación humana y cómo se registra su actividad. La fuerte inversión en investigación automatizada y en nueva capacidad de cómputo indica que las capacidades seguirán creciendo rápido, así que conviene diseñar procesos que permitan cambiar de modelo con facilidad. En VA Corporation recomendamos empezar por un proceso bien definido, medir el tiempo ahorrado y los errores, y escalar solo lo que funcione."
+    }
+   ]
+  },
+  "it": {
+   "title": "Digest IA: agenti Dots su ChatGPT Plus, 1,2 mld $ a Discovery Loop, IA in orbita",
+   "desc": "OpenAI allarga l'accesso ai suoi agenti Dots, Discovery Loop di Jeff Dean raccoglie 1,2 miliardi e Nvidia e SpaceX progettano data center IA in orbita.",
+   "body": [
+    {
+     "h": "OpenAI apre gli agenti Dots a ChatGPT Plus"
+    },
+    {
+     "p": "Il 2 dicembre OpenAI ha reso disponibili in tutto il mondo Dots, i suoi agenti sempre attivi che svolgono compiti su un proprio computer nel cloud, per i piani ChatGPT Plus, Pro, Business Standard e Business Premium, attivandoli di default su Enterprise. L'accesso si estende anche a SEE, Regno Unito e Svizzera, e una nuova vista attività consente di seguire e interrompere i compiti in corso. Secondo OpenAI, Dots può accedere tramite password manager, usare un catalogo di oltre 10.000 plugin e, per gli utenti Plus e Pro negli Stati Uniti, pagare con un portafoglio integrato. Il passaggio dai piani premium a quello da 20 dollari porta gli agenti autonomi a un pubblico molto più ampio."
+    },
+    {
+     "h": "Discovery Loop di Jeff Dean raccoglie 1,2 miliardi di dollari"
+    },
+    {
+     "p": "Discovery Loop, la startup che Jeff Dean ha cofondato ad agosto dopo aver lasciato Google, ha annunciato il 2 dicembre un round seed da 1,2 miliardi di dollari guidato da Radical Ventures e Khosla Ventures. La società, una public benefit corporation di 43 persone, vuole automatizzare il ciclo di proposta, esecuzione e analisi degli esperimenti, partendo dalla ricerca sul machine learning. Secondo l'azienda, i suoi sistemi hanno già completato oltre 5.000 cicli automatici di miglioramento e i primi risultati sono stati condivisi con un piccolo gruppo di imprese. La valutazione non è stata resa nota."
+    },
+    {
+     "h": "Nvidia e SpaceX progettano data center IA in orbita"
+    },
+    {
+     "p": "All'evento GTC di Washington, il 1° dicembre, Nvidia ha presentato Kyber Galaxy, una versione per lo spazio del sistema Vera Rubin NVL72 con 72 GPU Rubin e 36 CPU Vera, progettata insieme a SpaceX. Secondo Nvidia, questi data center orbitali alimentati a energia solare saranno integrati nei satelliti SpaceX, dissiperanno il calore con circuiti a liquido e radiatori dispiegabili e resisteranno alle radiazioni. Gli usi indicati sono l'inferenza per agenti sulla Terra e l'elaborazione delle immagini satellitari direttamente in orbita. Il comunicato non indica una data di lancio: resta una scommessa a lungo termine."
+    },
+    {
+     "h": "Cosa significa per le aziende"
+    },
+    {
+     "p": "Gli agenti stanno diventando una funzione standard degli abbonamenti più diffusi, quindi i dipendenti li porteranno presto al lavoro, che l'IT abbia o meno una policy. È il momento di decidere a quali sistemi possono accedere, quali azioni richiedono l'approvazione umana e come viene registrata la loro attività. I grandi investimenti nella ricerca automatizzata e in nuova potenza di calcolo indicano che le capacità continueranno a crescere in fretta: conviene progettare processi che permettano di cambiare modello facilmente. VA Corporation suggerisce di partire da un processo ben definito, misurare tempo risparmiato ed errori e scalare solo ciò che funziona."
+    }
+   ]
+  },
+  "fr": {
+   "title": "Digest IA : agents Dots sur ChatGPT Plus, 1,2 Md$ pour Discovery Loop, l'IA en orbite",
+   "desc": "OpenAI élargit l'accès à ses agents Dots, Discovery Loop de Jeff Dean lève 1,2 Md$ et Nvidia et SpaceX préparent des centres de données IA en orbite.",
+   "body": [
+    {
+     "h": "OpenAI ouvre les agents Dots à ChatGPT Plus"
+    },
+    {
+     "p": "Le 2 décembre, OpenAI a rendu Dots — ses agents toujours actifs qui exécutent des tâches sur leur propre ordinateur dans le cloud — disponibles dans le monde entier pour les offres ChatGPT Plus, Pro, Business Standard et Business Premium, et les a activés par défaut pour Enterprise. L'accès s'étend aussi à l'EEE, au Royaume-Uni et à la Suisse, et une nouvelle vue d'activité permet de suivre et d'arrêter les tâches en cours. Selon OpenAI, Dots peut se connecter via des gestionnaires de mots de passe, puiser dans un catalogue de plus de 10 000 plugins et, pour les abonnés Plus et Pro aux États-Unis, payer avec un portefeuille intégré. En passant des offres premium à celle à 20 dollars, les agents autonomes touchent un public bien plus large."
+    },
+    {
+     "h": "Discovery Loop, la start-up de Jeff Dean, lève 1,2 milliard de dollars"
+    },
+    {
+     "p": "Discovery Loop, la start-up cofondée en août par Jeff Dean après son départ de Google, a annoncé le 2 décembre un tour d'amorçage de 1,2 milliard de dollars mené par Radical Ventures et Khosla Ventures. Cette public benefit corporation de 43 personnes veut automatiser le cycle consistant à proposer, mener et analyser des expériences, en commençant par la recherche en apprentissage automatique. Selon l'entreprise, ses systèmes ont déjà réalisé plus de 5 000 boucles d'amélioration automatisées, et les premiers résultats ont été partagés avec un petit groupe de sociétés. Aucune valorisation n'a été communiquée."
+    },
+    {
+     "h": "Nvidia et SpaceX veulent des centres de données IA en orbite"
+    },
+    {
+     "p": "Lors de sa conférence GTC à Washington, le 1er décembre, Nvidia a présenté Kyber Galaxy, une version spatiale de son système Vera Rubin NVL72 avec 72 GPU Rubin et 36 CPU Vera, conçue avec SpaceX. D'après Nvidia, ces centres de données orbitaux alimentés à l'énergie solaire seront intégrés aux satellites de SpaceX, évacueront la chaleur par des boucles liquides et des radiateurs déployables et résisteront aux radiations. Les usages annoncés sont l'inférence pour des agents sur Terre et le traitement des images satellites directement en orbite. Le communiqué ne donne aucune date de lancement : cela reste un pari de long terme."
+    },
+    {
+     "h": "Ce que cela signifie pour les entreprises"
+    },
+    {
+     "p": "Les agents deviennent une fonction standard des abonnements grand public : les salariés les apporteront bientôt au travail, que la DSI ait une politique ou non. C'est le moment de définir à quels systèmes ils peuvent accéder, quelles actions exigent une validation humaine et comment leur activité est journalisée. Les investissements massifs dans la recherche automatisée et la puissance de calcul montrent que les capacités vont continuer de progresser vite ; mieux vaut concevoir des processus qui permettent de changer de modèle facilement. VA Corporation conseille de commencer par un processus bien délimité, de mesurer le temps gagné et les erreurs, puis de ne généraliser que ce qui fonctionne."
+    }
+   ]
+  },
+  "pl": {
+   "title": "Przegląd AI: agenci Dots w ChatGPT Plus, 1,2 mld $ dla Discovery Loop, AI na orbicie",
+   "desc": "OpenAI udostępnia agentów Dots szerzej, Discovery Loop Jeffa Deana zbiera 1,2 mld $, a Nvidia i SpaceX planują centra danych AI na orbicie.",
+   "body": [
+    {
+     "h": "OpenAI udostępnia agentów Dots w ChatGPT Plus"
+    },
+    {
+     "p": "2 grudnia OpenAI udostępniło na całym świecie Dots — stale działających agentów, którzy wykonują zadania na własnym komputerze w chmurze — w planach ChatGPT Plus, Pro, Business Standard i Business Premium, a w Enterprise włączyło je domyślnie. Dostęp obejmuje też EOG, Wielką Brytanię i Szwajcarię, a nowy widok aktywności pozwala śledzić i zatrzymywać trwające zadania. Według OpenAI Dots mogą logować się przez menedżery haseł, korzystać z katalogu ponad 10 000 wtyczek, a użytkownikom Plus i Pro w USA płacić za pomocą wbudowanego portfela. Przejście z planów premium do planu za 20 dolarów oznacza, że autonomiczni agenci trafią do znacznie szerszego grona."
+    },
+    {
+     "h": "Discovery Loop Jeffa Deana pozyskuje 1,2 mld dolarów"
+    },
+    {
+     "p": "Discovery Loop, startup współzałożony w sierpniu przez Jeffa Deana po odejściu z Google, ogłosił 2 grudnia rundę seed o wartości 1,2 mld dolarów, której przewodziły Radical Ventures i Khosla Ventures. Liczącą 43 osoby spółkę typu public benefit corporation interesuje automatyzacja cyklu stawiania hipotez, prowadzenia i analizowania eksperymentów — na początek w badaniach nad uczeniem maszynowym. Według firmy jej systemy wykonały już ponad 5000 automatycznych pętli ulepszeń, a pierwsze wyniki trafiły do niewielkiej grupy przedsiębiorstw. Wyceny nie ujawniono."
+    },
+    {
+     "h": "Nvidia i SpaceX planują centra danych AI na orbicie"
+    },
+    {
+     "p": "Podczas konferencji GTC w Waszyngtonie 1 grudnia Nvidia zaprezentowała Kyber Galaxy — przystosowaną do kosmosu wersję systemu Vera Rubin NVL72 z 72 procesorami graficznymi Rubin i 36 procesorami Vera, zaprojektowaną wspólnie ze SpaceX. Według Nvidii zasilane energią słoneczną orbitalne centra danych mają być wbudowane w satelity SpaceX, oddawać ciepło przez obiegi cieczy i rozkładane radiatory oraz być odporne na promieniowanie. Zastosowania to inferencja dla agentów na Ziemi i przetwarzanie zdjęć satelitarnych bezpośrednio na orbicie. Komunikat nie podaje daty startu, więc to wciąż długoterminowy zakład."
+    },
+    {
+     "h": "Co to oznacza dla biznesu"
+    },
+    {
+     "p": "Agenci stają się standardem w popularnych subskrypcjach, więc pracownicy wkrótce przyniosą ich do pracy — niezależnie od tego, czy dział IT ma odpowiednią politykę. To dobry moment, by ustalić, do jakich systemów agenci mają dostęp, które działania wymagają zgody człowieka i jak rejestrowana jest ich aktywność. Ogromne inwestycje w zautomatyzowane badania i nową moc obliczeniową pokazują, że możliwości będą szybko rosły, dlatego procesy warto projektować tak, by łatwo zmieniać modele. VA Corporation radzi zacząć od jednego jasno określonego procesu, mierzyć zaoszczędzony czas i błędy, a skalować tylko to, co działa."
+    }
+   ]
+  },
+  "uk": {
+   "title": "AI-дайджест: агенти Dots у ChatGPT Plus, $1,2 млрд для Discovery Loop, AI на орбіті",
+   "desc": "OpenAI розширює доступ до агентів Dots, Discovery Loop Джеффа Діна залучає $1,2 млрд, а Nvidia і SpaceX планують AI-дата-центри на орбіті.",
+   "body": [
+    {
+     "h": "OpenAI відкриває агентів Dots для ChatGPT Plus"
+    },
+    {
+     "p": "2 грудня OpenAI зробила Dots — своїх постійно активних агентів, які виконують завдання на власному хмарному комп'ютері, — доступними по всьому світу в тарифах ChatGPT Plus, Pro, Business Standard і Business Premium, а в Enterprise увімкнула їх за замовчуванням. Доступ також з'являється в ЄЕЗ, Великій Британії та Швейцарії, а новий екран активності дає змогу стежити за поточними завданнями й зупиняти їх. За словами OpenAI, Dots можуть входити в сервіси через менеджери паролів, користуватися каталогом із понад 10 000 плагінів, а для користувачів Plus і Pro у США — платити через вбудований гаманець. Перехід із преміальних тарифів до плану за $20 відкриває автономних агентів для значно ширшої аудиторії."
+    },
+    {
+     "h": "Discovery Loop Джеффа Діна залучає $1,2 млрд посівних інвестицій"
+    },
+    {
+     "p": "Discovery Loop — стартап, який Jeff Dean співзаснував у серпні після відходу з Google, — 2 грудня оголосив посівний раунд на $1,2 млрд під керівництвом Radical Ventures і Khosla Ventures. Компанія з 43 людей, зареєстрована як public benefit corporation, хоче автоматизувати цикл висування гіпотез, проведення й аналізу експериментів, починаючи з досліджень у машинному навчанні. За даними компанії, її системи вже виконали понад 5000 автоматичних циклів покращення, а перші результати отримала невелика група компаній. Оцінку не розкрито."
+    },
+    {
+     "h": "Nvidia і SpaceX планують AI-дата-центри на орбіті"
+    },
+    {
+     "p": "На конференції GTC у Вашингтоні 1 грудня Nvidia представила Kyber Galaxy — космічну версію системи Vera Rubin NVL72 із 72 графічними процесорами Rubin і 36 процесорами Vera, розроблену разом зі SpaceX. За словами Nvidia, орбітальні дата-центри на сонячній енергії будуть вбудовані в супутники SpaceX, відводитимуть тепло рідинними контурами й розкладними радіаторами та витримуватимуть радіацію. Заявлені завдання — інференс для агентів на Землі й обробка супутникових знімків просто на орбіті. Дати запуску в повідомленні немає, тож це поки довгострокова ставка."
+    },
+    {
+     "h": "Що це означає для бізнесу"
+    },
+    {
+     "p": "Агенти стають стандартною функцією масових підписок, тож співробітники незабаром принесуть їх на роботу — незалежно від того, чи має IT-відділ відповідну політику. Саме час визначити, до яких систем агентам можна мати доступ, які дії потребують схвалення людини і як журналюється їхня активність. Великі інвестиції в автоматизовані дослідження та нові обчислювальні потужності показують, що можливості й далі швидко зростатимуть, тому процеси варто будувати так, щоб модель можна було легко замінити. VA Corporation радить почати з одного чітко окресленого процесу, вимірювати зекономлений час і помилки та масштабувати лише те, що працює."
+    }
+   ]
+  },
+  "ru": {
+   "title": "ИИ-дайджест: агенты Dots в ChatGPT Plus, $1,2 млрд для Discovery Loop, ИИ на орбите",
+   "desc": "OpenAI расширяет доступ к агентам Dots, Discovery Loop Джеффа Дина привлекает $1,2 млрд, а Nvidia и SpaceX планируют ИИ-дата-центры на орбите.",
+   "body": [
+    {
+     "h": "OpenAI открывает агентов Dots для ChatGPT Plus"
+    },
+    {
+     "p": "2 декабря OpenAI сделала Dots — своих постоянно работающих агентов, которые выполняют задачи на собственном облачном компьютере, — доступными по всему миру в тарифах ChatGPT Plus, Pro, Business Standard и Business Premium, а в Enterprise включила их по умолчанию. Доступ также открывается в ЕЭЗ, Великобритании и Швейцарии, а новый экран активности позволяет следить за текущими задачами и останавливать их. По словам OpenAI, Dots умеют входить в сервисы через менеджеры паролей, пользоваться каталогом из более чем 10 000 плагинов, а пользователям Plus и Pro в США — платить через встроенный кошелёк. Переход из премиальных тарифов в план за $20 открывает автономных агентов для гораздо более широкой аудитории."
+    },
+    {
+     "h": "Discovery Loop Джеффа Дина привлекает $1,2 млрд посевных инвестиций"
+    },
+    {
+     "p": "Discovery Loop — стартап, который Jeff Dean соосновал в августе после ухода из Google, — 2 декабря объявил о посевном раунде на $1,2 млрд во главе с Radical Ventures и Khosla Ventures. Компания из 43 человек, зарегистрированная как public benefit corporation, хочет автоматизировать цикл выдвижения гипотез, проведения и анализа экспериментов, начиная с исследований в машинном обучении. По данным компании, её системы уже выполнили более 5000 автоматических циклов улучшения, а первые результаты получила небольшая группа компаний. Оценка не раскрывается."
+    },
+    {
+     "h": "Nvidia и SpaceX планируют ИИ-дата-центры на орбите"
+    },
+    {
+     "p": "На конференции GTC в Вашингтоне 1 декабря Nvidia представила Kyber Galaxy — космическую версию системы Vera Rubin NVL72 с 72 графическими процессорами Rubin и 36 процессорами Vera, разработанную совместно со SpaceX. По словам Nvidia, орбитальные дата-центры на солнечной энергии будут встроены в спутники SpaceX, отводить тепло жидкостными контурами и раскладными радиаторами и выдерживать радиацию. Заявленные задачи — инференс для агентов на Земле и обработка спутниковых снимков прямо на орбите. Даты запуска в сообщении нет, так что пока это долгосрочная ставка."
+    },
+    {
+     "h": "Что это значит для бизнеса"
+    },
+    {
+     "p": "Агенты становятся стандартной функцией массовых подписок, поэтому сотрудники скоро принесут их на работу — независимо от того, есть ли у IT-отдела политика на этот счёт. Самое время решить, к каким системам агентам можно иметь доступ, какие действия требуют одобрения человека и как журналируется их активность. Крупные вложения в автоматизированные исследования и новые вычислительные мощности показывают, что возможности продолжат быстро расти, поэтому процессы стоит строить так, чтобы модель можно было легко заменить. VA Corporation советует начать с одного чётко очерченного процесса, измерять сэкономленное время и ошибки и масштабировать только то, что работает."
+    }
+   ]
+  },
+  "be": {
+   "title": "ШІ-дайджэст: агенты Dots у ChatGPT Plus, $1,2 млрд для Discovery Loop, ШІ на арбіце",
+   "desc": "OpenAI пашырае доступ да агентаў Dots, Discovery Loop Джэфа Дзіна прыцягвае $1,2 млрд, а Nvidia і SpaceX плануюць ШІ-дата-цэнтры на арбіце.",
+   "body": [
+    {
+     "h": "OpenAI адкрывае агентаў Dots для ChatGPT Plus"
+    },
+    {
+     "p": "2 снежня OpenAI зрабіла Dots — сваіх пастаянна актыўных агентаў, якія выконваюць задачы на ўласным воблачным камп'ютары, — даступнымі па ўсім свеце ў тарыфах ChatGPT Plus, Pro, Business Standard і Business Premium, а ў Enterprise уключыла іх па змаўчанні. Доступ таксама з'яўляецца ў ЕЭП, Вялікабрытаніі і Швейцарыі, а новы экран актыўнасці дазваляе сачыць за бягучымі задачамі і спыняць іх. Паводле OpenAI, Dots могуць уваходзіць у сэрвісы праз мэнэджары пароляў, карыстацца каталогам з больш чым 10 000 плагінаў, а карыстальнікам Plus і Pro у ЗША — плаціць праз убудаваны кашалёк. Пераход з прэміяльных тарыфаў у план за $20 адкрывае аўтаномных агентаў для значна шырэйшай аўдыторыі."
+    },
+    {
+     "h": "Discovery Loop Джэфа Дзіна прыцягвае $1,2 млрд пасеўных інвестыцый"
+    },
+    {
+     "p": "Discovery Loop — стартап, які Jeff Dean сузаснаваў у жніўні пасля сыходу з Google, — 2 снежня абвясціў пасеўны раўнд на $1,2 млрд на чале з Radical Ventures і Khosla Ventures. Кампанія з 43 чалавек, зарэгістраваная як public benefit corporation, хоча аўтаматызаваць цыкл вылучэння гіпотэз, правядзення і аналізу эксперыментаў, пачынаючы з даследаванняў у машынным навучанні. Паводле кампаніі, яе сістэмы ўжо выканалі больш за 5000 аўтаматычных цыклаў паляпшэння, а першыя вынікі атрымала невялікая група кампаній. Ацэнка не раскрываецца."
+    },
+    {
+     "h": "Nvidia і SpaceX плануюць ШІ-дата-цэнтры на арбіце"
+    },
+    {
+     "p": "На канферэнцыі GTC у Вашынгтоне 1 снежня Nvidia прадставіла Kyber Galaxy — касмічную версію сістэмы Vera Rubin NVL72 з 72 графічнымі працэсарамі Rubin і 36 працэсарамі Vera, распрацаваную разам са SpaceX. Паводле Nvidia, арбітальныя дата-цэнтры на сонечнай энергіі будуць убудаваны ў спадарожнікі SpaceX, будуць адводзіць цяпло вадкаснымі контурамі і раскладнымі радыятарамі і вытрымліваць радыяцыю. Заяўленыя задачы — інферэнс для агентаў на Зямлі і апрацоўка спадарожнікавых здымкаў проста на арбіце. Даты запуску ў паведамленні няма, таму пакуль гэта доўгатэрміновая стаўка."
+    },
+    {
+     "h": "Што гэта азначае для бізнесу"
+    },
+    {
+     "p": "Агенты становяцца стандартнай функцыяй масавых падпісак, таму супрацоўнікі хутка прынясуць іх на працу — незалежна ад таго, ці мае IT-аддзел адпаведную палітыку. Самы час вызначыць, да якіх сістэм агентам можна мець доступ, якія дзеянні патрабуюць ухвалы чалавека і як журналюецца іх актыўнасць. Буйныя ўкладанні ў аўтаматызаваныя даследаванні і новыя вылічальныя магутнасці паказваюць, што магчымасці і далей хутка расцімуць, таму працэсы варта будаваць так, каб мадэль можна было лёгка замяніць. VA Corporation раіць пачаць з аднаго дакладна акрэсленага працэсу, вымяраць зэканомлены час і памылкі і маштабаваць толькі тое, што працуе."
+    }
+   ]
+  },
+  "ka": {
+   "title": "AI დაიჯესტი: Dots აგენტები ChatGPT Plus-ში, $1,2 მლრდ Discovery Loop-ს, AI ორბიტაზე",
+   "desc": "OpenAI აფართოებს Dots აგენტებზე წვდომას, Jeff Dean-ის Discovery Loop $1,2 მლრდ-ს იზიდავს, Nvidia და SpaceX კი ორბიტულ AI დატა-ცენტრებს გეგმავენ.",
+   "body": [
+    {
+     "h": "OpenAI Dots აგენტებს ChatGPT Plus-ის მომხმარებლებისთვის ხსნის"
+    },
+    {
+     "p": "2 დეკემბერს OpenAI-მ Dots — მუდმივად აქტიური აგენტები, რომლებიც დავალებებს საკუთარ ღრუბლოვან კომპიუტერზე ასრულებენ — მთელ მსოფლიოში ხელმისაწვდომი გახადა ChatGPT Plus, Pro, Business Standard და Business Premium გეგმებში, ხოლო Enterprise-ში ისინი ნაგულისხმევად ჩართო. წვდომა ასევე ვრცელდება ევროპის ეკონომიკურ ზონაზე, დიდ ბრიტანეთსა და შვეიცარიაზე, ახალი აქტივობის ხედი კი მიმდინარე დავალებებზე დაკვირვებისა და მათი შეჩერების საშუალებას იძლევა. OpenAI-ის თქმით, Dots-ს შეუძლია პაროლების მენეჯერებით შესვლა, 10 000-ზე მეტი პლაგინის კატალოგის გამოყენება, ხოლო აშშ-ში Plus და Pro მომხმარებლებისთვის — ჩაშენებული საფულით გადახდა. პრემიუმ გეგმებიდან 20-დოლარიან გეგმაზე გადასვლით ავტონომიური აგენტები ბევრად ფართო აუდიტორიას მიწვდება."
+    },
+    {
+     "h": "Jeff Dean-ის Discovery Loop $1,2 მილიარდიან საწყის ინვესტიციას იღებს"
+    },
+    {
+     "p": "Discovery Loop-მა — სტარტაპმა, რომელიც Jeff Dean-მა Google-იდან წასვლის შემდეგ, აგვისტოში დააარსა — 2 დეკემბერს $1,2 მილიარდის საწყისი რაუნდი გამოაცხადა, რომელსაც Radical Ventures და Khosla Ventures ხელმძღვანელობდნენ. 43-კაციან კომპანიას, რომელიც public benefit corporation-ად არის რეგისტრირებული, სურს ავტომატიზაცია გაუკეთოს ჰიპოთეზების წამოყენების, ექსპერიმენტების ჩატარებისა და ანალიზის ციკლს, დაწყებული მანქანური სწავლების კვლევით. კომპანიის თქმით, მისმა სისტემებმა უკვე 5000-ზე მეტი ავტომატური გაუმჯობესების ციკლი შეასრულეს, პირველი შედეგები კი კომპანიების მცირე ჯგუფს გაეგზავნა. შეფასება არ გამჟღავნებულა."
+    },
+    {
+     "h": "Nvidia და SpaceX ორბიტაზე AI დატა-ცენტრებს გეგმავენ"
+    },
+    {
+     "p": "1 დეკემბერს ვაშინგტონში, GTC კონფერენციაზე, Nvidia-მ წარადგინა Kyber Galaxy — Vera Rubin NVL72 სისტემის კოსმოსისთვის მორგებული ვერსია 72 Rubin GPU-ით და 36 Vera CPU-ით, რომელიც SpaceX-თან ერთად შეიქმნა. Nvidia-ს თქმით, მზის ენერგიით მომუშავე ორბიტული დატა-ცენტრები SpaceX-ის თანამგზავრებში ჩაშენდება, სითბოს თხევადი კონტურებითა და გასაშლელი რადიატორებით გაატარებს და რადიაციას გაუძლებს. დასახელებული ამოცანებია დედამიწაზე მომუშავე აგენტებისთვის ინფერენსი და თანამგზავრული სურათების დამუშავება პირდაპირ ორბიტაზე. განცხადებაში გაშვების თარიღი არ არის, ამიტომ ეს ჯერჯერობით გრძელვადიანი ფსონია."
+    },
+    {
+     "h": "რას ნიშნავს ეს ბიზნესისთვის"
+    },
+    {
+     "p": "აგენტები პოპულარული გამოწერების სტანდარტულ ფუნქციად იქცევა, ამიტომ თანამშრომლები მათ მალე სამსახურშიც მოიტანენ — მიუხედავად იმისა, აქვს თუ არა IT-განყოფილებას შესაბამისი პოლიტიკა. ახლა დროა განისაზღვროს, რომელ სისტემებზე ექნებათ აგენტებს წვდომა, რომელი მოქმედებები საჭიროებს ადამიანის დასტურს და როგორ აღირიცხება მათი აქტივობა. ავტომატიზებულ კვლევასა და ახალ გამოთვლით სიმძლავრეებში დიდი ინვესტიციები აჩვენებს, რომ შესაძლებლობები სწრაფად გაიზრდება, ამიტომ პროცესები ისე უნდა აიგოს, რომ მოდელის შეცვლა მარტივი იყოს. VA Corporation გირჩევთ, დაიწყოთ ერთი მკაფიოდ განსაზღვრული პროცესით, გაზომოთ დაზოგილი დრო და შეცდომები და გააფართოოთ მხოლოდ ის, რაც მუშაობს."
+    }
+   ]
+  },
+  "hy": {
+   "title": "AI ամփոփում. Dots գործակալները ChatGPT Plus-ում, $1,2 մլրդ Discovery Loop-ին, AI ուղեծրում",
+   "desc": "Dots-ը՝ ավելի շատերին, Discovery Loop-ի $1,2 մլրդ ներդրումը և Nvidia-ի ու SpaceX-ի ուղեծրային AI տվյալների կենտրոնները։",
+   "body": [
+    {
+     "h": "OpenAI-ն Dots գործակալները բացում է ChatGPT Plus-ի համար"
+    },
+    {
+     "p": "Դեկտեմբերի 2-ին OpenAI-ն Dots-ը՝ իր մշտապես ակտիվ գործակալները, որոնք առաջադրանքները կատարում են սեփական ամպային համակարգչի վրա, ամբողջ աշխարհում հասանելի դարձրեց ChatGPT Plus, Pro, Business Standard և Business Premium պլաններում, իսկ Enterprise-ում դրանք միացվեցին լռելյայն։ Հասանելիությունը տարածվում է նաև ԵՏԳ-ի, Մեծ Բրիտանիայի և Շվեյցարիայի վրա, իսկ նոր ակտիվության էկրանը թույլ է տալիս հետևել ընթացիկ առաջադրանքներին և դադարեցնել դրանք։ Ըստ OpenAI-ի՝ Dots-ը կարող է մուտք գործել գաղտնաբառերի կառավարիչների միջոցով, օգտվել ավելի քան 10 000 պլագինից, իսկ ԱՄՆ-ում Plus և Pro օգտատերերի համար՝ վճարել ներկառուցված դրամապանակով։ Պրեմիում պլաններից 20 դոլարանոց պլան անցնելով՝ ինքնավար գործակալները հասնում են շատ ավելի լայն լսարանի։"
+    },
+    {
+     "h": "Jeff Dean-ի Discovery Loop-ը ներգրավում է 1,2 մլրդ դոլարի սկզբնական ներդրում"
+    },
+    {
+     "p": "Discovery Loop-ը՝ ստարտափը, որը Jeff Dean-ը համահիմնադրել է օգոստոսին՝ Google-ից հեռանալուց հետո, դեկտեմբերի 2-ին հայտարարեց 1,2 մլրդ դոլարի սկզբնական ռաունդի մասին, որը գլխավորել են Radical Ventures-ը և Khosla Ventures-ը։ 43 հոգանոց ընկերությունը, որը գրանցված է որպես public benefit corporation, ցանկանում է ավտոմատացնել վարկածներ առաջ քաշելու, փորձեր անցկացնելու և վերլուծելու ցիկլը՝ սկսելով մեքենայական ուսուցման հետազոտություններից։ Ըստ ընկերության՝ նրա համակարգերն արդեն կատարել են ավելի քան 5000 ավտոմատ բարելավման ցիկլ, իսկ առաջին արդյունքները տրամադրվել են ընկերությունների փոքր խմբի։ Գնահատականը չի բացահայտվել։"
+    },
+    {
+     "h": "Nvidia-ն և SpaceX-ը ծրագրում են AI տվյալների կենտրոններ ուղեծրում"
+    },
+    {
+     "p": "Դեկտեմբերի 1-ին Վաշինգտոնում՝ GTC համաժողովում, Nvidia-ն ներկայացրեց Kyber Galaxy-ն՝ Vera Rubin NVL72 համակարգի տիեզերական տարբերակը 72 Rubin GPU-ով և 36 Vera CPU-ով, որը մշակվել է SpaceX-ի հետ համատեղ։ Ըստ Nvidia-ի՝ արևային էներգիայով աշխատող ուղեծրային տվյալների կենտրոնները կներկառուցվեն SpaceX-ի արբանյակներում, ջերմությունը կհեռացնեն հեղուկային շղթաներով և բացվող ռադիատորներով և դիմացկուն կլինեն ճառագայթման նկատմամբ։ Նշված կիրառություններն են Երկրի վրա գործող գործակալների համար ինֆերենսը և արբանյակային պատկերների մշակումն անմիջապես ուղեծրում։ Հաղորդագրությունում գործարկման ամսաթիվ չկա, ուստի սա դեռ երկարաժամկետ խաղադրույք է։"
+    },
+    {
+     "h": "Ինչ է սա նշանակում բիզնեսի համար"
+    },
+    {
+     "p": "Գործակալները դառնում են զանգվածային բաժանորդագրությունների ստանդարտ գործառույթ, ուստի աշխատակիցները շուտով դրանք կբերեն աշխատանքի՝ անկախ նրանից՝ IT բաժինն ունի համապատասխան քաղաքականություն, թե ոչ։ Հիմա ժամանակն է որոշելու, թե որ համակարգերին կարող են մուտք ունենալ գործակալները, որ գործողություններն են պահանջում մարդու հաստատում և ինչպես է գրանցվում նրանց ակտիվությունը։ Ավտոմատացված հետազոտություններում և նոր հաշվողական հզորություններում խոշոր ներդրումները ցույց են տալիս, որ հնարավորությունները արագ կաճեն, ուստի գործընթացները պետք է կառուցել այնպես, որ մոդելը հեշտ փոխարինվի։ VA Corporation-ը խորհուրդ է տալիս սկսել մեկ հստակ սահմանված գործընթացից, չափել խնայված ժամանակն ու սխալները և ընդլայնել միայն այն, ինչն աշխատում է։"
+    }
+   ]
+  }
+ },
+ "links": {
+  "Dots": "https://openai.com/index/introducing-dots/",
+  "ChatGPT": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+ }
+}
