@@ -1,0 +1,371 @@
+{
+ "date": "2026-12-05",
+ "slug": "medgemma-2-perplexity-ai-attacker-cognition-78b",
+ "sources": [
+  {
+   "name": "Google Research",
+   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+  },
+  {
+   "name": "Google",
+   "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
+   "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+  },
+  {
+   "name": "TechCrunch",
+   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
+  },
+  {
+   "name": "The Next Web",
+   "title": "Cognition raises over $3B at a $78B valuation, its third round this year",
+   "url": "https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin"
+  },
+  {
+   "name": "Dealroom",
+   "title": "Cognition raises $3B at a $78B valuation, tripling its price in seven months",
+   "url": "https://dealroom.co/news/178675-cognition-raises-3b-at-a-78b-valuation-tripling-its-price-in-seven-month/"
+  }
+ ],
+ "i18n": {
+  "en": {
+   "title": "AI digest: Google's MedGemma 2, an AI agent attacks Perplexity, Cognition hits $78B",
+   "desc": "Google opens MedGemma 2 for clinical agents, Perplexity repels an autonomous AI attacker, and Devin maker Cognition is valued at $78 billion.",
+   "body": [
+    {
+     "h": "Google releases MedGemma 2 for clinical AI agents"
+    },
+    {
+     "p": "Google has made MedGemma 2 generally available, a new generation of its open health models announced on December 3. It comes as a 26-billion-parameter mixture-of-experts model for hospital servers and private clouds, and a compact E4B version that, according to Google, runs offline on phones and laptops. The key addition is native tool calling: the model can query patient records, run clinical calculations in code and cite the guidelines it uses. Google stresses that it is a starting point requiring validation and clinician oversight, not a diagnostic tool."
+    },
+    {
+     "h": "An autonomous AI agent tried to break into Perplexity"
+    },
+    {
+     "p": "Perplexity has published a postmortem of a campaign in which an attacker aimed an autonomous AI agent at its platform for about two weeks in late October and early November. According to the company, the agent used more than 40 throwaway accounts, peaked at roughly 48,000 requests in 13 minutes and tried tricks such as server-side request forgery to steal credentials for frontier models on Amazon Bedrock. Perplexity says its defenses held, but an exposed attacker server pointed to successful break-ins at two other, unnamed companies. It is one of the clearest public cases of an AI agent running a multi-step attack largely on its own."
+    },
+    {
+     "h": "Cognition raises over $3 billion at a $78 billion valuation"
+    },
+    {
+     "p": "Cognition, the maker of the coding agent Devin, has raised more than $3 billion at a $78 billion valuation, Bloomberg reported on December 3 — its third round of 2026. Khosla Ventures was among five firms leading the deal, and the valuation has roughly tripled since May. Cognition says its annual revenue run rate grew from $900 million in September to more than $1.4 billion."
+    },
+    {
+     "h": "What it means for business"
+    },
+    {
+     "p": "Agents are entering regulated, high-stakes work, and attackers use the same tools. Before connecting an agent to company data, give it narrowly scoped credentials, keep secrets out of code repositories and watch for unusual bursts of automated traffic. Open models like MedGemma 2 show that sensitive workloads can stay on your own hardware. At VA Corporation we suggest starting with one well-defined process, measuring results and adding human checkpoints where mistakes are costly."
+    }
+   ]
+  },
+  "de": {
+   "title": "KI-Digest: Googles MedGemma 2, KI-Agent greift Perplexity an, Cognition bei 78 Mrd. $",
+   "desc": "Google öffnet MedGemma 2 für klinische Agenten, Perplexity wehrt einen autonomen KI-Angreifer ab, und Devin-Hersteller Cognition ist 78 Mrd. $ wert.",
+   "body": [
+    {
+     "h": "Google veröffentlicht MedGemma 2 für klinische KI-Agenten"
+    },
+    {
+     "p": "Google hat MedGemma 2 allgemein verfügbar gemacht – eine neue Generation seiner offenen Gesundheitsmodelle, vorgestellt am 3. Dezember. Es gibt ein Mixture-of-Experts-Modell mit 26 Milliarden Parametern für Klinikserver und private Clouds sowie eine kompakte E4B-Variante, die laut Google offline auf Smartphones und Laptops läuft. Neu ist vor allem das native Tool Calling: Das Modell kann Patientenakten abfragen, klinische Berechnungen per Code ausführen und die genutzten Leitlinien zitieren. Google betont, dass es sich um einen Ausgangspunkt handelt, der Validierung und ärztliche Aufsicht braucht, nicht um ein Diagnosewerkzeug."
+    },
+    {
+     "h": "Ein autonomer KI-Agent wollte bei Perplexity einbrechen"
+    },
+    {
+     "p": "Perplexity hat eine Analyse einer Kampagne veröffentlicht, bei der ein Angreifer Ende Oktober und Anfang November rund zwei Wochen lang einen autonomen KI-Agenten auf die Plattform ansetzte. Nach Angaben des Unternehmens nutzte der Agent mehr als 40 Wegwerfkonten, schickte in der Spitze etwa 48.000 Anfragen in 13 Minuten und versuchte etwa mit Server-Side Request Forgery, Zugangsdaten für Spitzenmodelle auf Amazon Bedrock zu erbeuten. Laut Perplexity hielten die Schutzmechanismen, doch ein offen zugänglicher Server des Angreifers deutete auf erfolgreiche Einbrüche bei zwei anderen, nicht genannten Firmen hin. Es ist einer der deutlichsten öffentlich bekannten Fälle, in denen ein KI-Agent einen mehrstufigen Angriff weitgehend selbstständig führte."
+    },
+    {
+     "h": "Cognition sammelt über 3 Mrd. $ bei 78 Mrd. $ Bewertung ein"
+    },
+    {
+     "p": "Cognition, Entwickler des Coding-Agenten Devin, hat laut einem Bericht von Bloomberg vom 3. Dezember mehr als 3 Milliarden Dollar bei einer Bewertung von 78 Milliarden Dollar eingesammelt – die dritte Runde des Jahres 2026. Khosla Ventures gehörte zu den fünf führenden Investoren, und die Bewertung hat sich seit Mai etwa verdreifacht. Nach eigenen Angaben stieg der annualisierte Umsatz von 900 Millionen Dollar im September auf über 1,4 Milliarden Dollar."
+    },
+    {
+     "h": "Was das für Unternehmen bedeutet"
+    },
+    {
+     "p": "Agenten erobern regulierte, folgenreiche Aufgaben – und Angreifer nutzen dieselben Werkzeuge. Bevor Sie einen Agenten mit Firmendaten verbinden, geben Sie ihm eng begrenzte Zugangsrechte, halten Sie Geheimnisse aus Code-Repositories fern und achten Sie auf ungewöhnliche Spitzen automatisierten Traffics. Offene Modelle wie MedGemma 2 zeigen, dass sensible Workloads auf eigener Hardware bleiben können. Bei VA Corporation empfehlen wir, mit einem klar umrissenen Prozess zu beginnen, Ergebnisse zu messen und dort menschliche Kontrollpunkte einzubauen, wo Fehler teuer wären."
+    }
+   ]
+  },
+  "es": {
+   "title": "Resumen IA: MedGemma 2 de Google, un agente IA ataca Perplexity y Cognition vale 78.000 M$",
+   "desc": "Google abre MedGemma 2 para agentes clínicos, Perplexity frena a un atacante de IA autónomo y Cognition, creadora de Devin, vale 78.000 M$.",
+   "body": [
+    {
+     "h": "Google lanza MedGemma 2 para agentes de IA clínicos"
+    },
+    {
+     "p": "Google ha puesto a disposición general MedGemma 2, una nueva generación de sus modelos abiertos de salud anunciada el 3 de diciembre. Llega como un modelo mixture-of-experts de 26.000 millones de parámetros para servidores hospitalarios y nubes privadas, y una versión compacta E4B que, según Google, funciona sin conexión en móviles y portátiles. La gran novedad es el uso nativo de herramientas: el modelo puede consultar historiales de pacientes, hacer cálculos clínicos mediante código y citar las guías en las que se apoya. Google insiste en que es un punto de partida que requiere validación y supervisión médica, no una herramienta de diagnóstico."
+    },
+    {
+     "h": "Un agente de IA autónomo intentó entrar en Perplexity"
+    },
+    {
+     "p": "Perplexity ha publicado un análisis de una campaña en la que un atacante dirigió un agente de IA autónomo contra su plataforma durante unas dos semanas, entre finales de octubre y principios de noviembre. Según la empresa, el agente usó más de 40 cuentas desechables, llegó a unas 48.000 peticiones en 13 minutos y probó técnicas como server-side request forgery para robar credenciales de modelos punteros en Amazon Bedrock. Perplexity afirma que sus defensas resistieron, pero un servidor expuesto del atacante reveló intrusiones exitosas en otras dos empresas no identificadas. Es uno de los casos públicos más claros de un agente de IA ejecutando un ataque de varias fases casi por su cuenta."
+    },
+    {
+     "h": "Cognition capta más de 3.000 M$ con una valoración de 78.000 M$"
+    },
+    {
+     "p": "Cognition, creadora del agente de programación Devin, ha captado más de 3.000 millones de dólares con una valoración de 78.000 millones, según informó Bloomberg el 3 de diciembre; es su tercera ronda de 2026. Khosla Ventures estuvo entre las cinco firmas que lideraron la operación, y la valoración casi se ha triplicado desde mayo. Cognition asegura que sus ingresos anualizados pasaron de 900 millones en septiembre a más de 1.400 millones."
+    },
+    {
+     "h": "Qué significa para las empresas"
+    },
+    {
+     "p": "Los agentes llegan a tareas reguladas y de alto riesgo, y los atacantes usan las mismas herramientas. Antes de conectar un agente a los datos de la empresa, dale credenciales con permisos mínimos, saca los secretos de los repositorios de código y vigila los picos inusuales de tráfico automatizado. Modelos abiertos como MedGemma 2 demuestran que las cargas sensibles pueden quedarse en tu propio hardware. En VA Corporation recomendamos empezar por un proceso bien definido, medir resultados y añadir revisiones humanas donde un error saldría caro."
+    }
+   ]
+  },
+  "it": {
+   "title": "Digest IA: MedGemma 2 di Google, un agente IA attacca Perplexity, Cognition vale 78 mld $",
+   "desc": "Google apre MedGemma 2 agli agenti clinici, Perplexity respinge un attaccante IA autonomo e Cognition, creatrice di Devin, vale 78 miliardi di dollari.",
+   "body": [
+    {
+     "h": "Google rilascia MedGemma 2 per gli agenti IA in sanità"
+    },
+    {
+     "p": "Google ha reso disponibile MedGemma 2, una nuova generazione dei suoi modelli aperti per la salute presentata il 3 dicembre. Arriva come modello mixture-of-experts da 26 miliardi di parametri per server ospedalieri e cloud privati, e in una versione compatta E4B che, secondo Google, funziona offline su smartphone e laptop. La novità principale è il tool calling nativo: il modello può interrogare le cartelle cliniche, eseguire calcoli clinici tramite codice e citare le linee guida su cui si basa. Google sottolinea che si tratta di un punto di partenza che richiede validazione e supervisione medica, non di uno strumento diagnostico."
+    },
+    {
+     "h": "Un agente IA autonomo ha provato a violare Perplexity"
+    },
+    {
+     "p": "Perplexity ha pubblicato l'analisi di una campagna in cui un aggressore ha puntato un agente IA autonomo contro la piattaforma per circa due settimane, tra fine ottobre e inizio novembre. Secondo l'azienda, l'agente ha usato oltre 40 account usa e getta, ha raggiunto circa 48.000 richieste in 13 minuti e ha tentato tecniche come la server-side request forgery per rubare credenziali di modelli di punta su Amazon Bedrock. Perplexity afferma che le difese hanno retto, ma un server dell'aggressore lasciato esposto indicava intrusioni riuscite in altre due aziende non identificate. È uno dei casi pubblici più chiari di un agente IA che conduce un attacco in più fasi quasi da solo."
+    },
+    {
+     "h": "Cognition raccoglie oltre 3 miliardi con una valutazione di 78 miliardi"
+    },
+    {
+     "p": "Cognition, sviluppatrice dell'agente di programmazione Devin, ha raccolto più di 3 miliardi di dollari con una valutazione di 78 miliardi, come riportato da Bloomberg il 3 dicembre: è il terzo round del 2026. Khosla Ventures è tra le cinque società che hanno guidato l'operazione e la valutazione è quasi triplicata da maggio. Secondo Cognition, i ricavi annualizzati sono passati da 900 milioni a settembre a oltre 1,4 miliardi."
+    },
+    {
+     "h": "Cosa significa per le aziende"
+    },
+    {
+     "p": "Gli agenti entrano in attività regolamentate e delicate, e gli aggressori usano gli stessi strumenti. Prima di collegare un agente ai dati aziendali, assegnategli credenziali con permessi minimi, tenete i segreti fuori dai repository di codice e monitorate i picchi anomali di traffico automatizzato. Modelli aperti come MedGemma 2 dimostrano che i carichi sensibili possono restare sul vostro hardware. In VA Corporation consigliamo di partire da un processo ben definito, misurare i risultati e prevedere controlli umani dove un errore costerebbe caro."
+    }
+   ]
+  },
+  "fr": {
+   "title": "Digest IA : MedGemma 2 de Google, un agent IA attaque Perplexity, Cognition à 78 Md$",
+   "desc": "Google ouvre MedGemma 2 aux agents cliniques, Perplexity repousse un attaquant IA autonome et Cognition, créateur de Devin, vaut 78 milliards de dollars.",
+   "body": [
+    {
+     "h": "Google lance MedGemma 2 pour les agents IA cliniques"
+    },
+    {
+     "p": "Google a rendu MedGemma 2 disponible pour tous, une nouvelle génération de ses modèles ouverts dédiés à la santé, annoncée le 3 décembre. Il existe en modèle mixture-of-experts de 26 milliards de paramètres pour les serveurs hospitaliers et les clouds privés, et en version compacte E4B qui, selon Google, fonctionne hors ligne sur téléphones et ordinateurs portables. La principale nouveauté est l'appel d'outils natif : le modèle peut interroger les dossiers patients, effectuer des calculs cliniques en code et citer les recommandations sur lesquelles il s'appuie. Google rappelle qu'il s'agit d'un point de départ à valider, sous supervision médicale, et non d'un outil de diagnostic."
+    },
+    {
+     "h": "Un agent IA autonome a tenté de pénétrer Perplexity"
+    },
+    {
+     "p": "Perplexity a publié l'analyse d'une campagne au cours de laquelle un attaquant a lancé un agent IA autonome contre sa plateforme pendant environ deux semaines, fin octobre et début novembre. Selon l'entreprise, l'agent a utilisé plus de 40 comptes jetables, a culminé à environ 48 000 requêtes en 13 minutes et a tenté des techniques comme la server-side request forgery pour voler des identifiants donnant accès à des modèles de pointe sur Amazon Bedrock. Perplexity affirme que ses défenses ont tenu, mais un serveur exposé de l'attaquant révélait des intrusions réussies dans deux autres entreprises non nommées. C'est l'un des cas publics les plus nets d'un agent IA menant une attaque en plusieurs étapes presque seul."
+    },
+    {
+     "h": "Cognition lève plus de 3 milliards de dollars, valorisée 78 milliards"
+    },
+    {
+     "p": "Cognition, éditeur de l'agent de programmation Devin, a levé plus de 3 milliards de dollars sur la base d'une valorisation de 78 milliards, selon Bloomberg le 3 décembre ; c'est son troisième tour de table de 2026. Khosla Ventures figure parmi les cinq fonds qui ont mené l'opération, et la valorisation a environ triplé depuis mai. Cognition indique que son chiffre d'affaires annualisé est passé de 900 millions en septembre à plus de 1,4 milliard."
+    },
+    {
+     "h": "Ce que cela signifie pour les entreprises"
+    },
+    {
+     "p": "Les agents arrivent sur des tâches réglementées et sensibles, et les attaquants utilisent les mêmes outils. Avant de connecter un agent aux données de l'entreprise, donnez-lui des accès strictement limités, sortez les secrets des dépôts de code et surveillez les pics inhabituels de trafic automatisé. Des modèles ouverts comme MedGemma 2 montrent que les charges sensibles peuvent rester sur votre propre matériel. Chez VA Corporation, nous conseillons de commencer par un processus bien délimité, de mesurer les résultats et de prévoir des validations humaines là où une erreur coûterait cher."
+    }
+   ]
+  },
+  "pl": {
+   "title": "Przegląd AI: MedGemma 2 od Google, agent AI atakuje Perplexity, Cognition wart 78 mld $",
+   "desc": "Google udostępnia MedGemma 2 dla agentów klinicznych, Perplexity odpiera autonomicznego napastnika AI, a twórca Devina, Cognition, jest wart 78 mld $.",
+   "body": [
+    {
+     "h": "Google wypuszcza MedGemma 2 dla klinicznych agentów AI"
+    },
+    {
+     "p": "Google udostępnił MedGemma 2 – nową generację swoich otwartych modeli medycznych, zaprezentowaną 3 grudnia. Dostępny jest model mixture-of-experts z 26 miliardami parametrów dla serwerów szpitalnych i chmur prywatnych oraz kompaktowa wersja E4B, która według Google działa offline na telefonach i laptopach. Najważniejszą nowością jest natywne wywoływanie narzędzi: model potrafi przeszukiwać dokumentację pacjentów, wykonywać obliczenia kliniczne w kodzie i cytować wytyczne, na których się opiera. Google podkreśla, że to punkt wyjścia wymagający walidacji i nadzoru lekarzy, a nie narzędzie diagnostyczne."
+    },
+    {
+     "h": "Autonomiczny agent AI próbował włamać się do Perplexity"
+    },
+    {
+     "p": "Perplexity opublikowało analizę kampanii, w której napastnik przez około dwa tygodnie, na przełomie października i listopada, kierował przeciwko platformie autonomicznego agenta AI. Według firmy agent korzystał z ponad 40 jednorazowych kont, w szczycie wysłał około 48 000 żądań w 13 minut i próbował technik takich jak server-side request forgery, by zdobyć dane dostępowe do czołowych modeli w Amazon Bedrock. Perplexity twierdzi, że zabezpieczenia wytrzymały, ale odsłonięty serwer napastnika wskazywał na udane włamania do dwóch innych, niewymienionych firm. To jeden z najwyraźniejszych publicznych przypadków, gdy agent AI prowadził wieloetapowy atak niemal samodzielnie."
+    },
+    {
+     "h": "Cognition pozyskuje ponad 3 mld $ przy wycenie 78 mld $"
+    },
+    {
+     "p": "Cognition, twórca agenta programistycznego Devin, pozyskał ponad 3 mld dolarów przy wycenie 78 mld dolarów, jak podał Bloomberg 3 grudnia; to trzecia runda firmy w 2026 roku. Khosla Ventures był wśród pięciu funduszy prowadzących transakcję, a wycena wzrosła mniej więcej trzykrotnie od maja. Według Cognition roczne tempo przychodów wzrosło z 900 mln dolarów we wrześniu do ponad 1,4 mld."
+    },
+    {
+     "h": "Co to oznacza dla biznesu"
+    },
+    {
+     "p": "Agenci trafiają do regulowanych i odpowiedzialnych zadań, a atakujący używają tych samych narzędzi. Zanim podłączysz agenta do danych firmy, nadaj mu wąsko ograniczone uprawnienia, usuń sekrety z repozytoriów kodu i obserwuj nietypowe skoki zautomatyzowanego ruchu. Otwarte modele, takie jak MedGemma 2, pokazują, że wrażliwe obciążenia mogą pozostać na własnym sprzęcie. W VA Corporation zalecamy zacząć od jednego dobrze określonego procesu, mierzyć efekty i dodać ludzką kontrolę tam, gdzie błąd byłby kosztowny."
+    }
+   ]
+  },
+  "uk": {
+   "title": "AI-дайджест: MedGemma 2 від Google, AI-агент атакував Perplexity, Cognition — $78 млрд",
+   "desc": "Google відкриває MedGemma 2 для клінічних агентів, Perplexity відбиває атаку автономного AI, а творець Devin, Cognition, оцінений у $78 млрд.",
+   "body": [
+    {
+     "h": "Google випускає MedGemma 2 для клінічних AI-агентів"
+    },
+    {
+     "p": "Google зробив загальнодоступною MedGemma 2 — нове покоління своїх відкритих медичних моделей, представлене 3 грудня. Є модель mixture-of-experts на 26 мільярдів параметрів для лікарняних серверів і приватних хмар, а також компактна версія E4B, яка, за словами Google, працює офлайн на смартфонах і ноутбуках. Головна новинка — вбудований виклик інструментів: модель може робити запити до медичних карток, виконувати клінічні розрахунки в коді й посилатися на настанови, якими користується. Google наголошує, що це відправна точка, яка потребує валідації та нагляду лікарів, а не інструмент для діагностики."
+    },
+    {
+     "h": "Автономний AI-агент намагався зламати Perplexity"
+    },
+    {
+     "p": "Perplexity оприлюднила розбір кампанії, у якій зловмисник близько двох тижнів наприкінці жовтня — на початку листопада спрямовував на платформу автономного AI-агента. За даними компанії, агент використав понад 40 одноразових акаунтів, у піку надсилав близько 48 000 запитів за 13 хвилин і пробував, зокрема, server-side request forgery, щоб викрасти облікові дані для провідних моделей в Amazon Bedrock. Perplexity стверджує, що захист витримав, але відкритий сервер нападника вказував на успішні злами двох інших неназваних компаній. Це один із найнаочніших публічних випадків, коли AI-агент провів багатоетапну атаку майже самостійно."
+    },
+    {
+     "h": "Cognition залучила понад $3 млрд за оцінки $78 млрд"
+    },
+    {
+     "p": "Cognition, розробник агента для програмування Devin, залучила понад $3 млрд за оцінки $78 млрд, повідомив Bloomberg 3 грудня; це вже третій раунд компанії у 2026 році. Khosla Ventures була серед п'яти фондів, що очолили угоду, а оцінка приблизно потроїлася з травня. За словами Cognition, річний темп виручки зріс із $900 млн у вересні до понад $1,4 млрд."
+    },
+    {
+     "h": "Що це означає для бізнесу"
+    },
+    {
+     "p": "Агенти беруться за регульовані та відповідальні задачі, а нападники користуються тими самими інструментами. Перш ніж під'єднувати агента до даних компанії, надайте йому мінімально необхідні права, приберіть секрети з репозиторіїв коду й стежте за незвичними сплесками автоматизованого трафіку. Відкриті моделі на кшталт MedGemma 2 показують, що чутливі навантаження можна тримати на власному обладнанні. У VA Corporation радимо почати з одного чітко окресленого процесу, вимірювати результат і додавати перевірку людиною там, де помилка коштуватиме дорого."
+    }
+   ]
+  },
+  "ru": {
+   "title": "ИИ-дайджест: MedGemma 2 от Google, ИИ-агент атаковал Perplexity, Cognition — $78 млрд",
+   "desc": "Google открывает MedGemma 2 для клинических агентов, Perplexity отбивает атаку автономного ИИ, а создатель Devin, Cognition, оценён в $78 млрд.",
+   "body": [
+    {
+     "h": "Google выпускает MedGemma 2 для клинических ИИ-агентов"
+    },
+    {
+     "p": "Google сделал общедоступной MedGemma 2 — новое поколение своих открытых медицинских моделей, представленное 3 декабря. Есть модель mixture-of-experts на 26 миллиардов параметров для больничных серверов и частных облаков, а также компактная версия E4B, которая, по словам Google, работает офлайн на смартфонах и ноутбуках. Главное нововведение — встроенный вызов инструментов: модель умеет делать запросы к медкартам, выполнять клинические расчёты в коде и ссылаться на рекомендации, на которые опирается. Google подчёркивает, что это отправная точка, требующая проверки и контроля врачей, а не инструмент для постановки диагноза."
+    },
+    {
+     "h": "Автономный ИИ-агент пытался взломать Perplexity"
+    },
+    {
+     "p": "Perplexity опубликовала разбор кампании, в которой злоумышленник около двух недель в конце октября — начале ноября натравливал на платформу автономного ИИ-агента. По данным компании, агент использовал более 40 одноразовых аккаунтов, в пике отправлял около 48 000 запросов за 13 минут и пробовал, в частности, server-side request forgery, чтобы украсть учётные данные для передовых моделей в Amazon Bedrock. Perplexity утверждает, что защита выдержала, однако открытый сервер атакующего указывал на успешные взломы двух других, неназванных компаний. Это один из самых наглядных публичных случаев, когда ИИ-агент провёл многоэтапную атаку почти самостоятельно."
+    },
+    {
+     "h": "Cognition привлекла более $3 млрд при оценке $78 млрд"
+    },
+    {
+     "p": "Cognition, разработчик агента для программирования Devin, привлекла более $3 млрд при оценке $78 млрд, сообщил Bloomberg 3 декабря; это уже третий раунд компании в 2026 году. Khosla Ventures вошла в пятёрку фондов, возглавивших сделку, а оценка примерно утроилась с мая. По словам Cognition, годовой темп выручки вырос с $900 млн в сентябре до более чем $1,4 млрд."
+    },
+    {
+     "h": "Что это значит для бизнеса"
+    },
+    {
+     "p": "Агенты берутся за регулируемые и ответственные задачи, а атакующие пользуются теми же инструментами. Прежде чем подключать агента к данным компании, выдайте ему минимально необходимые права, уберите секреты из репозиториев кода и следите за необычными всплесками автоматизированного трафика. Открытые модели вроде MedGemma 2 показывают, что чувствительные нагрузки можно держать на собственном оборудовании. В VA Corporation советуем начать с одного чётко очерченного процесса, измерять результат и добавлять проверку человеком там, где ошибка обойдётся дорого."
+    }
+   ]
+  },
+  "be": {
+   "title": "ШІ-дайджэст: MedGemma 2 ад Google, AI-агент атакаваў Perplexity, Cognition — $78 млрд",
+   "desc": "Google адкрывае MedGemma 2 для клінічных агентаў, Perplexity адбівае атаку аўтаномнага AI, а стваральнік Devin, Cognition, ацэнены ў $78 млрд.",
+   "body": [
+    {
+     "h": "Google выпускае MedGemma 2 для клінічных AI-агентаў"
+    },
+    {
+     "p": "Google зрабіў агульнадаступнай MedGemma 2 — новае пакаленне сваіх адкрытых медыцынскіх мадэляў, прадстаўленае 3 снежня. Ёсць мадэль mixture-of-experts на 26 мільярдаў параметраў для бальнічных сервераў і прыватных воблакаў, а таксама кампактная версія E4B, якая, паводле Google, працуе афлайн на смартфонах і ноўтбуках. Галоўная навінка — убудаваны выклік інструментаў: мадэль можа рабіць запыты да медыцынскіх картак, выконваць клінічныя разлікі ў кодзе і спасылацца на рэкамендацыі, на якія абапіраецца. Google падкрэслівае, што гэта адпраўная кропка, якая патрабуе праверкі і кантролю ўрачоў, а не інструмент для пастаноўкі дыягназу."
+    },
+    {
+     "h": "Аўтаномны AI-агент спрабаваў узламаць Perplexity"
+    },
+    {
+     "p": "Perplexity апублікавала разбор кампаніі, у якой зламыснік каля двух тыдняў у канцы кастрычніка — пачатку лістапада накіроўваў на платформу аўтаномнага AI-агента. Паводле звестак кампаніі, агент выкарыстаў больш за 40 аднаразовых акаўнтаў, у піку дасылаў каля 48 000 запытаў за 13 хвілін і спрабаваў, у прыватнасці, server-side request forgery, каб скрасці ўліковыя даныя для перадавых мадэляў у Amazon Bedrock. Perplexity сцвярджае, што абарона вытрымала, аднак адкрыты сервер нападніка паказваў на паспяховыя ўзломы дзвюх іншых, неназваных кампаній. Гэта адзін з самых наглядных публічных выпадкаў, калі AI-агент правёў шматэтапную атаку амаль самастойна."
+    },
+    {
+     "h": "Cognition прыцягнула больш за $3 млрд пры ацэнцы $78 млрд"
+    },
+    {
+     "p": "Cognition, распрацоўшчык агента для праграмавання Devin, прыцягнула больш за $3 млрд пры ацэнцы $78 млрд, паведаміў Bloomberg 3 снежня; гэта ўжо трэці раўнд кампаніі ў 2026 годзе. Khosla Ventures увайшла ў пяцёрку фондаў, якія ўзначалілі здзелку, а ацэнка прыкладна патроілася з мая. Паводле Cognition, гадавы тэмп выручкі вырас з $900 млн у верасні да больш чым $1,4 млрд."
+    },
+    {
+     "h": "Што гэта значыць для бізнесу"
+    },
+    {
+     "p": "Агенты бяруцца за рэгуляваныя і адказныя задачы, а нападнікі карыстаюцца тымі ж інструментамі. Перш чым падключаць агента да даных кампаніі, выдайце яму мінімальна неабходныя правы, прыбярыце сакрэты з рэпазіторыяў кода і сачыце за незвычайнымі ўсплёскамі аўтаматызаванага трафіку. Адкрытыя мадэлі накшталт MedGemma 2 паказваюць, што адчувальныя нагрузкі можна трымаць на ўласным абсталяванні. У VA Corporation раім пачаць з аднаго дакладна акрэсленага працэсу, вымяраць вынік і дадаваць праверку чалавекам там, дзе памылка будзе каштаваць дорага."
+    }
+   ]
+  },
+  "ka": {
+   "title": "AI დაიჯესტი: MedGemma 2, AI აგენტი Perplexity-ს დაესხა, Cognition — $78 მლრდ",
+   "desc": "Google ხსნის MedGemma 2-ს კლინიკური აგენტებისთვის, Perplexity ავტონომიურ AI თავდამსხმელს იგერიებს, Devin-ის შემქმნელი Cognition კი $78 მლრდ ღირს.",
+   "body": [
+    {
+     "h": "Google უშვებს MedGemma 2-ს კლინიკური AI აგენტებისთვის"
+    },
+    {
+     "p": "Google-მა ყველასთვის ხელმისაწვდომი გახადა MedGemma 2 — ჯანდაცვის ღია მოდელების ახალი თაობა, რომელიც 3 დეკემბერს წარადგინა. არსებობს 26 მილიარდპარამეტრიანი mixture-of-experts მოდელი საავადმყოფოს სერვერებისა და კერძო ღრუბლებისთვის, ასევე კომპაქტური E4B ვერსია, რომელიც, Google-ის თქმით, ოფლაინ მუშაობს ტელეფონებსა და ლეპტოპებზე. მთავარი სიახლე ინსტრუმენტების ჩაშენებული გამოძახებაა: მოდელს შეუძლია პაციენტის ჩანაწერებში ძიება, კლინიკური გამოთვლების კოდით შესრულება და იმ რეკომენდაციების ციტირება, რომლებსაც ეყრდნობა. Google ხაზს უსვამს, რომ ეს არის საწყისი წერტილი, რომელიც ვალიდაციასა და ექიმის ზედამხედველობას საჭიროებს, და არა დიაგნოსტიკის ინსტრუმენტი."
+    },
+    {
+     "h": "ავტონომიური AI აგენტი Perplexity-ის გატეხვას ცდილობდა"
+    },
+    {
+     "p": "Perplexity-მ გამოაქვეყნა იმ კამპანიის ანალიზი, რომელშიც თავდამსხმელი ოქტომბრის ბოლოსა და ნოემბრის დასაწყისში დაახლოებით ორი კვირის განმავლობაში ავტონომიურ AI აგენტს პლატფორმის წინააღმდეგ იყენებდა. კომპანიის თქმით, აგენტმა 40-ზე მეტი ერთჯერადი ანგარიში გამოიყენა, პიკზე 13 წუთში დაახლოებით 48 000 მოთხოვნა გაგზავნა და სცადა ისეთი ხერხები, როგორიცაა server-side request forgery, რათა Amazon Bedrock პლატფორმაზე მოწინავე მოდელების წვდომის მონაცემები მოეპარა. Perplexity ამბობს, რომ დაცვამ გაუძლო, თუმცა თავდამსხმელის ღია სერვერი ორ სხვა, დაუსახელებელ კომპანიაში წარმატებულ შეღწევაზე მიუთითებდა. ეს ერთ-ერთი ყველაზე ნათელი საჯარო შემთხვევაა, როცა AI აგენტმა მრავალეტაპიანი შეტევა თითქმის დამოუკიდებლად აწარმოა."
+    },
+    {
+     "h": "Cognition-მა $3 მლრდ-ზე მეტი მოიზიდა $78 მლრდ შეფასებით"
+    },
+    {
+     "p": "კომპანიამ Cognition, რომელიც პროგრამირების აგენტს Devin ქმნის, $3 მილიარდზე მეტი მოიზიდა $78 მილიარდიანი შეფასებით, როგორც Bloomberg-მა 3 დეკემბერს იტყობინა; ეს კომპანიის მესამე რაუნდია 2026 წელს. Khosla Ventures გარიგების ხუთ წამყვან ინვესტორს შორის იყო, შეფასება კი მაისიდან დაახლოებით გასამმაგდა. Cognition-ის თქმით, წლიური შემოსავლის ტემპი სექტემბრის $900 მილიონიდან $1,4 მილიარდს გადააჭარბა."
+    },
+    {
+     "h": "რას ნიშნავს ეს ბიზნესისთვის"
+    },
+    {
+     "p": "აგენტები რეგულირებად და საპასუხისმგებლო ამოცანებში შედიან, თავდამსხმელები კი იმავე ინსტრუმენტებს იყენებენ. სანამ აგენტს კომპანიის მონაცემებს დაუკავშირებთ, მიეცით მას მკაცრად შეზღუდული უფლებები, ამოიღეთ საიდუმლო გასაღებები კოდის რეპოზიტორიებიდან და თვალი ადევნეთ ავტომატური ტრაფიკის უჩვეულო ზრდას. ღია მოდელები, როგორიცაა MedGemma 2, აჩვენებს, რომ მგრძნობიარე სამუშაოები შეიძლება საკუთარ აპარატურაზე დარჩეს. VA Corporation-ში გირჩევთ, დაიწყოთ ერთი მკაფიოდ განსაზღვრული პროცესით, გაზომოთ შედეგები და დაამატოთ ადამიანის შემოწმება იქ, სადაც შეცდომა ძვირი დაჯდება."
+    }
+   ]
+  },
+  "hy": {
+   "title": "AI ամփոփում. MedGemma 2, AI գործակալը գրոհեց Perplexity-ն, Cognition՝ $78 մլրդ",
+   "desc": "Google-ը բացում է MedGemma 2-ը կլինիկական գործակալների համար, Perplexity-ն հետ է մղում ինքնավար AI հարձակվողին, Cognition-ը գնահատվում է $78 մլրդ։",
+   "body": [
+    {
+     "h": "Google-ը թողարկում է MedGemma 2-ը կլինիկական AI գործակալների համար"
+    },
+    {
+     "p": "Google ընկերությունը հասանելի է դարձրել MedGemma 2-ը՝ առողջապահական բաց մոդելների նոր սերունդ, որը ներկայացվել է դեկտեմբերի 3-ին։ Կա 26 միլիարդ պարամետրով mixture-of-experts մոդել հիվանդանոցային սերվերների և մասնավոր ամպերի համար, ինչպես նաև կոմպակտ E4B տարբերակ, որը, ըստ Google-ի, աշխատում է առանց ցանցի՝ հեռախոսներում և նոութբուքերում։ Գլխավոր նորույթը գործիքների ներկառուցված կանչն է. մոդելը կարող է հարցումներ անել հիվանդների գրառումներին, կոդով կատարել կլինիկական հաշվարկներ և մեջբերել այն ուղեցույցները, որոնց հենվում է։ Google-ն ընդգծում է, որ սա մեկնարկային կետ է, որը պահանջում է վավերացում և բժշկի հսկողություն, այլ ոչ թե ախտորոշման գործիք։"
+    },
+    {
+     "h": "Ինքնավար AI գործակալը փորձել է կոտրել Perplexity-ն"
+    },
+    {
+     "p": "Perplexity ընկերությունը հրապարակել է մի արշավի վերլուծություն, որի ընթացքում հարձակվողը հոկտեմբերի վերջից նոյեմբերի սկիզբ մոտ երկու շաբաթ ինքնավար AI գործակալ էր ուղղում հարթակի դեմ։ Ընկերության տվյալներով՝ գործակալն օգտագործել է ավելի քան 40 միանգամյա հաշիվ, գագաթնակետին ուղարկել մոտ 48 000 հարցում 13 րոպեում և փորձել այնպիսի հնարքներ, ինչպիսին է server-side request forgery-ն, որպեսզի գողանա Amazon Bedrock հարթակում առաջատար մոդելների մուտքի տվյալները։ Perplexity-ն պնդում է, որ պաշտպանությունը դիմացել է, սակայն հարձակվողի բաց սերվերը վկայում էր երկու այլ, չնշված ընկերություններում հաջող ներթափանցումների մասին։ Սա ամենացայտուն հրապարակային դեպքերից է, երբ AI գործակալը բազմափուլ հարձակում է իրականացրել գրեթե ինքնուրույն։"
+    },
+    {
+     "h": "Cognition-ը ներգրավել է ավելի քան $3 մլրդ՝ $78 մլրդ գնահատմամբ"
+    },
+    {
+     "p": "Cognition ընկերությունը՝ ծրագրավորման Devin գործակալի ստեղծողը, ներգրավել է ավելի քան $3 միլիարդ՝ $78 միլիարդ գնահատմամբ, ինչպես դեկտեմբերի 3-ին հաղորդել է Bloomberg գործակալությունը. սա ընկերության երրորդ փուլն է 2026 թվականին։ Գործարքը գլխավորած հինգ ֆոնդերից մեկը Khosla Ventures էր, իսկ գնահատականը մայիսից ի վեր մոտ եռապատկվել է։ Ըստ Cognition-ի՝ տարեկան եկամտի տեմպը սեպտեմբերի $900 միլիոնից աճել է մինչև ավելի քան $1,4 միլիարդ։"
+    },
+    {
+     "h": "Ինչ է սա նշանակում բիզնեսի համար"
+    },
+    {
+     "p": "Գործակալները մտնում են կարգավորվող և պատասխանատու առաջադրանքների մեջ, իսկ հարձակվողներն օգտագործում են նույն գործիքները։ Նախքան գործակալը ընկերության տվյալներին միացնելը՝ տվեք նրան խիստ սահմանափակ իրավունքներ, հեռացրեք գաղտնի բանալիները կոդի պահոցներից և հետևեք ավտոմատացված տրաֆիկի անսովոր աճին։ MedGemma 2-ի նման բաց մոդելները ցույց են տալիս, որ զգայուն աշխատանքները կարող են մնալ ձեր սեփական սարքավորումների վրա։ VA Corporation-ում խորհուրդ ենք տալիս սկսել մեկ հստակ սահմանված գործընթացից, չափել արդյունքները և ավելացնել մարդկային ստուգում այնտեղ, որտեղ սխալը թանկ կարժենա։"
+    }
+   ]
+  }
+ },
+ "links": {
+  "Devin": "https://cognition.com/"
+ }
+}
