@@ -54,11 +54,27 @@ def tag(v, autoplay):
 
 
 def home_block(vids, l):
+    """All reels, newest first, in a swipeable strip. Videos load only when scrolled into view (see #reels script)."""
     if not vids:
         return ""
     t = UI[l]
-    return ('<div class="reels">' + "".join(tag(v, True) for v in vids[:3]) + '</div>'
-            f'<p style="margin-top:22px"><a class="btn ghost" href="/{news.prefix(l)}videos/">{e(t[2])} →</a></p>')
+    items = "".join(
+        f'<a class="rl" href="/videos/{e(v["id"])}/" aria-label="{e(v["title"])}"><video data-src="{e(v["video"])}"'
+        + (f' poster="{e(v["cover"])}"' if v.get("cover") else "")
+        + ' muted loop playsinline preload="none"></video></a>' for v in vids)
+    return (f'<div class="reels rstrip">{items}</div>'
+            f'<p style="margin-top:22px"><a class="btn ghost" href="/{news.prefix(l)}videos/">{e(t[2])} ({len(vids)}) →</a></p>'
+            '<script>(function(){var vs=document.querySelectorAll(".rstrip video");if(!("IntersectionObserver" in window)){vs.forEach(function(v){v.src=v.dataset.src});return}'
+            'var io=new IntersectionObserver(function(es){es.forEach(function(x){var v=x.target;if(x.isIntersecting){if(!v.src)v.src=v.dataset.src;var p=v.play();p&&p.catch&&p.catch(function(){})}else{v.pause()}})},{threshold:.5});vs.forEach(function(v){io.observe(v)})})();</script>')
+
+
+def phone(vids):
+    """Newest reel in the AI video agent phone mock-up."""
+    if not vids:
+        return ""
+    v = vids[0]
+    poster = f' poster="{e(v["cover"])}"' if v.get("cover") else ""
+    return f'<video src="{e(v["video"])}"{poster} muted loop playsinline autoplay preload="metadata" aria-label="{e(v["title"])}"></video>'
 
 
 def build_all(langs):

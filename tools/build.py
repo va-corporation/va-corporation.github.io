@@ -122,7 +122,7 @@ def main():
     for l in LANGS:
         out = "index.html" if l == "en" else f"{PATH.get(l, l)}/index.html"
         os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
-        open(out, "w", encoding="utf-8").write(home(tpl, l, arts, pgs).replace("<!--REELS-->", videos.home_block(vids, l)))
+        open(out, "w", encoding="utf-8").write(home(tpl, l, arts, pgs).replace("<!--REELS-->", videos.home_block(vids, l)).replace("<!--VPHONE-->", videos.phone(vids)))
     for l in LANGS:  # short, hashtag-free links for social posts: /<lang>/prices/ -> /<lang>/#prices
         t = "/" if l == "en" else f"/{PATH.get(l, l)}/"
         d = "prices" if l == "en" else f"{PATH.get(l, l)}/prices"

@@ -1,5 +1,55 @@
 [
  {
+  "id": "2026-12-05-website-en",
+  "date": "2026-12-05",
+  "lang": "en",
+  "title": "Any website. Any complexity.",
+  "description": "From wireframe to live shop with orders: landing pages from 390 €, dashboards from 590 €, multilingual sites with SEO from 990 €. Made by our AI video agent.",
+  "video": "https://benzogamesltd-ops.github.io/va-media/reels/2026-12-05-website-en.mp4",
+  "cover": "https://benzogamesltd-ops.github.io/va-media/covers/2026-12-05-website-en.jpg",
+  "duration": 24
+ },
+ {
+  "id": "2026-12-04-telegram-bot-en",
+  "date": "2026-12-04",
+  "lang": "en",
+  "title": "Two shops. One has a Telegram bot.",
+  "description": "A Telegram bot answers customers, takes orders and payments 24/7 — and wins the customer. Made by our AI video agent.",
+  "video": "https://benzogamesltd-ops.github.io/va-media/reels/2026-12-04-telegram-bot-en.mp4",
+  "cover": "https://benzogamesltd-ops.github.io/va-media/covers/2026-12-04-telegram-bot-en.jpg",
+  "duration": 24
+ },
+ {
+  "id": "2026-12-03-bakery-en",
+  "date": "2026-12-03",
+  "lang": "en",
+  "title": "The bakery that never misses an order",
+  "description": "An AI agent takes Christmas orders for a small bakery day and night while the bakers bake. Made by our AI video agent.",
+  "video": "https://benzogamesltd-ops.github.io/va-media/reels/2026-12-03-bakery-en.mp4",
+  "cover": "https://benzogamesltd-ops.github.io/va-media/covers/2026-12-03-bakery-en.jpg",
+  "duration": 24
+ },
+ {
+  "id": "2026-12-01-winter-en",
+  "date": "2026-12-01",
+  "lang": "en",
+  "title": "Warm replies. Cold season.",
+  "description": "First day of winter: an AI agent keeps answering your customers warmly while you stay in from the cold. Made by our AI video agent.",
+  "video": "https://benzogamesltd-ops.github.io/va-media/reels/2026-12-01-winter-en.mp4",
+  "cover": "https://benzogamesltd-ops.github.io/va-media/covers/2026-12-01-winter-en.jpg",
+  "duration": 22
+ },
+ {
+  "id": "2026-12-01-winter-tips-en",
+  "date": "2026-12-01",
+  "lang": "en",
+  "title": "Start winter automated.",
+  "description": "Winter tips for small businesses: automate replies, bookings and reminders with AI agents. Made by our AI video agent.",
+  "video": "https://benzogamesltd-ops.github.io/va-media/reels/2026-12-01-winter-tips-en.mp4",
+  "cover": "https://benzogamesltd-ops.github.io/va-media/covers/2026-12-01-winter-tips-en.jpg",
+  "duration": 22
+ },
+ {
   "id": "2026-12-01-owner-ai-en",
   "date": "2026-12-01",
   "lang": "en",

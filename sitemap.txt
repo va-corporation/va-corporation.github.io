@@ -362,6 +362,11 @@ https://va-corporation.github.io/ro/videos/
 https://va-corporation.github.io/sk/videos/
 https://va-corporation.github.io/sl/videos/
 https://va-corporation.github.io/sv/videos/
+https://va-corporation.github.io/videos/2026-12-05-website-en/
+https://va-corporation.github.io/videos/2026-12-04-telegram-bot-en/
+https://va-corporation.github.io/videos/2026-12-03-bakery-en/
+https://va-corporation.github.io/videos/2026-12-01-winter-en/
+https://va-corporation.github.io/videos/2026-12-01-winter-tips-en/
 https://va-corporation.github.io/videos/2026-12-01-owner-ai-en/
 https://va-corporation.github.io/videos/2026-12-01-santa-ai-en/
 https://va-corporation.github.io/videos/2026-11-30-xmas-en/
