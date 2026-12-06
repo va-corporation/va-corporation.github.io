@@ -52,5 +52,11 @@
  "Google Meet": "https://workspace.google.com/products/meet/",
  "MedGemma": "https://developers.google.com/health-ai-developer-foundations/medgemma",
  "Perplexity": "https://www.perplexity.ai/hub",
- "Cognition": "https://cognition.com/"
+ "Cognition": "https://cognition.com/",
+ "Qwen": "https://qwen.readthedocs.io/en/latest/index.html",
+ "Alibaba": "https://www.alibabagroup.com/en-US/faqs-corporate-information",
+ "F5": "https://www.f5.com/company",
+ "Zenity": "https://www.zenity.io/",
+ "NSA": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/3498776/post-quantum-cryptography-cisa-nist-and-nsa-recommend-how-to-prepare-now/",
+ "NIST": "https://csrc.nist.gov/projects/post-quantum-cryptography"
 }

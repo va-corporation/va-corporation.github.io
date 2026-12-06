@@ -1,0 +1,372 @@
+{
+ "date": "2026-12-06",
+ "slug": "post-quantum-push-qwen4-local-f5-zenity",
+ "sources": [
+  {
+   "name": "OpenAI",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+  },
+  {
+   "name": "CSO Online",
+   "title": "NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs",
+   "url": "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html"
+  },
+  {
+   "name": "ITV News",
+   "title": "Tech companies back US call to upgrade digital security systems as AI fears mount",
+   "url": "https://www.itv.com/news/2026-12-03/openai-anthropic-and-google-back-us-push-to-tighten-digital-security-standards"
+  },
+  {
+   "name": "VentureBeat",
+   "title": "Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can run locally on standard laptops",
+   "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops"
+  },
+  {
+   "name": "F5",
+   "title": "F5 to acquire Zenity: Context and control for AI agents",
+   "url": "https://www.f5.com/zenity"
+  },
+  {
+   "name": "GeekWire",
+   "title": "Seattle's F5 to buy AI agent security startup Zenity for $700M as it raises revenue outlook",
+   "url": "https://www.geekwire.com/2026/seattles-f5-to-buy-ai-agent-security-startup-zenity-for-700m-as-it-raises-revenue-outlook/"
+  }
+ ],
+ "i18n": {
+  "en": {
+   "title": "AI digest: Big Tech backs post-quantum shift, Qwen4 runs locally, F5 buys Zenity",
+   "desc": "Nine tech giants back a faster move to post-quantum encryption, Alibaba's Qwen4 fits on a laptop, and F5 pays about $700M for AI agent security.",
+   "body": [
+    {
+     "h": "Tech giants back a faster move to post-quantum encryption"
+    },
+    {
+     "p": "Nine companies, among them OpenAI, Anthropic, Google, Microsoft, Amazon and Meta, published a joint statement on December 2 supporting US government guidance to adopt post-quantum cryptography as soon as possible. The NSA also told operators of national security systems to speed up their transition after AI labs reported findings affecting some encryption schemes, while US agencies stressed there is no immediate, widespread threat. The recommended path is the set of post-quantum standards that NIST finalized in 2024. For IT teams, crypto migration is now a near-term project."
+    },
+    {
+     "h": "Alibaba's Qwen4 model runs on ordinary hardware"
+    },
+    {
+     "p": "Alibaba released Qwen4-35B-A3B, the first open-weight model of its new Qwen generation, under the permissive Apache 2.0 license. It is a mixture-of-experts model that uses only about 3 billion active parameters per token, understands text, images and video, and handles a context of one million tokens. According to VentureBeat, compressed versions need roughly 18 to 25 GB of memory, so the model can run on a well-equipped laptop or a single GPU. Alibaba says it outperforms its earlier dense 27B model, although independent testers note that its answers tend to be long-winded."
+    },
+    {
+     "h": "F5 pays about $700 million for agent-security startup Zenity"
+    },
+    {
+     "p": "Seattle-based F5 announced on December 3 that it will acquire Zenity, whose platform discovers, monitors and governs AI agents across SaaS, cloud and coding tools. GeekWire puts the price at about $700 million, with the deal expected to close in F5's fiscal quarter running from January to March 2027. At the same time F5 raised its revenue growth forecast for the fiscal year to 9-10%. The purchase shows that controlling what agents are allowed to do is quickly becoming a product category of its own."
+    },
+    {
+     "h": "What it means for business"
+    },
+    {
+     "p": "First, start a cryptography inventory: find where your systems rely on RSA and elliptic-curve keys and ask vendors for their post-quantum roadmaps. Second, compact open-weight models like Qwen4 make it realistic to run AI agents on your own hardware when data must stay in-house, but test quality on your real tasks before switching. Third, treat every AI agent like a new employee account: minimal permissions, full logging and regular reviews. At VA Corporation we use these three points as a basic checklist for any agent project."
+    }
+   ]
+  },
+  "de": {
+   "title": "KI-Digest: Tech-Riesen für Post-Quanten-Krypto, Qwen4 lokal, F5 kauft Zenity",
+   "desc": "Neun Tech-Konzerne unterstützen den schnellen Umstieg auf Post-Quanten-Verschlüsselung, Qwen4 läuft auf dem Laptop, F5 zahlt rund 700 Mio. $ für Zenity.",
+   "body": [
+    {
+     "h": "Tech-Konzerne drängen auf schnelleren Umstieg auf Post-Quanten-Verschlüsselung"
+    },
+    {
+     "p": "Neun Unternehmen, darunter OpenAI, Anthropic, Google, Microsoft, Amazon und Meta, haben am 2. Dezember eine gemeinsame Erklärung veröffentlicht, die die Empfehlung der US-Regierung unterstützt, möglichst rasch auf Post-Quanten-Kryptografie umzusteigen. Zeitgleich forderte die NSA Betreiber nationaler Sicherheitssysteme auf, ihre Umstellung zu beschleunigen, nachdem KI-Labore Erkenntnisse zu Schwächen einiger Verschlüsselungsverfahren gemeldet hatten. US-Behörden betonten zugleich, dass davon keine unmittelbare, flächendeckende Gefahr ausgehe. Als Weg gelten die 2024 von NIST verabschiedeten Post-Quanten-Standards – für IT-Abteilungen wird die Migration damit vom Fernziel zum kurzfristigen Projekt."
+    },
+    {
+     "h": "Alibabas Qwen4 läuft auf gewöhnlicher Hardware"
+    },
+    {
+     "p": "Alibaba hat mit Qwen4-35B-A3B das erste offene Modell seiner neuen Qwen-Generation unter der freizügigen Apache-2.0-Lizenz veröffentlicht. Das Mixture-of-Experts-Modell nutzt pro Token nur rund 3 Milliarden aktive Parameter, versteht Text, Bilder und Video und verarbeitet einen Kontext von einer Million Tokens. Laut VentureBeat benötigen komprimierte Varianten etwa 18 bis 25 GB Speicher, sodass das Modell auf einem gut ausgestatteten Laptop oder einer einzelnen GPU läuft. Nach Angaben von Alibaba schlägt es das ältere dichte 27B-Modell des Hauses, unabhängige Tester bemängeln allerdings recht ausschweifende Antworten."
+    },
+    {
+     "h": "F5 zahlt rund 700 Millionen Dollar für Agenten-Security-Startup Zenity"
+    },
+    {
+     "p": "Der Netzwerk- und Sicherheitsanbieter F5 aus Seattle hat am 3. Dezember die Übernahme von Zenity angekündigt, dessen Plattform KI-Agenten in SaaS-, Cloud- und Coding-Tools aufspürt, überwacht und steuert. Laut GeekWire liegt der Preis bei etwa 700 Millionen Dollar; der Abschluss wird im F5-Geschäftsquartal von Januar bis März 2027 erwartet. Parallel hob F5 seine Prognose für das Umsatzwachstum im laufenden Geschäftsjahr auf 9–10 % an. Der Kauf zeigt, dass die Kontrolle über die Befugnisse von Agenten zu einer eigenen Produktkategorie wird."
+    },
+    {
+     "h": "Was das für Unternehmen bedeutet"
+    },
+    {
+     "p": "Erstens: Beginnen Sie jetzt mit einer Krypto-Inventur – wo setzen Ihre Systeme auf RSA und elliptische Kurven, und welche Post-Quanten-Pläne haben Ihre Anbieter? Zweitens: Kompakte offene Modelle wie Qwen4 machen KI-Agenten auf eigener Hardware realistisch, wenn Daten im Haus bleiben müssen – testen Sie die Qualität aber an echten Aufgaben, bevor Sie umsteigen. Drittens: Behandeln Sie jeden KI-Agenten wie ein neues Mitarbeiterkonto – minimale Rechte, vollständige Protokolle, regelmäßige Prüfungen. Bei VA Corporation dienen uns diese drei Punkte als Grund-Checkliste für jedes Agentenprojekt."
+    }
+   ]
+  },
+  "es": {
+   "title": "Resumen IA: impulso a la criptografía poscuántica, Qwen4 en local y F5 compra Zenity",
+   "desc": "Nueve gigantes tecnológicos piden acelerar el cifrado poscuántico, Qwen4 de Alibaba cabe en un portátil y F5 paga unos 700 M$ por Zenity.",
+   "body": [
+    {
+     "h": "Las grandes tecnológicas piden acelerar el paso al cifrado poscuántico"
+    },
+    {
+     "p": "Nueve empresas, entre ellas OpenAI, Anthropic, Google, Microsoft, Amazon y Meta, publicaron el 2 de diciembre una declaración conjunta en apoyo de la recomendación del Gobierno de EE. UU. de adoptar cuanto antes la criptografía poscuántica. Esos mismos días, la NSA pidió a los operadores de sistemas de seguridad nacional que aceleraran su transición después de que laboratorios de IA comunicaran hallazgos que afectan a algunos esquemas de cifrado, aunque las agencias estadounidenses subrayaron que no hay una amenaza inmediata ni generalizada. La vía recomendada son los estándares poscuánticos que NIST aprobó en 2024. Para los equipos de TI, la migración deja de ser un plan lejano y se convierte en un proyecto a corto plazo."
+    },
+    {
+     "h": "Qwen4 de Alibaba funciona en hardware corriente"
+    },
+    {
+     "p": "Alibaba ha lanzado Qwen4-35B-A3B, el primer modelo de pesos abiertos de su nueva generación Qwen, con la licencia permisiva Apache 2.0. Es un modelo de mezcla de expertos que activa solo unos 3.000 millones de parámetros por token, entiende texto, imágenes y vídeo y admite un contexto de un millón de tokens. Según VentureBeat, las versiones comprimidas necesitan entre 18 y 25 GB de memoria, por lo que puede ejecutarse en un portátil potente o en una sola GPU. Alibaba asegura que supera a su anterior modelo denso de 27B, aunque evaluadores independientes señalan que sus respuestas son bastante extensas."
+    },
+    {
+     "h": "F5 paga unos 700 millones de dólares por Zenity, especialista en seguridad de agentes"
+    },
+    {
+     "p": "La empresa F5, con sede en Seattle, anunció el 3 de diciembre la compra de Zenity, cuya plataforma detecta, supervisa y gobierna agentes de IA en herramientas SaaS, de nube y de programación. Según GeekWire, el precio ronda los 700 millones de dólares y el cierre se espera en el trimestre fiscal de F5 que va de enero a marzo de 2027. Al mismo tiempo, F5 elevó su previsión de crecimiento de ingresos para el ejercicio al 9-10 %. La operación muestra que controlar lo que los agentes pueden hacer se está convirtiendo en una categoría de producto propia."
+    },
+    {
+     "h": "Qué significa para las empresas"
+    },
+    {
+     "p": "Primero, empiece ya un inventario criptográfico: localice dónde sus sistemas usan claves RSA y de curva elíptica y pida a sus proveedores sus planes poscuánticos. Segundo, modelos abiertos y compactos como Qwen4 hacen viable ejecutar agentes de IA en hardware propio cuando los datos no pueden salir de la empresa, pero compruebe la calidad con tareas reales antes de cambiar. Tercero, trate cada agente de IA como una nueva cuenta de empleado: permisos mínimos, registro completo y revisiones periódicas. En VA Corporation usamos estos tres puntos como lista básica para cualquier proyecto de agentes."
+    }
+   ]
+  },
+  "it": {
+   "title": "Digest IA: big tech per il post-quantistico, Qwen4 in locale, F5 compra Zenity",
+   "desc": "Nove colossi tech sostengono il passaggio rapido alla crittografia post-quantistica, Qwen4 gira su un portatile, F5 paga circa 700 mln $ per Zenity.",
+   "body": [
+    {
+     "h": "Le big tech spingono per un passaggio più rapido alla crittografia post-quantistica"
+    },
+    {
+     "p": "Nove aziende, tra cui OpenAI, Anthropic, Google, Microsoft, Amazon e Meta, hanno pubblicato il 2 dicembre una dichiarazione congiunta a sostegno delle indicazioni del governo USA di adottare al più presto la crittografia post-quantistica. Negli stessi giorni la NSA ha chiesto ai gestori dei sistemi di sicurezza nazionale di accelerare la transizione, dopo che alcuni laboratori di IA hanno segnalato scoperte che riguardano certi schemi di cifratura; le agenzie statunitensi hanno però precisato che non esiste una minaccia immediata e diffusa. La strada indicata sono gli standard post-quantistici approvati dal NIST nel 2024. Per i team IT la migrazione passa così da obiettivo lontano a progetto a breve termine."
+    },
+    {
+     "h": "Qwen4 di Alibaba gira su hardware comune"
+    },
+    {
+     "p": "Alibaba ha rilasciato Qwen4-35B-A3B, il primo modello a pesi aperti della nuova generazione Qwen, con la licenza permissiva Apache 2.0. È un modello mixture-of-experts che attiva solo circa 3 miliardi di parametri per token, comprende testo, immagini e video e gestisce un contesto di un milione di token. Secondo VentureBeat, le versioni compresse richiedono circa 18-25 GB di memoria, quindi il modello può girare su un portatile ben equipaggiato o su una singola GPU. Alibaba afferma che supera il suo precedente modello denso da 27B, anche se i test indipendenti notano risposte piuttosto prolisse."
+    },
+    {
+     "h": "F5 paga circa 700 milioni di dollari per Zenity, startup di sicurezza per agenti"
+    },
+    {
+     "p": "F5, con sede a Seattle, ha annunciato il 3 dicembre l'acquisizione di Zenity, la cui piattaforma individua, monitora e governa gli agenti IA in strumenti SaaS, cloud e di sviluppo. Secondo GeekWire il prezzo è di circa 700 milioni di dollari e la chiusura è attesa nel trimestre fiscale di F5 da gennaio a marzo 2027. Contestualmente F5 ha alzato la previsione di crescita dei ricavi per l'esercizio al 9-10%. L'operazione dimostra che il controllo su ciò che gli agenti possono fare sta diventando una categoria di prodotto a sé."
+    },
+    {
+     "h": "Cosa significa per le aziende"
+    },
+    {
+     "p": "Primo, avviate subito un inventario crittografico: individuate dove i vostri sistemi usano chiavi RSA e a curve ellittiche e chiedete ai fornitori i loro piani post-quantistici. Secondo, modelli aperti e compatti come Qwen4 rendono realistico far girare agenti IA su hardware proprio quando i dati devono restare in azienda, ma verificate la qualità su compiti reali prima di cambiare. Terzo, trattate ogni agente IA come un nuovo account dipendente: permessi minimi, log completi e revisioni regolari. In VA Corporation usiamo questi tre punti come checklist di base per ogni progetto di agenti."
+    }
+   ]
+  },
+  "fr": {
+   "title": "Digest IA : la tech pour le post-quantique, Qwen4 en local, F5 rachète Zenity",
+   "desc": "Neuf géants de la tech soutiennent une migration rapide vers le chiffrement post-quantique, Qwen4 tourne sur un portable, F5 paie environ 700 M$ pour Zenity.",
+   "body": [
+    {
+     "h": "Les géants de la tech veulent accélérer le passage au chiffrement post-quantique"
+    },
+    {
+     "p": "Neuf entreprises, dont OpenAI, Anthropic, Google, Microsoft, Amazon et Meta, ont publié le 2 décembre une déclaration commune soutenant la recommandation du gouvernement américain d'adopter au plus vite la cryptographie post-quantique. Dans le même temps, la NSA a demandé aux opérateurs de systèmes de sécurité nationale d'accélérer leur transition, après que des laboratoires d'IA ont signalé des découvertes touchant certains schémas de chiffrement ; les agences américaines ont toutefois souligné qu'il n'existe pas de menace immédiate et généralisée. La voie conseillée passe par les normes post-quantiques finalisées par le NIST en 2024. Pour les équipes informatiques, la migration devient un projet à court terme plutôt qu'un objectif lointain."
+    },
+    {
+     "h": "Qwen4 d'Alibaba tourne sur du matériel ordinaire"
+    },
+    {
+     "p": "Alibaba a publié Qwen4-35B-A3B, premier modèle à poids ouverts de sa nouvelle génération Qwen, sous la licence permissive Apache 2.0. Ce modèle à mélange d'experts n'active qu'environ 3 milliards de paramètres par token, comprend le texte, l'image et la vidéo, et gère un contexte d'un million de tokens. Selon VentureBeat, les versions compressées demandent environ 18 à 25 Go de mémoire, ce qui permet de le faire tourner sur un portable bien équipé ou un seul GPU. Alibaba affirme qu'il surpasse son précédent modèle dense de 27B, même si des testeurs indépendants relèvent des réponses assez verbeuses."
+    },
+    {
+     "h": "F5 paie environ 700 millions de dollars pour Zenity, spécialiste de la sécurité des agents"
+    },
+    {
+     "p": "L'entreprise F5, basée à Seattle, a annoncé le 3 décembre le rachat de Zenity, dont la plateforme repère, surveille et encadre les agents IA dans les outils SaaS, cloud et de développement. Selon GeekWire, le prix avoisine 700 millions de dollars et la finalisation est attendue au trimestre fiscal de F5 allant de janvier à mars 2027. F5 a dans le même temps relevé sa prévision de croissance du chiffre d'affaires pour l'exercice à 9-10 %. L'opération montre que le contrôle de ce que les agents ont le droit de faire devient une catégorie de produits à part entière."
+    },
+    {
+     "h": "Ce que cela signifie pour les entreprises"
+    },
+    {
+     "p": "D'abord, lancez dès maintenant un inventaire cryptographique : repérez où vos systèmes utilisent des clés RSA et à courbes elliptiques et demandez à vos fournisseurs leur feuille de route post-quantique. Ensuite, des modèles ouverts et compacts comme Qwen4 rendent réaliste l'exécution d'agents IA sur votre propre matériel quand les données doivent rester en interne, mais testez la qualité sur des tâches réelles avant de basculer. Enfin, traitez chaque agent IA comme un nouveau compte employé : droits minimaux, journalisation complète et revues régulières. Chez VA Corporation, ces trois points nous servent de check-list de base pour tout projet d'agent."
+    }
+   ]
+  },
+  "pl": {
+   "title": "Przegląd AI: giganci za kryptografią postkwantową, Qwen4 lokalnie, F5 kupuje Zenity",
+   "desc": "Dziewięć firm technologicznych popiera szybkie przejście na szyfrowanie postkwantowe, Qwen4 działa na laptopie, F5 płaci ok. 700 mln $ za Zenity.",
+   "body": [
+    {
+     "h": "Giganci technologiczni za szybszym przejściem na szyfrowanie postkwantowe"
+    },
+    {
+     "p": "Dziewięć firm, w tym OpenAI, Anthropic, Google, Microsoft, Amazon i Meta, opublikowało 2 grudnia wspólne oświadczenie popierające zalecenie rządu USA, by jak najszybciej wdrożyć kryptografię postkwantową. W tych samych dniach NSA wezwała operatorów systemów bezpieczeństwa narodowego do przyspieszenia migracji, po tym jak laboratoria AI zgłosiły odkrycia dotyczące niektórych schematów szyfrowania; amerykańskie agencje zaznaczyły jednak, że nie ma natychmiastowego, powszechnego zagrożenia. Zalecaną drogą są standardy postkwantowe, które NIST zatwierdził w 2024 roku. Dla działów IT migracja przestaje być odległym planem i staje się projektem na najbliższe miesiące."
+    },
+    {
+     "h": "Qwen4 od Alibaba działa na zwykłym sprzęcie"
+    },
+    {
+     "p": "Alibaba udostępniła Qwen4-35B-A3B, pierwszy otwarty model nowej generacji Qwen, na liberalnej licencji Apache 2.0. To model typu mixture-of-experts, który na każdy token aktywuje tylko około 3 mld parametrów, rozumie tekst, obrazy i wideo oraz obsługuje kontekst miliona tokenów. Według VentureBeat skompresowane wersje potrzebują ok. 18–25 GB pamięci, więc model uruchomi się na dobrze wyposażonym laptopie lub pojedynczym GPU. Alibaba twierdzi, że przewyższa jej wcześniejszy gęsty model 27B, choć niezależni testerzy zwracają uwagę na rozwlekłe odpowiedzi."
+    },
+    {
+     "h": "F5 płaci ok. 700 mln dolarów za startup Zenity zabezpieczający agentów"
+    },
+    {
+     "p": "Firma F5 z Seattle ogłosiła 3 grudnia przejęcie Zenity, której platforma wykrywa, monitoruje i nadzoruje agentów AI w narzędziach SaaS, chmurowych i programistycznych. Według GeekWire cena wynosi ok. 700 mln dolarów, a finalizacja jest spodziewana w kwartale fiskalnym F5 obejmującym styczeń–marzec 2027 r. Jednocześnie F5 podniosła prognozę wzrostu przychodów w roku obrotowym do 9–10%. Transakcja pokazuje, że kontrola nad tym, co wolno agentom, staje się osobną kategorią produktów."
+    },
+    {
+     "h": "Co to oznacza dla biznesu"
+    },
+    {
+     "p": "Po pierwsze, zacznij już teraz inwentaryzację kryptografii: sprawdź, gdzie systemy korzystają z kluczy RSA i krzywych eliptycznych, i zapytaj dostawców o plany postkwantowe. Po drugie, kompaktowe otwarte modele, takie jak Qwen4, pozwalają realnie uruchamiać agentów AI na własnym sprzęcie, gdy dane nie mogą opuścić firmy – ale przed zmianą przetestuj jakość na prawdziwych zadaniach. Po trzecie, traktuj każdego agenta AI jak nowe konto pracownika: minimalne uprawnienia, pełne logi i regularne przeglądy. W VA Corporation te trzy punkty to nasza podstawowa lista kontrolna dla każdego projektu z agentami."
+    }
+   ]
+  },
+  "uk": {
+   "title": "AI-дайджест: техгіганти за постквантове шифрування, Qwen4 локально, F5 купує Zenity",
+   "desc": "Дев'ять техгігантів підтримали швидкий перехід на постквантове шифрування, Qwen4 працює на ноутбуці, F5 платить близько $700 млн за Zenity.",
+   "body": [
+    {
+     "h": "Техгіганти закликають швидше переходити на постквантове шифрування"
+    },
+    {
+     "p": "Дев'ять компаній, серед них OpenAI, Anthropic, Google, Microsoft, Amazon і Meta, 2 грудня оприлюднили спільну заяву на підтримку рекомендації уряду США якнайшвидше впроваджувати постквантову криптографію. Тими ж днями NSA закликала операторів систем національної безпеки пришвидшити перехід після того, як AI-лабораторії повідомили про знахідки, що стосуються деяких схем шифрування; водночас американські відомства наголосили, що негайної та масової загрози немає. Рекомендований шлях — постквантові стандарти, які NIST затвердив у 2024 році. Для IT-команд міграція перетворюється з далекої мети на проєкт найближчих місяців."
+    },
+    {
+     "h": "Qwen4 від Alibaba працює на звичайному залізі"
+    },
+    {
+     "p": "Alibaba випустила Qwen4-35B-A3B — першу відкриту модель нового покоління Qwen — під вільною ліцензією Apache 2.0. Це модель типу mixture-of-experts, яка на кожен токен задіює лише близько 3 млрд параметрів, розуміє текст, зображення й відео та працює з контекстом в один мільйон токенів. За даними VentureBeat, стиснені версії потребують приблизно 18–25 ГБ пам'яті, тож модель запускається на потужному ноутбуці або одному GPU. Alibaba стверджує, що вона перевершує попередню щільну модель на 27B, хоча незалежні тестувальники відзначають надто багатослівні відповіді."
+    },
+    {
+     "h": "F5 платить близько $700 млн за стартап із безпеки агентів Zenity"
+    },
+    {
+     "p": "Компанія F5 із Сіетла 3 грудня оголосила про купівлю Zenity, платформа якої виявляє, відстежує й контролює AI-агентів у SaaS-, хмарних і програмістських інструментах. За даними GeekWire, ціна становить близько $700 млн, а закрити угоду планують у фіскальному кварталі F5, що триває з січня по березень 2027 року. Водночас F5 підвищила прогноз зростання виручки на фінансовий рік до 9–10%. Угода показує, що контроль над тим, що дозволено агентам, стає окремою категорією продуктів."
+    },
+    {
+     "h": "Що це означає для бізнесу"
+    },
+    {
+     "p": "По-перше, почніть інвентаризацію криптографії вже зараз: з'ясуйте, де ваші системи використовують ключі RSA та еліптичних кривих, і запитайте постачальників про постквантові плани. По-друге, компактні відкриті моделі на кшталт Qwen4 роблять реальним запуск AI-агентів на власному обладнанні, коли дані не можна виносити за межі компанії, — але перевірте якість на справжніх задачах, перш ніж переходити. По-третє, ставтеся до кожного AI-агента як до нового облікового запису співробітника: мінімальні права, повне логування та регулярні перевірки. У VA Corporation ці три пункти — наш базовий чекліст для будь-якого проєкту з агентами."
+    }
+   ]
+  },
+  "ru": {
+   "title": "ИИ-дайджест: техгиганты за постквантовое шифрование, Qwen4 локально, F5 покупает Zenity",
+   "desc": "Девять техгигантов поддержали быстрый переход на постквантовое шифрование, Qwen4 работает на ноутбуке, F5 платит около $700 млн за Zenity.",
+   "body": [
+    {
+     "h": "Техгиганты призывают быстрее переходить на постквантовое шифрование"
+    },
+    {
+     "p": "Девять компаний, среди них OpenAI, Anthropic, Google, Microsoft, Amazon и Meta, 2 декабря опубликовали совместное заявление в поддержку рекомендации правительства США как можно скорее внедрять постквантовую криптографию. В те же дни NSA призвало операторов систем национальной безопасности ускорить переход после того, как ИИ-лаборатории сообщили о находках, затрагивающих некоторые схемы шифрования; при этом американские ведомства подчеркнули, что немедленной и массовой угрозы нет. Рекомендованный путь — постквантовые стандарты, которые NIST утвердил в 2024 году. Для IT-команд миграция превращается из далёкой цели в проект ближайших месяцев."
+    },
+    {
+     "h": "Qwen4 от Alibaba работает на обычном железе"
+    },
+    {
+     "p": "Alibaba выпустила Qwen4-35B-A3B — первую открытую модель нового поколения Qwen — под свободной лицензией Apache 2.0. Это модель типа mixture-of-experts, которая на каждый токен задействует лишь около 3 млрд параметров, понимает текст, изображения и видео и работает с контекстом в один миллион токенов. По данным VentureBeat, сжатые версии требуют примерно 18–25 ГБ памяти, так что модель запускается на мощном ноутбуке или одной видеокарте. Alibaba утверждает, что она превосходит прежнюю плотную модель на 27B, хотя независимые тестировщики отмечают слишком многословные ответы."
+    },
+    {
+     "h": "F5 платит около $700 млн за стартап по безопасности агентов Zenity"
+    },
+    {
+     "p": "Компания F5 из Сиэтла 3 декабря объявила о покупке Zenity, платформа которой находит, отслеживает и контролирует ИИ-агентов в SaaS-, облачных и программистских инструментах. По данным GeekWire, цена составляет около $700 млн, а закрыть сделку планируют в финансовом квартале F5, который длится с января по март 2027 года. Одновременно F5 повысила прогноз роста выручки на финансовый год до 9–10%. Сделка показывает, что контроль над тем, что разрешено агентам, становится отдельной категорией продуктов."
+    },
+    {
+     "h": "Что это значит для бизнеса"
+    },
+    {
+     "p": "Во-первых, начните инвентаризацию криптографии уже сейчас: выясните, где ваши системы используют ключи RSA и эллиптических кривых, и запросите у поставщиков их постквантовые планы. Во-вторых, компактные открытые модели вроде Qwen4 делают реальным запуск ИИ-агентов на собственном оборудовании, когда данные нельзя выносить за пределы компании, — но проверьте качество на реальных задачах, прежде чем переходить. В-третьих, относитесь к каждому ИИ-агенту как к новой учётной записи сотрудника: минимальные права, полное логирование и регулярные проверки. В VA Corporation эти три пункта — наш базовый чек-лист для любого проекта с агентами."
+    }
+   ]
+  },
+  "be": {
+   "title": "ШІ-дайджэст: тэхгіганты за постквантавае шыфраванне, Qwen4 лакальна, F5 купляе Zenity",
+   "desc": "Дзевяць тэхгігантаў падтрымалі хуткі пераход на постквантавае шыфраванне, Qwen4 працуе на ноўтбуку, F5 плаціць каля $700 млн за Zenity.",
+   "body": [
+    {
+     "h": "Тэхгіганты заклікаюць хутчэй пераходзіць на постквантавае шыфраванне"
+    },
+    {
+     "p": "Дзевяць кампаній, сярод іх OpenAI, Anthropic, Google, Microsoft, Amazon і Meta, 2 снежня апублікавалі сумесную заяву ў падтрымку рэкамендацыі ўрада ЗША як мага хутчэй укараняць постквантавую крыптаграфію. У тыя ж дні NSA заклікала аператараў сістэм нацыянальнай бяспекі паскорыць пераход пасля таго, як AI-лабараторыі паведамілі пра знаходкі, што датычацца некаторых схем шыфравання; пры гэтым амерыканскія ведамствы падкрэслілі, што неадкладнай і масавай пагрозы няма. Рэкамендаваны шлях — постквантавыя стандарты, якія NIST зацвердзіў у 2024 годзе. Для IT-каманд міграцыя ператвараецца з далёкай мэты ў праект бліжэйшых месяцаў."
+    },
+    {
+     "h": "Qwen4 ад Alibaba працуе на звычайным жалезе"
+    },
+    {
+     "p": "Alibaba выпусціла Qwen4-35B-A3B — першую адкрытую мадэль новага пакалення Qwen — пад свабоднай ліцэнзіяй Apache 2.0. Гэта мадэль тыпу mixture-of-experts, якая на кожны токен задзейнічае толькі каля 3 млрд параметраў, разумее тэкст, выявы і відэа і працуе з кантэкстам у адзін мільён токенаў. Паводле VentureBeat, сціснутыя версіі патрабуюць прыкладна 18–25 ГБ памяці, таму мадэль запускаецца на магутным ноўтбуку або адной відэакарце. Alibaba сцвярджае, што яна пераўзыходзіць папярэднюю шчыльную мадэль на 27B, хоць незалежныя тэстары адзначаюць занадта шматслоўныя адказы."
+    },
+    {
+     "h": "F5 плаціць каля $700 млн за стартап па бяспецы агентаў Zenity"
+    },
+    {
+     "p": "Кампанія F5 з Сіэтла 3 снежня абвясціла пра куплю Zenity, платформа якой знаходзіць, адсочвае і кантралюе AI-агентаў у SaaS-, воблачных і праграмісцкіх інструментах. Паводле GeekWire, кошт складае каля $700 млн, а закрыць здзелку плануюць у фінансавым квартале F5, які доўжыцца са студзеня па сакавік 2027 года. Адначасова F5 павысіла прагноз росту выручкі на фінансавы год да 9–10%. Здзелка паказвае, што кантроль над тым, што дазволена агентам, становіцца асобнай катэгорыяй прадуктаў."
+    },
+    {
+     "h": "Што гэта значыць для бізнесу"
+    },
+    {
+     "p": "Па-першае, пачніце інвентарызацыю крыптаграфіі ўжо цяпер: высветліце, дзе вашы сістэмы выкарыстоўваюць ключы RSA і эліптычных крывых, і запытайце ў пастаўшчыкоў іх постквантавыя планы. Па-другое, кампактныя адкрытыя мадэлі накшталт Qwen4 робяць рэальным запуск AI-агентаў на ўласным абсталяванні, калі даныя нельга выносіць за межы кампаніі, — але праверце якасць на рэальных задачах, перш чым пераходзіць. Па-трэцяе, стаўцеся да кожнага AI-агента як да новага ўліковага запісу супрацоўніка: мінімальныя правы, поўнае лагіраванне і рэгулярныя праверкі. У VA Corporation гэтыя тры пункты — наш базавы чэк-ліст для любога праекта з агентамі."
+    }
+   ]
+  },
+  "ka": {
+   "title": "AI დაიჯესტი: პოსტკვანტური დაშიფვრა, Qwen4 ლოკალურად, F5 ყიდულობს Zenity-ს",
+   "desc": "ცხრა ტექგიგანტი მხარს უჭერს პოსტკვანტურ დაშიფვრაზე სწრაფ გადასვლას, Qwen4 ლეპტოპზე მუშაობს, F5 Zenity-ში დაახლოებით $700 მლნ-ს იხდის.",
+   "body": [
+    {
+     "h": "ტექგიგანტები პოსტკვანტურ დაშიფვრაზე სწრაფი გადასვლისკენ მოუწოდებენ"
+    },
+    {
+     "p": "ცხრა კომპანიამ (მათ შორის არიან OpenAI, Anthropic, Google, Microsoft, Amazon და Meta) 2 დეკემბერს გამოაქვეყნა ერთობლივი განცხადება, რომლითაც მხარს უჭერენ აშშ-ის მთავრობის რეკომენდაციას, რაც შეიძლება სწრაფად დაინერგოს პოსტკვანტური კრიპტოგრაფია. იმავე დღეებში აშშ-ის ეროვნული უსაფრთხოების სააგენტომ (NSA) ეროვნული უსაფრთხოების სისტემების ოპერატორებს გადასვლის დაჩქარებისკენ მოუწოდა მას შემდეგ, რაც AI ლაბორატორიებმა ზოგიერთ დაშიფვრის სქემასთან დაკავშირებული აღმოჩენების შესახებ განაცხადეს; ამავდროულად ამერიკულმა უწყებებმა ხაზი გაუსვეს, რომ დაუყოვნებელი და მასობრივი საფრთხე არ არსებობს. რეკომენდებული გზაა პოსტკვანტური სტანდარტები, რომლებიც 2024 წელს დაამტკიცა NIST (აშშ-ის სტანდარტებისა და ტექნოლოგიების ინსტიტუტი). IT გუნდებისთვის მიგრაცია შორეული მიზნიდან უახლოესი თვეების პროექტად იქცევა."
+    },
+    {
+     "h": "Alibaba-ს Qwen4 ჩვეულებრივ აპარატურაზე მუშაობს"
+    },
+    {
+     "p": "ჩინურმა კომპანიამ (Alibaba) გამოუშვა Qwen4-35B-A3B — ახალი Qwen თაობის პირველი ღია მოდელი — თავისუფალი Apache 2.0 ლიცენზიით. ეს არის mixture-of-experts ტიპის მოდელი, რომელიც თითო ტოკენზე მხოლოდ დაახლოებით 3 მილიარდ პარამეტრს იყენებს, ესმის ტექსტი, გამოსახულება და ვიდეო და მუშაობს ერთი მილიონი ტოკენის კონტექსტით. გამოცემა VentureBeat წერს, რომ შეკუმშულ ვერსიებს დაახლოებით 18–25 GB მეხსიერება სჭირდება, ამიტომ მოდელი კარგად აღჭურვილ ლეპტოპზე ან ერთ GPU-ზე ეშვება. Alibaba ამბობს, რომ ის აჯობებს კომპანიის წინა მკვრივ 27B მოდელს, თუმცა დამოუკიდებელი ტესტერები ზედმეტად გრძელ პასუხებს აღნიშნავენ."
+    },
+    {
+     "h": "F5 აგენტების უსაფრთხოების სტარტაპ Zenity-ში დაახლოებით $700 მლნ-ს იხდის"
+    },
+    {
+     "p": "3 დეკემბერს სიეტლური კომპანია F5 აცხადებს, რომ ყიდულობს აგენტების უსაფრთხოების სტარტაპს (Zenity), რომლის პლატფორმა SaaS, ღრუბლოვან და პროგრამირების ინსტრუმენტებში AI აგენტებს პოულობს, აკონტროლებს და მართავს. გამოცემა GeekWire იუწყება, რომ ფასი დაახლოებით $700 მილიონია, ხოლო გარიგების დახურვა F5-ის ფისკალურ კვარტალშია მოსალოდნელი, რომელიც 2027 წლის იანვრიდან მარტამდე გრძელდება. პარალელურად F5-მა ფინანსური წლის შემოსავლის ზრდის პროგნოზი 9–10%-მდე გაზარდა. გარიგება აჩვენებს, რომ კონტროლი იმაზე, თუ რისი უფლება აქვთ აგენტებს, ცალკე პროდუქტის კატეგორიად იქცევა."
+    },
+    {
+     "h": "რას ნიშნავს ეს ბიზნესისთვის"
+    },
+    {
+     "p": "პირველი, ახლავე დაიწყეთ კრიპტოგრაფიის ინვენტარიზაცია: გაარკვიეთ, სად იყენებს თქვენი სისტემები RSA-სა და ელიფსური მრუდების გასაღებებს, და მომწოდებლებს მათი პოსტკვანტური გეგმები ჰკითხეთ. მეორე, კომპაქტური ღია მოდელები, როგორიცაა Qwen4, რეალურს ხდის AI აგენტების საკუთარ აპარატურაზე გაშვებას, როცა მონაცემები კომპანიიდან არ უნდა გავიდეს — თუმცა გადასვლამდე ხარისხი რეალურ ამოცანებზე შეამოწმეთ. მესამე, ყოველ AI აგენტს მოეპყარით, როგორც თანამშრომლის ახალ ანგარიშს: მინიმალური უფლებები, სრული ჟურნალი და რეგულარული შემოწმება. VA Corporation-ში ეს სამი პუნქტი ნებისმიერი აგენტური პროექტის საბაზისო ჩეკლისტია."
+    }
+   ]
+  },
+  "hy": {
+   "title": "AI ամփոփում. հետքվանտային գաղտնագրում, Qwen4-ը՝ լոկալ, F5-ը գնում է Zenity-ն",
+   "desc": "Ինը տեխհսկա պաշտպանում է հետքվանտային գաղտնագրմանն արագ անցումը, Qwen4-ն աշխատում է նոութբուքում, F5-ը Zenity-ի համար վճարում է մոտ $700 մլն։",
+   "body": [
+    {
+     "h": "Տեխհսկաները կոչ են անում արագացնել անցումը հետքվանտային գաղտնագրման"
+    },
+    {
+     "p": "Ինը ընկերություն (նրանց թվում են OpenAI, Anthropic, Google, Microsoft, Amazon և Meta) դեկտեմբերի 2-ին հրապարակեցին համատեղ հայտարարություն՝ աջակցելով ԱՄՆ կառավարության առաջարկին հնարավորինս շուտ ներդնել հետքվանտային գաղտնագրություն։ Նույն օրերին ԱՄՆ ազգային անվտանգության գործակալությունը (NSA) ազգային անվտանգության համակարգերի օպերատորներին կոչ արեց արագացնել անցումը, երբ AI լաբորատորիաները հայտնեցին որոշ գաղտնագրման սխեմաներին վերաբերող բացահայտումների մասին․ միևնույն ժամանակ ամերիկյան գերատեսչությունները շեշտեցին, որ անմիջական և համատարած սպառնալիք չկա։ Առաջարկվող ուղին 2024 թվականին ԱՄՆ ստանդարտների ինստիտուտի (NIST) կողմից հաստատված հետքվանտային ստանդարտներն են։ IT թիմերի համար միգրացիան հեռավոր նպատակից վերածվում է մոտակա ամիսների նախագծի։"
+    },
+    {
+     "h": "Alibaba-ի Qwen4-ն աշխատում է սովորական սարքավորման վրա"
+    },
+    {
+     "p": "Չինական ընկերությունը (Alibaba) թողարկեց Qwen4-35B-A3B մոդելը՝ նոր Qwen սերնդի առաջին բաց մոդելը, ազատ Apache 2.0 լիցենզիայով։ Սա mixture-of-experts տիպի մոդել է, որը յուրաքանչյուր թոքենի համար օգտագործում է ընդամենը մոտ 3 միլիարդ պարամետր, հասկանում է տեքստ, պատկեր և տեսանյութ և աշխատում է մեկ միլիոն թոքենի համատեքստով։ Ինչպես գրում է VentureBeat պարբերականը, սեղմված տարբերակներին անհրաժեշտ է մոտ 18–25 ԳԲ հիշողություն, ուստի մոդելը գործարկվում է լավ համալրված նոութբուքի կամ մեկ GPU-ի վրա։ Alibaba-ն պնդում է, որ այն գերազանցում է ընկերության նախորդ խիտ 27B մոդելին, թեև անկախ փորձարկողները նշում են չափազանց երկար պատասխաններ։"
+    },
+    {
+     "h": "F5-ը մոտ $700 մլն է վճարում գործակալների անվտանգության Zenity ստարտափի համար"
+    },
+    {
+     "p": "Սիեթլյան F5 ընկերությունը դեկտեմբերի 3-ին հայտարարեց գործակալների անվտանգության ստարտափի (Zenity) ձեռքբերման մասին, որի հարթակը հայտնաբերում, վերահսկում և կառավարում է AI գործակալներին SaaS, ամպային և ծրագրավորման գործիքներում։ Ինչպես հաղորդում է GeekWire կայքը, գինը մոտ $700 միլիոն է, իսկ գործարքի ավարտը սպասվում է F5-ի ֆինանսական եռամսյակում, որը տևում է 2027 թվականի հունվարից մարտ։ Միաժամանակ F5-ը ֆինանսական տարվա եկամտի աճի կանխատեսումը բարձրացրեց մինչև 9–10%։ Գործարքը ցույց է տալիս, որ վերահսկողությունն այն բանի նկատմամբ, թե ինչ է թույլատրված գործակալներին, դառնում է առանձին արտադրանքի կատեգորիա։"
+    },
+    {
+     "h": "Ինչ է սա նշանակում բիզնեսի համար"
+    },
+    {
+     "p": "Նախ՝ հենց հիմա սկսեք գաղտնագրության գույքագրումը. պարզեք, թե որտեղ են ձեր համակարգերն օգտագործում RSA և էլիպսային կորերի բանալիներ, և մատակարարներից պահանջեք նրանց հետքվանտային ծրագրերը։ Երկրորդ՝ Qwen4-ի նման կոմպակտ բաց մոդելները իրատեսական են դարձնում AI գործակալների գործարկումը սեփական սարքավորման վրա, երբ տվյալները չպետք է դուրս գան ընկերությունից, բայց անցումից առաջ ստուգեք որակը իրական առաջադրանքների վրա։ Երրորդ՝ յուրաքանչյուր AI գործակալի վերաբերվեք որպես աշխատակցի նոր հաշվի. նվազագույն իրավունքներ, ամբողջական գրանցամատյան և պարբերական ստուգումներ։ VA Corporation-ում այս երեք կետերը ցանկացած գործակալային նախագծի մեր հիմնական ստուգաթերթն են։"
+    }
+   ]
+  }
+ },
+ "links": {
+  "VentureBeat": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
+  "GeekWire": "https://www.geekwire.com/2026/seattles-f5-to-buy-ai-agent-security-startup-zenity-for-700m-as-it-raises-revenue-outlook/"
+ }
+}
