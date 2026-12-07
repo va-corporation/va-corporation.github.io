@@ -1,0 +1,377 @@
+{
+ "date": "2026-12-07",
+ "slug": "youtube-ai-royalties-salesforce-agent-id-fbi-countershift",
+ "sources": [
+  {
+   "name": "YouTube Blog",
+   "title": "How we're protecting and rewarding artists as AI changes music",
+   "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+  },
+  {
+   "name": "Salesforce",
+   "title": "Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business",
+   "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/"
+  },
+  {
+   "name": "CDO Magazine",
+   "title": "Salesforce Will Require AI Agents to Register and Identify Themselves",
+   "url": "https://www.cdomagazine.tech/aiml/salesforce-will-require-ai-agents-to-register-and-identify-themselves"
+  },
+  {
+   "name": "TechRepublic",
+   "title": "Salesforce Plans Dec. 8 Rollout for AI Agent Registration",
+   "url": "https://www.techrepublic.com/article/news-salesforce-personal-ai-agent-registration/"
+  },
+  {
+   "name": "Cybersecurity Dive",
+   "title": "FBI rolls out Countershift program in response to surge in AI-enabled attacks",
+   "url": "https://www.cybersecuritydive.com/news/fbi-countershift-program-surge-ai-enabled-attacks/875996/"
+  },
+  {
+   "name": "SecurityWeek",
+   "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
+   "url": "https://securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance"
+  }
+ ],
+ "i18n": {
+  "en": {
+   "title": "AI digest: YouTube cuts AI songs from payouts, Salesforce IDs agents, FBI's Countershift",
+   "desc": "YouTube stops subscription royalties for fully AI tracks, Salesforce gives agents their own identity, and the FBI and CISA warn about AI attack tools.",
+   "body": [
+    {
+     "h": "YouTube stops paying subscription royalties for fully AI tracks"
+    },
+    {
+     "p": "In a blog post on December 4, YouTube said it is rolling out a change that removes songs made entirely by AI from subscription payouts. It is also starting to give artists a tool that detects AI content imitating their singing voice and lets them decide whether to request removal, alongside an existing detector for faces. Songs in which AI played a significant part now get a label. Large platforms are clearly starting to share money differently between human and synthetic work."
+    },
+    {
+     "h": "Salesforce gives AI agents their own identity"
+    },
+    {
+     "p": "Salesforce announced Agent Identity and Scoped Access, generally available on December 8 for third-party agents that act for individual employees; support for agents acting for a whole organization is expected in early 2027. According to CDO Magazine, existing personal agents must be registered by March 8, 2027. TechRepublic reports published rates of $0.01 per standard agent action and $0.10 per action that triggers automation, with a monthly pool of 500 actions per licensed Enterprise or Unlimited user and metering only after 30 days' written notice. Salesforce also launched Agent Memory, which it says raised task success by 32% in internal tests."
+    },
+    {
+     "h": "FBI and CISA warn about AI attack frameworks"
+    },
+    {
+     "p": "The FBI launched Countershift, a 90-day campaign that walks organizations through six risk areas, starting with defending at machine speed. CISA separately said it has responded to numerous incidents involving agentic offensive frameworks, tools that automate hacking, at government bodies and critical infrastructure operators. The FBI has warned that one such tool can go from target to privileged access in under three hours. The recommended defenses are familiar but urgent: phishing-resistant MFA, least privilege, network segmentation and fast patching."
+    },
+    {
+     "h": "What it means for business"
+    },
+    {
+     "p": "Treat every AI agent like a new colleague: its own account, narrow permissions and an audit log. Vendors such as Salesforce will soon require this and may bill per action, so estimate agent workloads before you scale. Attackers already use agents, so defense has to speed up too: patch faster and protect identities first. If you publish AI-generated media, label it and expect platforms to pay for it differently. At VA Corporation we build agents with minimal access and full logging from day one."
+    }
+   ]
+  },
+  "de": {
+   "title": "KI-Digest: YouTube streicht KI-Songs aus Ausschüttungen, Salesforce-Agenten-IDs, FBI",
+   "desc": "YouTube zahlt keine Abo-Tantiemen mehr für reine KI-Songs, Salesforce gibt Agenten eigene Identitäten, FBI und CISA warnen vor KI-Angriffstools.",
+   "body": [
+    {
+     "h": "YouTube zahlt für reine KI-Songs keine Abo-Tantiemen mehr"
+    },
+    {
+     "p": "In einem Blogbeitrag vom 4. Dezember kündigte YouTube an, dass vollständig KI-generierte Songs schrittweise aus den Abo-Ausschüttungen herausgenommen werden. Zudem erhalten Künstler ein Werkzeug, das KI-Inhalte mit nachgeahmter Gesangsstimme erkennt und ihnen die Entscheidung über einen Löschantrag überlässt – ergänzend zur bestehenden Gesichtserkennung. Songs, bei denen KI eine wesentliche Rolle spielte, werden nun gekennzeichnet. Große Plattformen beginnen also, menschliche und synthetische Werke beim Geld unterschiedlich zu behandeln."
+    },
+    {
+     "h": "Salesforce gibt KI-Agenten eine eigene Identität"
+    },
+    {
+     "p": "Salesforce stellte Agent Identity und Scoped Access vor; ab dem 8. Dezember sind sie für Drittanbieter-Agenten verfügbar, die im Auftrag einzelner Mitarbeitender handeln. Für Agenten, die für das ganze Unternehmen arbeiten, ist Anfang 2027 vorgesehen. Laut CDO Magazine müssen bestehende persönliche Agenten bis zum 8. März 2027 registriert werden. TechRepublic nennt veröffentlichte Preise von 0,01 $ pro Standardaktion und 0,10 $ pro Aktion mit Automatisierung, ein Monatskontingent von 500 Aktionen pro lizenziertem Enterprise- oder Unlimited-Nutzer sowie Abrechnung erst nach 30 Tagen schriftlicher Ankündigung. Außerdem startete Agent Memory, das laut Salesforce in internen Tests die Erfolgsquote um 32 % steigerte."
+    },
+    {
+     "h": "FBI und CISA warnen vor KI-Angriffsframeworks"
+    },
+    {
+     "p": "Das FBI startete Countershift, eine 90-tägige Kampagne, die Organisationen durch sechs Risikobereiche führt – beginnend mit Abwehr in Maschinengeschwindigkeit. Die CISA meldete zahlreiche Vorfälle mit agentischen Angriffsframeworks, also Werkzeugen, die Hacking automatisieren, bei Behörden und Betreibern kritischer Infrastruktur. Nach Warnung des FBI schafft eines dieser Tools den Weg vom Ziel bis zu privilegiertem Zugriff in unter drei Stunden. Die empfohlenen Gegenmittel sind bekannt, aber dringend: phishingresistente MFA, minimale Rechte, Netzsegmentierung und schnelles Patchen."
+    },
+    {
+     "h": "Was das für Unternehmen bedeutet"
+    },
+    {
+     "p": "Behandeln Sie jeden KI-Agenten wie einen neuen Kollegen: eigenes Konto, enge Berechtigungen und ein Protokoll. Anbieter wie Salesforce werden das bald verlangen und womöglich pro Aktion abrechnen – schätzen Sie die Last Ihrer Agenten also vor dem Skalieren. Angreifer nutzen bereits Agenten, daher muss auch die Abwehr schneller werden: zügiger patchen und Identitäten zuerst schützen. Wer KI-generierte Medien veröffentlicht, sollte sie kennzeichnen. Bei VA Corporation bauen wir Agenten von Anfang an mit minimalen Rechten und vollständiger Protokollierung."
+    }
+   ]
+  },
+  "es": {
+   "title": "Resumen IA: YouTube deja de pagar por canciones IA, Salesforce identifica agentes, FBI",
+   "desc": "YouTube excluye las canciones totalmente IA de las regalías por suscripción, Salesforce da identidad a los agentes y el FBI y la CISA alertan de ataques con IA.",
+   "body": [
+    {
+     "h": "YouTube deja de pagar regalías de suscripción por canciones totalmente IA"
+    },
+    {
+     "p": "En una publicación del 4 de diciembre, YouTube anunció que está excluyendo de los pagos por suscripción las canciones creadas íntegramente con IA. Además empieza a ofrecer a los artistas una herramienta que detecta contenido de IA que imita su voz cantada y les permite decidir si piden su retirada, junto al detector de rostros que ya existía. Las canciones en las que la IA tuvo un papel importante llevan ahora una etiqueta. Las grandes plataformas empiezan a repartir el dinero de forma distinta entre obra humana y sintética."
+    },
+    {
+     "h": "Salesforce da a los agentes de IA su propia identidad"
+    },
+    {
+     "p": "Salesforce presentó Agent Identity y Scoped Access, disponibles el 8 de diciembre para agentes de terceros que actúan en nombre de empleados concretos; el soporte para agentes que actúan por toda la organización se espera a inicios de 2027. Según CDO Magazine, los agentes personales existentes deberán registrarse antes del 8 de marzo de 2027. TechRepublic informa de tarifas de 0,01 $ por acción estándar y 0,10 $ por acción que lanza una automatización, con un fondo mensual de 500 acciones por usuario Enterprise o Unlimited y cobro solo tras 30 días de aviso por escrito. Salesforce también lanzó Agent Memory, que según la empresa mejoró un 32 % el éxito de las tareas en pruebas internas."
+    },
+    {
+     "h": "El FBI y la CISA alertan sobre marcos de ataque con IA"
+    },
+    {
+     "p": "El FBI lanzó Countershift, una campaña de 90 días que guía a las organizaciones por seis áreas de riesgo, empezando por defenderse a velocidad de máquina. Por su parte, la CISA dijo haber respondido a numerosos incidentes con marcos ofensivos agénticos, herramientas que automatizan el hackeo, en organismos públicos e infraestructuras críticas. El FBI advirtió que una de ellas puede pasar del objetivo al acceso privilegiado en menos de tres horas. Las defensas recomendadas son conocidas pero urgentes: MFA resistente al phishing, mínimos privilegios, segmentación de red y parches rápidos."
+    },
+    {
+     "h": "Qué significa para las empresas"
+    },
+    {
+     "p": "Trate a cada agente de IA como a un nuevo compañero: cuenta propia, permisos acotados y registro de actividad. Proveedores como Salesforce pronto lo exigirán y quizá cobren por acción, así que calcule la carga de sus agentes antes de escalar. Los atacantes ya usan agentes, de modo que la defensa también debe acelerarse: parchear antes y proteger primero las identidades. Si publica contenido generado por IA, etiquételo. En VA Corporation construimos agentes con acceso mínimo y registro completo desde el primer día."
+    }
+   ]
+  },
+  "it": {
+   "title": "Digest IA: YouTube esclude i brani IA dai compensi, Salesforce identifica gli agenti, FBI",
+   "desc": "YouTube toglie i brani interamente IA dai compensi degli abbonamenti, Salesforce dà un'identità agli agenti, FBI e CISA avvertono sugli attacchi con IA.",
+   "body": [
+    {
+     "h": "YouTube smette di pagare i diritti da abbonamento per i brani interamente IA"
+    },
+    {
+     "p": "In un post del 4 dicembre YouTube ha annunciato che sta escludendo dai compensi legati agli abbonamenti le canzoni create interamente dall'IA. Inizia inoltre a offrire agli artisti uno strumento che rileva contenuti IA che imitano la loro voce cantata e lascia a loro la scelta di chiederne la rimozione, accanto al rilevatore di volti già esistente. I brani in cui l'IA ha avuto un ruolo importante ora ricevono un'etichetta. Le grandi piattaforme iniziano a distribuire il denaro in modo diverso tra opere umane e sintetiche."
+    },
+    {
+     "h": "Salesforce dà agli agenti IA una propria identità"
+    },
+    {
+     "p": "Salesforce ha presentato Agent Identity e Scoped Access, disponibili dall'8 dicembre per gli agenti di terze parti che agiscono per conto di singoli dipendenti; il supporto agli agenti che operano per l'intera organizzazione è previsto a inizio 2027. Secondo CDO Magazine, gli agenti personali già in uso dovranno essere registrati entro l'8 marzo 2027. TechRepublic riporta tariffe di 0,01 $ per azione standard e 0,10 $ per azione che avvia un'automazione, con un pacchetto mensile di 500 azioni per utente Enterprise o Unlimited e addebiti solo dopo 30 giorni di preavviso scritto. Salesforce ha lanciato anche Agent Memory, che secondo l'azienda ha aumentato del 32% il successo dei compiti nei test interni."
+    },
+    {
+     "h": "FBI e CISA avvertono sui framework di attacco basati sull'IA"
+    },
+    {
+     "p": "L'FBI ha lanciato Countershift, una campagna di 90 giorni che accompagna le organizzazioni attraverso sei aree di rischio, a partire dalla difesa a velocità di macchina. La CISA ha dichiarato di aver gestito numerosi incidenti con framework offensivi agentici, strumenti che automatizzano l'hacking, presso enti pubblici e infrastrutture critiche. Secondo l'FBI uno di questi strumenti passa dal bersaglio all'accesso privilegiato in meno di tre ore. Le difese consigliate sono note ma urgenti: MFA resistente al phishing, privilegi minimi, segmentazione della rete e patch rapide."
+    },
+    {
+     "h": "Cosa significa per le aziende"
+    },
+    {
+     "p": "Trattate ogni agente IA come un nuovo collega: account proprio, permessi ristretti e registro delle attività. Fornitori come Salesforce presto lo richiederanno e potrebbero fatturare per azione, quindi stimate il carico dei vostri agenti prima di crescere. Gli attaccanti usano già agenti, perciò anche la difesa deve accelerare: patch più rapide e identità protette per prime. Se pubblicate contenuti generati dall'IA, etichettateli. In VA Corporation progettiamo agenti con accessi minimi e registrazione completa fin dal primo giorno."
+    }
+   ]
+  },
+  "fr": {
+   "title": "Digest IA : YouTube exclut les titres IA des paiements, Salesforce identifie ses agents",
+   "desc": "YouTube retire les titres 100 % IA des revenus d'abonnement, Salesforce donne une identité aux agents, le FBI et la CISA alertent sur les attaques par IA.",
+   "body": [
+    {
+     "h": "YouTube cesse de verser des droits d'abonnement pour les titres 100 % IA"
+    },
+    {
+     "p": "Dans un billet du 4 décembre, YouTube a indiqué déployer un changement qui exclut des paiements liés aux abonnements les morceaux entièrement créés par IA. La plateforme commence aussi à proposer aux artistes un outil qui repère les contenus IA imitant leur voix chantée et leur laisse décider d'en demander le retrait, en complément du détecteur de visages existant. Les titres où l'IA a joué un rôle important reçoivent désormais une étiquette. Les grandes plateformes commencent donc à rémunérer différemment le travail humain et le contenu synthétique."
+    },
+    {
+     "h": "Salesforce donne aux agents IA leur propre identité"
+    },
+    {
+     "p": "Salesforce a présenté Agent Identity et Scoped Access, disponibles le 8 décembre pour les agents tiers agissant au nom d'un salarié ; la prise en charge des agents agissant pour toute l'organisation est attendue début 2027. Selon CDO Magazine, les agents personnels existants devront être enregistrés avant le 8 mars 2027. TechRepublic fait état de tarifs de 0,01 $ par action standard et 0,10 $ par action déclenchant une automatisation, avec une enveloppe mensuelle de 500 actions par utilisateur Enterprise ou Unlimited et une facturation seulement après 30 jours de préavis écrit. Salesforce a aussi lancé Agent Memory, qui selon l'entreprise a amélioré de 32 % la réussite des tâches lors de tests internes."
+    },
+    {
+     "h": "Le FBI et la CISA alertent sur les outils d'attaque par IA"
+    },
+    {
+     "p": "Le FBI a lancé Countershift, une campagne de 90 jours qui guide les organisations à travers six domaines de risque, à commencer par la défense à la vitesse de la machine. La CISA dit de son côté avoir traité de nombreux incidents impliquant des frameworks offensifs agentiques, des outils qui automatisent le piratage, dans des administrations et des infrastructures critiques. Selon le FBI, l'un de ces outils passe de la cible à un accès privilégié en moins de trois heures. Les parades recommandées sont connues mais urgentes : MFA résistante au phishing, moindre privilège, segmentation du réseau et correctifs rapides."
+    },
+    {
+     "h": "Ce que cela signifie pour les entreprises"
+    },
+    {
+     "p": "Traitez chaque agent IA comme un nouveau collègue : un compte à lui, des droits limités et un journal d'activité. Des éditeurs comme Salesforce l'exigeront bientôt et pourraient facturer à l'action, estimez donc la charge de vos agents avant de passer à l'échelle. Les attaquants utilisent déjà des agents : la défense doit accélérer elle aussi, avec des correctifs plus rapides et des identités protégées en priorité. Si vous publiez des contenus générés par IA, signalez-les. Chez VA Corporation, nous concevons des agents avec un accès minimal et une journalisation complète dès le départ."
+    }
+   ]
+  },
+  "pl": {
+   "title": "Przegląd AI: YouTube nie płaci za utwory AI, Salesforce identyfikuje agentów, FBI",
+   "desc": "YouTube wyklucza utwory w pełni AI z wypłat abonamentowych, Salesforce daje agentom tożsamość, a FBI i CISA ostrzegają przed atakami z użyciem AI.",
+   "body": [
+    {
+     "h": "YouTube przestaje płacić tantiemy abonamentowe za utwory w pełni AI"
+    },
+    {
+     "p": "We wpisie z 4 grudnia YouTube poinformował, że wprowadza zmianę wyłączającą z wypłat abonamentowych utwory w całości stworzone przez AI. Platforma zaczyna też udostępniać artystom narzędzie, które wykrywa treści AI naśladujące ich głos śpiewający i pozwala zdecydować o wniosku o usunięcie – obok istniejącego detektora twarzy. Utwory, przy których AI odegrała istotną rolę, dostają teraz oznaczenie. Duże platformy zaczynają więc inaczej dzielić pieniądze między pracę ludzi a treści syntetyczne."
+    },
+    {
+     "h": "Salesforce nadaje agentom AI własną tożsamość"
+    },
+    {
+     "p": "Salesforce przedstawił Agent Identity i Scoped Access, dostępne od 8 grudnia dla zewnętrznych agentów działających w imieniu konkretnych pracowników; obsługa agentów działających dla całej organizacji ma pojawić się na początku 2027 roku. Według CDO Magazine istniejące osobiste agenty trzeba zarejestrować do 8 marca 2027 roku. TechRepublic podaje stawki 0,01 USD za standardową akcję i 0,10 USD za akcję uruchamiającą automatyzację, miesięczną pulę 500 akcji na licencjonowanego użytkownika Enterprise lub Unlimited oraz naliczanie opłat dopiero po 30 dniach pisemnego uprzedzenia. Salesforce uruchomił też Agent Memory, które według firmy zwiększyło skuteczność zadań o 32% w testach wewnętrznych."
+    },
+    {
+     "h": "FBI i CISA ostrzegają przed narzędziami ataku opartymi na AI"
+    },
+    {
+     "p": "FBI uruchomiło Countershift – 90-dniową kampanię, która prowadzi organizacje przez sześć obszarów ryzyka, zaczynając od obrony w tempie maszyn. CISA poinformowała z kolei o licznych incydentach z udziałem agentowych frameworków ofensywnych, czyli narzędzi automatyzujących włamania, w instytucjach publicznych i infrastrukturze krytycznej. FBI ostrzega, że jedno z takich narzędzi przechodzi od celu do uprzywilejowanego dostępu w mniej niż trzy godziny. Zalecana obrona jest znana, ale pilna: MFA odporne na phishing, minimalne uprawnienia, segmentacja sieci i szybkie łatanie."
+    },
+    {
+     "h": "Co to oznacza dla biznesu"
+    },
+    {
+     "p": "Traktuj każdego agenta AI jak nowego współpracownika: własne konto, wąskie uprawnienia i dziennik działań. Dostawcy tacy jak Salesforce wkrótce będą tego wymagać i mogą naliczać opłaty za akcję, więc oszacuj obciążenie agentów przed skalowaniem. Atakujący już korzystają z agentów, dlatego obrona też musi przyspieszyć: szybsze łatki i ochrona tożsamości w pierwszej kolejności. Jeśli publikujesz treści generowane przez AI, oznaczaj je. W VA Corporation budujemy agentów z minimalnym dostępem i pełnym logowaniem od pierwszego dnia."
+    }
+   ]
+  },
+  "uk": {
+   "title": "AI-дайджест: YouTube не платить за AI-пісні, Salesforce ідентифікує агентів, FBI",
+   "desc": "YouTube виключає повністю AI-треки з виплат за підписку, Salesforce дає агентам власну ідентичність, FBI і CISA попереджають про AI-атаки.",
+   "body": [
+    {
+     "h": "YouTube припиняє виплати за підписку для повністю AI-треків"
+    },
+    {
+     "p": "У блозі 4 грудня YouTube повідомив, що поступово виключає пісні, повністю створені штучним інтелектом, із виплат за підписку. Платформа також починає надавати артистам інструмент, який знаходить AI-контент з імітацією їхнього співочого голосу й дає змогу вирішити, чи просити про видалення, — на додачу до наявного детектора облич. Пісні, у створенні яких AI відіграв суттєву роль, тепер отримують позначку. Великі платформи починають по-різному розподіляти гроші між людською та синтетичною творчістю."
+    },
+    {
+     "h": "Salesforce дає AI-агентам власну ідентичність"
+    },
+    {
+     "p": "Salesforce представила Agent Identity і Scoped Access, які стають доступними 8 грудня для сторонніх агентів, що діють від імені окремих працівників; підтримку агентів, які діють від імені всієї організації, очікують на початку 2027 року. За даними CDO Magazine, наявних персональних агентів треба зареєструвати до 8 березня 2027 року. TechRepublic повідомляє про тарифи $0,01 за стандартну дію та $0,10 за дію, що запускає автоматизацію, місячний пул у 500 дій на ліцензованого користувача Enterprise або Unlimited і нарахування лише після 30 днів письмового попередження. Також Salesforce запустила Agent Memory, яка, за словами компанії, підвищила успішність завдань на 32% у внутрішніх тестах."
+    },
+    {
+     "h": "FBI і CISA попереджають про AI-інструменти для атак"
+    },
+    {
+     "p": "FBI запустило Countershift — 90-денну кампанію, що проводить організації через шість зон ризику, починаючи із захисту на швидкості машин. CISA своєю чергою повідомила про численні інциденти з агентними наступальними фреймворками, тобто інструментами, що автоматизують злам, в державних установах та на об'єктах критичної інфраструктури. За попередженням FBI, один такий інструмент проходить шлях від цілі до привілейованого доступу менш ніж за три години. Рекомендований захист знайомий, але терміновий: стійка до фішингу MFA, мінімальні права, сегментація мережі та швидке оновлення."
+    },
+    {
+     "h": "Що це означає для бізнесу"
+    },
+    {
+     "p": "Ставтеся до кожного AI-агента як до нового колеги: власний обліковий запис, вузькі права і журнал дій. Постачальники на кшталт Salesforce незабаром цього вимагатимуть і можуть брати плату за дію, тож оцініть навантаження агентів до масштабування. Зловмисники вже використовують агентів, тому захист теж має пришвидшитися: швидше оновлюйте системи й насамперед захищайте облікові записи. Якщо публікуєте AI-контент, позначайте його. У VA Corporation ми з першого дня будуємо агентів з мінімальним доступом і повним журналюванням."
+    }
+   ]
+  },
+  "ru": {
+   "title": "ИИ-дайджест: YouTube не платит за ИИ-песни, Salesforce даёт агентам ID, FBI",
+   "desc": "YouTube исключает полностью ИИ-треки из выплат за подписку, Salesforce даёт агентам собственную идентичность, FBI и CISA предупреждают об ИИ-атаках.",
+   "body": [
+    {
+     "h": "YouTube перестаёт платить роялти за подписку для полностью ИИ-треков"
+    },
+    {
+     "p": "В блоге 4 декабря YouTube сообщил, что поэтапно исключает песни, целиком созданные искусственным интеллектом, из выплат за подписку. Кроме того, артисты начинают получать инструмент, который находит ИИ-контент с имитацией их певческого голоса и позволяет решить, просить ли об удалении, — в дополнение к уже существующему детектору лиц. Песни, в создании которых ИИ сыграл существенную роль, теперь получают пометку. Крупные платформы начинают по-разному распределять деньги между человеческим и синтетическим творчеством."
+    },
+    {
+     "h": "Salesforce даёт ИИ-агентам собственную идентичность"
+    },
+    {
+     "p": "Salesforce представила Agent Identity и Scoped Access: 8 декабря они становятся доступны для сторонних агентов, действующих от имени отдельных сотрудников, а поддержку агентов, работающих от имени всей организации, ждут в начале 2027 года. По данным CDO Magazine, уже используемых персональных агентов нужно зарегистрировать до 8 марта 2027 года. TechRepublic сообщает о тарифах $0,01 за стандартное действие и $0,10 за действие, запускающее автоматизацию, ежемесячном пуле из 500 действий на лицензированного пользователя Enterprise или Unlimited и начислении только после 30 дней письменного уведомления. Также Salesforce запустила Agent Memory, которая, по словам компании, повысила успешность задач на 32% во внутренних тестах."
+    },
+    {
+     "h": "FBI и CISA предупреждают об ИИ-инструментах для атак"
+    },
+    {
+     "p": "FBI запустило Countershift — 90-дневную кампанию, которая проводит организации через шесть зон риска, начиная с защиты на машинной скорости. CISA, в свою очередь, сообщила о многочисленных инцидентах с агентными наступательными фреймворками — инструментами, автоматизирующими взлом, — в госучреждениях и на объектах критической инфраструктуры. По предупреждению FBI, один такой инструмент проходит путь от цели до привилегированного доступа менее чем за три часа. Рекомендуемая защита знакома, но срочна: устойчивая к фишингу MFA, минимальные права, сегментация сети и быстрая установка обновлений."
+    },
+    {
+     "h": "Что это значит для бизнеса"
+    },
+    {
+     "p": "Относитесь к каждому ИИ-агенту как к новому сотруднику: отдельная учётная запись, узкие права и журнал действий. Поставщики вроде Salesforce скоро будут этого требовать и могут брать плату за действие, поэтому оцените нагрузку агентов до масштабирования. Злоумышленники уже используют агентов, значит, и защита должна ускориться: обновляйте системы быстрее и в первую очередь защищайте учётные записи. Если публикуете ИИ-контент, помечайте его. В VA Corporation мы с первого дня строим агентов с минимальным доступом и полным журналированием."
+    }
+   ]
+  },
+  "be": {
+   "title": "ШІ-дайджэст: YouTube не плаціць за ШІ-песні, Salesforce дае агентам ID, FBI",
+   "desc": "YouTube выключае цалкам ШІ-трэкі з выплат за падпіску, Salesforce дае агентам уласную ідэнтычнасць, FBI і CISA папярэджваюць пра ШІ-атакі.",
+   "body": [
+    {
+     "h": "YouTube перастае плаціць за падпіску для цалкам ШІ-трэкаў"
+    },
+    {
+     "p": "У блогу 4 снежня YouTube паведаміў, што паэтапна выключае песні, цалкам створаныя штучным інтэлектам, з выплат за падпіску. Акрамя таго, артысты пачынаюць атрымліваць інструмент, які знаходзіць ШІ-кантэнт з імітацыяй іх спеўнага голасу і дазваляе вырашыць, ці прасіць пра выдаленне, — у дадатак да існага дэтэктара твараў. Песні, у стварэнні якіх ШІ адыграў істотную ролю, цяпер атрымліваюць пазнаку. Буйныя платформы пачынаюць па-рознаму размяркоўваць грошы паміж чалавечай і сінтэтычнай творчасцю."
+    },
+    {
+     "h": "Salesforce дае ШІ-агентам уласную ідэнтычнасць"
+    },
+    {
+     "p": "Salesforce прадставіла Agent Identity і Scoped Access: 8 снежня яны становяцца даступнымі для старонніх агентаў, якія дзейнічаюць ад імя асобных супрацоўнікаў, а падтрымку агентаў ад імя ўсёй арганізацыі чакаюць у пачатку 2027 года. Паводле CDO Magazine, ужо выкарыстоўваных персанальных агентаў трэба зарэгістраваць да 8 сакавіка 2027 года. TechRepublic паведамляе пра тарыфы $0,01 за стандартнае дзеянне і $0,10 за дзеянне, якое запускае аўтаматызацыю, штомесячны пул з 500 дзеянняў на ліцэнзаванага карыстальніка Enterprise або Unlimited і налічэнне толькі пасля 30 дзён пісьмовага папярэджання. Таксама Salesforce запусціла Agent Memory, якая, паводле кампаніі, павысіла паспяховасць задач на 32% ва ўнутраных тэстах."
+    },
+    {
+     "h": "FBI і CISA папярэджваюць пра ШІ-інструменты для атак"
+    },
+    {
+     "p": "FBI запусціла Countershift — 90-дзённую кампанію, якая праводзіць арганізацыі праз шэсць зон рызыкі, пачынаючы з абароны на машыннай хуткасці. CISA, у сваю чаргу, паведаміла пра шматлікія інцыдэнты з агентнымі наступальнымі фрэймворкамі — інструментамі, што аўтаматызуюць узлом, — у дзяржустановах і на аб'ектах крытычнай інфраструктуры. Паводле папярэджання FBI, адзін такі інструмент праходзіць шлях ад мэты да прывілеяванага доступу менш чым за тры гадзіны. Рэкамендаваная абарона знаёмая, але тэрміновая: устойлівая да фішынгу MFA, мінімальныя правы, сегментацыя сеткі і хуткае абнаўленне."
+    },
+    {
+     "h": "Што гэта значыць для бізнесу"
+    },
+    {
+     "p": "Стаўцеся да кожнага ШІ-агента як да новага калегі: асобны ўліковы запіс, вузкія правы і журнал дзеянняў. Пастаўшчыкі накшталт Salesforce хутка будуць гэтага патрабаваць і могуць браць плату за дзеянне, таму ацаніце нагрузку агентаў да маштабавання. Зламыснікі ўжо выкарыстоўваюць агентаў, значыць, і абарона мусіць паскорыцца: абнаўляйце сістэмы хутчэй і найперш абараняйце ўліковыя запісы. Калі публікуеце ШІ-кантэнт, пазначайце яго. У VA Corporation мы з першага дня будуем агентаў з мінімальным доступам і поўным журналяваннем."
+    }
+   ]
+  },
+  "ka": {
+   "title": "AI დაიჯესტი: YouTube AI სიმღერებს აღარ უხდის, Salesforce აგენტების ID, FBI",
+   "desc": "YouTube სრულად AI ტრეკებს გამოწერის ანაზღაურებიდან რიცხავს, Salesforce აგენტებს საკუთარ იდენტობას აძლევს, FBI და CISA AI თავდასხმებზე აფრთხილებენ.",
+   "body": [
+    {
+     "h": "YouTube სრულად AI ტრეკებზე გამოწერის ჰონორარს აღარ გადაიხდის"
+    },
+    {
+     "p": "4 დეკემბერს გამოქვეყნებულ ბლოგპოსტში პლატფორმა YouTube აცხადებს, რომ ეტაპობრივად რიცხავს გამოწერიდან მიღებული ანაზღაურებიდან სიმღერებს, რომლებიც მთლიანად ხელოვნურმა ინტელექტმა შექმნა. პლატფორმა ასევე იწყებს არტისტებისთვის ინსტრუმენტის მიწოდებას, რომელიც პოულობს მათი სიმღერის ხმის მიმბაძველ AI კონტენტს და საშუალებას აძლევს, თავად გადაწყვიტონ, მოითხოვონ თუ არა წაშლა — უკვე არსებული სახის დეტექტორის გარდა. სიმღერებს, რომელთა შექმნაშიც AI-მ მნიშვნელოვანი როლი ითამაშა, ახლა ნიშანი ედება. დიდი პლატფორმები ადამიანურ და სინთეზურ ნამუშევარს შორის ფულს უკვე სხვადასხვაგვარად ანაწილებენ."
+    },
+    {
+     "h": "Salesforce AI აგენტებს საკუთარ იდენტობას აძლევს"
+    },
+    {
+     "p": "კომპანია Salesforce წარადგენს Agent Identity და Scoped Access ფუნქციებს, რომლებიც 8 დეკემბრიდან ხელმისაწვდომია მესამე მხარის აგენტებისთვის, რომლებიც ცალკეული თანამშრომლის სახელით მოქმედებენ; მთელი ორგანიზაციის სახელით მომუშავე აგენტების მხარდაჭერა 2027 წლის დასაწყისშია მოსალოდნელი. გამოცემა CDO Magazine წერს, რომ არსებული პერსონალური აგენტები 2027 წლის 8 მარტამდე უნდა დარეგისტრირდეს. TechRepublic იუწყება ტარიფებზე: $0.01 სტანდარტულ მოქმედებაზე და $0.10 ავტომატიზაციის გამშვებ მოქმედებაზე, თვეში 500 მოქმედების საერთო ლიმიტით თითო ლიცენზირებულ Enterprise ან Unlimited მომხმარებელზე და გადასახადით მხოლოდ 30-დღიანი წერილობითი შეტყობინების შემდეგ. Salesforce-მა ასევე გაუშვა Agent Memory, რომელმაც კომპანიის თქმით შიდა ტესტებში დავალებების წარმატება 32%-ით გაზარდა."
+    },
+    {
+     "h": "FBI და CISA AI თავდასხმის ინსტრუმენტებზე აფრთხილებენ"
+    },
+    {
+     "p": "FBI იწყებს Countershift — 90-დღიან კამპანიას, რომელიც ორგანიზაციებს რისკის ექვს სფეროში ატარებს, დაწყებული მანქანური სიჩქარით თავდაცვით. CISA, თავის მხრივ, იუწყება, რომ სახელმწიფო უწყებებსა და კრიტიკულ ინფრასტრუქტურაში არაერთ ინციდენტს უპასუხა, სადაც აგენტური შეტევითი ფრეიმვორკები — გატეხვის ავტომატიზაციის ინსტრუმენტები — იყო გამოყენებული. FBI-ის გაფრთხილებით, ერთ-ერთი ასეთი ინსტრუმენტი სამიზნიდან პრივილეგირებულ წვდომამდე სამ საათზე ნაკლებ დროში მიდის. რეკომენდებული დაცვა ნაცნობია, მაგრამ გადაუდებელი: ფიშინგისადმი მდგრადი MFA, მინიმალური უფლებები, ქსელის სეგმენტაცია და სწრაფი განახლებები."
+    },
+    {
+     "h": "რას ნიშნავს ეს ბიზნესისთვის"
+    },
+    {
+     "p": "ყოველ AI აგენტს ახალ კოლეგასავით მოეპყარით: საკუთარი ანგარიში, ვიწრო უფლებები და მოქმედებების ჟურნალი. Salesforce-ის მსგავსი მომწოდებლები ამას მალე მოითხოვენ და შესაძლოა თითო მოქმედებაზე დაგვიწესონ გადასახადი, ამიტომ მასშტაბირებამდე შეაფასეთ აგენტების დატვირთვა. თავდამსხმელები აგენტებს უკვე იყენებენ, ამიტომ თავდაცვაც უნდა აჩქარდეს: სისტემები სწრაფად განაახლეთ და პირველ რიგში ანგარიშები დაიცავით. თუ AI-ით შექმნილ კონტენტს აქვეყნებთ, მონიშნეთ იგი. VA Corporation-ში აგენტებს პირველივე დღიდან მინიმალური წვდომითა და სრული ჟურნალირებით ვქმნით."
+    }
+   ]
+  },
+  "hy": {
+   "title": "AI ամփոփում. YouTube-ը չի վճարում AI երգերի համար, Salesforce-ը՝ գործակալների ID, FBI",
+   "desc": "YouTube-ը AI թրեքերը հանում է բաժանորդային վճարումներից, Salesforce-ը գործակալներին տալիս է ինքնություն, FBI-ն ու CISA-ն զգուշացնում են AI հարձակումներից։",
+   "body": [
+    {
+     "h": "YouTube-ը դադարում է բաժանորդային հոնորար վճարել ամբողջովին AI թրեքերի համար"
+    },
+    {
+     "p": "Դեկտեմբերի 4-ի բլոգային գրառման մեջ YouTube հարթակը հայտնեց, որ աստիճանաբար բաժանորդային վճարումներից հանում է արհեստական բանականությամբ ամբողջությամբ ստեղծված երգերը։ Հարթակը նաև սկսում է արտիստներին տրամադրել գործիք, որը հայտնաբերում է նրանց երգող ձայնը նմանակող AI բովանդակությունը և թույլ է տալիս որոշել՝ պահանջե՞լ հեռացում, թե ոչ՝ դեմքերի արդեն գործող դետեկտորին զուգահեռ։ Այն երգերը, որոնց ստեղծման մեջ AI-ն էական դեր է խաղացել, այժմ նշվում են պիտակով։ Խոշոր հարթակները սկսում են տարբեր կերպ բաշխել գումարը մարդկային և սինթետիկ ստեղծագործության միջև։"
+    },
+    {
+     "h": "Salesforce-ը AI գործակալներին տալիս է սեփական ինքնություն"
+    },
+    {
+     "p": "Salesforce ընկերությունը ներկայացրեց Agent Identity և Scoped Access գործառույթները, որոնք դեկտեմբերի 8-ից հասանելի են առանձին աշխատակիցների անունից գործող երրորդ կողմի գործակալների համար, իսկ ամբողջ կազմակերպության անունից աշխատող գործակալների աջակցությունը սպասվում է 2027-ի սկզբին։ Ըստ CDO Magazine պարբերականի՝ գործող անձնական գործակալները պետք է գրանցվեն մինչև 2027 թ. մարտի 8-ը։ TechRepublic կայքը հաղորդում է սակագների մասին՝ $0.01 ստանդարտ գործողության և $0.10 ավտոմատացում գործարկող գործողության համար, ամսական 500 գործողության ընդհանուր սահմանաչափով յուրաքանչյուր լիցենզավորված Enterprise կամ Unlimited օգտատիրոջ համար և վճարով միայն 30 օր գրավոր ծանուցումից հետո։ Ընկերությունը գործարկեց նաև Agent Memory գործիքը, որը, ըստ ընկերության, ներքին թեստերում բարձրացրել է առաջադրանքների հաջողությունը 32%-ով։"
+    },
+    {
+     "h": "FBI-ն և CISA-ն զգուշացնում են AI հարձակման գործիքների մասին"
+    },
+    {
+     "p": "FBI բյուրոն մեկնարկեց Countershift արշավը՝ 90-օրյա ծրագիր, որը կազմակերպություններին անցկացնում է ռիսկի վեց ոլորտներով՝ սկսած մեքենայական արագությամբ պաշտպանությունից։ CISA գործակալությունն իր հերթին հայտնեց, որ արձագանքել է բազմաթիվ միջադեպերի պետական հաստատություններում և կրիտիկական ենթակառուցվածքներում, որտեղ կիրառվել են գործակալային հարձակողական ֆրեյմվորքներ՝ կոտրումն ավտոմատացնող գործիքներ։ Ըստ FBI-ի նախազգուշացման՝ դրանցից մեկը թիրախից մինչև արտոնյալ հասանելիություն անցնում է երեք ժամից քիչ ժամանակում։ Առաջարկվող պաշտպանությունը ծանոթ է, բայց հրատապ՝ ֆիշինգին դիմացկուն MFA, նվազագույն իրավունքներ, ցանցի սեգմենտավորում և արագ թարմացումներ։"
+    },
+    {
+     "h": "Ինչ է սա նշանակում բիզնեսի համար"
+    },
+    {
+     "p": "Յուրաքանչյուր AI գործակալի վերաբերվեք որպես նոր գործընկերոջ՝ սեփական հաշիվ, նեղ իրավունքներ և գործողությունների մատյան։ Salesforce-ի նման մատակարարները շուտով դա կպահանջեն և կարող են վճար գանձել յուրաքանչյուր գործողության համար, ուստի մինչև ընդլայնվելը գնահատեք գործակալների ծանրաբեռնվածությունը։ Հարձակվողներն արդեն օգտագործում են գործակալներ, ուստի պաշտպանությունը նույնպես պետք է արագանա՝ ավելի արագ թարմացրեք համակարգերը և առաջին հերթին պաշտպանեք հաշիվները։ Եթե հրապարակում եք AI-ով ստեղծված բովանդակություն, նշեք այն։ VA Corporation-ում մենք առաջին իսկ օրվանից ստեղծում ենք գործակալներ նվազագույն հասանելիությամբ և ամբողջական գրանցամատյանով։"
+    }
+   ]
+  }
+ },
+ "links": {
+  "YouTube": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+  "Agent Identity": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+  "Scoped Access": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+  "Agent Memory": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+  "CDO Magazine": "https://www.cdomagazine.tech/aiml/salesforce-will-require-ai-agents-to-register-and-identify-themselves",
+  "TechRepublic": "https://www.techrepublic.com/article/news-salesforce-personal-ai-agent-registration/",
+  "Countershift": "https://www.cybersecuritydive.com/news/fbi-countershift-program-surge-ai-enabled-attacks/875996/"
+ }
+}
