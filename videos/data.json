@@ -1,5 +1,15 @@
 [
  {
+  "id": "2026-12-07-treefarm-en",
+  "date": "2026-12-07",
+  "lang": "en",
+  "title": "A tree farm gets 500 calls a day",
+  "description": "A Christmas tree farmer can't answer the phone with a tree on his shoulder, so an AI agent takes orders, deliveries and payments 24/7. Made by our AI video agent.",
+  "video": "https://benzogamesltd-ops.github.io/va-media/reels/2026-12-07-treefarm-en.mp4",
+  "cover": "https://benzogamesltd-ops.github.io/va-media/covers/2026-12-07-treefarm-en.jpg",
+  "duration": 24
+ },
+ {
   "id": "2026-12-06-nikolaus-en",
   "date": "2026-12-06",
   "lang": "en",
