@@ -85,6 +85,9 @@ https://va-corporation.github.io/ro/ai-video-agent/
 https://va-corporation.github.io/sk/ai-video-agent/
 https://va-corporation.github.io/sl/ai-video-agent/
 https://va-corporation.github.io/sv/ai-video-agent/
+https://va-corporation.github.io/web-development/
+https://va-corporation.github.io/de/web-development/
+https://va-corporation.github.io/ru/web-development/
 https://va-corporation.github.io/telegram-bots/
 https://va-corporation.github.io/de/telegram-bots/
 https://va-corporation.github.io/es/telegram-bots/

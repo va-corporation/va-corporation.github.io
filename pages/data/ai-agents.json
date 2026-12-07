@@ -3,7 +3,7 @@
  "path": "ai-agents/",
  "kind": "service",
  "order": 1,
- "updated": "2026-11-25",
+ "updated": "2026-12-08",
  "i18n": {
   "en": {
    "title": "AI Agent Development for Business — from €490 | VA Corporation",
@@ -28,6 +28,33 @@
     },
     {
      "p": "An agent gets only the access it really needs. Sensitive actions can require human approval, and every step can be logged, so you always know what the agent did."
+    },
+    {
+     "h": "Typical use cases"
+    },
+    {
+     "p": "24/7 customer service: the AI agent answers questions about prices, opening hours, delivery and availability on WhatsApp, Instagram, Telegram and your website — in your customer's language. Appointment booking: salons, clinics and restaurants let the agent show free slots, book, remind and handle cancellations. Real estate: the agent qualifies leads by budget, area and move-in date and books viewings. Hotels and holiday rentals: an AI concierge for check-in, parking, breakfast and upsells."
+    },
+    {
+     "p": "Behind the scenes an agent saves hours too: sorting e-mails and drafting replies, moving orders into spreadsheets or a CRM, preparing invoices and reports, creating and publishing social media posts. Our own AI SMM agent, for example, produces reels for Instagram, Facebook and TikTok every day."
+    },
+    {
+     "h": "Process and timeline"
+    },
+    {
+     "p": "1. Free consultation (30 minutes): we agree on the task and how we measure success. 2. Pilot in 1–2 weeks: a working agent for one channel and one task. 3. Testing with real requests and fine-tuning the answers. 4. Launch and support: we monitor quality, add knowledge and extend the agent to more channels when you need it."
+    },
+    {
+     "h": "Pricing at a glance"
+    },
+    {
+     "p": "Pilot AI agent for one task from €490, AI booking agent from €690, 24/7 AI customer service agent from €790 — all plus VAT. Monthly support depends on scope, and AI model costs are usually a few euros per month for a small business."
+    },
+    {
+     "h": "Why VA Corporation"
+    },
+    {
+     "p": "We are a small studio working from Austria and Spain that uses AI agents every day ourselves — our website, translations into 29 languages and our reels are produced by our own agents. You don't get a slide deck, you get a working pilot you can test with real customers."
     }
    ],
    "faq": [
@@ -46,6 +73,18 @@
     [
      "Which tools can the agent work with?",
      "Messengers, e-mail, websites, spreadsheets, CRMs and many other services that offer an API or connect through automation platforms such as n8n."
+    ],
+    [
+     "How long does it take to build an AI agent?",
+     "A single-task pilot is usually ready in 1–2 weeks. Larger agents with several channels and integrations take 3–6 weeks."
+    ],
+    [
+     "Is an AI agent GDPR compliant?",
+     "We build agents with data minimisation: only necessary data, clear retention periods, EU servers where possible and data processing agreements with the services used. Customers are told they are chatting with an AI."
+    ],
+    [
+     "Which languages does the agent speak?",
+     "Your customer's language — English, German, Spanish, Russian, Ukrainian and many more. You maintain your content only once."
     ]
    ]
   },
@@ -72,6 +111,33 @@
     },
     {
      "p": "Ein Agent erhält nur die Zugriffe, die er wirklich braucht. Sensible Aktionen können eine Freigabe durch einen Menschen erfordern, und jeder Schritt kann protokolliert werden — so wissen Sie immer, was der Agent getan hat."
+    },
+    {
+     "h": "Typische Einsatzbereiche"
+    },
+    {
+     "p": "Kundenservice rund um die Uhr: Der KI-Agent beantwortet Fragen zu Preisen, Öffnungszeiten, Lieferung und Verfügbarkeit auf WhatsApp, Instagram, Telegram und auf Ihrer Website — in der Sprache Ihrer Kunden. Terminbuchung: Friseure, Kosmetikstudios, Praxen und Restaurants lassen den Agenten freie Zeiten zeigen, Termine eintragen, erinnern und Absagen verwalten. Immobilien: Der Agent qualifiziert Anfragen nach Budget, Lage und Einzugsdatum und vereinbart Besichtigungen. Hotels und Ferienwohnungen: ein KI-Concierge für Check-in, Parken, Frühstück und Zusatzleistungen."
+    },
+    {
+     "p": "Auch im Hintergrund nimmt ein Agent viel Arbeit ab: E-Mails vorsortieren und Antworten entwerfen, Bestellungen in Tabellen oder ein CRM übertragen, Rechnungen und Berichte vorbereiten, Social-Media-Beiträge erstellen und veröffentlichen. Unser eigener KI-SMM-Agent produziert zum Beispiel jeden Tag Reels für Instagram, Facebook und TikTok."
+    },
+    {
+     "h": "Ablauf und Dauer"
+    },
+    {
+     "p": "1. Kostenlose Beratung (30 Minuten): Wir klären, welche Aufgabe der Agent übernimmt und wie wir den Erfolg messen. 2. Pilot in 1–2 Wochen: ein funktionierender Agent für einen Kanal und eine Aufgabe. 3. Test mit echten Anfragen und Feinschliff der Antworten. 4. Start und Betreuung: Wir überwachen die Qualität, ergänzen Wissen und erweitern den Agenten bei Bedarf auf weitere Kanäle."
+    },
+    {
+     "h": "Preise im Überblick"
+    },
+    {
+     "p": "Pilot-KI-Agent für eine Aufgabe ab 490 €, KI-Buchungsagent ab 690 €, KI-Kundenservice-Agent rund um die Uhr ab 790 € — jeweils zzgl. MwSt. Hinzu kommen eine monatliche Betreuung je nach Umfang sowie die Kosten des KI-Modells, die bei kleinen Unternehmen meist bei wenigen Euro pro Monat liegen."
+    },
+    {
+     "h": "Warum VA Corporation"
+    },
+    {
+     "p": "Wir sind ein kleines Studio aus Österreich und Spanien, das KI-Agenten selbst täglich einsetzt — unsere Website, Übersetzungen in 29 Sprachen und unsere Reels entstehen mit eigenen Agenten. Sie bekommen keine Präsentation, sondern einen funktionierenden Piloten, den Sie mit echten Kunden testen können."
     }
    ],
    "faq": [
@@ -90,6 +156,18 @@
     [
      "Mit welchen Tools arbeitet der Agent?",
      "Messenger, E-Mail, Websites, Tabellen, CRMs und viele andere Dienste mit API oder Anbindung über Automatisierungsplattformen wie n8n."
+    ],
+    [
+     "Wie lange dauert die Entwicklung eines KI-Agenten?",
+     "Ein Pilot für eine Aufgabe ist in der Regel in 1–2 Wochen einsatzbereit. Größere Agenten mit mehreren Kanälen und Anbindungen dauern 3–6 Wochen."
+    ],
+    [
+     "Ist ein KI-Agent DSGVO-konform?",
+     "Wir setzen Agenten datensparsam auf: nur notwendige Daten, klare Speicherfristen, EU-Server wo möglich und ein Auftragsverarbeitungsvertrag mit den genutzten Diensten. Kunden werden darauf hingewiesen, dass sie mit einer KI schreiben."
+    ],
+    [
+     "In welchen Sprachen antwortet der Agent?",
+     "In der Sprache des Kunden — Deutsch, Englisch, Spanisch, Russisch, Ukrainisch und viele weitere. Ihre Inhalte pflegen Sie nur einmal."
     ]
    ]
   },

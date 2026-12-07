@@ -214,6 +214,39 @@ def page(lang, title, desc, canon, alternates, body, ld, ogtype="website", news_
 """
 
 
+_SVC = None
+_SVC_LABEL = {"en": "Our services", "de": "Unsere Leistungen", "ru": "Наши услуги", "uk": "Наші послуги", "es": "Nuestros servicios",
+              "it": "I nostri servizi", "fr": "Nos services", "pl": "Nasze usługi", "be": "Нашы паслугі", "ka": "ჩვენი სერვისები", "hy": "Մեր ծառայությունները"}
+_SVC_KEYS = {"ai-agents": ["agent", "ki", "ai", "ии", "llm", "gpt", "claude", "openai", "anthropic"],
+             "telegram-bots": ["telegram", "bot", "chat", "бот", "чат", "whatsapp", "messenger"],
+             "web-development": ["web", "site", "сайт", "seo", "google", "browser", "website"],
+             "game-development": ["game", "spiel", "игр", "gaming", "nvidia", "unity"],
+             "ai-smm-studio": ["video", "reel", "smm", "social", "tiktok", "instagram", "видео"]}
+
+
+def related_services(a, l):
+    """Internal links from a news article to the most relevant service pages (SEO)."""
+    global _SVC
+    if _SVC is None:
+        import glob
+        _SVC = [json.load(open(f, encoding="utf-8")) for f in sorted(glob.glob("pages/data/*.json"))]
+        _SVC = [x for x in _SVC if x.get("kind") == "service"]
+    t = a["i18n"][l]
+    txt = (t["title"] + " " + t["desc"] + " " + " ".join(b.get("p", "") for b in t["body"])).lower()
+    def score(x):
+        return sum(txt.count(k) for k in _SVC_KEYS.get(x["id"], []))
+    cand = [x for x in _SVC if l in x["i18n"] or "en" in x["i18n"]]
+    cand.sort(key=lambda x: (-score(x), x.get("order", 9)))
+    links = ""
+    for x in cand[:3]:
+        ll = l if l in x["i18n"] else "en"
+        links += f'<a href="/{prefix(ll)}{x["path"]}">{e(x["i18n"][ll]["h1"])}<span>{e(UI[l]["read"])} →</span></a>'
+    return (f'<section class="relsvc"><h2>{e(_SVC_LABEL.get(l, "Our services"))}</h2><nav class="rel">{links}</nav></section>'
+            '<style>.relsvc .rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:14px 0}'
+            '.relsvc .rel a{display:block;padding:18px 20px;border-radius:18px;background:var(--glass);border:1px solid var(--line);color:var(--text);font-weight:700}'
+            '.relsvc .rel a span{display:block;color:var(--gold);font-size:13px;margin-top:6px}</style>') if links else ""
+
+
 def cta(lang):
     u = UI[lang]
     return f'<section class="cta"><h2>{e(u["cta_h"])}</h2><p>{e(u["cta_p"])}</p><a class="btn" href="https://wa.me/34641387122" rel="noopener" style="background:#1FA855;color:#fff">WhatsApp →</a> &nbsp; <a href="https://t.me/vladimiramelchenko33" rel="noopener">Telegram</a> &nbsp;·&nbsp; <a href="{home_url(lang)}#contact">{e(u["cta"])}</a></section>'
@@ -238,7 +271,7 @@ def build_all(langs):
                     f'<h1>{e(t["title"])}</h1><time datetime="{a["date"]}">{fmt_date(a["date"], l)}</time>'
                     f'<p class="lead" style="margin-top:14px">{e(t["desc"])}</p>{blocks}'
                     + (f'<section class="src"><h2>{e(UI[l]["sources"])}</h2><ul>{src}</ul></section>' if src else "")
-                    + f'{switch}</article>{cta(l)}')
+                    + f'{switch}</article>{related_services(a, l)}{cta(l)}')
             canon = BASE + art_path(a, l)
             ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": t["title"][:110], "description": t["desc"],
                   "datePublished": a["date"], "dateModified": a.get("updated", a["date"]), "inLanguage": l, "url": canon,

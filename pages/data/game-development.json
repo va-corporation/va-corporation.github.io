@@ -3,7 +3,7 @@
  "path": "game-development/",
  "kind": "service",
  "order": 4,
- "updated": "2026-11-25",
+ "updated": "2026-12-08",
  "i18n": {
   "en": {
    "title": "Game Development Studio — Custom Browser Games | VA Corporation",
@@ -28,6 +28,30 @@
     },
     {
      "p": "Our satirical browser fighting game has 10 heroes, a world tour, combo attacks, shields and a shop, and runs on phones and computers."
+    },
+    {
+     "h": "What games we build"
+    },
+    {
+     "p": "HTML5 browser games that run without download on phone, tablet and PC: arcade and fighting games, puzzle and casual games, quiz and learning games, multiplayer party games like our upcoming Mafia Online, and promotional games for brands, events and giveaways. Telegram games and Mini Apps are possible too."
+    },
+    {
+     "h": "Games for marketing and business"
+    },
+    {
+     "p": "A small game with your logo stays in people's heads longer than a banner: customers play, share their score and leave their e-mail for a chance to win. Such advergames work well for trade fairs, Christmas campaigns, product launches and team events."
+    },
+    {
+     "h": "Process and timeline"
+    },
+    {
+     "p": "1. Free consultation and a short game concept. 2. A playable prototype in 1–2 weeks to test the mechanics and the fun. 3. Art, sound, levels and balancing. 4. Web release, optionally with leaderboards, shop and analytics. A mini game usually takes 3–4 weeks, bigger games 2–3 months."
+    },
+    {
+     "h": "Pricing"
+    },
+    {
+     "p": "Browser mini game from €1,490, promotional game with leaderboard from €1,990, a larger game like Kulak Kombat from €4,900 — all plus VAT. After the consultation you get a fixed-price offer."
     }
    ],
    "faq": [
@@ -42,6 +66,18 @@
     [
      "Can AI be used in games?",
      "Yes — for example for characters that react to players, for content generation or for automated testing."
+    ],
+    [
+     "How long does game development take?",
+     "A mini game usually takes 3–4 weeks, a larger browser game 2–3 months. A playable prototype is typically ready after 1–2 weeks."
+    ],
+    [
+     "Do I own the game afterwards?",
+     "Yes. After full payment you receive the usage rights and the source code as set out in the contract."
+    ],
+    [
+     "Can the game make money?",
+     "Yes — through in-game purchases, ads, sponsorship, or as a marketing tool that brings leads and sales."
     ]
    ]
   },
@@ -68,6 +104,30 @@
     },
     {
      "p": "Unser satirisches Browser-Kampfspiel bietet 10 Helden, eine Welttournee, Kombos, Schilde und einen Shop und läuft auf Smartphones und Computern."
+    },
+    {
+     "h": "Welche Spiele wir entwickeln"
+    },
+    {
+     "p": "Browserspiele in HTML5, die ohne Download auf Smartphone, Tablet und PC laufen: Arcade- und Kampfspiele, Puzzle- und Casual-Games, Quiz- und Lernspiele, Multiplayer-Partyspiele wie unser kommendes Mafia Online sowie Werbespiele für Marken, Events und Gewinnspiele. Auch Telegram-Spiele und Mini Apps sind möglich."
+    },
+    {
+     "h": "Spiele für Marketing und Unternehmen"
+    },
+    {
+     "p": "Ein kleines Spiel mit Ihrem Logo bleibt länger im Kopf als ein Banner: Kunden spielen, teilen ihre Punktzahl und hinterlassen für eine Gewinnchance ihre E-Mail-Adresse. Solche Advergames eignen sich für Messen, Weihnachtsaktionen, Produktstarts und Mitarbeiter-Events."
+    },
+    {
+     "h": "Ablauf und Dauer"
+    },
+    {
+     "p": "1. Kostenlose Beratung und kurzes Spielkonzept. 2. Spielbarer Prototyp in 1–2 Wochen, um Mechanik und Spaß zu testen. 3. Grafik, Sound, Level und Balancing. 4. Veröffentlichung im Web, auf Wunsch mit Ranglisten, Shop und Analyse. Ein Mini-Game ist meist in 3–4 Wochen fertig, größere Spiele in 2–3 Monaten."
+    },
+    {
+     "h": "Preise"
+    },
+    {
+     "p": "Browser-Minispiel ab 1.490 €, Werbespiel mit Rangliste ab 1.990 €, größeres Spiel wie Kulak Kombat ab 4.900 € — jeweils zzgl. MwSt. Nach der Beratung erhalten Sie ein Festpreisangebot."
     }
    ],
    "faq": [
@@ -82,6 +142,18 @@
     [
      "Kann KI in Spielen eingesetzt werden?",
      "Ja — etwa für Figuren, die auf Spieler reagieren, für die Erstellung von Inhalten oder für automatisierte Tests."
+    ],
+    [
+     "Wie lange dauert die Spieleentwicklung?",
+     "Ein Mini-Game dauert meist 3–4 Wochen, ein größeres Browserspiel 2–3 Monate. Ein spielbarer Prototyp steht in der Regel nach 1–2 Wochen."
+    ],
+    [
+     "Gehört das Spiel danach mir?",
+     "Ja. Nach vollständiger Bezahlung erhalten Sie die Nutzungsrechte am Spiel und den Quellcode laut Vertrag."
+    ],
+    [
+     "Kann man mit dem Spiel Geld verdienen?",
+     "Ja — über In-Game-Käufe, Werbung, Sponsoring oder als Marketinginstrument, das Kontakte und Verkäufe bringt."
     ]
    ]
   },

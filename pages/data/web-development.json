@@ -1,0 +1,173 @@
+{
+ "id": "web-development",
+ "path": "web-development/",
+ "kind": "service",
+ "order": 2,
+ "updated": "2026-12-08",
+ "image": "/assets/site/web.jpg",
+ "i18n": {
+  "de": {
+   "title": "Website erstellen lassen ab 390 € — Webdesign & SEO | VA Corporation",
+   "desc": "Website erstellen lassen: Landingpage ab 390 €, Business-Dashboard ab 590 €, mehrsprachige Website mit SEO ab 990 € zzgl. MwSt. Schnell, mobil, Google-optimiert.",
+   "h1": "Website erstellen lassen — jede Größe, jede Komplexität",
+   "lead": "Von der Landingpage bis zum mehrsprachigen Unternehmensauftritt mit SEO, Onlineshop oder Web-App: Wir planen, gestalten, programmieren und bringen Ihre Website online.",
+   "body": [
+    {
+     "h": "Was wir bauen"
+    },
+    {
+     "p": "Landingpages für ein Angebot oder eine Kampagne, Unternehmenswebsites mit Leistungen, Referenzen und Kontakt, mehrsprachige Websites für Kunden in mehreren Ländern, Business-Dashboards mit Kennzahlen aus Ihren Tools sowie Onlineshops, Buchungssysteme und Web-Apps nach Ihren Anforderungen."
+    },
+    {
+     "h": "Schnell, mobil und bei Google sichtbar"
+    },
+    {
+     "p": "Jede Seite wird zuerst für Smartphones gestaltet und lädt schnell. Wir richten saubere Seitentitel, Beschreibungen, strukturierte Daten, Sitemaps und hreflang für mehrere Sprachen ein und melden die Website in der Google Search Console an. Unsere eigene Website erscheint in 29 Sprachen und erreicht 100 Punkte für SEO."
+    },
+    {
+     "h": "Mit KI-Funktionen auf Wunsch"
+    },
+    {
+     "p": "Ein KI-Chat beantwortet Besucherfragen rund um die Uhr, Formulare landen direkt in Ihrer Tabelle oder Ihrem CRM, Online-Zahlungen laufen über Stripe, und Übersetzungen in neue Sprachen entstehen in Stunden statt Wochen."
+    },
+    {
+     "h": "Ablauf"
+    },
+    {
+     "p": "1. Kostenlose Beratung: Ziele, Zielgruppe, Inhalte. 2. Struktur und Design-Entwurf zur Freigabe. 3. Umsetzung, Texte und Bilder, Test auf allen Geräten. 4. Veröffentlichung, Google-Anmeldung und Einweisung. Eine Landingpage ist meist in 5–7 Tagen online, eine mehrsprachige Website in 2–4 Wochen."
+    },
+    {
+     "h": "Preise"
+    },
+    {
+     "p": "Landingpage ab 390 €, Business-Dashboard ab 590 €, mehrsprachige Website mit SEO ab 990 € — jeweils zzgl. MwSt. Onlineshops, Portale und Web-Apps kalkulieren wir nach einer kurzen Beratung als Festpreis."
+    }
+   ],
+   "faq": [
+    [
+     "Was kostet es, eine Website erstellen zu lassen?",
+     "Eine Landingpage startet ab 390 €, ein Business-Dashboard ab 590 €, eine mehrsprachige Website mit SEO ab 990 € zzgl. MwSt. Onlineshops und Web-Apps nach Angebot."
+    ],
+    [
+     "Wie lange dauert es, bis meine Website online ist?",
+     "Eine Landingpage in 5–7 Tagen, eine Unternehmenswebsite oder mehrsprachige Website in 2–4 Wochen."
+    ],
+    [
+     "Kann ich die Inhalte später selbst ändern?",
+     "Ja. Auf Wunsch bauen wir eine einfache Bearbeitungsmöglichkeit ein oder übernehmen Änderungen im Rahmen einer monatlichen Betreuung."
+    ],
+    [
+     "Brauche ich Hosting und eine Domain?",
+     "Wir helfen bei Domain und Hosting. Viele Seiten können sehr günstig oder kostenlos auf schnellen Plattformen wie GitHub Pages oder Netlify laufen."
+    ],
+    [
+     "Ist die Website DSGVO-konform?",
+     "Ja: Impressum, Datenschutzerklärung, Cookie-Hinweis und datensparsame Statistik gehören zum Standard."
+    ]
+   ],
+   "link_label": "Projekt anfragen"
+  },
+  "en": {
+   "title": "Website Development from €390 — Web Design & SEO | VA Corporation",
+   "desc": "Get a website built: landing page from €390, business dashboard from €590, multilingual website with SEO from €990 plus VAT. Fast, mobile, Google-ready.",
+   "h1": "Website development — any size, any complexity",
+   "lead": "From a landing page to a multilingual company site with SEO, an online shop or a web app: we plan, design, build and launch your website.",
+   "body": [
+    {
+     "h": "What we build"
+    },
+    {
+     "p": "Landing pages for one offer or campaign, company websites with services, references and contact, multilingual websites for customers in several countries, business dashboards with KPIs from your tools, and online shops, booking systems and web apps built to your needs."
+    },
+    {
+     "h": "Fast, mobile and visible on Google"
+    },
+    {
+     "p": "Every page is designed mobile-first and loads fast. We set up clean titles, descriptions, structured data, sitemaps and hreflang for several languages and register the site in Google Search Console. Our own website runs in 29 languages and scores 100 for SEO."
+    },
+    {
+     "h": "With AI features if you want them"
+    },
+    {
+     "p": "An AI chat answers visitor questions 24/7, forms go straight into your spreadsheet or CRM, online payments run through Stripe, and translations into new languages take hours instead of weeks."
+    },
+    {
+     "h": "Process"
+    },
+    {
+     "p": "1. Free consultation: goals, audience, content. 2. Structure and design draft for your approval. 3. Build, copy and images, testing on all devices. 4. Launch, Google registration and a short handover. A landing page is usually live in 5–7 days, a multilingual website in 2–4 weeks."
+    },
+    {
+     "h": "Pricing"
+    },
+    {
+     "p": "Landing page from €390, business dashboard from €590, multilingual website with SEO from €990 — all plus VAT. Online shops, portals and web apps get a fixed-price offer after a short consultation."
+    }
+   ],
+   "faq": [
+    [
+     "How much does a website cost?",
+     "A landing page starts at €390, a business dashboard at €590, a multilingual website with SEO at €990, plus VAT. Shops and web apps on request."
+    ],
+    [
+     "How long until my website is live?",
+     "A landing page in 5–7 days, a company or multilingual website in 2–4 weeks."
+    ],
+    [
+     "Can I edit the content myself later?",
+     "Yes. We can add simple editing, or handle changes as part of monthly support."
+    ],
+    [
+     "Do I need hosting and a domain?",
+     "We help with both. Many sites can run very cheaply or for free on fast platforms like GitHub Pages or Netlify."
+    ],
+    [
+     "Is the website GDPR compliant?",
+     "Yes: imprint, privacy policy, cookie notice and privacy-friendly analytics are standard."
+    ]
+   ],
+   "link_label": "Request a project"
+  },
+  "ru": {
+   "title": "Создание сайтов от 390 € — дизайн и SEO | VA Corporation",
+   "desc": "Создание сайтов под ключ: лендинг от 390 €, бизнес-дашборд от 590 €, многоязычный сайт с SEO от 990 € + НДС. Быстро, адаптивно, готово к Google.",
+   "h1": "Создание сайтов любой сложности",
+   "lead": "От лендинга до многоязычного сайта компании с SEO, интернет-магазина или веб-приложения: проектируем, рисуем, программируем и запускаем.",
+   "body": [
+    {
+     "h": "Что мы делаем"
+    },
+    {
+     "p": "Лендинги под одно предложение или кампанию, сайты компаний с услугами, кейсами и контактами, многоязычные сайты для клиентов из разных стран, бизнес-дашборды с показателями из ваших сервисов, а также интернет-магазины, системы бронирования и веб-приложения."
+    },
+    {
+     "h": "Быстро, с телефона и видно в Google"
+    },
+    {
+     "p": "Каждая страница сначала делается под смартфон и быстро грузится. Настраиваем заголовки, описания, структурированные данные, карту сайта и hreflang для нескольких языков и подключаем Google Search Console. Наш собственный сайт работает на 29 языках и получает 100 баллов SEO."
+    },
+    {
+     "h": "Цены и сроки"
+    },
+    {
+     "p": "Лендинг от 390 € (5–7 дней), бизнес-дашборд от 590 €, многоязычный сайт с SEO от 990 € (2–4 недели) + НДС. Магазины, порталы и веб-приложения — фиксированная цена после короткой консультации."
+    }
+   ],
+   "faq": [
+    [
+     "Сколько стоит сайт?",
+     "Лендинг от 390 €, бизнес-дашборд от 590 €, многоязычный сайт с SEO от 990 € + НДС. Магазины и веб-приложения — по запросу."
+    ],
+    [
+     "Сколько времени занимает разработка?",
+     "Лендинг — 5–7 дней, сайт компании или многоязычный сайт — 2–4 недели."
+    ],
+    [
+     "Можно ли добавить ИИ-чат?",
+     "Да, ИИ-ассистент отвечает посетителям 24/7, а заявки попадают в таблицу или CRM."
+    ]
+   ],
+   "link_label": "Обсудить проект"
+  }
+ }
+}

@@ -3,7 +3,7 @@
  "path": "telegram-bots/",
  "kind": "service",
  "order": 3,
- "updated": "2026-11-25",
+ "updated": "2026-12-08",
  "i18n": {
   "en": {
    "title": "AI Chatbot for Business & Telegram Bots | VA Corporation",
@@ -28,6 +28,24 @@
     },
     {
      "p": "The bot can pass data to spreadsheets, CRMs, e-mail or automation platforms, so no request gets lost."
+    },
+    {
+     "h": "Real-world examples"
+    },
+    {
+     "p": "Flower shop: the bot shows bouquets with photos and prices, takes the order with a delivery slot and sends a payment link. Café or bakery: pre-orders for cakes and Christmas pastries, so the phone doesn't ring non-stop in peak season. Service businesses: booking, a reminder the day before and a review request after the visit. Online courses and communities: access to private channels after payment."
+    },
+    {
+     "h": "Telegram bot, website chat or WhatsApp?"
+    },
+    {
+     "p": "Telegram is great for catalogues, buttons, payments and Mini Apps and is cheap to run. A website chat catches visitors who would otherwise leave without asking. WhatsApp is the most widely used messenger in Europe. We often connect all three channels to one shared AI knowledge base, so you maintain answers only once."
+    },
+    {
+     "h": "Process"
+    },
+    {
+     "p": "After a free consultation you get a demo with your own products and texts within a few days. A simple bot is usually ready in 3–5 days, a bot with catalogue and payments in 1–2 weeks. After launch we can take care of support and new features."
     }
    ],
    "faq": [
@@ -42,6 +60,14 @@
     [
      "Can I try a bot first?",
      "Yes — message us on WhatsApp or Telegram at +34 641 387 122 and we'll show you a demo."
+    ],
+    [
+     "Can the bot take payments?",
+     "Yes. The bot can accept card payments via Stripe or Telegram Payments and notify you instantly about every order."
+    ],
+    [
+     "How fast is a Telegram bot ready?",
+     "A simple bot in 3–5 days, a bot with catalogue, cart and payment in 1–2 weeks."
     ]
    ]
   },
@@ -68,6 +94,24 @@
     },
     {
      "p": "Der Bot übergibt Daten an Tabellen, CRMs, E-Mail oder Automatisierungsplattformen, damit keine Anfrage verloren geht."
+    },
+    {
+     "h": "Beispiele aus der Praxis"
+    },
+    {
+     "p": "Blumenladen: Der Bot zeigt Sträuße mit Fotos und Preisen, nimmt die Bestellung mit Lieferzeit an und schickt einen Zahlungslink. Café oder Bäckerei: Vorbestellungen für Torten und Weihnachtsgebäck, damit das Telefon in der Hochsaison nicht ständig klingelt. Dienstleister: Termine buchen, Erinnerung am Vortag, Bewertung nach dem Besuch. Online-Kurse und Communities: Zugang zu geschlossenen Kanälen nach Zahlung."
+    },
+    {
+     "h": "Telegram-Bot, Website-Chat oder WhatsApp?"
+    },
+    {
+     "p": "Telegram eignet sich besonders für Kataloge, Buttons, Zahlungen und Mini Apps und ist günstig im Betrieb. Ein Chat auf der Website fängt Besucher ab, die sonst ohne Anfrage wieder gehen. WhatsApp ist in Österreich und Deutschland am weitesten verbreitet. Oft verbinden wir alle drei Kanäle mit einem gemeinsamen KI-Wissen, sodass Sie Antworten nur einmal pflegen."
+    },
+    {
+     "h": "Ablauf"
+    },
+    {
+     "p": "Nach einer kostenlosen Beratung erhalten Sie innerhalb weniger Tage eine Demo mit Ihren eigenen Produkten und Texten. Ein einfacher Bot ist meist in 3–5 Tagen fertig, ein Bot mit Katalog und Zahlungen in 1–2 Wochen. Danach übernehmen wir auf Wunsch Betreuung und Erweiterungen."
     }
    ],
    "faq": [
@@ -82,6 +126,14 @@
     [
      "Kann ich einen Bot ausprobieren?",
      "Ja — schreiben Sie uns per WhatsApp oder Telegram an +34 641 387 122, und wir zeigen Ihnen eine Demo."
+    ],
+    [
+     "Kann der Bot Zahlungen annehmen?",
+     "Ja. Der Bot kann Kartenzahlungen über Stripe oder Telegram Payments annehmen und Ihnen jede Bestellung sofort melden."
+    ],
+    [
+     "Wie schnell ist ein Telegram-Bot fertig?",
+     "Ein einfacher Bot in 3–5 Tagen, ein Bot mit Katalog, Warenkorb und Zahlung in 1–2 Wochen."
     ]
    ]
   },
