@@ -1,0 +1,376 @@
+{
+ "date": "2026-12-08",
+ "slug": "agent-data-consortium-cohere-transcribe-2-datologyai",
+ "sources": [
+  {
+   "name": "The Next Web",
+   "title": "Nvidia, OpenAI and Microsoft form an AI agent data group, Bloomberg reports",
+   "url": "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg"
+  },
+  {
+   "name": "Yahoo Finance / Stocktwits",
+   "title": "Nvidia, OpenAI, Microsoft Reportedly Form New Consortium To Make AI Agents Work Better",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-openai-microsoft-reportedly-form-183649823.html"
+  },
+  {
+   "name": "TechCrunch",
+   "title": "Cohere updates its open source transcription model, launches a nano version",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+  },
+  {
+   "name": "Unite.AI",
+   "title": "Cohere Releases Open-Weight Transcribe 2 Models With Word Timestamps",
+   "url": "https://www.unite.ai/cohere-releases-open-weight-transcribe-2-models-with-word-timestamps/"
+  },
+  {
+   "name": "Cohere",
+   "title": "Cohere Transcribe Speech Recognition Models (docs)",
+   "url": "https://docs.cohere.com/docs/transcribe"
+  },
+  {
+   "name": "Lounge",
+   "title": "DatologyAI raises $100M Series B at $1B valuation for AI training data",
+   "url": "https://ai.lounge.ai/deals/datologyai-raises-100m-series-b-at-1b-valuation-for-ai-training-data"
+  },
+  {
+   "name": "Pomegra",
+   "title": "DatologyAI Hits $1B Valuation With $100M Series B",
+   "url": "https://pomegra.io/startups/datologyai-hits-1b-valuation-with-100m-series-b-2026-12-08"
+  }
+ ],
+ "i18n": {
+  "en": {
+   "title": "AI digest: Big Tech teams up on agent data, Cohere Transcribe 2, DatologyAI at $1B",
+   "desc": "Nvidia, Microsoft, OpenAI and Notion form a group for agent data sharing, Cohere opens Transcribe 2, and DatologyAI raises $100M.",
+   "body": [
+    {
+     "h": "Nvidia, Microsoft, OpenAI and Notion team up on agent data"
+    },
+    {
+     "p": "According to Bloomberg, Nvidia, Microsoft, OpenAI and Notion are forming a consortium so that AI agents from different vendors can exchange data and context. The initiative reportedly started at Notion, which brought Microsoft on board, and the group has sent a letter inviting other firms to join or connect through a compatibility API. The members plan to support new and existing standards for moving skills, memories and plugins between agents. If it works, people could combine agents without repeating their instructions each time."
+    },
+    {
+     "h": "Cohere opens Transcribe 2 and a compact Nano model"
+    },
+    {
+     "p": "Canadian AI company Cohere released Transcribe 2, a 2-billion-parameter open-weight speech recognition model, plus a 450-million-parameter Nano version that runs on consumer devices. Both cover 14 languages, detect the spoken language automatically and add word-level timestamps without a separate alignment step. Cohere reports a 4.39% average word error rate on English benchmarks and calls Transcribe 2 the top open model on the Hugging Face leaderboard for speech recognition. The Apache 2.0 licence lets companies transcribe audio on their own servers."
+    },
+    {
+     "h": "DatologyAI raises $100 million at a $1 billion valuation"
+    },
+    {
+     "p": "DatologyAI, which selects and generates training data for custom AI models, closed a $100 million Series B co-led by Bain Capital Ventures and NEA, valuing it at $1 billion. Its software helps enterprises train models they fully control. Chief executive Ari Morcos says recurring revenue grew from just under $3 million early this year to more than $30 million. Investors are betting that data quality, not only model size, decides how useful corporate AI becomes."
+    },
+    {
+     "h": "What it means for business"
+    },
+    {
+     "p": "Three practical lessons for teams planning AI agents. First, avoid locking agent memories and workflows into one vendor: ask how data can be exported and which open standards a provider supports. Second, strong open models such as Transcribe 2 make it realistic to process calls and meetings on your own infrastructure, which simplifies privacy compliance. Third, clean, well-documented internal data matters as much as the model you pick. At VA Corporation we treat these points as a checklist when designing agents."
+    }
+   ]
+  },
+  "de": {
+   "title": "KI-Digest: Big Tech bündelt Agentendaten, Cohere Transcribe 2, DatologyAI bei 1 Mrd. $",
+   "desc": "Nvidia, Microsoft, OpenAI und Notion gründen eine Gruppe für Agentendaten, Cohere öffnet Transcribe 2, DatologyAI sammelt 100 Mio. $ ein.",
+   "body": [
+    {
+     "h": "Nvidia, Microsoft, OpenAI und Notion verbünden sich bei Agentendaten"
+    },
+    {
+     "p": "Laut Bloomberg bilden Nvidia, Microsoft, OpenAI und Notion ein Konsortium, damit KI-Agenten verschiedener Anbieter Daten und Kontext austauschen können. Die Initiative soll bei Notion entstanden sein, das Microsoft ins Boot holte; in einem Brief lädt die Gruppe weitere Firmen ein, beizutreten oder sich über eine Kompatibilitäts-API anzubinden. Unterstützt werden sollen neue und bestehende Standards, um Skills, Erinnerungen und Plugins zwischen Agenten zu übertragen. Gelingt das, lassen sich Agenten kombinieren, ohne Anweisungen jedes Mal neu einzugeben."
+    },
+    {
+     "h": "Cohere veröffentlicht Transcribe 2 und ein kompaktes Nano-Modell"
+    },
+    {
+     "p": "Das kanadische KI-Unternehmen Cohere hat Transcribe 2 vorgestellt, ein offenes Spracherkennungsmodell mit 2 Milliarden Parametern, dazu eine Nano-Version mit 450 Millionen Parametern für Endgeräte. Beide beherrschen 14 Sprachen, erkennen die gesprochene Sprache automatisch und liefern Zeitstempel pro Wort ohne separates Alignment-Modell. Cohere nennt eine durchschnittliche Wortfehlerrate von 4,39 % auf englischen Benchmarks und sieht Transcribe 2 als bestes offenes Modell im Spracherkennungs-Ranking von Hugging Face. Dank Apache-2.0-Lizenz können Firmen Audio auf eigenen Servern transkribieren."
+    },
+    {
+     "h": "DatologyAI sammelt 100 Millionen Dollar bei 1 Milliarde Bewertung ein"
+    },
+    {
+     "p": "DatologyAI, das Trainingsdaten für eigene KI-Modelle auswählt und erzeugt, hat eine Series B über 100 Millionen Dollar abgeschlossen, angeführt von Bain Capital Ventures und NEA; die Bewertung liegt bei 1 Milliarde Dollar. Die Software hilft Unternehmen, Modelle zu trainieren, die sie vollständig kontrollieren. CEO Ari Morcos zufolge stieg der wiederkehrende Umsatz von knapp 3 Millionen Dollar zu Jahresbeginn auf über 30 Millionen. Investoren setzen darauf, dass Datenqualität und nicht nur Modellgröße über den Nutzen von Unternehmens-KI entscheidet."
+    },
+    {
+     "h": "Was das für Unternehmen bedeutet"
+    },
+    {
+     "p": "Drei praktische Lehren für Teams, die KI-Agenten planen. Erstens: Agenten-Gedächtnis und Workflows nicht an einen Anbieter binden – fragen Sie, wie sich Daten exportieren lassen und welche offenen Standards unterstützt werden. Zweitens: Starke offene Modelle wie Transcribe 2 machen es realistisch, Anrufe und Meetings auf eigener Infrastruktur zu verarbeiten, was den Datenschutz erleichtert. Drittens: Saubere, dokumentierte interne Daten zählen so viel wie die Modellwahl. Bei VA Corporation nutzen wir diese Punkte als Checkliste beim Entwurf von Agenten."
+    }
+   ]
+  },
+  "es": {
+   "title": "Resumen IA: Big Tech se une por los datos de agentes, Cohere Transcribe 2, DatologyAI",
+   "desc": "Nvidia, Microsoft, OpenAI y Notion crean un grupo para compartir datos entre agentes, Cohere abre Transcribe 2 y DatologyAI capta 100 M$.",
+   "body": [
+    {
+     "h": "Nvidia, Microsoft, OpenAI y Notion se alían por los datos de los agentes"
+    },
+    {
+     "p": "Según Bloomberg, Nvidia, Microsoft, OpenAI y Notion forman un consorcio para que los agentes de IA de distintos proveedores puedan intercambiar datos y contexto. La iniciativa habría nacido en Notion, que sumó a Microsoft, y el grupo ha enviado una carta invitando a otras compañías a unirse o conectarse mediante una API de compatibilidad. Los miembros apoyarán estándares nuevos y existentes para trasladar habilidades, memorias y plugins entre agentes. Si funciona, se podrán combinar agentes sin repetir las instrucciones cada vez."
+    },
+    {
+     "h": "Cohere lanza Transcribe 2 y un modelo Nano compacto"
+    },
+    {
+     "p": "La empresa canadiense Cohere ha publicado Transcribe 2, un modelo abierto de reconocimiento de voz con 2.000 millones de parámetros, y una versión Nano de 450 millones que funciona en dispositivos de consumo. Ambos cubren 14 idiomas, detectan automáticamente la lengua hablada y añaden marcas de tiempo por palabra sin un modelo de alineación aparte. Cohere declara una tasa media de error por palabra del 4,39 % en pruebas en inglés y sitúa a Transcribe 2 como el mejor modelo abierto del ranking de voz de Hugging Face. La licencia Apache 2.0 permite transcribir audio en servidores propios."
+    },
+    {
+     "h": "DatologyAI recauda 100 millones de dólares y vale 1.000 millones"
+    },
+    {
+     "p": "DatologyAI, que selecciona y genera datos de entrenamiento para modelos de IA personalizados, cerró una Serie B de 100 millones de dólares codirigida por Bain Capital Ventures y NEA, con una valoración de 1.000 millones. Su software ayuda a las empresas a entrenar modelos que controlan por completo. Su consejero delegado, Ari Morcos, afirma que los ingresos recurrentes pasaron de algo menos de 3 millones a principios de año a más de 30 millones. Los inversores apuestan a que la calidad de los datos, y no solo el tamaño del modelo, define el valor de la IA corporativa."
+    },
+    {
+     "h": "Qué significa para las empresas"
+    },
+    {
+     "p": "Tres lecciones prácticas para equipos que planean agentes de IA. Primero, no encierre la memoria y los flujos de sus agentes en un solo proveedor: pregunte cómo exportar los datos y qué estándares abiertos admite. Segundo, modelos abiertos potentes como Transcribe 2 hacen viable procesar llamadas y reuniones en infraestructura propia, lo que facilita cumplir la normativa de privacidad. Tercero, unos datos internos limpios y documentados importan tanto como el modelo elegido. En VA Corporation usamos estos puntos como lista de control al diseñar agentes."
+    }
+   ]
+  },
+  "it": {
+   "title": "Digest IA: Big Tech unite sui dati degli agenti, Cohere Transcribe 2, DatologyAI",
+   "desc": "Nvidia, Microsoft, OpenAI e Notion creano un gruppo per lo scambio di dati tra agenti, Cohere apre Transcribe 2, DatologyAI raccoglie 100 M$.",
+   "body": [
+    {
+     "h": "Nvidia, Microsoft, OpenAI e Notion insieme sui dati degli agenti"
+    },
+    {
+     "p": "Secondo Bloomberg, Nvidia, Microsoft, OpenAI e Notion stanno formando un consorzio perché gli agenti IA di fornitori diversi possano scambiarsi dati e contesto. L'iniziativa sarebbe partita da Notion, che ha coinvolto Microsoft, e il gruppo ha inviato una lettera che invita altre società ad aderire o a collegarsi tramite un'API di compatibilità. I membri sosterranno standard nuovi ed esistenti per trasferire competenze, memorie e plugin tra agenti. Se funzionerà, si potranno combinare agenti senza ripetere ogni volta le istruzioni."
+    },
+    {
+     "h": "Cohere rilascia Transcribe 2 e un modello Nano compatto"
+    },
+    {
+     "p": "L'azienda canadese Cohere ha presentato Transcribe 2, un modello aperto di riconoscimento vocale da 2 miliardi di parametri, insieme a una versione Nano da 450 milioni che gira su dispositivi consumer. Entrambi supportano 14 lingue, riconoscono in automatico la lingua parlata e aggiungono timestamp per parola senza un modello di allineamento separato. Cohere dichiara un tasso medio di errore sulle parole del 4,39% nei benchmark in inglese e indica Transcribe 2 come il miglior modello aperto nella classifica vocale di Hugging Face. La licenza Apache 2.0 consente di trascrivere l'audio sui propri server."
+    },
+    {
+     "h": "DatologyAI raccoglie 100 milioni di dollari e vale 1 miliardo"
+    },
+    {
+     "p": "DatologyAI, che seleziona e genera dati di addestramento per modelli IA personalizzati, ha chiuso un round di Serie B da 100 milioni di dollari guidato da Bain Capital Ventures e NEA, con una valutazione di 1 miliardo. Il suo software aiuta le aziende ad addestrare modelli sotto il loro pieno controllo. Il CEO Ari Morcos afferma che i ricavi ricorrenti sono saliti da poco meno di 3 milioni a inizio anno a oltre 30 milioni. Gli investitori scommettono che sia la qualità dei dati, non solo la dimensione del modello, a determinare il valore dell'IA aziendale."
+    },
+    {
+     "h": "Cosa significa per le aziende"
+    },
+    {
+     "p": "Tre lezioni pratiche per chi progetta agenti IA. Primo, non vincolate memoria e flussi di lavoro degli agenti a un unico fornitore: chiedete come esportare i dati e quali standard aperti sono supportati. Secondo, modelli aperti validi come Transcribe 2 rendono realistico elaborare chiamate e riunioni sulla propria infrastruttura, semplificando la conformità sulla privacy. Terzo, dati interni puliti e documentati contano quanto il modello scelto. In VA Corporation usiamo questi punti come checklist quando progettiamo agenti."
+    }
+   ]
+  },
+  "fr": {
+   "title": "Digest IA : la Big Tech s'allie sur les données d'agents, Cohere Transcribe 2, DatologyAI",
+   "desc": "Nvidia, Microsoft, OpenAI et Notion créent un groupe pour le partage de données entre agents, Cohere ouvre Transcribe 2, DatologyAI lève 100 M$.",
+   "body": [
+    {
+     "h": "Nvidia, Microsoft, OpenAI et Notion s'unissent sur les données des agents"
+    },
+    {
+     "p": "Selon Bloomberg, Nvidia, Microsoft, OpenAI et Notion forment un consortium pour que les agents IA de fournisseurs différents puissent échanger données et contexte. L'initiative serait partie de Notion, qui a convaincu Microsoft, et le groupe a envoyé une lettre invitant d'autres sociétés à le rejoindre ou à se connecter via une API de compatibilité. Les membres soutiendront des standards nouveaux et existants pour transférer compétences, mémoires et plugins entre agents. Si cela fonctionne, on pourra combiner des agents sans répéter ses instructions à chaque fois."
+    },
+    {
+     "h": "Cohere publie Transcribe 2 et un modèle Nano compact"
+    },
+    {
+     "p": "L'entreprise canadienne Cohere a lancé Transcribe 2, un modèle ouvert de reconnaissance vocale de 2 milliards de paramètres, ainsi qu'une version Nano de 450 millions qui fonctionne sur des appareils grand public. Les deux gèrent 14 langues, détectent automatiquement la langue parlée et ajoutent des horodatages par mot sans modèle d'alignement séparé. Cohere annonce un taux d'erreur moyen de 4,39 % sur des benchmarks anglais et présente Transcribe 2 comme le meilleur modèle ouvert du classement vocal de Hugging Face. La licence Apache 2.0 permet de transcrire l'audio sur ses propres serveurs."
+    },
+    {
+     "h": "DatologyAI lève 100 millions de dollars et vaut 1 milliard"
+    },
+    {
+     "p": "DatologyAI, qui sélectionne et génère des données d'entraînement pour des modèles d'IA sur mesure, a bouclé une série B de 100 millions de dollars codirigée par Bain Capital Ventures et NEA, pour une valorisation de 1 milliard. Son logiciel aide les entreprises à entraîner des modèles qu'elles contrôlent entièrement. Selon son PDG Ari Morcos, les revenus récurrents sont passés d'un peu moins de 3 millions en début d'année à plus de 30 millions. Les investisseurs parient que la qualité des données, et pas seulement la taille du modèle, fait la valeur de l'IA en entreprise."
+    },
+    {
+     "h": "Ce que cela signifie pour les entreprises"
+    },
+    {
+     "p": "Trois leçons pratiques pour les équipes qui préparent des agents IA. D'abord, n'enfermez pas la mémoire et les flux de vos agents chez un seul fournisseur : demandez comment exporter les données et quels standards ouverts sont pris en charge. Ensuite, des modèles ouverts performants comme Transcribe 2 rendent réaliste le traitement des appels et réunions sur votre propre infrastructure, ce qui simplifie la conformité. Enfin, des données internes propres et documentées comptent autant que le modèle choisi. Chez VA Corporation, ces points nous servent de liste de contrôle pour concevoir des agents."
+    }
+   ]
+  },
+  "pl": {
+   "title": "Przegląd AI: Big Tech łączy siły ws. danych agentów, Cohere Transcribe 2, DatologyAI",
+   "desc": "Nvidia, Microsoft, OpenAI i Notion tworzą grupę ds. wymiany danych agentów, Cohere udostępnia Transcribe 2, DatologyAI zbiera 100 mln $.",
+   "body": [
+    {
+     "h": "Nvidia, Microsoft, OpenAI i Notion razem w sprawie danych agentów"
+    },
+    {
+     "p": "Według Bloomberg Nvidia, Microsoft, OpenAI i Notion tworzą konsorcjum, aby agenci AI różnych dostawców mogli wymieniać się danymi i kontekstem. Inicjatywa miała wyjść od Notion, który przekonał Microsoft, a grupa wysłała list zapraszający inne firmy do przyłączenia się lub podłączenia przez API zgodności. Członkowie chcą wspierać nowe i istniejące standardy przenoszenia umiejętności, pamięci i wtyczek między agentami. Jeśli to się uda, agentów będzie można łączyć bez powtarzania instrukcji za każdym razem."
+    },
+    {
+     "h": "Cohere udostępnia Transcribe 2 i kompaktowy model Nano"
+    },
+    {
+     "p": "Kanadyjska firma Cohere wydała Transcribe 2, otwarty model rozpoznawania mowy z 2 miliardami parametrów, oraz wersję Nano z 450 milionami parametrów, działającą na urządzeniach konsumenckich. Oba modele obsługują 14 języków, same rozpoznają język wypowiedzi i dodają znaczniki czasu dla każdego słowa bez osobnego modelu wyrównującego. Cohere podaje średni wskaźnik błędów słów 4,39% w angielskich testach i nazywa Transcribe 2 najlepszym otwartym modelem w rankingu mowy Hugging Face. Licencja Apache 2.0 pozwala transkrybować nagrania na własnych serwerach."
+    },
+    {
+     "h": "DatologyAI pozyskuje 100 mln dolarów przy wycenie 1 mld"
+    },
+    {
+     "p": "DatologyAI, który dobiera i generuje dane treningowe dla własnych modeli AI, zamknął rundę Series B o wartości 100 mln dolarów, współprowadzoną przez Bain Capital Ventures i NEA, przy wycenie 1 mld dolarów. Jego oprogramowanie pomaga firmom trenować modele, nad którymi mają pełną kontrolę. Prezes Ari Morcos mówi, że przychody cykliczne wzrosły z niecałych 3 mln dolarów na początku roku do ponad 30 mln. Inwestorzy stawiają na to, że o przydatności firmowej AI decyduje jakość danych, a nie tylko wielkość modelu."
+    },
+    {
+     "h": "Co to oznacza dla biznesu"
+    },
+    {
+     "p": "Trzy praktyczne wnioski dla zespołów planujących agentów AI. Po pierwsze, nie wiążcie pamięci i procesów agentów z jednym dostawcą: pytajcie, jak eksportować dane i jakie otwarte standardy są obsługiwane. Po drugie, mocne otwarte modele, takie jak Transcribe 2, pozwalają realnie przetwarzać rozmowy i spotkania na własnej infrastrukturze, co ułatwia zgodność z przepisami o prywatności. Po trzecie, czyste i opisane dane wewnętrzne są równie ważne jak wybór modelu. W VA Corporation traktujemy te punkty jako listę kontrolną przy projektowaniu agentów."
+    }
+   ]
+  },
+  "uk": {
+   "title": "AI-дайджест: Big Tech об'єднується довкола даних агентів, Cohere Transcribe 2, DatologyAI",
+   "desc": "Nvidia, Microsoft, OpenAI і Notion створюють групу для обміну даними агентів, Cohere відкриває Transcribe 2, DatologyAI залучає $100 млн.",
+   "body": [
+    {
+     "h": "Nvidia, Microsoft, OpenAI і Notion об'єднуються довкола даних агентів"
+    },
+    {
+     "p": "За даними Bloomberg, Nvidia, Microsoft, OpenAI і Notion створюють консорціум, щоб AI-агенти різних постачальників могли обмінюватися даними й контекстом. Ініціатива нібито виникла в Notion, яка залучила Microsoft, а група розіслала лист із запрошенням іншим компаніям приєднатися або підключитися через API сумісності. Учасники підтримуватимуть нові та наявні стандарти для перенесення навичок, пам'яті й плагінів між агентами. Якщо це спрацює, агентів можна буде поєднувати без повторення інструкцій щоразу."
+    },
+    {
+     "h": "Cohere випустила Transcribe 2 і компактну модель Nano"
+    },
+    {
+     "p": "Канадська компанія Cohere представила Transcribe 2 — відкриту модель розпізнавання мовлення на 2 млрд параметрів — і версію Nano на 450 млн параметрів, що працює на споживчих пристроях. Обидві підтримують 14 мов, самі визначають мову мовлення та додають часові мітки для кожного слова без окремої моделі вирівнювання. Cohere заявляє середній рівень помилок у словах 4,39% на англомовних тестах і називає Transcribe 2 найкращою відкритою моделлю в рейтингу розпізнавання мовлення Hugging Face. Ліцензія Apache 2.0 дозволяє транскрибувати аудіо на власних серверах."
+    },
+    {
+     "h": "DatologyAI залучила $100 млн за оцінки в $1 млрд"
+    },
+    {
+     "p": "DatologyAI, яка відбирає й генерує навчальні дані для власних AI-моделей, закрила раунд Series B на $100 млн під керівництвом Bain Capital Ventures і NEA; компанію оцінено в $1 млрд. Її софт допомагає підприємствам навчати моделі, які вони повністю контролюють. За словами CEO Ari Morcos, регулярна виручка зросла з трохи менше ніж $3 млн на початку року до понад $30 млн. Інвестори роблять ставку на те, що цінність корпоративного AI визначає якість даних, а не лише розмір моделі."
+    },
+    {
+     "h": "Що це означає для бізнесу"
+    },
+    {
+     "p": "Три практичні висновки для команд, які планують AI-агентів. По-перше, не прив'язуйте пам'ять і процеси агентів до одного постачальника: з'ясуйте, як експортувати дані та які відкриті стандарти підтримуються. По-друге, сильні відкриті моделі на кшталт Transcribe 2 дають змогу обробляти дзвінки й наради на власній інфраструктурі, що спрощує дотримання вимог приватності. По-третє, чисті й задокументовані внутрішні дані важать не менше за вибір моделі. У VA Corporation ми використовуємо ці пункти як чекліст під час проєктування агентів."
+    }
+   ]
+  },
+  "ru": {
+   "title": "ИИ-дайджест: Big Tech объединяется вокруг данных агентов, Cohere Transcribe 2, DatologyAI",
+   "desc": "Nvidia, Microsoft, OpenAI и Notion создают группу для обмена данными агентов, Cohere открывает Transcribe 2, DatologyAI привлекает $100 млн.",
+   "body": [
+    {
+     "h": "Nvidia, Microsoft, OpenAI и Notion объединяются вокруг данных агентов"
+    },
+    {
+     "p": "По данным Bloomberg, Nvidia, Microsoft, OpenAI и Notion создают консорциум, чтобы ИИ-агенты разных поставщиков могли обмениваться данными и контекстом. Инициатива, как сообщается, родилась в Notion, которая привлекла Microsoft, а группа разослала письмо с приглашением другим компаниям присоединиться или подключиться через API совместимости. Участники будут поддерживать новые и существующие стандарты для переноса навыков, памяти и плагинов между агентами. Если это сработает, агентов можно будет комбинировать, не повторяя инструкции каждый раз."
+    },
+    {
+     "h": "Cohere выпустила Transcribe 2 и компактную модель Nano"
+    },
+    {
+     "p": "Канадская компания Cohere представила Transcribe 2 — открытую модель распознавания речи на 2 млрд параметров — и версию Nano на 450 млн параметров, работающую на потребительских устройствах. Обе поддерживают 14 языков, сами определяют язык речи и расставляют временные метки для каждого слова без отдельной модели выравнивания. Cohere заявляет средний уровень ошибок в словах 4,39% на англоязычных тестах и называет Transcribe 2 лучшей открытой моделью в рейтинге распознавания речи Hugging Face. Лицензия Apache 2.0 позволяет расшифровывать аудио на собственных серверах."
+    },
+    {
+     "h": "DatologyAI привлекла $100 млн при оценке в $1 млрд"
+    },
+    {
+     "p": "DatologyAI, которая отбирает и генерирует обучающие данные для собственных ИИ-моделей, закрыла раунд Series B на $100 млн под руководством Bain Capital Ventures и NEA; компания оценена в $1 млрд. Её софт помогает предприятиям обучать модели, которые они полностью контролируют. По словам CEO Ari Morcos, регулярная выручка выросла с чуть менее $3 млн в начале года до более чем $30 млн. Инвесторы делают ставку на то, что ценность корпоративного ИИ определяет качество данных, а не только размер модели."
+    },
+    {
+     "h": "Что это значит для бизнеса"
+    },
+    {
+     "p": "Три практических вывода для команд, которые планируют ИИ-агентов. Во-первых, не привязывайте память и процессы агентов к одному поставщику: уточните, как экспортировать данные и какие открытые стандарты поддерживаются. Во-вторых, сильные открытые модели вроде Transcribe 2 позволяют обрабатывать звонки и совещания на собственной инфраструктуре, что упрощает соблюдение требований к приватности. В-третьих, чистые и описанные внутренние данные важны не меньше выбора модели. В VA Corporation мы используем эти пункты как чек-лист при проектировании агентов."
+    }
+   ]
+  },
+  "be": {
+   "title": "AI-дайджэст: Big Tech аб'ядноўваецца вакол даных агентаў, Cohere Transcribe 2, DatologyAI",
+   "desc": "Nvidia, Microsoft, OpenAI і Notion ствараюць групу для абмену данымі агентаў, Cohere адкрывае Transcribe 2, DatologyAI прыцягвае $100 млн.",
+   "body": [
+    {
+     "h": "Nvidia, Microsoft, OpenAI і Notion аб'ядноўваюцца вакол даных агентаў"
+    },
+    {
+     "p": "Паводле Bloomberg, Nvidia, Microsoft, OpenAI і Notion ствараюць кансорцыум, каб AI-агенты розных пастаўшчыкоў маглі абменьвацца данымі і кантэкстам. Ініцыятыва, як паведамляецца, нарадзілася ў Notion, якая прыцягнула Microsoft, а група разаслала ліст з запрашэннем іншым кампаніям далучыцца або падключыцца праз API сумяшчальнасці. Удзельнікі будуць падтрымліваць новыя і існуючыя стандарты для пераносу навыкаў, памяці і плагінаў паміж агентамі. Калі гэта спрацуе, агентаў можна будзе спалучаць, не паўтараючы інструкцыі кожны раз."
+    },
+    {
+     "h": "Cohere выпусціла Transcribe 2 і кампактную мадэль Nano"
+    },
+    {
+     "p": "Канадская кампанія Cohere прадставіла Transcribe 2 — адкрытую мадэль распазнавання маўлення на 2 млрд параметраў — і версію Nano на 450 млн параметраў, якая працуе на спажывецкіх прыладах. Абедзве падтрымліваюць 14 моў, самі вызначаюць мову маўлення і ставяць часавыя меткі для кожнага слова без асобнай мадэлі выраўноўвання. Cohere заяўляе сярэдні ўзровень памылак у словах 4,39% на англамоўных тэстах і называе Transcribe 2 лепшай адкрытай мадэллю ў рэйтынгу распазнавання маўлення Hugging Face. Ліцэнзія Apache 2.0 дазваляе расшыфроўваць аўдыя на ўласных серверах."
+    },
+    {
+     "h": "DatologyAI прыцягнула $100 млн пры ацэнцы ў $1 млрд"
+    },
+    {
+     "p": "DatologyAI, якая адбірае і генеруе навучальныя даныя для ўласных AI-мадэлей, закрыла раўнд Series B на $100 млн пад кіраўніцтвам Bain Capital Ventures і NEA; кампанія ацэнена ў $1 млрд. Яе софт дапамагае прадпрыемствам навучаць мадэлі, якія яны цалкам кантралююць. Паводле CEO Ari Morcos, рэгулярная выручка вырасла з крыху менш за $3 млн у пачатку года да больш чым $30 млн. Інвестары робяць стаўку на тое, што каштоўнасць карпаратыўнага AI вызначае якасць даных, а не толькі памер мадэлі."
+    },
+    {
+     "h": "Што гэта значыць для бізнесу"
+    },
+    {
+     "p": "Тры практычныя высновы для каманд, якія плануюць AI-агентаў. Па-першае, не прывязвайце памяць і працэсы агентаў да аднаго пастаўшчыка: удакладніце, як экспартаваць даныя і якія адкрытыя стандарты падтрымліваюцца. Па-другое, моцныя адкрытыя мадэлі накшталт Transcribe 2 дазваляюць апрацоўваць званкі і нарады на ўласнай інфраструктуры, што спрашчае выкананне патрабаванняў да прыватнасці. Па-трэцяе, чыстыя і апісаныя ўнутраныя даныя важаць не менш за выбар мадэлі. У VA Corporation мы выкарыстоўваем гэтыя пункты як чэк-ліст пры праектаванні агентаў."
+    }
+   ]
+  },
+  "ka": {
+   "title": "AI დაიჯესტი: Big Tech აგენტების მონაცემებზე, Cohere Transcribe 2, DatologyAI",
+   "desc": "Nvidia, Microsoft, OpenAI და Notion აგენტების მონაცემთა გაცვლის ჯგუფს ქმნიან, Cohere ხსნის Transcribe 2-ს, DatologyAI იზიდავს $100 მლნ-ს.",
+   "body": [
+    {
+     "h": "Nvidia, Microsoft, OpenAI და Notion აგენტების მონაცემებზე ერთიანდებიან"
+    },
+    {
+     "p": "როგორც Bloomberg იტყობინება, Nvidia, Microsoft, OpenAI და Notion ქმნიან კონსორციუმს, რათა სხვადასხვა მომწოდებლის AI აგენტებმა მონაცემებისა და კონტექსტის გაცვლა შეძლონ. ინიციატივა, როგორც იტყობინებიან, Notion-ში დაიწყო, რომელმაც Microsoft შემოიერთა, ჯგუფმა კი წერილი გაავრცელა, რომლითაც სხვა კომპანიებს იწვევს შეუერთდნენ ან თავსებადობის API-ით დაუკავშირდნენ. მონაწილეები მხარს დაუჭერენ ახალ და არსებულ სტანდარტებს უნარების, მეხსიერებისა და პლაგინების აგენტებს შორის გადასატანად. თუ ეს გამოვა, აგენტების კომბინირება ინსტრუქციების ყოველ ჯერზე გამეორების გარეშე იქნება შესაძლებელი."
+    },
+    {
+     "h": "Cohere-მა Transcribe 2 და კომპაქტური Nano მოდელი გამოუშვა"
+    },
+    {
+     "p": "კანადურმა კომპანიამ Cohere წარადგინა Transcribe 2 — მეტყველების ამოცნობის ღია მოდელი 2 მილიარდი პარამეტრით — და Nano ვერსია 450 მილიონი პარამეტრით, რომელიც სამომხმარებლო მოწყობილობებზე მუშაობს. ორივე 14 ენას უჭერს მხარს, ავტომატურად ცნობს სალაპარაკო ენას და თითოეულ სიტყვას დროის ნიშნულს ანიჭებს ცალკე გასწორების მოდელის გარეშე. Cohere-ის მონაცემებით, ინგლისურ ტესტებზე სიტყვების შეცდომის საშუალო მაჩვენებელი 4,39%-ია, ხოლო Transcribe 2 საუკეთესო ღია მოდელია მეტყველების რეიტინგში, რომელსაც Hugging Face აწარმოებს. Apache 2.0 ლიცენზია აუდიოს საკუთარ სერვერებზე ტრანსკრიფციის საშუალებას იძლევა."
+    },
+    {
+     "h": "DatologyAI-მ $100 მილიონი მოიზიდა $1 მილიარდის შეფასებით"
+    },
+    {
+     "p": "სტარტაპმა DatologyAI, რომელიც საკუთარი AI მოდელებისთვის სასწავლო მონაცემებს არჩევს და ქმნის, დახურა $100 მილიონის Series B რაუნდი, რომელსაც Bain Capital Ventures და NEA ხელმძღვანელობდნენ; კომპანია $1 მილიარდად შეფასდა. მისი პროგრამა საწარმოებს ეხმარება, გაწვრთნან მოდელები, რომლებსაც სრულად აკონტროლებენ. აღმასრულებელი დირექტორის Ari Morcos-ის თქმით, განმეორებადი შემოსავალი წლის დასაწყისის $3 მილიონზე ოდნავ ნაკლებიდან $30 მილიონზე მეტამდე გაიზარდა. ინვესტორები ფსონს დებენ, რომ კორპორატიული AI-ის ღირებულებას მონაცემთა ხარისხი განსაზღვრავს და არა მხოლოდ მოდელის ზომა."
+    },
+    {
+     "h": "რას ნიშნავს ეს ბიზნესისთვის"
+    },
+    {
+     "p": "სამი პრაქტიკული დასკვნა გუნდებისთვის, რომლებიც AI აგენტებს გეგმავენ. პირველი: ნუ მიაბამთ აგენტების მეხსიერებასა და პროცესებს ერთ მომწოდებელს — გაარკვიეთ, როგორ ხდება მონაცემების ექსპორტი და რომელ ღია სტანდარტებს უჭერს მხარს. მეორე: ძლიერი ღია მოდელები, როგორიცაა Transcribe 2, ზარებისა და შეხვედრების საკუთარ ინფრასტრუქტურაზე დამუშავებას რეალურს ხდის, რაც კონფიდენციალურობის მოთხოვნების დაცვას ამარტივებს. მესამე: სუფთა და დოკუმენტირებული შიდა მონაცემები ისევე მნიშვნელოვანია, როგორც მოდელის არჩევანი. VA Corporation-ში ამ პუნქტებს აგენტების დაპროექტებისას საკონტროლო სიად ვიყენებთ."
+    }
+   ]
+  },
+  "hy": {
+   "title": "AI ամփոփում. Big Tech-ը՝ գործակալների տվյալների շուրջ, Cohere Transcribe 2, DatologyAI",
+   "desc": "Nvidia, Microsoft, OpenAI և Notion ստեղծում են գործակալների տվյալների փոխանակման խումբ, Cohere-ը բացում է Transcribe 2-ը, DatologyAI-ը՝ $100 մլն։",
+   "body": [
+    {
+     "h": "Nvidia, Microsoft, OpenAI և Notion միավորվում են գործակալների տվյալների շուրջ"
+    },
+    {
+     "p": "Ինչպես հաղորդում է Bloomberg գործակալությունը, Nvidia, Microsoft, OpenAI և Notion ընկերությունները կոնսորցիում են ստեղծում, որպեսզի տարբեր մատակարարների AI գործակալները կարողանան փոխանակել տվյալներ և համատեքստ։ Նախաձեռնությունը, ըստ հաղորդումների, սկսվել է Notion-ում, որը ներգրավել է Microsoft-ին, իսկ խումբը նամակ է տարածել՝ հրավիրելով այլ ընկերությունների միանալ կամ կապվել համատեղելիության API-ով։ Մասնակիցները կաջակցեն նոր և գոյություն ունեցող ստանդարտներին՝ հմտությունները, հիշողությունը և պլագինները գործակալների միջև տեղափոխելու համար։ Եթե դա աշխատի, գործակալները հնարավոր կլինի համադրել՝ առանց ամեն անգամ հրահանգները կրկնելու։"
+    },
+    {
+     "h": "Cohere-ը թողարկել է Transcribe 2-ը և կոմպակտ Nano մոդելը"
+    },
+    {
+     "p": "Կանադական Cohere ընկերությունը ներկայացրել է Transcribe 2 մոդելը՝ խոսքի ճանաչման բաց մոդել 2 միլիարդ պարամետրով, ինչպես նաև Nano տարբերակը՝ 450 միլիոն պարամետրով, որն աշխատում է սպառողական սարքերի վրա։ Երկուսն էլ աջակցում են 14 լեզու, ինքնաշխատ որոշում են խոսքի լեզուն և յուրաքանչյուր բառին ժամանակային նշիչ են ավելացնում՝ առանց առանձին հավասարեցման մոդելի։ Cohere-ի տվյալներով՝ անգլերեն թեստերում բառերի սխալի միջին ցուցանիշը 4,39% է, իսկ Transcribe 2-ը լավագույն բաց մոդելն է Hugging Face հարթակի խոսքի վարկանիշում։ Apache 2.0 լիցենզիան թույլ է տալիս աուդիոն վերծանել սեփական սերվերների վրա։"
+    },
+    {
+     "h": "DatologyAI-ը ներգրավել է $100 միլիոն՝ $1 միլիարդ գնահատմամբ"
+    },
+    {
+     "p": "DatologyAI ընկերությունը, որն ընտրում և ստեղծում է ուսուցման տվյալներ սեփական AI մոդելների համար, փակել է $100 միլիոնի Series B ռաունդ՝ Bain Capital Ventures և NEA ֆոնդերի գլխավորությամբ, և ընկերությունը գնահատվել է $1 միլիարդ։ Նրա ծրագիրն օգնում է ձեռնարկություններին ուսուցանել մոդելներ, որոնք նրանք լիովին վերահսկում են։ Գործադիր տնօրեն Ari Morcos-ի խոսքով՝ կրկնվող եկամուտը տարեսկզբի $3 միլիոնից մի փոքր պակասից աճել է մինչև ավելի քան $30 միլիոն։ Ներդրողները խաղադրույք են անում, որ կորպորատիվ AI-ի արժեքը որոշում է տվյալների որակը, ոչ միայն մոդելի չափը։"
+    },
+    {
+     "h": "Ինչ է սա նշանակում բիզնեսի համար"
+    },
+    {
+     "p": "Երեք գործնական դաս AI գործակալներ պլանավորող թիմերի համար։ Առաջին՝ մի կապեք գործակալների հիշողությունն ու գործընթացները մեկ մատակարարի հետ. պարզեք, թե ինչպես արտահանել տվյալները և որ բաց ստանդարտներն են աջակցվում։ Երկրորդ՝ Transcribe 2-ի նման ուժեղ բաց մոդելները իրատեսական են դարձնում զանգերի և հանդիպումների մշակումը սեփական ենթակառուցվածքում, ինչը հեշտացնում է գաղտնիության պահանջների կատարումը։ Երրորդ՝ մաքուր և փաստաթղթավորված ներքին տվյալները նույնքան կարևոր են, որքան մոդելի ընտրությունը։ VA Corporation-ում մենք այս կետերն օգտագործում ենք որպես ստուգաթերթ՝ գործակալներ նախագծելիս։"
+    }
+   ]
+  }
+ },
+ "links": {
+  "Transcribe 2": "https://docs.cohere.com/docs/transcribe"
+ }
+}
