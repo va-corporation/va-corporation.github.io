@@ -1,0 +1,376 @@
+{
+ "date": "2026-12-09",
+ "slug": "nano-banana-3-microsoft-ai-safety-law-nyt-grok",
+ "sources": [
+  {
+   "name": "Google",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+  },
+  {
+   "name": "Google",
+   "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+  },
+  {
+   "name": "TechCrunch",
+   "title": "Google's new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
+   "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+  },
+  {
+   "name": "TechCrunch",
+   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+   "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+  },
+  {
+   "name": "StockAnalysis",
+   "title": "Microsoft asks Congress for AI safety law, with legal limits on most dangerous capabilities",
+   "url": "https://stockanalysis.com/news/microsoft-asks-congress-ai-safety-law/"
+  },
+  {
+   "name": "TechCrunch",
+   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+   "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+  },
+  {
+   "name": "OpenClassActions",
+   "title": "New York Times Sues SpaceX's AI Unit Over Grok",
+   "url": "https://openclassactions.com/news/new-york-times-spacexsi-grok-ai-copyright-lawsuit.php"
+  }
+ ],
+ "i18n": {
+  "en": {
+   "title": "AI digest: Nano Banana 3 adds layers, Microsoft seeks AI law, NYT sues over Grok",
+   "desc": "Google's Nano Banana 3 turns images into editable layers, Microsoft asks for a US AI safety law in 2027, and The New York Times sues over Grok.",
+   "body": [
+    {
+     "h": "Google's Nano Banana 3 turns pictures into editable layers"
+    },
+    {
+     "p": "On December 8 Google began rolling out Nano Banana 3, its newest image model, in the Gemini app, Google Search, its office apps for paid subscribers and the Gemini API. The model splits a flat picture into layers for background, objects and text, fills in hidden areas, creates transparent backgrounds, recolors elements by hex code and exports vector files with editable text. Every image carries an invisible watermark and provenance data; Google says its Nano Banana models have produced over 50 billion images. AI images thus become editable design files that follow brand rules instead of being regenerated."
+    },
+    {
+     "h": "Microsoft asks US lawmakers for an AI safety law in 2027"
+    },
+    {
+     "p": "Microsoft president Brad Smith published a five-step plan on December 8 calling for a US frontier AI safety law in the first half of 2027. It covers legal limits on the most dangerous capabilities, pre-release government testing of top models, power to halt or delay a model judged too dangerous, and know-your-customer checks for cloud providers. According to Microsoft, smaller developers and open-weight models would be spared the strictest rules; CEO Satya Nadella backed the plan publicly. A major cloud provider is asking for rules that would also bind itself."
+    },
+    {
+     "h": "The New York Times sues SpaceX's AI unit over Grok"
+    },
+    {
+     "p": "The New York Times filed a copyright lawsuit on December 7 in a Northern California federal court against the SpaceX company that develops Grok. It claims the chatbot was trained on millions of Times articles and that its answers can bypass the paywall, and seeks damages, a ban on further use and the destruction of models built with its content. The company had not commented at the time of reporting; the paper already has similar cases against OpenAI, Microsoft and Perplexity. Training-data questions remain legally open."
+    },
+    {
+     "h": "What it means for business"
+    },
+    {
+     "p": "First, ask AI vendors where their training data comes from and whether they protect customers against copyright claims. Second, prepare for stricter rules now: keep a list of your AI agents, log what they do and leave key decisions to people. Third, test image models such as Nano Banana 3 on real marketing tasks with your brand guide and human review before wider use. At VA Corporation we build AI agents the same way: start small, measure results, then automate more."
+    }
+   ]
+  },
+  "de": {
+   "title": "KI-Digest: Nano Banana 3 mit Ebenen, Microsoft will KI-Gesetz, NYT verklagt Grok-Firma",
+   "desc": "Nano Banana 3 von Google zerlegt Bilder in Ebenen, Microsoft fordert ein US-KI-Sicherheitsgesetz für 2027, und die New York Times klagt wegen Grok.",
+   "body": [
+    {
+     "h": "Googles Nano Banana 3 macht Bilder zu bearbeitbaren Ebenen"
+    },
+    {
+     "p": "Seit dem 8. Dezember verteilt Google Nano Banana 3, die neueste Version seines Bildmodells, in der Gemini-App und in Google Search, in den Office-Apps für zahlende Abonnenten sowie für Entwickler über die Gemini API. Das Modell zerlegt ein flaches Bild in Ebenen für Hintergrund, Objekte und Text, ergänzt verdeckte Bereiche, erzeugt transparente Hintergründe, färbt Elemente per Hex-Code um und exportiert Vektordateien mit bearbeitbarem Text. Jedes Bild erhält ein unsichtbares Wasserzeichen und Herkunftsdaten; laut Google haben die Nano-Banana-Modelle bereits mehr als 50 Milliarden Bilder erzeugt. Wichtig ist das, weil KI-Bilder so zu echten Designdateien werden, die sich an Markenvorgaben anpassen lassen, statt jedes Mal neu generiert zu werden."
+    },
+    {
+     "h": "Microsoft fordert ein US-Gesetz zur KI-Sicherheit für 2027"
+    },
+    {
+     "p": "Microsoft-Präsident Brad Smith hat am 8. Dezember einen Fünf-Punkte-Plan veröffentlicht und ein US-Gesetz zur Sicherheit von Frontier-KI im ersten Halbjahr 2027 gefordert. Vorgesehen sind gesetzliche Grenzen für die gefährlichsten Fähigkeiten, staatliche Tests der fortschrittlichsten Modelle vor der Veröffentlichung, die Befugnis, ein zu gefährliches Modell zu stoppen oder zu verzögern, sowie Kundenprüfungen bei Cloud-Anbietern. Kleinere Entwickler und Open-Weight-Modelle sollen nach Angaben von Microsoft von den strengsten Regeln ausgenommen sein; CEO Satya Nadella unterstützte den Plan öffentlich. Bemerkenswert ist, dass einer der größten Cloud-Anbieter Regeln verlangt, die auch sein eigenes Geschäft betreffen würden."
+    },
+    {
+     "h": "Die New York Times verklagt die KI-Sparte von SpaceX wegen Grok"
+    },
+    {
+     "p": "The New York Times hat am 7. Dezember vor einem Bundesgericht in Nordkalifornien Klage wegen Urheberrechtsverletzung gegen die Firma aus dem Konzern von SpaceX eingereicht, die Grok entwickelt. Die Zeitung wirft vor, der Chatbot sei mit Millionen ihrer Artikel trainiert worden und seine Antworten umgingen die Paywall; gefordert werden Schadenersatz, ein Nutzungsverbot und die Vernichtung von Modellen mit ihren Inhalten. Das Unternehmen äußerte sich zunächst nicht, und die Zeitung führt bereits ähnliche Verfahren gegen OpenAI, Microsoft und Perplexity. Für alle, die auf KI-Modellen aufbauen, zeigt der Fall, dass Fragen zu Trainingsdaten rechtlich weiter offen sind."
+    },
+    {
+     "h": "Was das für Unternehmen bedeutet"
+    },
+    {
+     "p": "Daraus ergeben sich drei praktische Schritte. Erstens: Fragen Sie KI-Anbieter, woher ihre Trainingsdaten stammen und ob sie Kunden gegen Urheberrechtsansprüche absichern. Zweitens: Bereiten Sie sich schon jetzt auf strengere Regeln vor – führen Sie eine Liste Ihrer KI-Agenten, protokollieren Sie ihre Aktionen und lassen Sie wichtige Entscheidungen bei Menschen. Drittens: Testen Sie Bildmodelle wie Nano Banana 3 an echten Marketingaufgaben mit Ihrem Markenleitfaden und menschlicher Prüfung, bevor Sie sie breit einsetzen. Bei VA Corporation gehen wir beim Bau von KI-Agenten genauso vor: klein anfangen, Ergebnisse messen, dann weiter automatisieren."
+    }
+   ]
+  },
+  "es": {
+   "title": "Resumen IA: Nano Banana 3 con capas, Microsoft pide ley de IA, NYT demanda por Grok",
+   "desc": "Nano Banana 3 de Google divide imágenes en capas, Microsoft pide una ley de seguridad de IA en EE. UU. para 2027 y The New York Times demanda por Grok.",
+   "body": [
+    {
+     "h": "Nano Banana 3 de Google convierte imágenes en capas editables"
+    },
+    {
+     "p": "El 8 de diciembre Google empezó a desplegar Nano Banana 3, la nueva versión de su modelo de imagen, en la app Gemini y en Google Search, en sus aplicaciones de oficina para suscriptores de pago y para desarrolladores a través de la Gemini API. El modelo separa una imagen plana en capas de fondo, objetos y texto, rellena las zonas ocultas, crea fondos transparentes, cambia colores por código hexadecimal y exporta archivos vectoriales con texto editable. Cada imagen lleva una marca de agua invisible y datos de procedencia, y Google afirma que sus modelos Nano Banana ya han generado más de 50.000 millones de imágenes. Es relevante porque las imágenes generadas pasan a ser archivos de diseño reales que se ajustan a las normas de marca en lugar de rehacerse desde cero."
+    },
+    {
+     "h": "Microsoft pide a los legisladores de EE. UU. una ley de seguridad de IA en 2027"
+    },
+    {
+     "p": "El presidente de Microsoft, Brad Smith, publicó el 8 de diciembre un plan de cinco pasos que reclama una ley estadounidense sobre la seguridad de la IA de frontera en el primer semestre de 2027. Incluye límites legales a las capacidades más peligrosas, pruebas gubernamentales de los modelos más avanzados antes de su lanzamiento, la facultad de detener o retrasar un modelo considerado demasiado peligroso y la verificación de clientes por parte de los proveedores de nube. Según Microsoft, los desarrolladores pequeños y los modelos de pesos abiertos quedarían fuera de las normas más estrictas, y su CEO, Satya Nadella, respaldó el plan en público. Resulta significativo que uno de los mayores proveedores de nube pida reglas que también afectarían a su propio negocio."
+    },
+    {
+     "h": "The New York Times demanda a la unidad de IA de SpaceX por Grok"
+    },
+    {
+     "p": "The New York Times presentó el 7 de diciembre una demanda por derechos de autor ante un tribunal federal del norte de California contra la empresa de SpaceX que desarrolla Grok. Sostiene que el chatbot se entrenó con millones de artículos del diario y que sus respuestas pueden saltarse el muro de pago; pide daños, la prohibición de seguir usando su contenido y la destrucción de los modelos creados con él. La compañía no había hecho comentarios en el momento de la publicación, y el periódico ya mantiene casos similares contra OpenAI, Microsoft y Perplexity. Para quien construye sobre modelos de IA, el caso recuerda que las dudas legales sobre los datos de entrenamiento siguen abiertas."
+    },
+    {
+     "h": "Qué significa para las empresas"
+    },
+    {
+     "p": "De estas noticias se desprenden tres pasos prácticos. Primero, al elegir herramientas de IA, pregunte a los proveedores de dónde proceden sus datos de entrenamiento y si protegen a sus clientes frente a reclamaciones de derechos de autor. Segundo, prepárese ya para normas más estrictas: mantenga una lista de los agentes de IA que utiliza, registre lo que hacen y deje las decisiones importantes en manos de personas. Tercero, pruebe modelos de imagen como Nano Banana 3 en tareas reales de marketing con su guía de marca y revisión humana antes de extender su uso. En VA Corporation seguimos el mismo camino al crear agentes de IA: empezar en pequeño, medir resultados y luego automatizar más."
+    }
+   ]
+  },
+  "it": {
+   "title": "Digest IA: Nano Banana 3 a livelli, Microsoft vuole legge sull'IA, NYT contro Grok",
+   "desc": "Nano Banana 3 di Google divide le immagini in livelli, Microsoft chiede una legge USA sulla sicurezza dell'IA nel 2027 e il New York Times fa causa per Grok.",
+   "body": [
+    {
+     "h": "Nano Banana 3 di Google trasforma le immagini in livelli modificabili"
+    },
+    {
+     "p": "L'8 dicembre Google ha iniziato a distribuire Nano Banana 3, la nuova versione del suo modello di immagini, nell'app Gemini e in Google Search, nelle app per l'ufficio per gli abbonati a pagamento e per gli sviluppatori tramite la Gemini API. Il modello separa un'immagine piatta in livelli per sfondo, oggetti e testo, ricostruisce le parti nascoste, crea sfondi trasparenti, ricolora gli elementi tramite codice esadecimale ed esporta file vettoriali con testo modificabile. Ogni immagine riceve una filigrana invisibile e dati sulla provenienza, e secondo Google i modelli Nano Banana hanno già prodotto oltre 50 miliardi di immagini. È importante perché le immagini generate diventano veri file di design che rispettano le regole del marchio invece di essere rifatte da zero."
+    },
+    {
+     "h": "Microsoft chiede ai legislatori USA una legge sulla sicurezza dell'IA nel 2027"
+    },
+    {
+     "p": "Il presidente di Microsoft, Brad Smith, ha pubblicato l'8 dicembre un piano in cinque punti che chiede una legge statunitense sulla sicurezza dell'IA di frontiera entro la prima metà del 2027. Il piano prevede limiti legali alle capacità più pericolose, test governativi dei modelli più avanzati prima del rilascio, il potere di fermare o ritardare un modello ritenuto troppo pericoloso e verifiche sui clienti da parte dei fornitori cloud. Secondo Microsoft, gli sviluppatori più piccoli e i modelli open-weight sarebbero esclusi dalle regole più severe, e il CEO Satya Nadella ha sostenuto pubblicamente la proposta. È un segnale rilevante che uno dei maggiori fornitori cloud chieda regole che varrebbero anche per il proprio business."
+    },
+    {
+     "h": "Il New York Times fa causa alla divisione IA di SpaceX per Grok"
+    },
+    {
+     "p": "The New York Times ha depositato il 7 dicembre, presso un tribunale federale della California settentrionale, una causa per violazione del copyright contro la società di SpaceX che sviluppa Grok. Secondo l'accusa, il chatbot è stato addestrato su milioni di articoli del giornale e le sue risposte possono aggirare il paywall; il quotidiano chiede risarcimenti, il divieto di ulteriore utilizzo e la distruzione dei modelli costruiti con i suoi contenuti. L'azienda non aveva commentato al momento della notizia, e il giornale ha già cause simili contro OpenAI, Microsoft e Perplexity. Per chi costruisce su modelli di IA, il caso ricorda che le questioni legali sui dati di addestramento restano aperte."
+    },
+    {
+     "h": "Cosa significa per le aziende"
+    },
+    {
+     "p": "Da queste notizie derivano tre passi pratici. Primo: quando scegliete strumenti di IA, chiedete ai fornitori da dove provengono i dati di addestramento e se tutelano i clienti da contestazioni sul copyright. Secondo: preparatevi fin da ora a regole più severe, tenendo un elenco degli agenti IA in uso, registrando le loro azioni e lasciando le decisioni importanti alle persone. Terzo: provate modelli di immagini come Nano Banana 3 su attività di marketing reali, con le linee guida del marchio e una revisione umana, prima di estenderne l'uso. In VA Corporation seguiamo lo stesso metodo quando sviluppiamo agenti IA: partire in piccolo, misurare i risultati e poi automatizzare di più."
+    }
+   ]
+  },
+  "fr": {
+   "title": "Digest IA : Nano Banana 3 en calques, Microsoft veut une loi IA, le NYT attaque pour Grok",
+   "desc": "Nano Banana 3 de Google découpe les images en calques, Microsoft réclame une loi américaine sur la sûreté de l'IA en 2027, le New York Times attaque pour Grok.",
+   "body": [
+    {
+     "h": "Nano Banana 3 de Google transforme les images en calques modifiables"
+    },
+    {
+     "p": "Le 8 décembre, Google a commencé à déployer Nano Banana 3, la nouvelle version de son modèle d'images, dans l'application Gemini et dans Google Search, dans ses applications bureautiques pour les abonnés payants et pour les développeurs via la Gemini API. Le modèle sépare une image plate en calques pour l'arrière-plan, les objets et le texte, reconstitue les zones masquées, crée des fonds transparents, recolore des éléments par code hexadécimal et exporte des fichiers vectoriels au texte modifiable. Chaque image reçoit un filigrane invisible et des données de provenance, et Google affirme que ses modèles Nano Banana ont déjà produit plus de 50 milliards d'images. C'est important, car les images générées deviennent de vrais fichiers de design qui respectent la charte de marque au lieu d'être recréées de zéro."
+    },
+    {
+     "h": "Microsoft demande aux élus américains une loi sur la sûreté de l'IA en 2027"
+    },
+    {
+     "p": "Le président de Microsoft, Brad Smith, a publié le 8 décembre un plan en cinq étapes appelant à une loi américaine sur la sûreté de l'IA de pointe au premier semestre 2027. Il prévoit des limites légales pour les capacités les plus dangereuses, des tests gouvernementaux des modèles les plus avancés avant leur sortie, le pouvoir de stopper ou de retarder un modèle jugé trop dangereux et des contrôles « connaître son client » pour les fournisseurs de cloud. Selon Microsoft, les petits développeurs et les modèles à poids ouverts échapperaient aux règles les plus strictes, et le PDG Satya Nadella a soutenu publiquement le plan. Il est notable qu'un des plus grands fournisseurs de cloud réclame des règles qui s'appliqueraient aussi à sa propre activité."
+    },
+    {
+     "h": "Le New York Times poursuit la branche IA de SpaceX à cause de Grok"
+    },
+    {
+     "p": "The New York Times a déposé le 7 décembre, devant un tribunal fédéral du nord de la Californie, une plainte pour violation du droit d'auteur contre la société de SpaceX qui développe Grok. Le journal affirme que le chatbot a été entraîné sur des millions de ses articles et que ses réponses peuvent contourner le paywall ; il réclame des dommages, l'interdiction de poursuivre cet usage et la destruction des modèles construits avec ses contenus. L'entreprise ne s'était pas exprimée au moment des faits, et le quotidien mène déjà des procédures similaires contre OpenAI, Microsoft et Perplexity. Pour tous ceux qui s'appuient sur des modèles d'IA, l'affaire rappelle que la question des données d'entraînement reste juridiquement ouverte."
+    },
+    {
+     "h": "Ce que cela signifie pour les entreprises"
+    },
+    {
+     "p": "Trois actions concrètes découlent de ces nouvelles. D'abord, lorsque vous choisissez des outils d'IA, demandez aux fournisseurs d'où viennent leurs données d'entraînement et s'ils protègent leurs clients contre les réclamations liées au droit d'auteur. Ensuite, préparez-vous dès maintenant à des règles plus strictes : tenez une liste de vos agents IA, journalisez leurs actions et laissez les décisions importantes aux humains. Enfin, testez des modèles d'images comme Nano Banana 3 sur de vraies tâches marketing, avec votre charte graphique et une relecture humaine, avant de les généraliser. Chez VA Corporation, nous suivons la même démarche pour créer des agents IA : commencer petit, mesurer, puis automatiser davantage."
+    }
+   ]
+  },
+  "pl": {
+   "title": "Przegląd AI: Nano Banana 3 z warstwami, Microsoft chce ustawy o AI, NYT pozywa ws. Grok",
+   "desc": "Nano Banana 3 od Google dzieli obrazy na warstwy, Microsoft chce w USA ustawy o bezpieczeństwie AI w 2027 r., a The New York Times pozywa w sprawie Grok.",
+   "body": [
+    {
+     "h": "Nano Banana 3 od Google zamienia obrazy w edytowalne warstwy"
+    },
+    {
+     "p": "8 grudnia Google zaczął udostępniać Nano Banana 3, najnowszą wersję swojego modelu do obrazów, w aplikacji Gemini i w Google Search, w aplikacjach biurowych dla płacących subskrybentów oraz programistom przez Gemini API. Model dzieli płaski obraz na osobne warstwy tła, obiektów i tekstu, uzupełnia zasłonięte fragmenty, tworzy przezroczyste tła, zmienia kolory według kodu hex i eksportuje pliki wektorowe z edytowalnym tekstem. Każdy obraz dostaje niewidoczny znak wodny i dane o pochodzeniu, a według Google modele Nano Banana wygenerowały już ponad 50 mld obrazów. To ważne, bo wygenerowane grafiki stają się prawdziwymi plikami projektowymi, które można dopasować do zasad marki zamiast tworzyć je od nowa."
+    },
+    {
+     "h": "Microsoft prosi amerykańskich ustawodawców o ustawę o bezpieczeństwie AI w 2027 r."
+    },
+    {
+     "p": "Prezes Microsoft Brad Smith opublikował 8 grudnia pięciopunktowy plan, w którym wzywa do przyjęcia w USA ustawy o bezpieczeństwie najbardziej zaawansowanej AI w pierwszej połowie 2027 r. Plan obejmuje prawne limity dla najgroźniejszych możliwości, rządowe testy najbardziej zaawansowanych modeli przed premierą, uprawnienie do wstrzymania lub opóźnienia modelu uznanego za zbyt niebezpieczny oraz weryfikację klientów przez dostawców chmury. Według Microsoft mniejsi twórcy i modele z otwartymi wagami byliby wyłączeni z najsurowszych zasad, a CEO Satya Nadella publicznie poparł propozycję. To wyraźny sygnał, gdy jeden z największych dostawców chmury sam domaga się reguł, które objęłyby także jego biznes."
+    },
+    {
+     "h": "The New York Times pozywa dział AI firmy SpaceX w sprawie Grok"
+    },
+    {
+     "p": "The New York Times złożył 7 grudnia w sądzie federalnym w północnej Kalifornii pozew o naruszenie praw autorskich przeciwko spółce SpaceX, która rozwija Grok. Gazeta twierdzi, że chatbot był trenowany na milionach jej artykułów, a jego odpowiedzi pozwalają obejść paywall; domaga się odszkodowania, zakazu dalszego wykorzystywania treści i zniszczenia modeli zbudowanych na jej materiałach. Firma nie skomentowała sprawy w chwili publikacji, a dziennik prowadzi już podobne spory z OpenAI, Microsoft i Perplexity. Dla wszystkich, którzy budują na modelach AI, to przypomnienie, że kwestie prawne wokół danych treningowych wciąż są otwarte."
+    },
+    {
+     "h": "Co to oznacza dla biznesu"
+    },
+    {
+     "p": "Z tych wiadomości wynikają trzy praktyczne kroki. Po pierwsze, wybierając narzędzia AI, pytaj dostawców, skąd pochodzą ich dane treningowe i czy chronią klientów przed roszczeniami z tytułu praw autorskich. Po drugie, przygotuj się już teraz na surowsze przepisy: prowadź listę używanych agentów AI, rejestruj ich działania i zostaw ważne decyzje ludziom. Po trzecie, przetestuj modele graficzne, takie jak Nano Banana 3, na realnych zadaniach marketingowych z księgą znaku i ludzką kontrolą, zanim wdrożysz je szerzej. W VA Corporation tak samo budujemy agentów AI: zaczynamy od małej skali, mierzymy efekty, a potem automatyzujemy więcej."
+    }
+   ]
+  },
+  "uk": {
+   "title": "AI-дайджест: шари в Nano Banana 3, Microsoft хоче закон про ШІ, NYT судиться через Grok",
+   "desc": "Nano Banana 3 від Google ділить зображення на шари, Microsoft просить закон США про безпеку ШІ у 2027 році, а The New York Times судиться через Grok.",
+   "body": [
+    {
+     "h": "Nano Banana 3 від Google перетворює зображення на редаговані шари"
+    },
+    {
+     "p": "8 грудня Google почала розгортати Nano Banana 3 — нову версію своєї моделі для зображень — у застосунку Gemini та в Google Search, в офісних застосунках для платних передплатників і для розробників через Gemini API. Модель розділяє пласке зображення на окремі шари фону, об'єктів і тексту, домальовує приховані ділянки, створює прозорий фон, змінює кольори за hex-кодом і експортує векторні файли з редагованим текстом. Кожне зображення отримує невидимий водяний знак і дані про походження, а за словами Google, моделі Nano Banana вже створили понад 50 млрд зображень. Це важливо, бо згенеровані картинки стають справжніми дизайн-файлами, які можна підлаштувати під правила бренду, а не створювати заново."
+    },
+    {
+     "h": "Microsoft просить американських законодавців ухвалити закон про безпеку ШІ у 2027 році"
+    },
+    {
+     "p": "Президент Microsoft Бред Сміт (Brad Smith) 8 грудня опублікував план із п'яти кроків і закликав ухвалити в США закон про безпеку передового ШІ в першій половині 2027 року. План передбачає законодавчі обмеження найнебезпечніших можливостей, державне тестування найсучасніших моделей до релізу, право зупинити або відкласти модель, визнану надто небезпечною, а також перевірку клієнтів хмарними провайдерами. За словами Microsoft, менших розробників і моделі з відкритими вагами не торкнуться найсуворіші правила, а CEO Satya Nadella публічно підтримав план. Помітно, що один із найбільших хмарних провайдерів сам просить правил, які стосуватимуться і його власного бізнесу."
+    },
+    {
+     "h": "The New York Times подала позов проти AI-підрозділу SpaceX через Grok"
+    },
+    {
+     "p": "The New York Times 7 грудня подала до федерального суду Північної Каліфорнії позов про порушення авторських прав проти компанії SpaceX, яка розробляє Grok. Газета стверджує, що чат-бота навчали на мільйонах її статей, а його відповіді дають змогу обійти пейвол; вона вимагає компенсації, заборони подальшого використання і знищення моделей, створених на її матеріалах. На момент публікації компанія не коментувала позов, а видання вже має схожі справи проти OpenAI, Microsoft і Perplexity. Для всіх, хто будує продукти на моделях ШІ, це нагадування, що юридичні питання щодо навчальних даних досі відкриті."
+    },
+    {
+     "h": "Що це означає для бізнесу"
+    },
+    {
+     "p": "З цих новин випливають три практичні кроки. По-перше, обираючи AI-інструменти, питайте постачальників, звідки їхні навчальні дані та чи захищають вони клієнтів від претензій щодо авторських прав. По-друге, готуйтеся до суворіших правил уже зараз: ведіть перелік AI-агентів, логуйте їхні дії й залишайте важливі рішення за людьми. По-третє, тестуйте моделі зображень на кшталт Nano Banana 3 на реальних маркетингових задачах із брендбуком і перевіркою людиною, перш ніж масштабувати. У VA Corporation ми так само будуємо AI-агентів: починаємо з малого, вимірюємо результат, а потім автоматизуємо більше."
+    }
+   ]
+  },
+  "ru": {
+   "title": "ИИ-дайджест: слои в Nano Banana 3, Microsoft просит закон об ИИ, NYT судится из-за Grok",
+   "desc": "Nano Banana 3 от Google делит изображения на слои, Microsoft просит закон США о безопасности ИИ в 2027 году, а The New York Times подала иск из-за Grok.",
+   "body": [
+    {
+     "h": "Nano Banana 3 от Google превращает картинки в редактируемые слои"
+    },
+    {
+     "p": "8 декабря Google начала выкатывать Nano Banana 3 — новую версию своей модели для изображений — в приложении Gemini и в Google Search, в офисных приложениях для платных подписчиков и для разработчиков через Gemini API. Модель раскладывает плоскую картинку на отдельные слои фона, объектов и текста, дорисовывает скрытые участки, делает прозрачный фон, перекрашивает элементы по hex-коду и экспортирует векторные файлы с редактируемым текстом. Каждое изображение получает невидимый водяной знак и данные о происхождении, а по словам Google, модели Nano Banana уже создали более 50 млрд изображений. Это важно, потому что сгенерированные картинки становятся полноценными дизайн-файлами, которые можно подогнать под правила бренда, а не генерировать заново."
+    },
+    {
+     "h": "Microsoft просит американских законодателей принять закон о безопасности ИИ в 2027 году"
+    },
+    {
+     "p": "Президент Microsoft Брэд Смит (Brad Smith) 8 декабря опубликовал план из пяти шагов и призвал принять в США закон о безопасности передового ИИ в первой половине 2027 года. В плане — законодательные ограничения самых опасных возможностей, государственное тестирование самых продвинутых моделей до выпуска, право остановить или отложить модель, признанную слишком опасной, и проверка клиентов облачными провайдерами. По словам Microsoft, небольших разработчиков и модели с открытыми весами самые жёсткие правила не затронут, а CEO Satya Nadella публично поддержал план. Показательно, что один из крупнейших облачных провайдеров сам просит правил, которые коснутся и его собственного бизнеса."
+    },
+    {
+     "h": "The New York Times подала иск против ИИ-подразделения SpaceX из-за Grok"
+    },
+    {
+     "p": "The New York Times 7 декабря подала в федеральный суд Северной Калифорнии иск о нарушении авторских прав против компании SpaceX, которая разрабатывает Grok. Газета утверждает, что чат-бота обучали на миллионах её статей, а его ответы позволяют обходить пейвол; она требует компенсации, запрета дальнейшего использования и уничтожения моделей, созданных на её материалах. На момент публикации компания иск не комментировала, а у издания уже есть похожие дела против OpenAI, Microsoft и Perplexity. Для всех, кто строит продукты на моделях ИИ, это напоминание: юридические вопросы об обучающих данных пока не решены."
+    },
+    {
+     "h": "Что это значит для бизнеса"
+    },
+    {
+     "p": "Из этих новостей следуют три практических шага. Во-первых, выбирая ИИ-инструменты, спрашивайте поставщиков, откуда их обучающие данные и защищают ли они клиентов от претензий по авторским правам. Во-вторых, готовьтесь к более строгим правилам уже сейчас: ведите список ИИ-агентов, логируйте их действия и оставляйте важные решения за людьми. В-третьих, тестируйте модели изображений вроде Nano Banana 3 на реальных маркетинговых задачах с брендбуком и проверкой человеком, прежде чем масштабировать. В VA Corporation мы так же строим ИИ-агентов: начинаем с малого, измеряем результат, затем автоматизируем больше."
+    }
+   ]
+  },
+  "be": {
+   "title": "AI-дайджэст: слаі ў Nano Banana 3, Microsoft просіць закон пра ШІ, NYT судзіцца праз Grok",
+   "desc": "Nano Banana 3 ад Google дзеліць выявы на слаі, Microsoft просіць закон ЗША пра бяспеку ШІ ў 2027 годзе, а The New York Times падала іск праз Grok.",
+   "body": [
+    {
+     "h": "Nano Banana 3 ад Google ператварае выявы ў рэдагаваныя слаі"
+    },
+    {
+     "p": "8 снежня Google пачала разгортваць Nano Banana 3 — новую версію сваёй мадэлі для выяў — у праграме Gemini і ў Google Search, у офісных праграмах для платных падпісчыкаў і для распрацоўшчыкаў праз Gemini API. Мадэль раскладае плоскую выяву на асобныя слаі фону, аб'ектаў і тэксту, дамалёўвае схаваныя ўчасткі, робіць празрысты фон, перафарбоўвае элементы па hex-кодзе і экспартуе вектарныя файлы з рэдагаваным тэкстам. Кожная выява атрымлівае нябачны вадзяны знак і даныя пра паходжанне, а паводле Google, мадэлі Nano Banana ўжо стварылі больш за 50 млрд выяў. Гэта важна, бо згенераваныя карцінкі становяцца сапраўднымі дызайн-файламі, якія можна падагнаць пад правілы брэнда, а не ствараць нанова."
+    },
+    {
+     "h": "Microsoft просіць амерыканскіх заканадаўцаў прыняць закон пра бяспеку ШІ ў 2027 годзе"
+    },
+    {
+     "p": "Прэзідэнт Microsoft Брэд Сміт (Brad Smith) 8 снежня апублікаваў план з пяці крокаў і заклікаў прыняць у ЗША закон пра бяспеку перадавога ШІ ў першай палове 2027 года. План прадугледжвае заканадаўчыя абмежаванні найбольш небяспечных магчымасцяў, дзяржаўнае тэставанне самых прасунутых мадэляў да выпуску, права спыніць або адкласці мадэль, прызнаную занадта небяспечнай, і праверку кліентаў воблачнымі правайдарамі. Паводле Microsoft, невялікіх распрацоўшчыкаў і мадэлі з адкрытымі вагамі найбольш жорсткія правілы не закрануць, а CEO Satya Nadella публічна падтрымаў план. Паказальна, што адзін з найбуйнейшых воблачных правайдараў сам просіць правілаў, якія датычацца і яго ўласнага бізнесу."
+    },
+    {
+     "h": "The New York Times падала іск супраць AI-падраздзялення SpaceX праз Grok"
+    },
+    {
+     "p": "The New York Times 7 снежня падала ў федэральны суд Паўночнай Каліфорніі іск аб парушэнні аўтарскіх правоў супраць кампаніі SpaceX, якая распрацоўвае Grok. Газета сцвярджае, што чат-бота навучалі на мільёнах яе артыкулаў, а яго адказы дазваляюць абыходзіць пэйвол; яна патрабуе кампенсацыі, забароны далейшага выкарыстання і знішчэння мадэляў, створаных на яе матэрыялах. На момант публікацыі кампанія іск не каментавала, а ў выдання ўжо ёсць падобныя справы супраць OpenAI, Microsoft і Perplexity. Для ўсіх, хто будуе прадукты на мадэлях ШІ, гэта нагадванне: юрыдычныя пытанні пра навучальныя даныя пакуль не вырашаны."
+    },
+    {
+     "h": "Што гэта азначае для бізнесу"
+    },
+    {
+     "p": "З гэтых навін вынікаюць тры практычныя крокі. Па-першае, выбіраючы AI-інструменты, пытайцеся ў пастаўшчыкоў, адкуль іх навучальныя даныя і ці абараняюць яны кліентаў ад прэтэнзій па аўтарскіх правах. Па-другое, рыхтуйцеся да больш строгіх правілаў ужо цяпер: вядзіце спіс AI-агентаў, лагуйце іх дзеянні і пакідайце важныя рашэнні за людзьмі. Па-трэцяе, тэстуйце мадэлі выяў накшталт Nano Banana 3 на рэальных маркетынгавых задачах з брэндбукам і праверкай чалавекам, перш чым маштабаваць. У VA Corporation мы гэтак жа будуем AI-агентаў: пачынаем з малога, вымяраем вынік, потым аўтаматызуем больш."
+    }
+   ]
+  },
+  "ka": {
+   "title": "AI დაიჯესტი: Nano Banana 3-ის ფენები, Microsoft AI კანონს ითხოვს, NYT Grok-ის გამო უჩივის",
+   "desc": "Google-ის Nano Banana 3 სურათებს ფენებად ყოფს, Microsoft 2027-ში აშშ-ის AI უსაფრთხოების კანონს ითხოვს, The New York Times კი Grok-ის გამო სასამართლოს მიმართავს.",
+   "body": [
+    {
+     "h": "Google-ის Nano Banana 3 სურათებს რედაქტირებად ფენებად აქცევს"
+    },
+    {
+     "p": "8 დეკემბერს Google-მა დაიწყო გამოსახულების მოდელის ახალი ვერსიის, Nano Banana 3, გავრცელება Gemini აპში და Google Search-ში, საოფისე აპებში ფასიანი გამომწერებისთვის და დეველოპერებისთვის Gemini API-ის მეშვეობით. მოდელი ბრტყელ სურათს ყოფს ფონის, ობიექტებისა და ტექსტის ცალკეულ ფენებად, ავსებს დაფარულ ნაწილებს, ქმნის გამჭვირვალე ფონს, ცვლის ფერებს hex-კოდით და ახდენს ვექტორული ფაილების ექსპორტს რედაქტირებადი ტექსტით. ყველა სურათს ემატება უხილავი წყლის ნიშანი და წარმომავლობის მონაცემები, ხოლო Google-ის თქმით, Nano Banana მოდელებმა უკვე 50 მილიარდზე მეტი სურათი შექმნეს. ეს მნიშვნელოვანია, რადგან გენერირებული სურათები ხდება ნამდვილი დიზაინის ფაილები, რომლებიც ბრენდის წესებს ერგება და თავიდან შექმნა აღარ სჭირდება."
+    },
+    {
+     "h": "Microsoft აშშ-ის კანონმდებლებს 2027 წელს AI უსაფრთხოების კანონის მიღებას სთხოვს"
+    },
+    {
+     "p": "Microsoft კომპანიის პრეზიდენტმა ბრედ სმიტმა (Brad Smith) 8 დეკემბერს გამოაქვეყნა ხუთნაბიჯიანი გეგმა და მოითხოვა, რომ აშშ-მა 2027 წლის პირველ ნახევარში მიიღოს კანონი მოწინავე AI-ის უსაფრთხოების შესახებ. გეგმა მოიცავს ყველაზე სახიფათო შესაძლებლობების კანონით შეზღუდვას, ყველაზე მოწინავე მოდელების სახელმწიფო ტესტირებას გამოშვებამდე, უფლებამოსილებას, შეაჩეროს ან გადადოს ზედმეტად საშიშად მიჩნეული მოდელი, და ღრუბლოვანი პროვაიდერების მიერ კლიენტების გადამოწმებას. Microsoft-ის თქმით, მცირე დეველოპერებსა და ღია წონების მოდელებს ყველაზე მკაცრი წესები არ შეეხება, ხოლო CEO Satya Nadella-მ გეგმას საჯაროდ დაუჭირა მხარი. საყურადღებოა, რომ ერთ-ერთი უმსხვილესი ღრუბლოვანი პროვაიდერი თავად ითხოვს წესებს, რომლებიც მის საკუთარ ბიზნესსაც შეეხება."
+    },
+    {
+     "h": "The New York Times SpaceX-ის AI განყოფილებას Grok-ის გამო უჩივის"
+    },
+    {
+     "p": "The New York Times-მა 7 დეკემბერს ჩრდილოეთ კალიფორნიის ფედერალურ სასამართლოში საავტორო უფლებების დარღვევის სარჩელი შეიტანა SpaceX ჯგუფის იმ კომპანიის წინააღმდეგ, რომელიც Grok ჩატბოტს ქმნის. გაზეთი ამტკიცებს, რომ ჩატბოტი მისი მილიონობით სტატიით გაწვრთნეს და მისი პასუხები ფასიან წვდომას გვერდს უვლის; ის ითხოვს კომპენსაციას, შემდგომი გამოყენების აკრძალვას და მისი მასალებით შექმნილი მოდელების განადგურებას. კომპანიას გამოქვეყნების მომენტისთვის კომენტარი არ გაუკეთებია, გაზეთს კი მსგავსი საქმეები უკვე აქვს OpenAI, Microsoft და Perplexity კომპანიების წინააღმდეგ. ყველასთვის, ვინც AI მოდელებზე აშენებს პროდუქტებს, ეს შეხსენებაა, რომ სასწავლო მონაცემების სამართლებრივი საკითხები ჯერ კიდევ ღიაა."
+    },
+    {
+     "h": "რას ნიშნავს ეს ბიზნესისთვის"
+    },
+    {
+     "p": "ამ სიახლეებიდან სამი პრაქტიკული ნაბიჯი გამომდინარეობს. პირველი: AI ინსტრუმენტების არჩევისას ჰკითხეთ მომწოდებლებს, საიდან მოდის მათი სასწავლო მონაცემები და იცავენ თუ არა კლიენტებს საავტორო უფლებების პრეტენზიებისგან. მეორე: უფრო მკაცრი წესებისთვის ახლავე მოემზადეთ — აწარმოეთ თქვენი AI აგენტების სია, ჩაიწერეთ მათი მოქმედებები და მნიშვნელოვანი გადაწყვეტილებები ადამიანებს დაუტოვეთ. მესამე: სანამ ფართოდ გამოიყენებთ, გამოსცადეთ Nano Banana 3-ის მსგავსი გამოსახულების მოდელები რეალურ მარკეტინგულ ამოცანებზე ბრენდბუქითა და ადამიანის შემოწმებით. VA Corporation-ში AI აგენტებს ასევე ასე ვქმნით: ვიწყებთ მცირედით, ვზომავთ შედეგს და შემდეგ მეტს ვაავტომატებთ."
+    }
+   ]
+  },
+  "hy": {
+   "title": "AI ամփոփում. Nano Banana 3-ի շերտեր, Microsoft-ի AI օրենք, NYT-ի հայցը Grok-ի դեմ",
+   "desc": "Google-ի Nano Banana 3-ը պատկերները բաժանում է շերտերի, Microsoft-ը 2027-ին ԱՄՆ AI անվտանգության օրենք է ուզում, The New York Times-ը դատի է տալիս Grok-ի համար։",
+   "body": [
+    {
+     "h": "Google-ի Nano Banana 3-ը պատկերները դարձնում է խմբագրելի շերտեր"
+    },
+    {
+     "p": "Դեկտեմբերի 8-ին Google-ը սկսեց տարածել իր պատկերային մոդելի նոր տարբերակը՝ Nano Banana 3, Gemini հավելվածում և Google Search-ում, գրասենյակային հավելվածներում՝ վճարովի բաժանորդների համար, իսկ մշակողների համար՝ Gemini API-ի միջոցով։ Մոդելը հարթ պատկերը բաժանում է ֆոնի, օբյեկտների և տեքստի առանձին շերտերի, լրացնում է թաքնված հատվածները, ստեղծում թափանցիկ ֆոն, փոխում գույները hex կոդով և արտահանում վեկտորային ֆայլեր խմբագրելի տեքստով։ Յուրաքանչյուր պատկեր ստանում է անտեսանելի ջրանիշ և ծագման տվյալներ, իսկ Google-ի խոսքով՝ Nano Banana մոդելներն արդեն ստեղծել են ավելի քան 50 միլիարդ պատկեր։ Սա կարևոր է, քանի որ գեներացված պատկերները դառնում են իրական դիզայնի ֆայլեր, որոնք կարելի է հարմարեցնել բրենդի կանոններին՝ առանց զրոյից վերստեղծելու։"
+    },
+    {
+     "h": "Microsoft-ը ԱՄՆ օրենսդիրներից խնդրում է 2027-ին ընդունել AI անվտանգության օրենք"
+    },
+    {
+     "p": "Microsoft ընկերության նախագահ Բրեդ Սմիթը (Brad Smith) դեկտեմբերի 8-ին հրապարակեց հնգաքայլ ծրագիր և կոչ արեց ԱՄՆ-ում 2027 թվականի առաջին կեսին ընդունել առաջատար AI-ի անվտանգության օրենք։ Ծրագիրը ներառում է ամենավտանգավոր կարողությունների օրենսդրական սահմանափակումներ, ամենազարգացած մոդելների պետական փորձարկում թողարկումից առաջ, չափազանց վտանգավոր համարված մոդելը կասեցնելու կամ հետաձգելու լիազորություն և ամպային մատակարարների կողմից հաճախորդների ստուգում։ Ըստ Microsoft-ի՝ փոքր մշակողներին և բաց կշիռներով մոդելներին ամենախիստ կանոնները չեն վերաբերի, իսկ CEO Satya Nadella-ն հրապարակավ աջակցեց ծրագրին։ Ուշագրավ է, որ խոշորագույն ամպային մատակարարներից մեկն ինքն է պահանջում կանոններ, որոնք կվերաբերեն նաև իր բիզնեսին։"
+    },
+    {
+     "h": "The New York Times-ը դատի է տվել SpaceX-ի AI ստորաբաժանմանը Grok-ի պատճառով"
+    },
+    {
+     "p": "The New York Times-ը դեկտեմբերի 7-ին Հյուսիսային Կալիֆոռնիայի դաշնային դատարան հեղինակային իրավունքի խախտման հայց ներկայացրեց SpaceX խմբի այն ընկերության դեմ, որը մշակում է Grok չատբոտը։ Թերթը պնդում է, որ չատբոտը վարժեցվել է իր միլիոնավոր հոդվածների վրա, իսկ նրա պատասխանները շրջանցում են վճարովի մուտքը. պահանջվում են փոխհատուցում, հետագա օգտագործման արգելք և իր նյութերով ստեղծված մոդելների ոչնչացում։ Հրապարակման պահին ընկերությունը մեկնաբանություն չէր տվել, իսկ թերթն արդեն նման գործեր ունի OpenAI, Microsoft և Perplexity ընկերությունների դեմ։ Բոլոր նրանց համար, ովքեր ապրանքներ են կառուցում AI մոդելների վրա, սա հիշեցում է, որ ուսուցման տվյալների իրավական հարցերը դեռ բաց են։"
+    },
+    {
+     "h": "Ինչ է սա նշանակում բիզնեսի համար"
+    },
+    {
+     "p": "Այս նորություններից բխում են երեք գործնական քայլ։ Առաջին՝ AI գործիքներ ընտրելիս հարցրեք մատակարարներին, թե որտեղից են նրանց ուսուցման տվյալները և արդյոք նրանք պաշտպանում են հաճախորդներին հեղինակային իրավունքի պահանջներից։ Երկրորդ՝ հենց հիմա պատրաստվեք ավելի խիստ կանոնների. վարեք ձեր AI գործակալների ցուցակը, գրանցեք նրանց գործողությունները և կարևոր որոշումները թողեք մարդկանց։ Երրորդ՝ նախքան լայն կիրառումը փորձարկեք Nano Banana 3-ի նման պատկերային մոդելները իրական մարքեթինգային խնդիրների վրա՝ բրենդբուքով և մարդկային ստուգմամբ։ VA Corporation-ում մենք նույն կերպ ենք ստեղծում AI գործակալներ. սկսում ենք փոքրից, չափում արդյունքը, ապա ավելին ենք ավտոմատացնում։"
+    }
+   ]
+  }
+ },
+ "links": {
+  "Nano Banana 3": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+ }
+}
