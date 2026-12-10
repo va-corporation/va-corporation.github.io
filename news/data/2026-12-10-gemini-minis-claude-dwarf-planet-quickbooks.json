@@ -1,0 +1,363 @@
+{
+ "date": "2026-12-10",
+ "slug": "gemini-minis-claude-dwarf-planet-quickbooks",
+ "sources": [
+  {
+   "name": "The Next Web",
+   "title": "Google adds 'minis' to its Gemini agent to take on recurring work tasks",
+   "url": "https://thenextweb.com/news/google-gemini-agent-minis-workspace-ai-coworkers"
+  },
+  {
+   "name": "Anthropic",
+   "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
+   "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+  },
+  {
+   "name": "Intuit",
+   "title": "Intuit and Anthropic Announce QuickBooks in Claude: Frontier AI Meets the Trusted Financial Platform Behind Millions of Businesses",
+   "url": "https://investors.intuit.com/news-events/press-releases/detail/1336/intuit-and-anthropic-announce-quickbooks-in-claude-frontier-ai-meets-the-trusted-financial-platform-behind-millions-of-businesses"
+  },
+  {
+   "name": "QuickBooks",
+   "title": "QuickBooks in Claude: Start effortlessly & manage your books in the chat",
+   "url": "https://quickbooks.intuit.com/r/product-update/quickbooks-free-in-claude/"
+  }
+ ],
+ "i18n": {
+  "en": {
+   "title": "AI digest: Gemini minis for work, Claude spots a dwarf planet, QuickBooks in Claude",
+   "desc": "Google adds team agents called minis to Gemini, Claude helps find a dwarf planet candidate, and QuickBooks becomes a Claude plugin.",
+   "body": [
+    {
+     "h": "Google adds “minis” to its Gemini agent for business"
+    },
+    {
+     "p": "On December 9 Google introduced minis: small agents that staff set up in plain language for recurring jobs like weekly sales reports. A personal mini works only for its owner, within the access they grant; a team mini is shared by colleagues and gets its own Google Workspace account with no default access to private mail, chats or files. Both must ask a human before sensitive actions, and admins can switch the model to Anthropic's Claude Opus 5.5 or Sonnet 5.5, with OpenAI models to follow in preview. Minis reach preview in the coming weeks."
+    },
+    {
+     "h": "Claude helps find a dwarf planet candidate in public data"
+    },
+    {
+     "p": "Anthropic published a report by Nolan Koblischke, a PhD student at the University of Toronto, who had Claude search archived telescope images for objects beyond Neptune. Using data from TESS and other public surveys, Claude flagged, in under five hours, a bright candidate estimated at 700–900 km across, about a third of Pluto's size. An independent team found the same object in TESS images, and the joint observations made its orbit about four times more precise. It is still only a candidate, but it shows agents extracting new science from existing data."
+    },
+    {
+     "h": "QuickBooks becomes a plugin inside Claude"
+    },
+    {
+     "p": "Intuit and Anthropic announced on December 8 that QuickBooks in Claude is generally available in the US on all Claude plans and works with QuickBooks Online. According to Intuit, the plugin offers more than 500 capabilities, from reconciling accounts to sending invoices. Claude prepares changes, but nothing is saved until the user approves; a separate suite for accountants is in beta. Intuit says over 85,000 businesses used the earlier beta."
+    },
+    {
+     "h": "What it means for business"
+    },
+    {
+     "p": "All three stories point one way: agents are moving from chat windows into the systems where work happens. Before adopting them, decide which recurring tasks to delegate, what data each agent may see and which actions need human sign-off, as Google and Intuit now do by default. Shared agents with their own accounts are easier to audit than agents using an employee's login, so ask vendors how identity and permissions work, and prefer platforms that let you change the model. VA Corporation can help map tasks, data access and approvals before such a project starts."
+    }
+   ]
+  },
+  "de": {
+   "title": "KI-Digest: Gemini-Minis für die Arbeit, Claude findet Zwergplaneten, QuickBooks in Claude",
+   "desc": "Google ergänzt Gemini um Team-Agenten namens Minis, Claude hilft bei der Suche nach einem Zwergplaneten, QuickBooks wird zum Claude-Plugin.",
+   "body": [
+    {
+     "h": "Google erweitert seinen Gemini-Agenten für Unternehmen um „Minis“"
+    },
+    {
+     "p": "Am 9. Dezember stellte Google Minis vor: kleinere Agenten, die Beschäftigte in normaler Sprache für wiederkehrende Aufgaben einrichten, etwa wöchentliche Vertriebsberichte oder das Onboarding von Kunden. Ein persönlicher Mini arbeitet nur für seinen Besitzer und nur mit den Rechten, die dieser freigibt; ein Team-Mini wird von Kollegen gemeinsam genutzt und erhält ein eigenes Google Workspace-Konto ohne standardmäßigen Zugriff auf private Mails, Chats oder Dateien. Vor sensiblen Aktionen müssen beide Varianten einen Menschen fragen, und Admins können als Modell Claude Opus 5.5 oder Sonnet 5.5 von Anthropic wählen, OpenAI-Modelle sollen als Vorschau folgen. Der Gemini-Agent für Unternehmen wird weltweit ausgerollt, Minis kommen in den nächsten Wochen als Preview."
+    },
+    {
+     "h": "Claude hilft, einen Zwergplaneten-Kandidaten in öffentlichen Daten zu finden"
+    },
+    {
+     "p": "Anthropic veröffentlichte einen Bericht von Nolan Koblischke, Doktorand an der University of Toronto, der Claude archivierte Teleskopaufnahmen nach fernen Objekten jenseits des Neptun durchsuchen ließ. Claude schrieb eine eigene Shift-and-Stack-Software, kombinierte Daten von TESS und weiteren öffentlichen Himmelsdurchmusterungen und meldete in knapp fünf Stunden einen hellen Kandidaten mit geschätzt 700–900 km Durchmesser, etwa einem Drittel von Pluto. Ein unabhängiges Forschungsteam entdeckte dasselbe Objekt in TESS-Bildern; die gemeinsamen Beobachtungen machten seine Bahn rund viermal genauer. Bestätigt ist der Zwergplanet noch nicht, doch der Fall zeigt, wie Agenten aus vorhandenen Daten neue Erkenntnisse gewinnen."
+    },
+    {
+     "h": "QuickBooks wird zum Plugin in Claude"
+    },
+    {
+     "p": "Intuit und Anthropic gaben am 8. Dezember bekannt, dass QuickBooks in Claude in den USA allgemein verfügbar ist, in allen Claude-Tarifen funktioniert und mit QuickBooks Online arbeitet. Laut Intuit bietet das Plugin mehr als 500 Funktionen – vom Kategorisieren von Buchungen und Kontenabgleich bis zum Versand von Rechnungen und Berichten aus Live-Daten. Claude bereitet Änderungen vor, gespeichert wird in der Buchhaltung aber erst nach Freigabe durch den Nutzer; eine eigene Suite für Steuerberater ist in der Beta. Nach Angaben von Intuit haben mehr als 85.000 Unternehmen die frühere Beta genutzt."
+    },
+    {
+     "h": "Was das für Unternehmen bedeutet"
+    },
+    {
+     "p": "Alle drei Meldungen zeigen in dieselbe Richtung: Agenten wandern aus dem Chatfenster in die Systeme, in denen gearbeitet wird – Postfächer, Buchhaltung, Datenarchive. Legen Sie vor der Einführung fest, welche wiederkehrenden Aufgaben sich delegieren lassen, welche Daten jeder Agent sehen darf und welche Aktionen eine menschliche Freigabe brauchen – so wie Google und Intuit es jetzt standardmäßig vorsehen. Geteilte Agenten mit eigenem Konto lassen sich leichter prüfen als Agenten mit dem Login eines Mitarbeiters; fragen Sie Anbieter daher nach Identität und Berechtigungen und bevorzugen Sie Plattformen, bei denen sich das Modell wechseln lässt. Wer ein solches Projekt plant, kann mit VA Corporation zuerst Aufgaben, Datenzugriffe und Freigabeschritte skizzieren."
+    }
+   ]
+  },
+  "es": {
+   "title": "Resumen IA: minis de Gemini para el trabajo, Claude halla un planeta enano, QuickBooks en Claude",
+   "desc": "Google añade a Gemini agentes de equipo llamados minis, Claude ayuda a hallar un candidato a planeta enano y QuickBooks llega a Claude.",
+   "body": [
+    {
+     "h": "Google suma «minis» a su agente Gemini para empresas"
+    },
+    {
+     "p": "El 9 de diciembre Google presentó los minis: agentes más pequeños que los empleados configuran en lenguaje natural para tareas recurrentes, como informes semanales de ventas o la incorporación de clientes. Un mini personal trabaja solo para su dueño y con los permisos que este le dé, mientras que un mini de equipo lo comparten los compañeros y recibe su propia cuenta de Google Workspace, sin acceso por defecto a correos, chats o archivos privados. Ambos deben consultar a una persona antes de acciones sensibles, y los administradores pueden cambiar el modelo a Claude Opus 5.5 o Sonnet 5.5 de Anthropic; los modelos de OpenAI llegarán después en versión preliminar. El agente Gemini para empresas se despliega en todo el mundo y los minis llegarán en preview durante las próximas semanas."
+    },
+    {
+     "h": "Claude ayuda a encontrar un candidato a planeta enano en datos públicos"
+    },
+    {
+     "p": "Anthropic publicó un informe de Nolan Koblischke, doctorando de la University of Toronto, que pidió a Claude buscar objetos lejanos más allá de Neptuno en imágenes de telescopio archivadas. Claude escribió su propio software de tipo shift-and-stack, combinó datos de TESS y de otros sondeos públicos y, en poco menos de cinco horas, señaló un candidato brillante de unos 700–900 km de diámetro, cerca de un tercio del de Plutón. Un equipo independiente encontró el mismo objeto en imágenes de TESS, y las observaciones combinadas hicieron su órbita unas cuatro veces más precisa. Aún es un candidato y no un planeta enano confirmado, pero el caso muestra a los agentes obteniendo ciencia nueva de datos que ya existían."
+    },
+    {
+     "h": "QuickBooks se convierte en un plugin dentro de Claude"
+    },
+    {
+     "p": "Intuit y Anthropic anunciaron el 8 de diciembre que QuickBooks in Claude está disponible de forma general en EE. UU. en todos los planes de Claude y funciona con QuickBooks Online. Según Intuit, el plugin ofrece más de 500 funciones, desde categorizar transacciones y conciliar cuentas hasta enviar facturas y crear informes con datos en vivo. Claude prepara los cambios, pero nada se guarda en la contabilidad hasta que el usuario lo aprueba; además, una suite para contables ha entrado en beta. Intuit afirma que más de 85.000 empresas usaron la beta anterior."
+    },
+    {
+     "h": "Qué significa para las empresas"
+    },
+    {
+     "p": "Las tres noticias apuntan en la misma dirección: los agentes salen de la ventana de chat y entran en los sistemas donde se trabaja, como el correo, la contabilidad o los archivos de datos. Antes de adoptarlos, decida qué tareas recurrentes merece la pena delegar, qué datos puede ver cada agente y qué acciones requieren la aprobación de una persona, algo que Google e Intuit ya incluyen por defecto. Los agentes compartidos con cuenta propia son más fáciles de auditar que los que usan el acceso de un empleado, así que pregunte a los proveedores cómo gestionan identidad y permisos y prefiera plataformas que permitan cambiar el modelo. Si prepara un proyecto así, VA Corporation puede ayudarle primero a trazar tareas, accesos a datos y pasos de aprobación."
+    }
+   ]
+  },
+  "it": {
+   "title": "Digest IA: i mini di Gemini per il lavoro, Claude scopre un pianeta nano, QuickBooks in Claude",
+   "desc": "Google aggiunge a Gemini agenti di squadra chiamati mini, Claude aiuta a trovare un candidato pianeta nano e QuickBooks arriva in Claude.",
+   "body": [
+    {
+     "h": "Google aggiunge i «mini» al suo agente Gemini per le aziende"
+    },
+    {
+     "p": "Il 9 dicembre Google ha presentato i mini: agenti più piccoli che i dipendenti configurano in linguaggio naturale per attività ricorrenti, come i report settimanali di vendita o l'onboarding dei clienti. Un mini personale lavora solo per il suo proprietario e con gli accessi che questi concede, mentre un mini di team è condiviso dai colleghi e riceve un proprio account Google Workspace, senza accesso predefinito a email, chat o file privati. Entrambi devono chiedere a una persona prima delle azioni sensibili, e gli amministratori possono passare ai modelli Claude Opus 5.5 o Sonnet 5.5 di Anthropic; i modelli di OpenAI seguiranno in anteprima. L'agente Gemini per le aziende è in distribuzione in tutto il mondo, mentre i mini arriveranno in anteprima nelle prossime settimane."
+    },
+    {
+     "h": "Claude aiuta a trovare un candidato pianeta nano nei dati pubblici"
+    },
+    {
+     "p": "Anthropic ha pubblicato un resoconto di Nolan Koblischke, dottorando della University of Toronto, che ha chiesto a Claude di cercare oggetti lontani oltre Nettuno in immagini di telescopio d'archivio. Claude ha scritto un proprio software shift-and-stack, ha combinato i dati di TESS e di altre survey pubbliche e in poco meno di cinque ore ha segnalato un candidato luminoso stimato in 700–900 km di diametro, circa un terzo di Plutone. Un gruppo di ricerca indipendente ha trovato lo stesso oggetto nelle immagini di TESS, e le osservazioni combinate hanno reso la sua orbita circa quattro volte più precisa. Resta un candidato e non un pianeta nano confermato, ma il caso mostra agenti capaci di ricavare nuova scienza da dati già esistenti."
+    },
+    {
+     "h": "QuickBooks diventa un plugin dentro Claude"
+    },
+    {
+     "p": "L'8 dicembre Intuit e Anthropic hanno annunciato che QuickBooks in Claude è disponibile per tutti negli Stati Uniti su ogni piano di Claude e funziona con QuickBooks Online. Secondo Intuit il plugin offre oltre 500 funzioni, dalla categorizzazione delle transazioni e la riconciliazione dei conti all'invio di fatture e alla creazione di report su dati in tempo reale. Claude prepara le modifiche, ma nulla viene salvato in contabilità senza l'approvazione dell'utente; una suite separata per i commercialisti è in beta. Intuit afferma che oltre 85.000 aziende hanno usato la beta precedente."
+    },
+    {
+     "h": "Cosa significa per le aziende"
+    },
+    {
+     "p": "Le tre notizie vanno nella stessa direzione: gli agenti escono dalla finestra di chat ed entrano nei sistemi in cui si lavora davvero, come posta, contabilità e archivi di dati. Prima di adottarli, decidete quali attività ricorrenti delegare, quali dati ogni agente può vedere e quali azioni richiedono il via libera di una persona, come Google e Intuit ora prevedono di default. Gli agenti condivisi con un account proprio sono più facili da verificare di quelli che usano le credenziali di un dipendente: chiedete ai fornitori come gestiscono identità e permessi e preferite piattaforme che permettono di cambiare modello. Se state pianificando un progetto simile, VA Corporation può aiutarvi a mappare prima attività, accessi ai dati e passaggi di approvazione."
+    }
+   ]
+  },
+  "fr": {
+   "title": "Digest IA : les minis de Gemini au travail, Claude repère une planète naine, QuickBooks dans Claude",
+   "desc": "Google ajoute à Gemini des agents d'équipe appelés minis, Claude aide à trouver une planète naine candidate et QuickBooks arrive dans Claude.",
+   "body": [
+    {
+     "h": "Google ajoute des « minis » à son agent Gemini pour les entreprises"
+    },
+    {
+     "p": "Le 9 décembre, Google a présenté les minis : de petits agents que les salariés configurent en langage courant pour des tâches récurrentes, comme les rapports de ventes hebdomadaires ou l'accueil de nouveaux clients. Un mini personnel ne travaille que pour son propriétaire, dans la limite des accès accordés, tandis qu'un mini d'équipe est partagé entre collègues et reçoit son propre compte Google Workspace, sans accès par défaut aux e-mails, discussions ou fichiers privés. Les deux doivent consulter un humain avant toute action sensible, et les administrateurs peuvent basculer vers Claude Opus 5.5 ou Sonnet 5.5 d'Anthropic, les modèles d'OpenAI devant suivre en préversion. L'agent Gemini pour les entreprises est déployé dans le monde entier, les minis arrivent en préversion dans les prochaines semaines."
+    },
+    {
+     "h": "Claude aide à trouver une planète naine candidate dans des données publiques"
+    },
+    {
+     "p": "Anthropic a publié le récit de Nolan Koblischke, doctorant à la University of Toronto, qui a demandé à Claude de fouiller des images de télescopes archivées à la recherche d'objets lointains au-delà de Neptune. Claude a écrit son propre logiciel de type shift-and-stack, combiné les données de TESS et d'autres relevés publics et, en un peu moins de cinq heures, signalé un objet brillant estimé à 700–900 km de diamètre, environ un tiers de Pluton. Une équipe indépendante a trouvé le même objet dans des images de TESS, et les observations combinées ont rendu son orbite environ quatre fois plus précise. Il ne s'agit encore que d'un candidat, mais l'exemple montre des agents tirant de la science nouvelle de données déjà existantes."
+    },
+    {
+     "h": "QuickBooks devient un plugin dans Claude"
+    },
+    {
+     "p": "Intuit et Anthropic ont annoncé le 8 décembre que QuickBooks in Claude est disponible pour tous aux États-Unis, sur toutes les offres Claude, et fonctionne avec QuickBooks Online. Selon Intuit, le plugin propose plus de 500 fonctions, de la catégorisation des opérations et du rapprochement bancaire à l'envoi de factures et à la création de rapports sur des données en direct. Claude prépare les modifications, mais rien n'est enregistré dans la comptabilité sans l'accord de l'utilisateur ; une suite distincte pour les experts-comptables est en bêta. Intuit indique que plus de 85 000 entreprises ont utilisé la bêta précédente."
+    },
+    {
+     "h": "Ce que cela signifie pour les entreprises"
+    },
+    {
+     "p": "Les trois annonces vont dans le même sens : les agents quittent la fenêtre de chat pour entrer dans les systèmes où le travail se fait — messageries, comptabilité, archives de données. Avant de les adopter, définissez quelles tâches récurrentes déléguer, quelles données chaque agent peut voir et quelles actions exigent une validation humaine, comme Google et Intuit le prévoient désormais par défaut. Des agents partagés dotés de leur propre compte sont plus faciles à auditer que des agents utilisant l'identifiant d'un salarié : interrogez vos fournisseurs sur l'identité et les droits, et privilégiez les plateformes qui permettent de changer de modèle. Si vous préparez un tel projet, VA Corporation peut vous aider à cartographier d'abord les tâches, les accès aux données et les étapes de validation."
+    }
+   ]
+  },
+  "pl": {
+   "title": "Przegląd AI: minis w Gemini do pracy, Claude znajduje planetę karłowatą, QuickBooks w Claude",
+   "desc": "Google dodaje do Gemini zespołowe agenty minis, Claude pomaga znaleźć kandydatkę na planetę karłowatą, a QuickBooks trafia do Claude.",
+   "body": [
+    {
+     "h": "Google dodaje „minis” do agenta Gemini dla firm"
+    },
+    {
+     "p": "9 grudnia Google przedstawił minis – mniejsze agenty, które pracownicy konfigurują zwykłym językiem do powtarzalnych zadań, takich jak cotygodniowe raporty sprzedaży czy wdrażanie klientów. Osobisty mini działa tylko dla swojego właściciela i w granicach nadanych mu uprawnień, a zespołowy mini jest współdzielony przez współpracowników i dostaje własne konto Google Workspace bez domyślnego dostępu do prywatnej poczty, czatów i plików. Oba rodzaje muszą pytać człowieka przed wrażliwymi działaniami, a administratorzy mogą przełączyć model na Claude Opus 5.5 lub Sonnet 5.5 od Anthropic; modele OpenAI mają dołączyć później w wersji testowej. Firmowy agent Gemini trafia do użytkowników na całym świecie, a minis pojawią się w wersji preview w najbliższych tygodniach."
+    },
+    {
+     "h": "Claude pomaga znaleźć kandydatkę na planetę karłowatą w publicznych danych"
+    },
+    {
+     "p": "Anthropic opublikował relację Nolana Koblischke, doktoranta z University of Toronto, który poprosił Claude o przeszukanie archiwalnych zdjęć teleskopowych w poszukiwaniu odległych obiektów za Neptunem. Claude napisał własne oprogramowanie typu shift-and-stack, połączył dane z TESS i kilku innych publicznych przeglądów nieba i w niecałe pięć godzin wskazał jasny obiekt o szacowanej średnicy 700–900 km, czyli około jednej trzeciej Plutona. Niezależny zespół badaczy znalazł ten sam obiekt na zdjęciach TESS, a połączone obserwacje pozwoliły około czterokrotnie dokładniej wyznaczyć jego orbitę. To wciąż kandydat, a nie potwierdzona planeta karłowata, ale przykład pokazuje, jak agenty wydobywają nową wiedzę z istniejących danych."
+    },
+    {
+     "h": "QuickBooks staje się wtyczką w Claude"
+    },
+    {
+     "p": "Intuit i Anthropic ogłosiły 8 grudnia, że QuickBooks in Claude jest ogólnie dostępny w USA we wszystkich planach Claude i działa z QuickBooks Online. Według Intuit wtyczka oferuje ponad 500 funkcji – od kategoryzowania transakcji i uzgadniania kont po wysyłanie faktur i tworzenie raportów na danych na żywo. Claude przygotowuje zmiany, ale nic nie trafia do księgowości bez zgody użytkownika; osobny pakiet dla księgowych jest w fazie beta. Intuit podaje, że z wcześniejszej wersji beta skorzystało ponad 85 000 firm."
+    },
+    {
+     "h": "Co to oznacza dla biznesu"
+    },
+    {
+     "p": "Wszystkie trzy wiadomości wskazują ten sam kierunek: agenty wychodzą z okna czatu i trafiają do systemów, w których naprawdę toczy się praca – skrzynek pocztowych, księgowości, archiwów danych. Przed wdrożeniem ustal, które powtarzalne zadania warto delegować, jakie dane może widzieć każdy agent i które działania wymagają zatwierdzenia przez człowieka – tak jak Google i Intuit przewidują to teraz domyślnie. Współdzielone agenty z własnym kontem łatwiej audytować niż agenty korzystające z loginu pracownika, więc pytaj dostawców o tożsamość i uprawnienia oraz wybieraj platformy pozwalające zmienić model. Jeśli planujesz taki projekt, VA Corporation może pomóc najpierw rozpisać zadania, dostęp do danych i kroki akceptacji."
+    }
+   ]
+  },
+  "uk": {
+   "title": "Дайджест AI: minis у Gemini для роботи, Claude знайшов карликову планету, QuickBooks у Claude",
+   "desc": "Google додає до Gemini командних агентів minis, Claude допоміг знайти кандидата в карликові планети, а QuickBooks став плагіном Claude.",
+   "body": [
+    {
+     "h": "Google додає «minis» до свого агента Gemini для бізнесу"
+    },
+    {
+     "p": "9 грудня Google представила minis — менших агентів, яких працівники налаштовують звичайною мовою для повторюваних завдань, наприклад щотижневих звітів про продажі чи онбордингу клієнтів. Особистий mini працює лише на свого власника і в межах наданого ним доступу, а командний mini спільний для колег і отримує власний обліковий запис Google Workspace без доступу за замовчуванням до приватної пошти, чатів і файлів. Обидва типи мають питати людину перед чутливими діями, а адміністратори можуть перемкнути модель на Claude Opus 5.5 або Sonnet 5.5 від Anthropic; моделі OpenAI з'являться пізніше в попередній версії. Бізнес-агент Gemini розгортається по всьому світу, а minis надійдуть у preview протягом найближчих тижнів."
+    },
+    {
+     "h": "Claude допоміг знайти кандидата в карликові планети у відкритих даних"
+    },
+    {
+     "p": "Anthropic опублікувала звіт Нолана Кобліщке, аспіранта University of Toronto, який попросив Claude пошукати в архівних знімках телескопів далекі об'єкти за Нептуном. Claude написав власну програму методу shift-and-stack, об'єднав дані TESS та інших відкритих оглядів неба і менш ніж за п'ять годин указав на яскравий об'єкт діаметром приблизно 700–900 км — близько третини Плутона. Незалежна група дослідників знайшла той самий об'єкт на знімках TESS, а спільні спостереження приблизно вчетверо уточнили його орбіту. Поки це лише кандидат, а не підтверджена карликова планета, але приклад показує, як агенти здобувають нові знання з уже наявних даних."
+    },
+    {
+     "h": "QuickBooks став плагіном усередині Claude"
+    },
+    {
+     "p": "Intuit і Anthropic 8 грудня оголосили, що QuickBooks in Claude загальнодоступний у США на всіх тарифах Claude і працює з QuickBooks Online. За даними Intuit, плагін має понад 500 функцій — від категоризації транзакцій і звірки рахунків до надсилання рахунків-фактур і звітів на живих даних. Claude готує зміни, але в облік нічого не записується без схвалення користувача; окремий пакет для бухгалтерів перебуває в беті. Intuit повідомляє, що попередньою бета-версією скористалися понад 85 000 компаній."
+    },
+    {
+     "h": "Що це означає для бізнесу"
+    },
+    {
+     "p": "Усі три новини вказують в одному напрямку: агенти виходять із вікна чату в системи, де відбувається реальна робота, — пошту, бухгалтерію, архіви даних. Перш ніж їх впроваджувати, визначте, які повторювані завдання варто делегувати, які дані може бачити кожен агент і які дії потребують підтвердження людини — саме це Google та Intuit тепер закладають за замовчуванням. Спільних агентів із власним обліковим записом легше перевіряти, ніж агентів, що працюють під логіном співробітника, тож питайте постачальників про ідентичність і права доступу та обирайте платформи, де можна змінити модель. Якщо ви плануєте такий проєкт, VA Corporation може допомогти спершу розписати завдання, доступ до даних і кроки погодження."
+    }
+   ]
+  },
+  "ru": {
+   "title": "Дайджест ИИ: minis в Gemini для работы, Claude нашёл карликовую планету, QuickBooks в Claude",
+   "desc": "Google добавляет в Gemini командных агентов minis, Claude помог найти кандидата в карликовые планеты, а QuickBooks стал плагином Claude.",
+   "body": [
+    {
+     "h": "Google добавляет «minis» в своего агента Gemini для бизнеса"
+    },
+    {
+     "p": "9 декабря Google представила minis — небольших агентов, которых сотрудники настраивают обычным языком для повторяющихся задач, например еженедельных отчётов о продажах или онбординга клиентов. Личный mini работает только на своего владельца и в рамках выданного им доступа, а командный mini общий для коллег и получает собственную учётную запись Google Workspace без доступа по умолчанию к личной почте, чатам и файлам. Оба типа обязаны спрашивать человека перед чувствительными действиями, а администраторы могут переключить модель на Claude Opus 5.5 или Sonnet 5.5 от Anthropic; модели OpenAI появятся позже в предварительной версии. Бизнес-агент Gemini развёртывается по всему миру, а minis придут в preview в ближайшие недели."
+    },
+    {
+     "h": "Claude помог найти кандидата в карликовые планеты в открытых данных"
+    },
+    {
+     "p": "Anthropic опубликовала отчёт Нолана Коблишке, аспиранта University of Toronto, который поручил Claude искать в архивных снимках телескопов далёкие объекты за Нептуном. Claude написал собственную программу по методу shift-and-stack, объединил данные TESS и других открытых обзоров неба и чуть меньше чем за пять часов указал на яркий объект диаметром примерно 700–900 км — около трети Плутона. Независимая группа исследователей нашла тот же объект на снимках TESS, а совместные наблюдения примерно вчетверо уточнили его орбиту. Пока это лишь кандидат, а не подтверждённая карликовая планета, но пример показывает, как агенты извлекают новые знания из уже существующих данных."
+    },
+    {
+     "h": "QuickBooks стал плагином внутри Claude"
+    },
+    {
+     "p": "Intuit и Anthropic 8 декабря объявили, что QuickBooks in Claude общедоступен в США на всех тарифах Claude и работает с QuickBooks Online. По данным Intuit, у плагина более 500 функций — от категоризации транзакций и сверки счетов до отправки счетов клиентам и отчётов на живых данных. Claude готовит изменения, но в учёт ничего не записывается без одобрения пользователя; отдельный пакет для бухгалтеров находится в бете. Intuit сообщает, что предыдущей бета-версией воспользовались более 85 000 компаний."
+    },
+    {
+     "h": "Что это значит для бизнеса"
+    },
+    {
+     "p": "Все три новости указывают в одну сторону: агенты выходят из окна чата в системы, где идёт реальная работа, — почту, бухгалтерию, архивы данных. Прежде чем внедрять их, определите, какие повторяющиеся задачи стоит делегировать, какие данные может видеть каждый агент и какие действия требуют подтверждения человека — именно это Google и Intuit теперь закладывают по умолчанию. Общих агентов с собственной учётной записью проще проверять, чем агентов, работающих под логином сотрудника, поэтому спрашивайте поставщиков об идентификации и правах доступа и выбирайте платформы, где можно сменить модель. Если вы планируете такой проект, VA Corporation поможет сначала расписать задачи, доступ к данным и шаги согласования."
+    }
+   ]
+  },
+  "be": {
+   "title": "Дайджэст ШІ: minis у Gemini для працы, Claude знайшоў карлікавую планету, QuickBooks у Claude",
+   "desc": "Google дадае ў Gemini камандных агентаў minis, Claude дапамог знайсці кандыдата ў карлікавыя планеты, а QuickBooks стаў плагінам Claude.",
+   "body": [
+    {
+     "h": "Google дадае «minis» у свайго агента Gemini для бізнесу"
+    },
+    {
+     "p": "9 снежня Google прадставіла minis — невялікіх агентаў, якіх супрацоўнікі наладжваюць звычайнай мовай для паўторных задач, напрыклад штотыднёвых справаздач пра продажы ці анбордынгу кліентаў. Асабісты mini працуе толькі на свайго ўладальніка і ў межах дадзенага ім доступу, а камандны mini агульны для калег і атрымлівае ўласны ўліковы запіс Google Workspace без доступу па змаўчанні да асабістай пошты, чатаў і файлаў. Абодва тыпы павінны пытацца ў чалавека перад адчувальнымі дзеяннямі, а адміністратары могуць пераключыць мадэль на Claude Opus 5.5 або Sonnet 5.5 ад Anthropic; мадэлі OpenAI з'явяцца пазней у папярэдняй версіі. Бізнес-агент Gemini разгортваецца па ўсім свеце, а minis прыйдуць у preview у бліжэйшыя тыдні."
+    },
+    {
+     "h": "Claude дапамог знайсці кандыдата ў карлікавыя планеты ў адкрытых даных"
+    },
+    {
+     "p": "Anthropic апублікавала справаздачу Нолана Каблішке, аспіранта University of Toronto, які даручыў Claude шукаць у архіўных здымках тэлескопаў далёкія аб'екты за Нептунам. Claude напісаў уласную праграму па метадзе shift-and-stack, аб'яднаў даныя TESS і іншых адкрытых аглядаў неба і крыху менш чым за пяць гадзін указаў на яркі аб'ект дыяметрам прыкладна 700–900 км — каля трэці Плутона. Незалежная група даследчыкаў знайшла той самы аб'ект на здымках TESS, а сумесныя назіранні прыкладна ўчацвёра ўдакладнілі яго арбіту. Пакуль гэта толькі кандыдат, а не пацверджаная карлікавая планета, але прыклад паказвае, як агенты здабываюць новыя веды з ужо наяўных даных."
+    },
+    {
+     "h": "QuickBooks стаў плагінам унутры Claude"
+    },
+    {
+     "p": "Intuit і Anthropic 8 снежня абвясцілі, што QuickBooks in Claude агульнадаступны ў ЗША на ўсіх тарыфах Claude і працуе з QuickBooks Online. Паводле Intuit, плагін мае больш за 500 функцый — ад катэгарызацыі транзакцый і зверкі рахункаў да адпраўкі рахункаў-фактур і справаздач на жывых даных. Claude рыхтуе змены, але ва ўлік нічога не запісваецца без адабрэння карыстальніка; асобны пакет для бухгалтараў знаходзіцца ў беце. Intuit паведамляе, што папярэдняй бэта-версіяй скарысталіся больш за 85 000 кампаній."
+    },
+    {
+     "h": "Што гэта значыць для бізнесу"
+    },
+    {
+     "p": "Усе тры навіны паказваюць у адзін бок: агенты выходзяць з акна чата ў сістэмы, дзе ідзе сапраўдная праца, — пошту, бухгалтэрыю, архівы даных. Перш чым укараняць іх, вызначце, якія паўторныя задачы варта дэлегаваць, якія даныя можа бачыць кожны агент і якія дзеянні патрабуюць пацверджання чалавека — менавіта гэта Google і Intuit цяпер закладваюць па змаўчанні. Агульных агентаў з уласным уліковым запісам прасцей правяраць, чым агентаў, што працуюць пад лагінам супрацоўніка, таму пытайцеся ў пастаўшчыкоў пра ідэнтыфікацыю і правы доступу і выбірайце платформы, дзе можна змяніць мадэль. Калі вы плануеце такі праект, VA Corporation дапаможа спачатку распісаць задачы, доступ да даных і крокі ўзгаднення."
+    }
+   ]
+  },
+  "ka": {
+   "title": "AI დაიჯესტი: Gemini-ის minis სამუშაოდ, Claude-მა ჯუჯა პლანეტა იპოვა, QuickBooks Claude-ში",
+   "desc": "Google Gemini-ს გუნდურ აგენტებს, minis-ს, უმატებს, Claude ჯუჯა პლანეტის კანდიდატს პოულობს, QuickBooks კი Claude-ის პლაგინი ხდება.",
+   "body": [
+    {
+     "h": "Google ბიზნესისთვის განკუთვნილ Gemini აგენტს „minis“-ს უმატებს"
+    },
+    {
+     "p": "9 დეკემბერს Google-მა minis წარადგინა — პატარა აგენტები, რომლებსაც თანამშრომლები ჩვეულებრივი ენით აწყობენ განმეორებადი ამოცანებისთვის, მაგალითად გაყიდვების ყოველკვირეული ანგარიშებისთვის ან ახალი კლიენტების ჩართვისთვის. პირადი mini მხოლოდ თავის მფლობელზე მუშაობს და მხოლოდ მის მიერ მიცემული წვდომით, გუნდური mini კი კოლეგებს შორის საერთოა და საკუთარ Google Workspace ანგარიშს იღებს, პირად ფოსტაზე, ჩატებსა და ფაილებზე ნაგულისხმევი წვდომის გარეშე. ორივე ტიპმა მგრძნობიარე მოქმედებამდე ადამიანს უნდა ჰკითხოს, ადმინისტრატორებს კი მოდელის Anthropic-ის Claude Opus 5.5-ზე ან Sonnet 5.5-ზე გადართვა შეუძლიათ; OpenAI-ის მოდელები მოგვიანებით, საცდელ რეჟიმში დაემატება. ბიზნეს-აგენტი Gemini მთელ მსოფლიოში ვრცელდება, minis კი უახლოეს კვირებში preview-ში გამოჩნდება."
+    },
+    {
+     "h": "Claude-მა ღია მონაცემებში ჯუჯა პლანეტის კანდიდატის პოვნაში დაგვეხმარა"
+    },
+    {
+     "p": "Anthropic-მა University of Toronto-ს დოქტორანტის, ნოლან კობლიშკეს, ანგარიში გამოაქვეყნა: მან Claude-ს სთხოვა, ტელესკოპების საარქივო სურათებში ნეპტუნის მიღმა შორეული ობიექტები ეძებნა. Claude-მა shift-and-stack მეთოდის საკუთარი პროგრამა დაწერა, TESS-ისა და სხვა ღია მიმოხილვების მონაცემები გააერთიანა და ხუთ საათზე ცოტა ნაკლებ დროში ნათელი ობიექტი გამოავლინა, რომლის დიამეტრიც დაახლოებით 700–900 კმ-ია — პლუტონის თითქმის მესამედი. დამოუკიდებელმა მკვლევართა ჯგუფმა იგივე ობიექტი TESS-ის სურათებში იპოვა, ერთობლივმა დაკვირვებებმა კი მისი ორბიტა დაახლოებით ოთხჯერ დააზუსტა. ჯერ ეს მხოლოდ კანდიდატია და არა დადასტურებული ჯუჯა პლანეტა, მაგრამ მაგალითი აჩვენებს, როგორ იღებენ აგენტები ახალ ცოდნას უკვე არსებული მონაცემებიდან."
+    },
+    {
+     "h": "QuickBooks Claude-ის შიგნით პლაგინი გახდა"
+    },
+    {
+     "p": "Intuit-მა და Anthropic-მა 8 დეკემბერს გამოაცხადეს, რომ QuickBooks in Claude აშშ-ში ყველასთვის ხელმისაწვდომია Claude-ის ყველა გეგმაზე და QuickBooks Online-თან მუშაობს. Intuit-ის თქმით, პლაგინს 500-ზე მეტი ფუნქცია აქვს — ტრანზაქციების კატეგორიზაციიდან და ანგარიშების შეჯერებიდან ინვოისების გაგზავნამდე და ცოცხალ მონაცემებზე ანგარიშების შექმნამდე. Claude ცვლილებებს ამზადებს, მაგრამ ბუღალტერიაში არაფერი ინახება მომხმარებლის თანხმობის გარეშე; ბუღალტრებისთვის ცალკე პაკეტი ბეტა-რეჟიმშია. Intuit-ის ცნობით, წინა ბეტა-ვერსია 85 000-ზე მეტმა კომპანიამ გამოიყენა."
+    },
+    {
+     "h": "რას ნიშნავს ეს ბიზნესისთვის"
+    },
+    {
+     "p": "სამივე ამბავი ერთ მიმართულებას აჩვენებს: აგენტები ჩატის ფანჯრიდან იმ სისტემებში გადადიან, სადაც რეალური სამუშაო ხდება — ფოსტაში, ბუღალტერიაში, მონაცემთა არქივებში. დანერგვამდე განსაზღვრეთ, რომელი განმეორებადი ამოცანების დელეგირება ღირს, რა მონაცემების ნახვა შეუძლია თითოეულ აგენტს და რომელი მოქმედება მოითხოვს ადამიანის დადასტურებას — სწორედ ამას აკეთებენ ახლა Google და Intuit ნაგულისხმევად. საკუთარი ანგარიშის მქონე საერთო აგენტების შემოწმება უფრო ადვილია, ვიდრე თანამშრომლის ლოგინით მომუშავე აგენტებისა, ამიტომ მომწოდებლებს ჰკითხეთ იდენტიფიკაციისა და უფლებების შესახებ და აირჩიეთ პლატფორმები, სადაც მოდელის შეცვლა შეიძლება. თუ ასეთ პროექტს გეგმავთ, VA Corporation დაგეხმარებათ ჯერ ამოცანების, მონაცემებზე წვდომისა და დადასტურების ეტაპების დაგეგმვაში."
+    }
+   ]
+  },
+  "hy": {
+   "title": "AI ամփոփում. Gemini-ի minis-ը աշխատանքի համար, Claude-ը գտավ գաճաճ մոլորակ, QuickBooks-ը Claude-ում",
+   "desc": "Google-ը Gemini-ին ավելացնում է minis թիմային գործակալներ, Claude-ն օգնեց գտնել գաճաճ մոլորակի թեկնածու, QuickBooks-ը դարձավ Claude-ի պլագին։",
+   "body": [
+    {
+     "h": "Google-ը բիզնեսի համար Gemini գործակալին ավելացնում է «minis»"
+    },
+    {
+     "p": "Դեկտեմբերի 9-ին Google-ը ներկայացրեց minis-ը՝ փոքր գործակալներ, որոնք աշխատակիցները սովորական լեզվով կարգավորում են կրկնվող առաջադրանքների համար, օրինակ՝ վաճառքի շաբաթական հաշվետվությունների կամ նոր հաճախորդների ներգրավման։ Անձնական mini-ն աշխատում է միայն իր տիրոջ համար և միայն նրա տրամադրած հասանելիությամբ, իսկ թիմային mini-ն ընդհանուր է գործընկերների համար և ստանում է սեփական Google Workspace հաշիվ՝ առանց անձնական նամակների, չաթերի ու ֆայլերի լռելյայն հասանելիության։ Երկու տեսակն էլ զգայուն գործողություններից առաջ պետք է հարցնեն մարդուն, իսկ ադմինիստրատորները կարող են մոդելը փոխել Anthropic-ի Claude Opus 5.5-ի կամ Sonnet 5.5-ի, OpenAI-ի մոդելները կավելանան ավելի ուշ՝ նախնական տարբերակով։ Բիզնեսի Gemini գործակալը տարածվում է ամբողջ աշխարհում, իսկ minis-ը preview-ով կհասնի առաջիկա շաբաթներին։"
+    },
+    {
+     "h": "Claude-ն օգնեց բաց տվյալներում գտնել գաճաճ մոլորակի թեկնածու"
+    },
+    {
+     "p": "Anthropic-ը հրապարակեց University of Toronto-ի ասպիրանտ Նոլան Կոբլիշկեի զեկույցը. նա Claude-ին խնդրեց աստղադիտակների արխիվային պատկերներում որոնել Նեպտունից այն կողմ գտնվող հեռավոր օբյեկտներ։ Claude-ը գրեց shift-and-stack մեթոդի սեփական ծրագիր, միավորեց TESS-ի և այլ բաց դիտարկումների տվյալները և հինգ ժամից քիչ պակաս ժամանակում մատնանշեց պայծառ օբյեկտ՝ մոտ 700–900 կմ տրամագծով, Պլուտոնի մոտ մեկ երրորդը։ Անկախ հետազոտական խումբը նույն օբյեկտը գտավ TESS-ի պատկերներում, իսկ համատեղ դիտարկումները նրա ուղեծիրը մոտ չորս անգամ ճշգրտեցին։ Սա դեռ միայն թեկնածու է, ոչ թե հաստատված գաճաճ մոլորակ, բայց օրինակը ցույց է տալիս, թե ինչպես են գործակալները նոր գիտելիք քաղում արդեն եղած տվյալներից։"
+    },
+    {
+     "h": "QuickBooks-ը դարձավ պլագին Claude-ի ներսում"
+    },
+    {
+     "p": "Intuit-ը և Anthropic-ը դեկտեմբերի 8-ին հայտարարեցին, որ QuickBooks in Claude-ը ԱՄՆ-ում հասանելի է բոլորին Claude-ի բոլոր պլաններում և աշխատում է QuickBooks Online-ի հետ։ Ըստ Intuit-ի՝ պլագինն ունի ավելի քան 500 գործառույթ՝ գործարքների դասակարգումից և հաշիվների համադրումից մինչև հաշիվ-ապրանքագրերի ուղարկում և կենդանի տվյալներով հաշվետվություններ։ Claude-ը պատրաստում է փոփոխությունները, բայց հաշվապահության մեջ ոչինչ չի պահպանվում առանց օգտատիրոջ հաստատման, իսկ հաշվապահների համար առանձին փաթեթը բետա փուլում է։ Intuit-ի տվյալներով՝ նախորդ բետա տարբերակից օգտվել է ավելի քան 85 000 ընկերություն։"
+    },
+    {
+     "h": "Ինչ է սա նշանակում բիզնեսի համար"
+    },
+    {
+     "p": "Երեք նորություններն էլ նույն ուղղությունն են ցույց տալիս. գործակալները չաթի պատուհանից տեղափոխվում են այն համակարգեր, որտեղ իրական աշխատանքն է կատարվում՝ փոստ, հաշվապահություն, տվյալների արխիվներ։ Ներդնելուց առաջ որոշեք, թե որ կրկնվող առաջադրանքներն արժե պատվիրակել, ինչ տվյալներ կարող է տեսնել յուրաքանչյուր գործակալ և որ գործողություններն են պահանջում մարդու հաստատում, ինչպես հիմա լռելյայն անում են Google-ը և Intuit-ը։ Սեփական հաշիվ ունեցող ընդհանուր գործակալներին ավելի հեշտ է ստուգել, քան աշխատակցի մուտքանունով աշխատողներին, ուստի մատակարարներին հարցրեք նույնականացման և իրավունքների մասին և ընտրեք հարթակներ, որտեղ կարելի է փոխել մոդելը։ Եթե նման նախագիծ եք պլանավորում, VA Corporation-ը կօգնի նախ մշակել առաջադրանքների, տվյալների հասանելիության և հաստատման քայլերի քարտեզը։"
+    }
+   ]
+  }
+ },
+ "links": {
+  "QuickBooks": "https://quickbooks.intuit.com/ai-integrations/claude/",
+  "University of Toronto": "https://www.utoronto.ca/about-u-of-t/mission",
+  "TESS": "https://exoplanets.nasa.gov/tess"
+ }
+}
