@@ -332,6 +332,7 @@ html.xmas .core::before{animation:hatsway 4s ease-in-out infinite alternate}
 .node{transition:filter .25s,box-shadow .25s}
 .core{background:radial-gradient(circle at 36% 30%,rgba(255,255,255,.75),transparent 22%),radial-gradient(circle at 42% 38%,#FFF7DE 0%,#FFD166 35%,#FF9F1C 70%,#E8590C 100%);box-shadow:inset -14px -12px 26px rgba(170,50,0,.45),0 0 40px 10px rgba(255,200,90,.75),0 0 110px 40px rgba(255,150,40,.35),0 0 200px 80px rgba(255,120,30,.15)}
 .prow:has(.paybtn:not([hidden])){flex-wrap:wrap}.prow:has(.paybtn) .pn{flex:1 1 0;min-width:0}.pbr{flex-basis:100%;height:0}.paybtn[hidden],.paybtn[hidden]+*{display:none}.pbr:has(+.paybtn[hidden]){display:none}.paybtn{margin:2px 0 4px auto;padding:4px 10px;border-radius:999px;font:700 12px Inter,sans-serif;white-space:nowrap;color:#0B1033;background:var(--gold);text-decoration:none}.paybtn:hover{filter:brightness(1.1)}.paymain{background:linear-gradient(135deg,#635BFF,#7A73FF);color:#fff;border:0}.paynote{margin-top:10px;color:var(--muted);font-size:13px}
+.clk{cursor:pointer;transition:transform .15s,box-shadow .15s}.clk:hover{transform:translateY(-3px)}.clk:active{transform:scale(.98)}
 </style>
 <script>(function(){var d=new Date(),y=d.getFullYear(),m=d.getMonth(),t=d.getDate();if((m===10&&t>=30)||m===11||(m===0&&t<=8))document.documentElement.classList.add('xmas')})();</script>
 <style>[data-l="hu"]{display:revert}</style>
@@ -580,5 +581,16 @@ document.addEventListener('visibilitychange',function(){if(document.hidden)a.pau
 play()})();</script><script>(function(){var PAY={live:true,links:{project:"https://buy.stripe.com/3cI5kCcyYd9T4NFfGra7C00",single_reel:"https://buy.stripe.com/dRm6oGbuU9XH6VNcufa7C01",smm_start:"https://buy.stripe.com/fZu5kC6aAgm51Bt3XJa7C02",smm_business:"https://buy.stripe.com/00w6oG1UkedXdkbbqba7C03"}};
 var on=PAY.live||/[?&]paytest=1/.test(location.search);if(!on)return;
 document.querySelectorAll('[data-pay]').forEach(function(a){var u=PAY.links[a.getAttribute('data-pay')];if(!u)return;a.href=u;a.target='_blank';a.hidden=false;a.addEventListener('click',function(){try{window.fbq&&fbq('track','InitiateCheckout')}catch(e){}})});
-document.querySelectorAll('.paynote').forEach(function(p){p.hidden=false})})();</script><script src="/track.js?v=2" defer></script></body>
+document.querySelectorAll('.paynote').forEach(function(p){p.hidden=false})})();</script><script>/* Every card is clickable: cards with their own link open it, others open the matching service page */
+(function(){var m=location.pathname.match(/^\/([a-z]{2})\//),pre=m?'/'+m[1]+'/':'/',WEB={de:1,ru:1};
+function pg(p){if(p.charAt(0)=='#')return p;if(p=='web-development/'&&m&&!WEB[m[1]])return '/'+p;return pre+p}
+var MAP={'svc-ai':'ai-agents/','svc-games':'game-development/','svc-software':'web-development/','prc-ai':'ai-agents/','prc-smm':'ai-video-agent/','prc-tg':'telegram-bots/','prc-web':'web-development/','prc-pr':'ai-video-agent/','prc-games':'game-development/','games':'game-development/','web':'web-development/','ai':'ai-agents/','marketing':'ai-video-agent/'};
+function target(el){var a=el.querySelector('a[href]');if(a)return a;var k;
+ if(el.classList.contains('card')){var im=el.querySelector('img[src*="svc-"]');k=im&&(im.getAttribute('src').match(/svc-[a-z]+/)||[])[0]}
+ else if(el.classList.contains('prc'))k=el.id;else if(el.classList.contains('pcard'))k=el.getAttribute('data-cat');
+ else if(el.classList.contains('vstep'))return pg('ai-video-agent/');else if(el.classList.contains('step'))return pg('prices/');
+ return k&&MAP[k]?pg(MAP[k]):null}
+document.querySelectorAll('.card,.prc,.pcard,.step,.vstep').forEach(function(el){var t=target(el);if(!t)return;el.classList.add('clk');el.setAttribute('role','link');el.tabIndex=0;
+ function go(e){if(e.target.closest('a,button,input,select,video,label'))return;if(typeof t=='string'){location.href=t}else{t.target=='_blank'?window.open(t.href,'_blank','noopener'):location.href=t.href}}
+ el.addEventListener('click',go);el.addEventListener('keydown',function(e){if(e.key=='Enter')go(e)})})})();</script><script src="/track.js?v=2" defer></script></body>
 </html>
