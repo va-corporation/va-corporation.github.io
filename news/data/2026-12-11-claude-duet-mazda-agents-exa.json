@@ -1,0 +1,356 @@
+{
+ "date": "2026-12-11",
+ "slug": "claude-duet-mazda-agents-exa",
+ "sources": [
+  {
+   "name": "Anthropic",
+   "title": "Work has a new rhythm with Claude Duet",
+   "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+  },
+  {
+   "name": "Unite.AI",
+   "title": "OpenAI Reports Simulated Gains and Limits in Mazda Vehicle Design",
+   "url": "https://www.unite.ai/openai-reports-simulated-gains-and-limits-in-mazda-vehicle-design/"
+  },
+  {
+   "name": "Fortune",
+   "title": "Exclusive: Exa, the search engine built for AI agents, raises $500 million Series D",
+   "url": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/"
+  }
+ ],
+ "i18n": {
+  "en": {
+   "title": "AI digest: Claude Duet opens up, OpenAI agents reshape a Mazda, Exa hits $7B",
+   "desc": "Anthropic drops the Claude Duet waitlist, OpenAI agents cut simulated drag on a Mazda, and agent search engine Exa raises $500M.",
+   "body": [
+    {
+     "h": "Claude Duet leaves research preview"
+    },
+    {
+     "p": "On December 10 Anthropic removed the waitlist for Claude Duet, its proactive work agent, and opened it to Pro, Max, Ultra and Team subscribers in more than 150 countries; the EEA, the UK and Switzerland are not covered yet, and Enterprise customers can request a private beta. Duet keeps an eye on connected tools such as email and calendar, takes on tasks by itself, works in its own cloud computer and browser and sends a morning brief. According to Anthropic, it asks for approval before riskier steps like payments or deletions and uses the normal Claude usage limits."
+    },
+    {
+     "h": "OpenAI agents help Mazda redesign a car in simulation"
+    },
+    {
+     "p": "On December 9 OpenAI shared results from its project with Mazda, where its engineering model, guided by Mazda design rules packaged as Codex skills, iterated on parts in simulation. OpenAI says a crash component absorbed nearly twice the energy of the starting design at the same peak force, while a reshaped front panel cut local pressure losses by 12.8% but added drag at the rear. Four teams of four agents then reworked the whole body of a 2017 Mazda CX-5 and reached an estimated 9.3% lower total drag. These are simulation figures, not results from a road car."
+    },
+    {
+     "h": "Exa raises $500 million for search built for agents"
+    },
+    {
+     "p": "Exa, a search engine made for AI agents rather than people, raised a $500 million Series D at a $7 billion valuation, Fortune reported on December 9. Menlo Ventures led the round; seven months earlier Exa was valued at $2.2 billion. The company says it has more than 7,000 customers and will invest in its own index and models. Investors are betting that agents need fresh web data as much as strong models."
+    },
+    {
+     "h": "What it means for business"
+    },
+    {
+     "p": "Agents are moving from chat windows into background work: watching inboxes, running simulations, searching the web on their own. Before adopting them, list the repetitive, well-defined tasks, decide which actions always need human sign-off, and check what data each agent can reach and in which countries it may run. Treat agent results like the Mazda numbers: promising until verified in your own process. VA Corporation builds AI agents and can help plan a first pilot with clear approval steps."
+    }
+   ]
+  },
+  "de": {
+   "title": "KI-Digest: Claude Duet für alle, OpenAI-Agenten formen einen Mazda, Exa bei 7 Mrd. $",
+   "desc": "Anthropic streicht die Warteliste für Claude Duet, OpenAI-Agenten senken den simulierten Luftwiderstand eines Mazda, Exa sammelt 500 Mio. $ ein.",
+   "body": [
+    {
+     "h": "Claude Duet verlässt die Research Preview"
+    },
+    {
+     "p": "Am 10. Dezember hat Anthropic die Warteliste für Claude Duet abgeschafft, seinen proaktiven Arbeitsagenten, und ihn für Pro-, Max-, Ultra- und Team-Abos in mehr als 150 Ländern geöffnet; der EWR, Großbritannien und die Schweiz sind noch außen vor, Enterprise-Kunden können eine private Beta anfragen. Duet behält verbundene Dienste wie E-Mail und Kalender im Blick, übernimmt Aufgaben selbstständig, arbeitet in einem eigenen Cloud-Rechner mit Browser und schickt morgens eine Zusammenfassung. Laut Anthropic fragt er vor heiklen Schritten wie Zahlungen oder Löschungen nach und nutzt die üblichen Claude-Nutzungslimits."
+    },
+    {
+     "h": "OpenAI-Agenten helfen Mazda bei der Fahrzeugentwicklung in der Simulation"
+    },
+    {
+     "p": "Am 9. Dezember stellte OpenAI Ergebnisse des Projekts mit Mazda vor: Sein Engineering-Modell, gesteuert durch Mazdas Konstruktionsregeln als Codex-Skills, überarbeitete Bauteile in der Simulation. Laut OpenAI nahm ein Crash-Bauteil bei gleicher Spitzenkraft fast doppelt so viel Energie auf wie der Ausgangsentwurf, und ein neu geformtes Frontteil senkte lokale Druckverluste um 12,8 %, erhöhte aber den Widerstand am Heck. Danach optimierten vier Teams aus je vier Agenten die gesamte Karosserie eines Mazda CX-5 von 2017 und kamen auf geschätzt 9,3 % weniger Gesamtwiderstand. Es handelt sich um Simulationswerte, nicht um Messungen am realen Auto."
+    },
+    {
+     "h": "Exa erhält 500 Millionen Dollar für Suche, die für Agenten gebaut ist"
+    },
+    {
+     "p": "Exa, eine Suchmaschine für KI-Agenten statt für Menschen, hat laut Fortune vom 9. Dezember eine Series D über 500 Millionen Dollar bei einer Bewertung von 7 Milliarden Dollar abgeschlossen. Angeführt wurde die Runde von Menlo Ventures; sieben Monate zuvor lag die Bewertung bei 2,2 Milliarden Dollar. Nach eigenen Angaben hat Exa über 7.000 Kunden und investiert in einen eigenen Index und eigene Modelle. Investoren setzen darauf, dass Agenten aktuelle Webdaten ebenso brauchen wie starke Modelle."
+    },
+    {
+     "h": "Was das für Unternehmen bedeutet"
+    },
+    {
+     "p": "Agenten wandern vom Chatfenster in die Hintergrundarbeit: Sie beobachten Postfächer, rechnen Simulationen und durchsuchen selbstständig das Web. Vor dem Einsatz lohnt es sich, wiederkehrende, klar umrissene Aufgaben aufzulisten, festzulegen, welche Aktionen immer eine menschliche Freigabe brauchen, und zu prüfen, auf welche Daten ein Agent zugreift und in welchen Ländern er laufen darf. Ergebnisse von Agenten sollte man wie die Mazda-Zahlen behandeln: vielversprechend, bis sie im eigenen Prozess bestätigt sind. VA Corporation entwickelt KI-Agenten und hilft, ein erstes Pilotprojekt mit klaren Freigabeschritten zu planen."
+    }
+   ]
+  },
+  "es": {
+   "title": "Resumen IA: Claude Duet se abre, agentes de OpenAI rediseñan un Mazda, Exa vale 7.000 M$",
+   "desc": "Anthropic elimina la lista de espera de Claude Duet, agentes de OpenAI reducen la resistencia simulada de un Mazda y Exa capta 500 M$.",
+   "body": [
+    {
+     "h": "Claude Duet sale de la vista previa de investigación"
+    },
+    {
+     "p": "El 10 de diciembre Anthropic eliminó la lista de espera de Claude Duet, su agente de trabajo proactivo, y lo abrió a los suscriptores Pro, Max, Ultra y Team en más de 150 países; el EEE, el Reino Unido y Suiza todavía no están incluidos, y los clientes Enterprise pueden pedir una beta privada. Duet vigila herramientas conectadas como el correo y el calendario, asume tareas por su cuenta, trabaja en su propio ordenador y navegador en la nube y envía un resumen matinal. Según Anthropic, pide aprobación antes de pasos delicados como pagos o borrados y consume los límites de uso habituales de Claude."
+    },
+    {
+     "h": "Agentes de OpenAI ayudan a Mazda a rediseñar un coche en simulación"
+    },
+    {
+     "p": "El 9 de diciembre OpenAI presentó resultados de su proyecto con Mazda, en el que su modelo de ingeniería, guiado por las reglas de diseño de Mazda convertidas en skills de Codex, fue mejorando piezas en simulación. Según OpenAI, un componente de choque absorbió casi el doble de energía que el diseño inicial con la misma fuerza máxima, y un panel frontal rediseñado redujo un 12,8 % las pérdidas de presión locales, aunque añadió resistencia en la parte trasera. Después, cuatro equipos de cuatro agentes trabajaron sobre la carrocería completa de un Mazda CX-5 de 2017 y lograron una resistencia total estimada un 9,3 % menor. Son cifras de simulación, no de un coche real."
+    },
+    {
+     "h": "Exa recauda 500 millones de dólares para una búsqueda pensada para agentes"
+    },
+    {
+     "p": "Exa, un buscador creado para agentes de IA y no para personas, cerró una ronda Serie D de 500 millones de dólares con una valoración de 7.000 millones, informó Fortune el 9 de diciembre. Lideró la ronda Menlo Ventures; siete meses antes la empresa valía 2.200 millones. Exa afirma tener más de 7.000 clientes e invertirá en su propio índice y en modelos propios. Los inversores apuestan a que los agentes necesitan datos web frescos tanto como buenos modelos."
+    },
+    {
+     "h": "Qué significa para las empresas"
+    },
+    {
+     "p": "Los agentes pasan del chat al trabajo en segundo plano: vigilan bandejas de entrada, ejecutan simulaciones y buscan en la web por sí solos. Antes de adoptarlos, conviene listar las tareas repetitivas y bien definidas, decidir qué acciones requieren siempre la firma de una persona y comprobar a qué datos accede cada agente y en qué países puede funcionar. Trate los resultados de los agentes como las cifras de Mazda: prometedores hasta verificarlos en su propio proceso. VA Corporation desarrolla agentes de IA y puede ayudar a planificar un primer piloto con pasos de aprobación claros."
+    }
+   ]
+  },
+  "it": {
+   "title": "Digest IA: Claude Duet per tutti, agenti OpenAI ridisegnano una Mazda, Exa a 7 mld $",
+   "desc": "Anthropic elimina la lista d'attesa di Claude Duet, agenti OpenAI riducono la resistenza simulata di una Mazda ed Exa raccoglie 500 mln $.",
+   "body": [
+    {
+     "h": "Claude Duet esce dalla research preview"
+    },
+    {
+     "p": "Il 10 dicembre Anthropic ha eliminato la lista d'attesa di Claude Duet, il suo agente di lavoro proattivo, aprendolo agli abbonati Pro, Max, Ultra e Team in oltre 150 Paesi; SEE, Regno Unito e Svizzera per ora restano esclusi, mentre i clienti Enterprise possono chiedere una beta privata. Duet tiene d'occhio strumenti collegati come email e calendario, prende in carico attività da solo, lavora su un proprio computer e browser nel cloud e invia un riepilogo mattutino. Secondo Anthropic, chiede l'approvazione prima di passaggi delicati come pagamenti o cancellazioni e usa i normali limiti di utilizzo di Claude."
+    },
+    {
+     "h": "Agenti OpenAI aiutano Mazda a riprogettare un'auto in simulazione"
+    },
+    {
+     "p": "Il 9 dicembre OpenAI ha condiviso i risultati del progetto con Mazda, in cui il suo modello di ingegneria, guidato dalle regole di progettazione di Mazda trasformate in skill di Codex, ha perfezionato componenti in simulazione. Secondo OpenAI, un elemento anti-urto ha assorbito quasi il doppio dell'energia del progetto iniziale a parità di forza massima, mentre un pannello frontale ridisegnato ha ridotto del 12,8% le perdite di pressione locali, ma ha aumentato la resistenza al posteriore. Quattro squadre di quattro agenti hanno poi rielaborato l'intera carrozzeria di una Mazda CX-5 del 2017, ottenendo una resistenza totale stimata inferiore del 9,3%. Sono dati di simulazione, non misure su un'auto reale."
+    },
+    {
+     "h": "Exa raccoglie 500 milioni di dollari per una ricerca pensata per gli agenti"
+    },
+    {
+     "p": "Exa, un motore di ricerca creato per gli agenti IA anziché per le persone, ha chiuso un round di Serie D da 500 milioni di dollari con una valutazione di 7 miliardi, ha riportato Fortune il 9 dicembre. Il round è stato guidato da Menlo Ventures; sette mesi prima l'azienda valeva 2,2 miliardi. Exa dichiara oltre 7.000 clienti e investirà in un proprio indice e in modelli propri. Gli investitori scommettono che agli agenti servano dati web aggiornati quanto modelli potenti."
+    },
+    {
+     "h": "Cosa significa per le aziende"
+    },
+    {
+     "p": "Gli agenti passano dalla chat al lavoro in background: controllano le caselle di posta, eseguono simulazioni e cercano sul web in autonomia. Prima di adottarli conviene elencare le attività ripetitive e ben definite, stabilire quali azioni richiedono sempre il via libera di una persona e verificare a quali dati accede ogni agente e in quali Paesi può operare. I risultati degli agenti vanno trattati come i numeri di Mazda: promettenti finché non sono verificati nel proprio processo. VA Corporation sviluppa agenti IA e può aiutare a pianificare un primo progetto pilota con passaggi di approvazione chiari."
+    }
+   ]
+  },
+  "fr": {
+   "title": "Digest IA : Claude Duet s'ouvre, des agents OpenAI redessinent une Mazda, Exa à 7 Md$",
+   "desc": "Anthropic supprime la liste d'attente de Claude Duet, des agents OpenAI réduisent la traînée simulée d'une Mazda et Exa lève 500 M$.",
+   "body": [
+    {
+     "h": "Claude Duet sort de la préversion de recherche"
+    },
+    {
+     "p": "Le 10 décembre, Anthropic a supprimé la liste d'attente de Claude Duet, son agent de travail proactif, et l'a ouvert aux abonnés Pro, Max, Ultra et Team dans plus de 150 pays ; l'EEE, le Royaume-Uni et la Suisse ne sont pas encore concernés, et les clients Enterprise peuvent demander une bêta privée. Duet surveille les outils connectés comme la messagerie et l'agenda, prend des tâches en charge de lui-même, travaille dans son propre ordinateur et navigateur cloud et envoie un point chaque matin. Selon Anthropic, il demande une validation avant les étapes sensibles comme les paiements ou les suppressions et consomme les limites d'usage habituelles de Claude."
+    },
+    {
+     "h": "Des agents OpenAI aident Mazda à repenser une voiture en simulation"
+    },
+    {
+     "p": "Le 9 décembre, OpenAI a présenté les résultats de son projet avec Mazda : son modèle d'ingénierie, guidé par les règles de conception de Mazda sous forme de skills Codex, a fait évoluer des pièces en simulation. D'après OpenAI, un élément d'absorption de choc a encaissé près de deux fois plus d'énergie que la pièce de départ pour la même force maximale, tandis qu'un panneau avant redessiné a réduit de 12,8 % les pertes de pression locales, tout en ajoutant de la traînée à l'arrière. Quatre équipes de quatre agents ont ensuite retravaillé toute la carrosserie d'un Mazda CX-5 de 2017, pour une traînée totale estimée 9,3 % plus faible. Il s'agit de chiffres de simulation, pas de mesures sur route."
+    },
+    {
+     "h": "Exa lève 500 millions de dollars pour une recherche conçue pour les agents"
+    },
+    {
+     "p": "Exa, un moteur de recherche pensé pour les agents IA plutôt que pour les humains, a levé 500 millions de dollars en série D pour une valorisation de 7 milliards, a rapporté Fortune le 9 décembre. Le tour a été mené par Menlo Ventures ; sept mois plus tôt, la société valait 2,2 milliards. Exa revendique plus de 7 000 clients et investira dans son propre index et ses propres modèles. Les investisseurs parient que les agents auront autant besoin de données web fraîches que de modèles performants."
+    },
+    {
+     "h": "Ce que cela signifie pour les entreprises"
+    },
+    {
+     "p": "Les agents quittent la fenêtre de chat pour travailler en arrière-plan : ils surveillent les boîtes mail, lancent des simulations et cherchent sur le web en autonomie. Avant de les adopter, listez les tâches répétitives et bien définies, décidez quelles actions exigent toujours une validation humaine et vérifiez à quelles données chaque agent accède et dans quels pays il peut fonctionner. Traitez les résultats des agents comme les chiffres de Mazda : prometteurs tant qu'ils ne sont pas vérifiés dans votre propre processus. VA Corporation conçoit des agents IA et peut aider à préparer un premier pilote avec des étapes de validation claires."
+    }
+   ]
+  },
+  "pl": {
+   "title": "Przegląd AI: Claude Duet dla wszystkich, agenci OpenAI zmieniają Mazdę, Exa za 7 mld $",
+   "desc": "Anthropic znosi listę oczekujących na Claude Duet, agenci OpenAI zmniejszają symulowany opór Mazdy, a Exa zbiera 500 mln $.",
+   "body": [
+    {
+     "h": "Claude Duet wychodzi z wersji research preview"
+    },
+    {
+     "p": "10 grudnia Anthropic zniósł listę oczekujących na Claude Duet, swojego proaktywnego agenta do pracy, i udostępnił go abonentom Pro, Max, Ultra i Team w ponad 150 krajach; EOG, Wielka Brytania i Szwajcaria nie są jeszcze objęte, a klienci Enterprise mogą poprosić o prywatną betę. Duet śledzi podłączone narzędzia, takie jak poczta i kalendarz, sam podejmuje zadania, pracuje na własnym komputerze i przeglądarce w chmurze oraz wysyła poranne podsumowanie. Według Anthropic prosi o zgodę przed ryzykownymi krokami, jak płatności czy usuwanie danych, i korzysta ze zwykłych limitów Claude."
+    },
+    {
+     "h": "Agenci OpenAI pomagają Mazdzie projektować auto w symulacji"
+    },
+    {
+     "p": "9 grudnia OpenAI przedstawiło wyniki projektu z Mazdą: jego model inżynieryjny, kierowany zasadami projektowymi Mazdy zapisanymi jako skills w Codex, ulepszał części w symulacji. Według OpenAI element pochłaniający energię zderzenia przyjął niemal dwa razy więcej energii niż projekt wyjściowy przy tej samej sile szczytowej, a przeprojektowany panel przedni obniżył lokalne straty ciśnienia o 12,8%, ale zwiększył opór z tyłu. Następnie cztery zespoły po czterech agentów przerobiły całe nadwozie Mazdy CX-5 z 2017 roku i osiągnęły szacunkowo o 9,3% niższy opór całkowity. To wyniki symulacji, a nie pomiary prawdziwego auta."
+    },
+    {
+     "h": "Exa zbiera 500 mln dolarów na wyszukiwarkę dla agentów"
+    },
+    {
+     "p": "Exa, wyszukiwarka stworzona dla agentów AI, a nie dla ludzi, pozyskała 500 mln dolarów w rundzie Series D przy wycenie 7 mld dolarów, podał Fortune 9 grudnia. Rundzie przewodziło Menlo Ventures; siedem miesięcy wcześniej firmę wyceniano na 2,2 mld dolarów. Exa deklaruje ponad 7000 klientów i zainwestuje we własny indeks i modele. Inwestorzy zakładają, że agentom świeże dane z sieci są potrzebne tak samo jak mocne modele."
+    },
+    {
+     "h": "Co to oznacza dla biznesu"
+    },
+    {
+     "p": "Agenci przechodzą z okna czatu do pracy w tle: pilnują skrzynek pocztowych, uruchamiają symulacje i samodzielnie przeszukują sieć. Przed wdrożeniem warto spisać powtarzalne, jasno określone zadania, ustalić, które działania zawsze wymagają zatwierdzenia przez człowieka, i sprawdzić, do jakich danych agent ma dostęp oraz w jakich krajach może działać. Wyniki agentów warto traktować jak liczby Mazdy: obiecujące, dopóki nie zostaną potwierdzone we własnym procesie. VA Corporation tworzy agentów AI i może pomóc zaplanować pierwszy pilotaż z jasnymi krokami akceptacji."
+    }
+   ]
+  },
+  "uk": {
+   "title": "AI-дайджест: Claude Duet для всіх, агенти OpenAI змінюють Mazda, Exa за $7 млрд",
+   "desc": "Anthropic скасувала чергу на Claude Duet, агенти OpenAI зменшили симульований опір Mazda, а Exa залучила $500 млн.",
+   "body": [
+    {
+     "h": "Claude Duet виходить із research preview"
+    },
+    {
+     "p": "10 грудня Anthropic скасувала список очікування для Claude Duet, свого проактивного робочого агента, і відкрила його для підписників Pro, Max, Ultra і Team у понад 150 країнах; ЄЕЗ, Велика Британія та Швейцарія поки не охоплені, а клієнти Enterprise можуть попросити приватну бету. Duet стежить за підключеними сервісами, як-от пошта й календар, сам береться за завдання, працює на власному хмарному комп'ютері з браузером і надсилає ранкове зведення. За словами Anthropic, він просить дозволу перед ризикованими кроками, як-от платежі чи видалення, і витрачає звичайні ліміти Claude."
+    },
+    {
+     "h": "Агенти OpenAI допомагають Mazda переробити авто в симуляції"
+    },
+    {
+     "p": "9 грудня OpenAI поділилася результатами проєкту з Mazda: її інженерна модель, яку спрямовували правила проєктування Mazda у вигляді skills для Codex, вдосконалювала деталі в симуляції. За даними OpenAI, елемент для поглинання удару вбирав майже вдвічі більше енергії, ніж початковий варіант, за тієї ж пікової сили, а перероблена передня панель зменшила локальні втрати тиску на 12,8%, проте додала опору ззаду. Потім чотири команди по чотири агенти переробили весь кузов Mazda CX-5 2017 року й досягли орієнтовно на 9,3% меншого загального опору. Це результати симуляції, а не вимірювання реального авто."
+    },
+    {
+     "h": "Exa залучила $500 млн на пошук, створений для агентів"
+    },
+    {
+     "p": "Exa, пошукова система для AI-агентів, а не для людей, залучила $500 млн у раунді Series D за оцінки $7 млрд, повідомив Fortune 9 грудня. Раунд очолила Menlo Ventures; сім місяців тому компанію оцінювали в $2,2 млрд. Exa заявляє про понад 7000 клієнтів і вкладе кошти у власний індекс і моделі. Інвестори роблять ставку на те, що агентам свіжі дані з вебу потрібні так само, як сильні моделі."
+    },
+    {
+     "h": "Що це означає для бізнесу"
+    },
+    {
+     "p": "Агенти переходять із вікна чату у фонову роботу: стежать за поштою, запускають симуляції, самі шукають у мережі. Перед упровадженням варто скласти список повторюваних і чітко визначених завдань, вирішити, які дії завжди потребують підтвердження людини, і перевірити, до яких даних має доступ кожен агент і в яких країнах він може працювати. Результати агентів слід сприймати як цифри Mazda: перспективні, доки їх не перевірено у вашому процесі. VA Corporation створює AI-агентів і може допомогти спланувати перший пілот із чіткими кроками погодження."
+    }
+   ]
+  },
+  "ru": {
+   "title": "ИИ-дайджест: Claude Duet для всех, агенты OpenAI меняют Mazda, Exa за $7 млрд",
+   "desc": "Anthropic отменила очередь на Claude Duet, агенты OpenAI снизили симулированное сопротивление Mazda, а Exa привлекла $500 млн.",
+   "body": [
+    {
+     "h": "Claude Duet выходит из research preview"
+    },
+    {
+     "p": "10 декабря Anthropic отменила лист ожидания для Claude Duet, своего проактивного рабочего агента, и открыла его подписчикам Pro, Max, Ultra и Team в более чем 150 странах; ЕЭЗ, Великобритания и Швейцария пока не охвачены, а клиенты Enterprise могут запросить закрытую бету. Duet следит за подключёнными сервисами вроде почты и календаря, сам берётся за задачи, работает на собственном облачном компьютере с браузером и присылает утреннюю сводку. По словам Anthropic, он запрашивает разрешение перед рискованными шагами, например платежами или удалением, и расходует обычные лимиты Claude."
+    },
+    {
+     "h": "Агенты OpenAI помогают Mazda перепроектировать машину в симуляции"
+    },
+    {
+     "p": "9 декабря OpenAI рассказала о результатах проекта с Mazda: её инженерная модель, которой управляли правила проектирования Mazda, оформленные как skills для Codex, дорабатывала детали в симуляции. По данным OpenAI, элемент для поглощения удара принял почти вдвое больше энергии, чем исходный вариант, при той же пиковой силе, а переделанная передняя панель снизила локальные потери давления на 12,8%, но добавила сопротивления сзади. Затем четыре команды по четыре агента переработали весь кузов Mazda CX-5 2017 года и получили расчётное снижение общего сопротивления на 9,3%. Это результаты симуляции, а не замеры реального автомобиля."
+    },
+    {
+     "h": "Exa привлекла $500 млн на поиск, созданный для агентов"
+    },
+    {
+     "p": "Exa, поисковая система для ИИ-агентов, а не для людей, привлекла $500 млн в раунде Series D при оценке $7 млрд, сообщил Fortune 9 декабря. Раунд возглавила Menlo Ventures; семь месяцев назад компанию оценивали в $2,2 млрд. Exa заявляет о более чем 7000 клиентов и вложит средства в собственный индекс и модели. Инвесторы ставят на то, что агентам свежие данные из интернета нужны не меньше, чем сильные модели."
+    },
+    {
+     "h": "Что это значит для бизнеса"
+    },
+    {
+     "p": "Агенты уходят из окна чата в фоновую работу: следят за почтой, запускают симуляции, сами ищут в интернете. Перед внедрением стоит составить список повторяющихся и чётко описанных задач, решить, какие действия всегда требуют подтверждения человека, и проверить, к каким данным есть доступ у каждого агента и в каких странах он может работать. К результатам агентов стоит относиться как к цифрам Mazda: многообещающе, пока не проверено в вашем собственном процессе. VA Corporation создаёт ИИ-агентов и может помочь спланировать первый пилот с понятными шагами согласования."
+    }
+   ]
+  },
+  "be": {
+   "title": "Дайджэст ШІ: Claude Duet для ўсіх, агенты OpenAI мяняюць Mazda, Exa за $7 млрд",
+   "desc": "Anthropic адмяніла чаргу на Claude Duet, агенты OpenAI знізілі сімуляваны супраціў Mazda, а Exa прыцягнула $500 млн.",
+   "body": [
+    {
+     "h": "Claude Duet выходзіць з research preview"
+    },
+    {
+     "p": "10 снежня Anthropic адмяніла спіс чакання для Claude Duet, свайго праактыўнага працоўнага агента, і адкрыла яго падпісчыкам Pro, Max, Ultra і Team у больш чым 150 краінах; ЕЭП, Вялікабрытанія і Швейцарыя пакуль не ахопленыя, а кліенты Enterprise могуць запытаць закрытую бэту. Duet сочыць за падлучанымі сэрвісамі, такімі як пошта і каляндар, сам бярэцца за задачы, працуе на ўласным хмарным камп'ютары з браўзерам і дасылае ранішнюю зводку. Паводле Anthropic, ён пытае дазволу перад рызыкоўнымі крокамі, напрыклад плацяжамі ці выдаленнем, і выкарыстоўвае звычайныя ліміты Claude."
+    },
+    {
+     "h": "Агенты OpenAI дапамагаюць Mazda перапраектаваць машыну ў сімуляцыі"
+    },
+    {
+     "p": "9 снежня OpenAI расказала пра вынікі праекта з Mazda: яе інжынерная мадэль, якой кіравалі правілы праектавання Mazda ў выглядзе skills для Codex, удасканальвала дэталі ў сімуляцыі. Паводле OpenAI, элемент для паглынання ўдару прыняў амаль удвая больш энергіі, чым зыходны варыянт, пры той жа пікавай сіле, а пераробленая пярэдняя панэль знізіла лакальныя страты ціску на 12,8%, але дадала супраціву ззаду. Потым чатыры каманды па чатыры агенты перапрацавалі ўвесь кузаў Mazda CX-5 2017 года і атрымалі разліковае зніжэнне агульнага супраціву на 9,3%. Гэта вынікі сімуляцыі, а не вымярэнні рэальнага аўтамабіля."
+    },
+    {
+     "h": "Exa прыцягнула $500 млн на пошук, створаны для агентаў"
+    },
+    {
+     "p": "Exa, пошукавік для ШІ-агентаў, а не для людзей, прыцягнула $500 млн у раўндзе Series D пры ацэнцы $7 млрд, паведаміў Fortune 9 снежня. Раўнд узначаліла Menlo Ventures; сем месяцаў таму кампанію ацэньвалі ў $2,2 млрд. Exa заяўляе пра больш як 7000 кліентаў і ўкладзе грошы ва ўласны індэкс і мадэлі. Інвестары робяць стаўку на тое, што агентам свежыя дадзеныя з сеціва патрэбныя гэтак жа, як моцныя мадэлі."
+    },
+    {
+     "h": "Што гэта значыць для бізнесу"
+    },
+    {
+     "p": "Агенты пераходзяць з акна чата ў фонавую працу: сочаць за поштай, запускаюць сімуляцыі, самі шукаюць у сеціве. Перад укараненнем варта скласці спіс паўторных і дакладна апісаных задач, вырашыць, якія дзеянні заўсёды патрабуюць пацверджання чалавека, і праверыць, да якіх дадзеных мае доступ кожны агент і ў якіх краінах ён можа працаваць. Да вынікаў агентаў варта ставіцца як да лічбаў Mazda: перспектыўна, пакуль не праверана ва ўласным працэсе. VA Corporation стварае ШІ-агентаў і можа дапамагчы спланаваць першы пілот з зразумелымі крокамі ўзгаднення."
+    }
+   ]
+  },
+  "ka": {
+   "title": "AI დაიჯესტი: Claude Duet ყველასთვის, OpenAI-ის აგენტები Mazda-ს ცვლიან, Exa — $7 მლრდ",
+   "desc": "Anthropic-მა Claude Duet-ის მოლოდინის სია გააუქმა, OpenAI-ის აგენტებმა Mazda-ს სიმულირებული წინაღობა შეამცირეს, Exa-მ $500 მლნ მოიზიდა.",
+   "body": [
+    {
+     "h": "Claude Duet კვლევითი პრევიუდან გამოდის"
+    },
+    {
+     "p": "10 დეკემბერს კომპანიამ Anthropic გააუქმა მოლოდინის სია პროაქტიული სამუშაო აგენტისთვის Claude Duet და ის Pro, Max, Ultra და Team გამოწერებისთვის 150-ზე მეტ ქვეყანაში გახსნა; ევროპის ეკონომიკური ზონა, დიდი ბრიტანეთი და შვეიცარია ჯერ არ შედის, ხოლო Enterprise კლიენტებს დახურული ბეტის მოთხოვნა შეუძლიათ. Duet თვალს ადევნებს დაკავშირებულ სერვისებს, მაგალითად ფოსტასა და კალენდარს, დავალებებს თავად იღებს, მუშაობს საკუთარ ღრუბლოვან კომპიუტერსა და ბრაუზერში და დილის მიმოხილვას აგზავნის. Anthropic-ის თქმით, სარისკო ნაბიჯებამდე, როგორიცაა გადახდა ან წაშლა, ის ნებართვას ითხოვს და Claude-ის ჩვეულებრივ ლიმიტებს იყენებს."
+    },
+    {
+     "h": "OpenAI-ის აგენტები Mazda-ს მანქანის სიმულაციაში გადაპროექტებაში ეხმარებიან"
+    },
+    {
+     "p": "9 დეკემბერს კომპანიამ OpenAI ავტომწარმოებელ Mazda-სთან პროექტის შედეგები გააზიარა: მისი საინჟინრო მოდელი, რომელსაც Codex პლატფორმის skills-ად გაფორმებული Mazda-ს დიზაინის წესები მართავდა, დეტალებს სიმულაციაში აუმჯობესებდა. OpenAI-ის მონაცემებით, დარტყმის შთანთქმის ელემენტმა იმავე პიკურ ძალაზე საწყის ვარიანტზე თითქმის ორჯერ მეტი ენერგია შთანთქა, ხოლო გადაკეთებულმა წინა პანელმა წნევის ლოკალური დანაკარგი 12,8%-ით შეამცირა, თუმცა უკანა ნაწილში წინაღობა გაზარდა. შემდეგ ოთხმა გუნდმა, თითოში ოთხი აგენტით, 2017 წლის Mazda CX-5-ის მთელი ძარა გადაამუშავა და საერთო წინაღობის სავარაუდო 9,3%-იან შემცირებას მიაღწია. ეს სიმულაციის შედეგებია და არა რეალური ავტომობილის გაზომვები."
+    },
+    {
+     "h": "Exa-მ აგენტებისთვის შექმნილი ძიებისთვის $500 მლნ მოიზიდა"
+    },
+    {
+     "p": "საძიებო სისტემამ Exa, რომელიც ადამიანებისთვის კი არა, AI აგენტებისთვისაა შექმნილი, Series D რაუნდში $500 მლნ $7 მლრდ შეფასებით მოიზიდა, 9 დეკემბერს იტყობინებოდა Fortune. რაუნდს Menlo Ventures ხელმძღვანელობდა; შვიდი თვით ადრე კომპანია $2,2 მლრდ-ად ფასდებოდა. Exa-ს თქმით, მას 7000-ზე მეტი კლიენტი ჰყავს და თანხას საკუთარ ინდექსსა და მოდელებში ჩადებს. ინვესტორები ფსონს დებენ, რომ აგენტებს ახალი ვებ-მონაცემები ისევე სჭირდებათ, როგორც ძლიერი მოდელები."
+    },
+    {
+     "h": "რას ნიშნავს ეს ბიზნესისთვის"
+    },
+    {
+     "p": "აგენტები ჩატის ფანჯრიდან ფონურ სამუშაოზე გადადიან: ფოსტას აკვირდებიან, სიმულაციებს უშვებენ და ინტერნეტში დამოუკიდებლად ეძებენ. დანერგვამდე ღირს განმეორებადი და მკაფიოდ განსაზღვრული ამოცანების სიის შედგენა, იმის გადაწყვეტა, რომელ ქმედებებს სჭირდება ყოველთვის ადამიანის დადასტურება, და შემოწმება, რომელ მონაცემებზე აქვს წვდომა თითოეულ აგენტს და რომელ ქვეყნებში შეუძლია მუშაობა. აგენტების შედეგებს Mazda-ს ციფრებივით მოეკიდეთ: პერსპექტიულია, სანამ საკუთარ პროცესში არ შემოწმდება. VA Corporation ქმნის AI აგენტებს და შეუძლია დაგეხმაროთ პირველი პილოტის დაგეგმვაში მკაფიო დამტკიცების ნაბიჯებით."
+    }
+   ]
+  },
+  "hy": {
+   "title": "AI ամփոփում. Claude Duet բոլորի համար, OpenAI-ի գործակալները փոխում են Mazda-ն, Exa՝ $7 մլրդ",
+   "desc": "Anthropic-ը վերացրեց Claude Duet-ի սպասման ցուցակը, OpenAI-ի գործակալները նվազեցրին Mazda-ի մոդելավորված դիմադրությունը, Exa-ն ներգրավեց $500 մլն։",
+   "body": [
+    {
+     "h": "Claude Duet-ը դուրս է գալիս հետազոտական նախադիտումից"
+    },
+    {
+     "p": "Դեկտեմբերի 10-ին Anthropic ընկերությունը վերացրեց սպասման ցուցակը Claude Duet պրոակտիվ աշխատանքային գործակալի համար և այն բացեց Pro, Max, Ultra և Team բաժանորդների համար 150-ից ավելի երկրներում. ԵՏԳ-ն, Միացյալ Թագավորությունը և Շվեյցարիան դեռ ներառված չեն, իսկ Enterprise հաճախորդները կարող են փակ բետա խնդրել։ Duet-ը հետևում է միացված ծառայություններին, օրինակ՝ փոստին և օրացույցին, ինքնուրույն վերցնում է առաջադրանքներ, աշխատում է սեփական ամպային համակարգչում և բրաուզերում և ուղարկում է առավոտյան ամփոփում։ Anthropic-ի խոսքով՝ ռիսկային քայլերից առաջ, ինչպիսիք են վճարումները կամ ջնջումը, այն թույլտվություն է խնդրում և օգտագործում է Claude-ի սովորական սահմանաչափերը։"
+    },
+    {
+     "h": "OpenAI-ի գործակալներն օգնում են Mazda-ին վերանախագծել մեքենան մոդելավորման մեջ"
+    },
+    {
+     "p": "Դեկտեմբերի 9-ին OpenAI ընկերությունը ներկայացրեց Mazda ավտոարտադրողի հետ նախագծի արդյունքները. նրա ինժեներական մոդելը, որին ուղղորդում էին Codex հարթակի skills-ի տեսքով ձևակերպված Mazda-ի նախագծման կանոնները, կատարելագործում էր մասերը մոդելավորման մեջ։ OpenAI-ի տվյալներով՝ հարվածը կլանող տարրը նույն գագաթնային ուժի դեպքում կլանեց գրեթե երկու անգամ ավելի էներգիա, քան սկզբնական տարբերակը, իսկ վերաձևավորված առջևի վահանակը 12,8%-ով նվազեցրեց ճնշման տեղային կորուստները, սակայն ավելացրեց դիմադրությունը հետևի մասում։ Այնուհետև չորսական գործակալից բաղկացած չորս թիմ վերամշակեցին 2017 թվականի Mazda CX-5-ի ամբողջ թափքը և հասան ընդհանուր դիմադրության գնահատված 9,3% նվազման։ Սրանք մոդելավորման թվեր են, ոչ թե իրական մեքենայի չափումներ։"
+    },
+    {
+     "h": "Exa-ն $500 մլն ներգրավեց գործակալների համար ստեղծված որոնման համար"
+    },
+    {
+     "p": "Exa որոնողական համակարգը, որը ստեղծված է ոչ թե մարդկանց, այլ AI գործակալների համար, Series D փուլում ներգրավեց $500 մլն՝ $7 մլրդ գնահատմամբ, դեկտեմբերի 9-ին հաղորդեց Fortune-ը։ Փուլը գլխավորեց Menlo Ventures ֆոնդը. յոթ ամիս առաջ ընկերությունը գնահատվում էր $2,2 մլրդ։ Exa-ն հայտնում է, որ ունի ավելի քան 7000 հաճախորդ և միջոցները կներդնի սեփական ինդեքսի և մոդելների մեջ։ Ներդրողները խաղադրույք են անում, որ գործակալներին թարմ վեբ-տվյալներն անհրաժեշտ են նույնքան, որքան ուժեղ մոդելները։"
+    },
+    {
+     "h": "Ինչ է սա նշանակում բիզնեսի համար"
+    },
+    {
+     "p": "Գործակալները չատի պատուհանից անցնում են ֆոնային աշխատանքի. հետևում են փոստին, գործարկում են մոդելավորումներ և ինքնուրույն որոնում են համացանցում։ Ներդնելուց առաջ արժե կազմել կրկնվող և հստակ սահմանված առաջադրանքների ցուցակ, որոշել, թե որ գործողություններն են միշտ պահանջում մարդու հաստատում, և ստուգել, թե որ տվյալներին է հասանելիություն ունենում յուրաքանչյուր գործակալ և որ երկրներում կարող է աշխատել։ Գործակալների արդյունքներին վերաբերվեք Mazda-ի թվերի պես. խոստումնալից են, քանի դեռ չեն ստուգվել ձեր սեփական գործընթացում։ VA Corporation-ը ստեղծում է AI գործակալներ և կարող է օգնել պլանավորել առաջին պիլոտը՝ հաստատման հստակ քայլերով։"
+    }
+   ]
+  }
+ },
+ "links": {
+  "Claude Duet": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+ }
+}
