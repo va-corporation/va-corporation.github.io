@@ -1,5 +1,15 @@
 [
  {
+  "id": "2026-12-12-restaurant-ai-agent-en",
+  "date": "2026-12-12",
+  "lang": "en",
+  "title": "Every table booked. The phone won't stop.",
+  "description": "AI agent for restaurants: answers calls and chats 24/7, books tables and Christmas parties, sends menus, in any language. From 490 € + VAT. Made by our AI video agent.",
+  "video": "https://benzogamesltd-ops.github.io/va-media/reels/2026-12-12-restaurant-ai-agent-en.mp4",
+  "cover": "https://benzogamesltd-ops.github.io/va-media/covers/2026-12-12-restaurant-ai-agent-en.jpg",
+  "duration": 24
+ },
+ {
   "id": "2026-12-10-mafia-online-de",
   "date": "2026-12-10",
   "lang": "de",

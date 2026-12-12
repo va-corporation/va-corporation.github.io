@@ -442,6 +442,7 @@ https://va-corporation.github.io/ro/videos/
 https://va-corporation.github.io/sk/videos/
 https://va-corporation.github.io/sl/videos/
 https://va-corporation.github.io/sv/videos/
+https://va-corporation.github.io/videos/2026-12-12-restaurant-ai-agent-en/
 https://va-corporation.github.io/videos/2026-12-10-mafia-online-de/
 https://va-corporation.github.io/videos/2026-12-08-mafia-online-en-bg/
 https://va-corporation.github.io/videos/2026-12-08-mafia-online-ru-bg/
