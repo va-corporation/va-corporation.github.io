@@ -1,0 +1,363 @@
+{
+ "date": "2026-12-12",
+ "slug": "anthropic-risk-update-alphafold-kinome-databricks-genie",
+ "sources": [
+  {
+   "name": "Al Jazeera",
+   "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
+   "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
+  },
+  {
+   "name": "Google DeepMind",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+  },
+  {
+   "name": "EMBL",
+   "title": "AlphaFold Database to integrate kinase data",
+   "url": "https://www.embl.org/news/science-technology/alphafold-database-to-integrate-kinase-data/"
+  },
+  {
+   "name": "SiliconANGLE",
+   "title": "Databricks launches Genie for Financial Services to tie AI agents to a firm's own data",
+   "url": "https://siliconangle.com/2026/12/10/databricks-launches-genie-for-financial-services-to-tie-ai-agents-to-a-firms-own-data/"
+  }
+ ],
+ "i18n": {
+  "en": {
+   "title": "AI digest: Anthropic raises risk rating, AlphaFold Kinome, Databricks agents for banks",
+   "desc": "Anthropic lifts its misalignment risk estimate, Google DeepMind maps cell signaling with AlphaFold Kinome, Databricks ships Genie agents for finance.",
+   "body": [
+    {
+     "h": "Anthropic says catastrophic AI risk has edged up"
+    },
+    {
+     "p": "In a December update to its August risk report, Anthropic raised its estimate of catastrophic misalignment risk from “very low” to “low” and now rates the risk from automated AI research as “uncertain”. The shift is linked to Model 7, an unreleased internal system that the company says is already accelerating its own research. According to press reports, Anthropic is delaying training of its next frontier model by several weeks and moving more than 100 staff to alignment and security, while saying it has seen no evidence of the model actually undermining oversight."
+    },
+    {
+     "h": "Google DeepMind maps cell signaling with AlphaFold Kinome"
+    },
+    {
+     "p": "Google DeepMind released AlphaFold Kinome, a model that predicts which kinase enzymes switch particular proteins on and off by attaching phosphate tags. The first release holds more than 150 million predictions for humans, mice, fruit flies, roundworms and two kinds of yeast, and is available in the AlphaFold Database free of charge for non-commercial research. In DeepMind’s tests the correct kinase usually appeared among the top 12 candidates, against the top 33 for lab peptide screens, which could shorten experimental shortlists considerably. Commercial use of the data is not allowed under its licence."
+    },
+    {
+     "h": "Databricks launches Genie agents for financial services"
+    },
+    {
+     "p": "Databricks introduced Genie for Financial Services, the first package in a planned line of industry editions for its Genie agents. It ships ready-made business definitions and test questions for five areas: credit risk, finance and treasury, anti-money-laundering checks, insurance underwriting and investment research. Firms map these to their own tables, can adjust the metric formulas, and every answer is traced back to source data; the agents analyse but do not approve loans or place trades. Databricks says editions for manufacturing, retail and healthcare will follow in January 2027."
+    },
+    {
+     "h": "What it means for business"
+    },
+    {
+     "p": "The common thread is control. Before handing agents real work, define the business terms, data sources and checks they must follow, and test them on questions with known answers. Start with read-only tasks such as reporting or research, and allow actions only once results prove reliable. Check licences too: free data or models may exclude commercial use. VA Corporation can help scope such a pilot, but the first step is a clear, measurable process."
+    }
+   ]
+  },
+  "de": {
+   "title": "KI-Digest: Anthropic hebt Risikostufe an, AlphaFold Kinome, Databricks-Agenten für Banken",
+   "desc": "Anthropic stuft das Fehlausrichtungsrisiko höher ein, Google DeepMind kartiert Zellsignale mit AlphaFold Kinome, Databricks bringt Genie für Finanzen.",
+   "body": [
+    {
+     "h": "Anthropic sieht ein leicht gestiegenes katastrophales KI-Risiko"
+    },
+    {
+     "p": "In einem Dezember-Update zu seinem Risikobericht vom August hat Anthropic das Risiko einer katastrophalen Fehlausrichtung von „sehr niedrig“ auf „niedrig“ angehoben; das Risiko durch automatisierte KI-Forschung gilt nun als „unsicher“. Auslöser ist Model 7, ein unveröffentlichtes internes System, das nach Angaben des Unternehmens die eigene Forschung bereits spürbar beschleunigt. Medienberichten zufolge verschiebt Anthropic das Training seines nächsten Spitzenmodells um mehrere Wochen und verlagert mehr als 100 Mitarbeitende in Alignment und Sicherheit – zugleich habe man keine Hinweise darauf, dass das Modell die Aufsicht tatsächlich untergräbt. Dass ein führendes Labor sich aus Sicherheitsgründen öffentlich selbst bremst, ist selten."
+    },
+    {
+     "h": "Google DeepMind kartiert Zellsignale mit AlphaFold Kinome"
+    },
+    {
+     "p": "Google DeepMind hat AlphaFold Kinome vorgestellt, ein Modell, das vorhersagt, welche Kinasen bestimmte Proteine durch Phosphatgruppen ein- und ausschalten. Die erste Veröffentlichung umfasst mehr als 150 Millionen Vorhersagen für Mensch, Maus, Fruchtfliege, Fadenwurm und zwei Hefearten und steht in der AlphaFold Database kostenlos für nichtkommerzielle Forschung bereit. In DeepMinds Tests landete die richtige Kinase meist unter den besten 12 Kandidaten, bei Peptid-Screenings im Labor dagegen unter den besten 33 – das kann Versuchslisten deutlich verkürzen. Eine kommerzielle Nutzung der Daten erlaubt die Lizenz nicht."
+    },
+    {
+     "h": "Databricks startet Genie-Agenten für Finanzdienstleister"
+    },
+    {
+     "p": "Databricks hat Genie for Financial Services vorgestellt, das erste Paket einer geplanten Reihe von Branchenausgaben für seine Genie-Agenten. Es liefert fertige Geschäftsdefinitionen und Testfragen für fünf Bereiche: Kreditrisiko, Finanzen und Treasury, Geldwäscheprüfung, Versicherungs-Underwriting und Investment Research. Unternehmen ordnen diese ihren eigenen Tabellen zu, können Kennzahlformeln anpassen, und jede Antwort lässt sich bis zu den Quelldaten zurückverfolgen; die Agenten analysieren, genehmigen aber keine Kredite und platzieren keine Trades. Ausgaben für Industrie, Handel und Gesundheitswesen sollen laut Databricks im Januar 2027 folgen."
+    },
+    {
+     "h": "Was das für Unternehmen bedeutet"
+    },
+    {
+     "p": "Der gemeinsame Nenner ist Kontrolle. Bevor Agenten echte Aufgaben übernehmen, sollten Begriffe, Datenquellen und Prüfregeln festgelegt und an Fragen mit bekannten Antworten getestet werden. Beginnen Sie mit reinen Lese-Aufgaben wie Reporting oder Recherche und erlauben Sie Aktionen erst, wenn die Ergebnisse verlässlich sind. Prüfen Sie auch Lizenzen: Kostenlose Daten oder Modelle schließen kommerzielle Nutzung mitunter aus. VA Corporation kann helfen, ein solches Pilotprojekt abzustecken – der erste Schritt ist aber ein klar messbarer Prozess."
+    }
+   ]
+  },
+  "es": {
+   "title": "Resumen IA: Anthropic eleva su nivel de riesgo, AlphaFold Kinome, agentes Databricks",
+   "desc": "Anthropic eleva su estimación de riesgo de desalineación, Google DeepMind mapea la señalización celular y Databricks lanza Genie para finanzas.",
+   "body": [
+    {
+     "h": "Anthropic afirma que el riesgo catastrófico de la IA ha aumentado"
+    },
+    {
+     "p": "En una actualización de diciembre de su informe de riesgos de agosto, Anthropic subió su estimación del riesgo de desalineación catastrófica de «muy bajo» a «bajo» y ahora califica como «incierto» el riesgo de la investigación de IA automatizada. El cambio está ligado a Model 7, un sistema interno no publicado que, según la empresa, ya acelera su propia investigación. Según la prensa, Anthropic retrasa varias semanas el entrenamiento de su próximo modelo de frontera y traslada a más de 100 empleados a alineación y seguridad, aunque asegura no haber visto indicios de que el modelo esté socavando la supervisión. Es poco habitual que un laboratorio líder frene públicamente por motivos de seguridad."
+    },
+    {
+     "h": "Google DeepMind mapea la señalización celular con AlphaFold Kinome"
+    },
+    {
+     "p": "Google DeepMind presentó AlphaFold Kinome, un modelo que predice qué enzimas quinasas activan y desactivan determinadas proteínas al añadirles grupos fosfato. La primera publicación reúne más de 150 millones de predicciones para humanos, ratones, moscas de la fruta, gusanos nematodos y dos tipos de levadura, y está disponible en la AlphaFold Database de forma gratuita para investigación no comercial. En las pruebas de DeepMind, la quinasa correcta solía aparecer entre los 12 primeros candidatos, frente a los 33 primeros de los cribados de péptidos en laboratorio, lo que puede acortar mucho las listas de experimentos. La licencia no permite el uso comercial de los datos."
+    },
+    {
+     "h": "Databricks lanza agentes Genie para servicios financieros"
+    },
+    {
+     "p": "Databricks presentó Genie for Financial Services, el primer paquete de una serie prevista de ediciones sectoriales para sus agentes Genie. Incluye definiciones de negocio y preguntas de prueba listas para cinco áreas: riesgo de crédito, finanzas y tesorería, controles contra el blanqueo de capitales, suscripción de seguros e investigación de inversiones. Las empresas las vinculan con sus propias tablas, pueden ajustar las fórmulas de las métricas y cada respuesta se rastrea hasta los datos de origen; los agentes analizan, pero no aprueban préstamos ni ejecutan operaciones. Databricks prevé ediciones para industria, comercio minorista y salud en enero de 2027."
+    },
+    {
+     "h": "Qué significa para las empresas"
+    },
+    {
+     "p": "El hilo común es el control. Antes de encargar trabajo real a los agentes, defina los términos de negocio, las fuentes de datos y las comprobaciones que deben seguir, y pruébelos con preguntas de respuesta conocida. Empiece por tareas de solo lectura, como informes o investigación, y permita acciones solo cuando los resultados sean fiables. Revise también las licencias: los datos o modelos gratuitos pueden excluir el uso comercial. VA Corporation puede ayudar a definir un piloto así, pero el primer paso es un proceso claro y medible."
+    }
+   ]
+  },
+  "it": {
+   "title": "Digest IA: Anthropic alza il livello di rischio, AlphaFold Kinome, agenti Databricks",
+   "desc": "Anthropic alza la stima del rischio di disallineamento, Google DeepMind mappa i segnali cellulari, Databricks lancia Genie per la finanza.",
+   "body": [
+    {
+     "h": "Anthropic: il rischio catastrofico dell'IA è leggermente salito"
+    },
+    {
+     "p": "In un aggiornamento di dicembre al suo rapporto sui rischi di agosto, Anthropic ha portato la stima del rischio di disallineamento catastrofico da «molto basso» a «basso» e ora considera «incerto» il rischio legato alla ricerca sull'IA automatizzata. Il cambiamento è legato a Model 7, un sistema interno non pubblicato che, secondo l'azienda, sta già accelerando la sua stessa ricerca. Stando alla stampa, Anthropic rinvia di alcune settimane l'addestramento del suo prossimo modello di frontiera e sposta oltre 100 persone su allineamento e sicurezza, pur dichiarando di non aver visto segnali che il modello stia davvero aggirando la supervisione. È raro che un laboratorio di punta rallenti pubblicamente per motivi di sicurezza."
+    },
+    {
+     "h": "Google DeepMind mappa i segnali cellulari con AlphaFold Kinome"
+    },
+    {
+     "p": "Google DeepMind ha presentato AlphaFold Kinome, un modello che prevede quali chinasi accendono e spengono specifiche proteine aggiungendo gruppi fosfato. La prima versione contiene oltre 150 milioni di previsioni per esseri umani, topi, moscerini della frutta, nematodi e due tipi di lievito ed è disponibile gratuitamente nella AlphaFold Database per la ricerca non commerciale. Nei test di DeepMind la chinasi corretta compariva di solito tra i primi 12 candidati, contro i primi 33 degli screening di peptidi in laboratorio: un modo per accorciare molto le liste di esperimenti. La licenza non consente l'uso commerciale dei dati."
+    },
+    {
+     "h": "Databricks lancia gli agenti Genie per i servizi finanziari"
+    },
+    {
+     "p": "Databricks ha presentato Genie for Financial Services, il primo pacchetto di una serie prevista di edizioni settoriali per i suoi agenti Genie. Fornisce definizioni di business e domande di prova già pronte per cinque ambiti: rischio di credito, finanza e tesoreria, controlli antiriciclaggio, sottoscrizione assicurativa e ricerca sugli investimenti. Le aziende le collegano alle proprie tabelle, possono modificare le formule delle metriche e ogni risposta è riconducibile ai dati di origine; gli agenti analizzano, ma non approvano prestiti né eseguono operazioni. Secondo Databricks, le edizioni per manifattura, retail e sanità arriveranno a gennaio 2027."
+    },
+    {
+     "h": "Cosa significa per le aziende"
+    },
+    {
+     "p": "Il filo conduttore è il controllo. Prima di affidare lavoro reale agli agenti, definite termini di business, fonti di dati e verifiche da rispettare, e testateli su domande con risposta nota. Partite da attività in sola lettura, come report o ricerche, e consentite azioni solo quando i risultati si dimostrano affidabili. Controllate anche le licenze: dati o modelli gratuiti possono escludere l'uso commerciale. VA Corporation può aiutare a impostare un pilota del genere, ma il primo passo è un processo chiaro e misurabile."
+    }
+   ]
+  },
+  "fr": {
+   "title": "Digest IA : Anthropic relève son niveau de risque, AlphaFold Kinome, agents Databricks",
+   "desc": "Anthropic relève son estimation du risque de désalignement, Google DeepMind cartographie la signalisation cellulaire, Databricks lance Genie finance.",
+   "body": [
+    {
+     "h": "Anthropic estime que le risque catastrophique de l'IA a augmenté"
+    },
+    {
+     "p": "Dans une mise à jour de décembre de son rapport sur les risques d'août, Anthropic a relevé son estimation du risque de désalignement catastrophique de « très faible » à « faible » et juge désormais « incertain » le risque lié à la recherche en IA automatisée. Ce changement est lié à Model 7, un système interne non publié qui, selon l'entreprise, accélère déjà ses propres travaux. D'après la presse, Anthropic repousse de plusieurs semaines l'entraînement de son prochain modèle de pointe et réaffecte plus de 100 personnes à l'alignement et à la sécurité, tout en affirmant n'avoir vu aucun signe que le modèle contourne réellement la supervision. Il est rare qu'un laboratoire de premier plan ralentisse publiquement pour des raisons de sécurité."
+    },
+    {
+     "h": "Google DeepMind cartographie la signalisation cellulaire avec AlphaFold Kinome"
+    },
+    {
+     "p": "Google DeepMind a dévoilé AlphaFold Kinome, un modèle qui prédit quelles kinases activent ou désactivent certaines protéines en leur ajoutant des groupes phosphate. La première version compte plus de 150 millions de prédictions pour l'humain, la souris, la drosophile, le nématode et deux types de levure, et elle est accessible gratuitement dans l'AlphaFold Database pour la recherche non commerciale. Lors des tests de DeepMind, la bonne kinase figurait en général parmi les 12 premiers candidats, contre les 33 premiers pour les criblages de peptides en laboratoire, ce qui peut nettement raccourcir les listes d'expériences. La licence n'autorise pas l'usage commercial des données."
+    },
+    {
+     "h": "Databricks lance des agents Genie pour les services financiers"
+    },
+    {
+     "p": "Databricks a présenté Genie for Financial Services, premier volet d'une gamme prévue d'éditions sectorielles pour ses agents Genie. Il fournit des définitions métier et des questions de test prêtes à l'emploi pour cinq domaines : risque de crédit, finance et trésorerie, lutte contre le blanchiment, souscription d'assurance et recherche en investissement. Les entreprises les relient à leurs propres tables, peuvent ajuster les formules des indicateurs, et chaque réponse remonte jusqu'aux données sources ; les agents analysent mais n'accordent pas de prêts et ne passent pas d'ordres. Databricks annonce des éditions pour l'industrie, le commerce de détail et la santé en janvier 2027."
+    },
+    {
+     "h": "Ce que cela signifie pour les entreprises"
+    },
+    {
+     "p": "Le fil conducteur, c'est le contrôle. Avant de confier un vrai travail à des agents, définissez les termes métier, les sources de données et les contrôles à respecter, puis testez-les sur des questions dont la réponse est connue. Commencez par des tâches en lecture seule, comme le reporting ou la recherche, et n'autorisez des actions qu'une fois les résultats fiables. Vérifiez aussi les licences : des données ou modèles gratuits peuvent exclure l'usage commercial. VA Corporation peut aider à cadrer un tel pilote, mais la première étape reste un processus clair et mesurable."
+    }
+   ]
+  },
+  "pl": {
+   "title": "Przegląd AI: Anthropic podnosi poziom ryzyka, AlphaFold Kinome, agenci Databricks",
+   "desc": "Anthropic podnosi ocenę ryzyka rozbieżności celów, Google DeepMind mapuje sygnały w komórkach, Databricks wprowadza Genie dla finansów.",
+   "body": [
+    {
+     "h": "Anthropic: ryzyko katastrofy związanej z AI nieco wzrosło"
+    },
+    {
+     "p": "W grudniowej aktualizacji sierpniowego raportu o ryzyku Anthropic podniósł ocenę ryzyka katastrofalnej rozbieżności celów AI z „bardzo niskiego” na „niskie”, a ryzyko związane z zautomatyzowanymi badaniami nad AI uznaje teraz za „niepewne”. Zmiana wiąże się z Model 7 – niepublikowanym wewnętrznym systemem, który według firmy już przyspiesza jej własne badania. Według doniesień prasowych Anthropic opóźnia o kilka tygodni trening kolejnego modelu czołowej klasy i przenosi ponad 100 pracowników do zespołów ds. zgodności celów i bezpieczeństwa, zapewniając jednocześnie, że nie widzi oznak, by model faktycznie podważał nadzór. To rzadki przypadek, gdy wiodące laboratorium publicznie zwalnia ze względów bezpieczeństwa."
+    },
+    {
+     "h": "Google DeepMind mapuje sygnalizację komórkową dzięki AlphaFold Kinome"
+    },
+    {
+     "p": "Google DeepMind udostępnił AlphaFold Kinome – model przewidujący, które kinazy włączają i wyłączają konkretne białka, dołączając do nich grupy fosforanowe. Pierwsze wydanie obejmuje ponad 150 milionów przewidywań dla człowieka, myszy, muszki owocowej, nicienia i dwóch rodzajów drożdży i jest dostępne w AlphaFold Database bezpłatnie do badań niekomercyjnych. W testach DeepMind właściwa kinaza zwykle trafiała do pierwszej dwunastki kandydatów, wobec pierwszej trzydziestki trójki w laboratoryjnych badaniach peptydów, co może wyraźnie skrócić listy eksperymentów. Licencja nie pozwala na komercyjne wykorzystanie danych."
+    },
+    {
+     "h": "Databricks uruchamia agentów Genie dla sektora finansowego"
+    },
+    {
+     "p": "Databricks przedstawił Genie for Financial Services – pierwszy pakiet z planowanej serii branżowych wersji agentów Genie. Zawiera gotowe definicje biznesowe i pytania testowe dla pięciu obszarów: ryzyka kredytowego, finansów i skarbu, kontroli przeciwdziałania praniu pieniędzy, underwritingu ubezpieczeniowego i analiz inwestycyjnych. Firmy łączą je z własnymi tabelami, mogą zmieniać formuły wskaźników, a każdą odpowiedź da się prześledzić do danych źródłowych; agenci analizują, ale nie zatwierdzają kredytów ani nie składają zleceń. Według Databricks wersje dla przemysłu, handlu i ochrony zdrowia pojawią się w styczniu 2027 roku."
+    },
+    {
+     "h": "Co to oznacza dla biznesu"
+    },
+    {
+     "p": "Wspólnym mianownikiem jest kontrola. Zanim powierzysz agentom prawdziwą pracę, określ pojęcia biznesowe, źródła danych i reguły sprawdzania, a potem przetestuj je na pytaniach o znanych odpowiedziach. Zacznij od zadań tylko do odczytu, takich jak raporty czy research, a działania dopuszczaj dopiero wtedy, gdy wyniki okażą się wiarygodne. Sprawdzaj też licencje: darmowe dane lub modele mogą wykluczać użycie komercyjne. VA Corporation może pomóc zaplanować taki pilotaż, ale pierwszym krokiem jest jasny i mierzalny proces."
+    }
+   ]
+  },
+  "uk": {
+   "title": "AI-дайджест: Anthropic підвищила рівень ризику, AlphaFold Kinome, агенти Databricks",
+   "desc": "Anthropic підвищила оцінку ризику розбіжності цілей ШІ, Google DeepMind картографує сигнали клітин, Databricks запускає Genie для фінансів.",
+   "body": [
+    {
+     "h": "Anthropic: ризик катастрофічних наслідків ШІ дещо зріс"
+    },
+    {
+     "p": "У грудневому оновленні серпневого звіту про ризики Anthropic підвищила оцінку ризику катастрофічної розбіжності цілей ШІ з «дуже низького» до «низького», а ризик від автоматизованих досліджень ШІ тепер вважає «невизначеним». Зміна пов'язана з Model 7 — неопублікованою внутрішньою системою, яка, за словами компанії, уже прискорює її власні дослідження. За повідомленнями преси, Anthropic на кілька тижнів відкладає навчання своєї наступної флагманської моделі й переводить понад 100 співробітників на напрями узгодження цілей і безпеки, водночас заявляючи, що не бачить ознак того, що модель справді обходить нагляд. Провідна лабораторія рідко публічно сповільнюється з міркувань безпеки."
+    },
+    {
+     "h": "Google DeepMind картографує клітинні сигнали за допомогою AlphaFold Kinome"
+    },
+    {
+     "p": "Google DeepMind представила AlphaFold Kinome — модель, яка передбачає, які ферменти-кінази вмикають і вимикають певні білки, приєднуючи до них фосфатні групи. Перший випуск містить понад 150 мільйонів передбачень для людини, миші, плодової мушки, нематоди та двох видів дріжджів і доступний в AlphaFold Database безкоштовно для некомерційних досліджень. У тестах DeepMind правильна кіназа зазвичай потрапляла до 12 найкращих кандидатів, тоді як у лабораторному пептидному скринінгу — лише до 33, що може помітно скоротити списки експериментів. Ліцензія не дозволяє комерційного використання даних."
+    },
+    {
+     "h": "Databricks запускає агентів Genie для фінансового сектору"
+    },
+    {
+     "p": "Databricks представила Genie for Financial Services — перший пакет із запланованої серії галузевих версій своїх агентів Genie. Він містить готові бізнес-визначення та тестові запитання для п'яти напрямів: кредитного ризику, фінансів і казначейства, перевірок щодо протидії відмиванню коштів, страхового андеррайтингу та інвестиційної аналітики. Компанії зіставляють їх зі своїми таблицями, можуть змінювати формули показників, а кожну відповідь можна відстежити до вихідних даних; агенти аналізують, але не схвалюють кредити й не здійснюють угод. За словами Databricks, версії для виробництва, рітейлу та охорони здоров'я з'являться в січні 2027 року."
+    },
+    {
+     "h": "Що це означає для бізнесу"
+    },
+    {
+     "p": "Спільна риса — контроль. Перш ніж доручати агентам реальну роботу, визначте бізнес-терміни, джерела даних і правила перевірки, а потім протестуйте їх на запитаннях із відомими відповідями. Почніть із завдань лише на читання, як-от звітність чи пошук інформації, і дозволяйте дії тільки тоді, коли результати стануть надійними. Перевіряйте й ліцензії: безкоштовні дані чи моделі можуть забороняти комерційне використання. VA Corporation може допомогти спланувати такий пілот, але перший крок — чіткий і вимірюваний процес."
+    }
+   ]
+  },
+  "ru": {
+   "title": "ИИ-дайджест: Anthropic повысила уровень риска, AlphaFold Kinome, агенты Databricks",
+   "desc": "Anthropic повысила оценку риска рассогласования ИИ, Google DeepMind картирует сигналы клеток, Databricks запускает Genie для финансов.",
+   "body": [
+    {
+     "h": "Anthropic: риск катастрофических последствий ИИ немного вырос"
+    },
+    {
+     "p": "В декабрьском обновлении августовского отчёта о рисках Anthropic повысила оценку риска катастрофического рассогласования целей ИИ с «очень низкого» до «низкого», а риск от автоматизированных исследований ИИ теперь считает «неопределённым». Изменение связано с Model 7 — неопубликованной внутренней системой, которая, по словам компании, уже ускоряет её собственные исследования. По данным прессы, Anthropic на несколько недель откладывает обучение следующей флагманской модели и переводит более 100 сотрудников на направления согласования целей и безопасности, при этом заявляя, что не видит признаков того, что модель действительно обходит надзор. Ведущая лаборатория редко публично притормаживает из соображений безопасности."
+    },
+    {
+     "h": "Google DeepMind картирует клеточные сигналы с помощью AlphaFold Kinome"
+    },
+    {
+     "p": "Google DeepMind представила AlphaFold Kinome — модель, которая предсказывает, какие ферменты-киназы включают и выключают определённые белки, присоединяя к ним фосфатные группы. Первый выпуск содержит более 150 миллионов предсказаний для человека, мыши, плодовой мушки, нематоды и двух видов дрожжей и доступен в AlphaFold Database бесплатно для некоммерческих исследований. В тестах DeepMind верная киназа обычно попадала в первую дюжину кандидатов, тогда как при лабораторном скрининге пептидов — лишь в первые 33, что может заметно сократить списки экспериментов. Лицензия не разрешает коммерческое использование данных."
+    },
+    {
+     "h": "Databricks запускает агентов Genie для финансового сектора"
+    },
+    {
+     "p": "Databricks представила Genie for Financial Services — первый пакет из запланированной серии отраслевых версий своих агентов Genie. В него входят готовые бизнес-определения и тестовые вопросы для пяти направлений: кредитного риска, финансов и казначейства, проверок по противодействию отмыванию денег, страхового андеррайтинга и инвестиционной аналитики. Компании сопоставляют их со своими таблицами, могут менять формулы показателей, а каждый ответ прослеживается до исходных данных; агенты анализируют, но не одобряют кредиты и не совершают сделок. По словам Databricks, версии для производства, ритейла и здравоохранения появятся в январе 2027 года."
+    },
+    {
+     "h": "Что это значит для бизнеса"
+    },
+    {
+     "p": "Общая черта — контроль. Прежде чем поручать агентам реальную работу, определите бизнес-термины, источники данных и правила проверки, а затем протестируйте их на вопросах с известными ответами. Начните с задач только на чтение, например отчётности или поиска информации, и разрешайте действия лишь тогда, когда результаты окажутся надёжными. Проверяйте и лицензии: бесплатные данные или модели могут запрещать коммерческое использование. VA Corporation может помочь спланировать такой пилот, но первый шаг — понятный и измеримый процесс."
+    }
+   ]
+  },
+  "be": {
+   "title": "ШІ-дайджэст: Anthropic павысіла ўзровень рызыкі, AlphaFold Kinome, агенты Databricks",
+   "desc": "Anthropic павысіла ацэнку рызыкі разыходжання мэт ШІ, Google DeepMind картуе сігналы клетак, Databricks запускае Genie для фінансаў.",
+   "body": [
+    {
+     "h": "Anthropic: рызыка катастрафічных наступстваў ШІ крыху вырасла"
+    },
+    {
+     "p": "У снежаньскім абнаўленні жнівеньскай справаздачы пра рызыкі Anthropic павысіла ацэнку рызыкі катастрафічнага разыходжання мэт ШІ з «вельмі нізкай» да «нізкай», а рызыку ад аўтаматызаваных даследаванняў ШІ цяпер лічыць «нявызначанай». Змена звязана з Model 7 — неапублікаванай унутранай сістэмай, якая, па словах кампаніі, ужо паскарае яе ўласныя даследаванні. Паводле паведамленняў прэсы, Anthropic на некалькі тыдняў адкладае навучанне наступнай флагманскай мадэлі і пераводзіць больш за 100 супрацоўнікаў на кірункі ўзгаднення мэт і бяспекі, адначасова сцвярджаючы, што не бачыць прыкмет таго, што мадэль сапраўды абыходзіць нагляд. Вядучая лабараторыя рэдка публічна прытармазвае з меркаванняў бяспекі."
+    },
+    {
+     "h": "Google DeepMind картуе клетачныя сігналы з дапамогай AlphaFold Kinome"
+    },
+    {
+     "p": "Google DeepMind прадставіла AlphaFold Kinome — мадэль, якая прадказвае, якія ферменты-кіназы ўключаюць і выключаюць пэўныя бялкі, далучаючы да іх фасфатныя групы. Першы выпуск змяшчае больш за 150 мільёнаў прадказанняў для чалавека, мышы, пладовай мушкі, нематоды і двух відаў дражджэй і даступны ў AlphaFold Database бясплатна для некамерцыйных даследаванняў. У тэстах DeepMind правільная кіназа звычайна трапляла ў першыя 12 кандыдатаў, тады як пры лабараторным скрынінгу пептыдаў — толькі ў першыя 33, што можа прыкметна скараціць спісы эксперыментаў. Ліцэнзія не дазваляе камерцыйнага выкарыстання даных."
+    },
+    {
+     "h": "Databricks запускае агентаў Genie для фінансавага сектара"
+    },
+    {
+     "p": "Databricks прадставіла Genie for Financial Services — першы пакет з запланаванай серыі галіновых версій сваіх агентаў Genie. У яго ўваходзяць гатовыя бізнес-азначэнні і тэставыя пытанні для пяці кірункаў: крэдытнай рызыкі, фінансаў і казначэйства, праверак па процідзеянні адмыванню грошай, страхавога андэррайтынгу і інвестыцыйнай аналітыкі. Кампаніі супастаўляюць іх са сваімі табліцамі, могуць змяняць формулы паказчыкаў, а кожны адказ можна прасачыць да зыходных даных; агенты аналізуюць, але не адобраюць крэдыты і не здзяйсняюць угод. Па словах Databricks, версіі для вытворчасці, рознічнага гандлю і аховы здароўя з'явяцца ў студзені 2027 года."
+    },
+    {
+     "h": "Што гэта значыць для бізнесу"
+    },
+    {
+     "p": "Агульная рыса — кантроль. Перш чым даручаць агентам рэальную працу, вызначце бізнес-тэрміны, крыніцы даных і правілы праверкі, а потым пратэстуйце іх на пытаннях з вядомымі адказамі. Пачніце з задач толькі на чытанне, напрыклад справаздачнасці ці пошуку інфармацыі, і дазваляйце дзеянні толькі тады, калі вынікі акажуцца надзейнымі. Правярайце і ліцэнзіі: бясплатныя даныя ці мадэлі могуць забараняць камерцыйнае выкарыстанне. VA Corporation можа дапамагчы спланаваць такі пілот, але першы крок — зразумелы і вымерны працэс."
+    }
+   ]
+  },
+  "ka": {
+   "title": "AI დაიჯესტი: Anthropic რისკის დონეს ზრდის, AlphaFold Kinome, Databricks-ის აგენტები",
+   "desc": "Anthropic ზრდის შეუსაბამობის რისკის შეფასებას, Google DeepMind უჯრედულ სიგნალებს ასახავს, Databricks უშვებს Genie-ს ფინანსებისთვის.",
+   "body": [
+    {
+     "h": "Anthropic: AI-ის კატასტროფული რისკი ოდნავ გაიზარდა"
+    },
+    {
+     "p": "აგვისტოს რისკების ანგარიშის დეკემბრის განახლებაში Anthropic-მა კატასტროფული შეუსაბამობის რისკის შეფასება „ძალიან დაბალიდან“ „დაბალზე“ აწია, ხოლო ავტომატიზებული AI კვლევებიდან მომდინარე რისკს ახლა „გაურკვეველს“ უწოდებს. ცვლილება დაკავშირებულია Model 7-თან — გამოუქვეყნებელ შიდა სისტემასთან, რომელიც, კომპანიის თქმით, უკვე აჩქარებს მის საკუთარ კვლევებს. პრესის ცნობით, Anthropic რამდენიმე კვირით აყოვნებს შემდეგი წამყვანი მოდელის წვრთნას და 100-ზე მეტ თანამშრომელს შესაბამისობისა და უსაფრთხოების მიმართულებაზე გადაიყვანს, თუმცა აცხადებს, რომ ვერ ხედავს ნიშნებს, რომ მოდელი რეალურად არღვევს ზედამხედველობას. იშვიათია, როცა წამყვანი ლაბორატორია უსაფრთხოების მიზეზით საჯაროდ ანელებს ტემპს."
+    },
+    {
+     "h": "Google DeepMind უჯრედულ სიგნალებს AlphaFold Kinome-ით ასახავს"
+    },
+    {
+     "p": "Google DeepMind-მა წარადგინა AlphaFold Kinome — მოდელი, რომელიც პროგნოზირებს, რომელი კინაზა ფერმენტები რთავს და თიშავს კონკრეტულ ცილებს მათზე ფოსფატური ჯგუფების მიმაგრებით. პირველი გამოშვება მოიცავს 150 მილიონზე მეტ პროგნოზს ადამიანისთვის, თაგვისთვის, ხილის ბუზისთვის, ნემატოდისთვის და საფუვრის ორი სახეობისთვის და ხელმისაწვდომია AlphaFold Database-ში უფასოდ არაკომერციული კვლევებისთვის. DeepMind-ის ტესტებში სწორი კინაზა ჩვეულებრივ პირველ 12 კანდიდატში ხვდებოდა, ლაბორატორიული პეპტიდური სკრინინგის შემთხვევაში კი — პირველ 33-ში, რაც ექსპერიმენტების სიებს მნიშვნელოვნად ამოკლებს. ლიცენზია მონაცემების კომერციულ გამოყენებას არ უშვებს."
+    },
+    {
+     "h": "Databricks უშვებს Genie აგენტებს ფინანსური სექტორისთვის"
+    },
+    {
+     "p": "Databricks-მა წარადგინა Genie for Financial Services — Genie აგენტების დაგეგმილი დარგობრივი ვერსიების სერიის პირველი პაკეტი. ის მოიცავს მზა ბიზნეს-განმარტებებს და სატესტო კითხვებს ხუთი მიმართულებისთვის: საკრედიტო რისკი, ფინანსები და სახაზინო საქმე, ფულის გათეთრების საწინააღმდეგო შემოწმება, სადაზღვევო ანდერრაიტინგი და საინვესტიციო ანალიტიკა. კომპანიები მათ საკუთარ ცხრილებს უკავშირებენ, შეუძლიათ მაჩვენებლების ფორმულების შეცვლა, ხოლო ყოველი პასუხი წყარო მონაცემებამდე იკვლევა; აგენტები აანალიზებენ, მაგრამ არ ამტკიცებენ სესხებს და არ დებენ გარიგებებს. Databricks-ის თქმით, წარმოების, საცალო ვაჭრობისა და ჯანდაცვის ვერსიები 2027 წლის იანვარში გამოჩნდება."
+    },
+    {
+     "h": "რას ნიშნავს ეს ბიზნესისთვის"
+    },
+    {
+     "p": "საერთო ნიშანი კონტროლია. სანამ აგენტებს რეალურ სამუშაოს მიანდობთ, განსაზღვრეთ ბიზნეს-ტერმინები, მონაცემთა წყაროები და შემოწმების წესები, შემდეგ კი გამოცადეთ ისინი ცნობილპასუხიან კითხვებზე. დაიწყეთ მხოლოდ წაკითხვის ამოცანებით, მაგალითად ანგარიშგებით ან ინფორმაციის მოძიებით, და ქმედებები მხოლოდ მაშინ დაუშვით, როცა შედეგები სანდო აღმოჩნდება. შეამოწმეთ ლიცენზიებიც: უფასო მონაცემები ან მოდელები შეიძლება კომერციულ გამოყენებას კრძალავდეს. VA Corporation დაგეხმარებათ ასეთი პილოტის დაგეგმვაში, თუმცა პირველი ნაბიჯი მკაფიო და გაზომვადი პროცესია."
+    }
+   ]
+  },
+  "hy": {
+   "title": "AI ամփոփում. Anthropic-ը բարձրացնում է ռիսկի մակարդակը, AlphaFold Kinome, Databricks",
+   "desc": "Anthropic-ը բարձրացնում է անհամապատասխանության ռիսկի գնահատականը, Google DeepMind-ը քարտեզագրում է բջջային ազդանշանները, Databricks-ը՝ Genie։",
+   "body": [
+    {
+     "h": "Anthropic. AI-ի աղետալի ռիսկը մի փոքր աճել է"
+    },
+    {
+     "p": "Օգոստոսյան ռիսկերի զեկույցի դեկտեմբերյան թարմացման մեջ Anthropic-ը աղետալի անհամապատասխանության ռիսկի գնահատականը «շատ ցածրից» բարձրացրել է «ցածրի», իսկ ավտոմատացված AI հետազոտություններից բխող ռիսկն այժմ համարում է «անորոշ»։ Փոփոխությունը կապված է Model 7-ի հետ՝ չհրապարակված ներքին համակարգ, որը, ըստ ընկերության, արդեն արագացնում է նրա սեփական հետազոտությունները։ Մամուլի տվյալներով՝ Anthropic-ը մի քանի շաբաթով հետաձգում է իր հաջորդ առաջատար մոդելի ուսուցումը և ավելի քան 100 աշխատակցի տեղափոխում համապատասխանեցման և անվտանգության ուղղություններ՝ միաժամանակ հայտարարելով, որ չի տեսնում նշաններ, թե մոդելն իրականում շրջանցում է վերահսկողությունը։ Հազվադեպ է, որ առաջատար լաբորատորիան անվտանգության նկատառումներով հրապարակավ դանդաղեցնի տեմպը։"
+    },
+    {
+     "h": "Google DeepMind-ը քարտեզագրում է բջջային ազդանշանները AlphaFold Kinome-ով"
+    },
+    {
+     "p": "Google DeepMind-ը ներկայացրել է AlphaFold Kinome-ը՝ մոդել, որը կանխատեսում է, թե որ կինազ ֆերմենտներն են միացնում և անջատում որոշակի սպիտակուցներ՝ դրանց ֆոսֆատային խմբեր կցելով։ Առաջին թողարկումը պարունակում է ավելի քան 150 միլիոն կանխատեսում մարդու, մկան, մրգաճանճի, նեմատոդի և խմորասնկի երկու տեսակի համար և հասանելի է AlphaFold Database-ում՝ անվճար ոչ առևտրային հետազոտությունների համար։ DeepMind-ի թեստերում ճիշտ կինազը սովորաբար հայտնվում էր առաջին 12 թեկնածուների մեջ, մինչդեռ լաբորատոր պեպտիդային սքրինինգում՝ առաջին 33-ի, ինչը կարող է զգալիորեն կրճատել փորձերի ցուցակները։ Լիցենզիան թույլ չի տալիս տվյալների առևտրային օգտագործում։"
+    },
+    {
+     "h": "Databricks-ը գործարկում է Genie գործակալներ ֆինանսական ոլորտի համար"
+    },
+    {
+     "p": "Databricks-ը ներկայացրել է Genie for Financial Services-ը՝ Genie գործակալների ոլորտային տարբերակների ծրագրված շարքի առաջին փաթեթը։ Այն ներառում է պատրաստի բիզնես-սահմանումներ և թեստային հարցեր հինգ ուղղության համար՝ վարկային ռիսկ, ֆինանսներ և գանձապետարան, փողերի լվացման դեմ ստուգումներ, ապահովագրական անդերռայթինգ և ներդրումային վերլուծություն։ Ընկերությունները դրանք կապում են իրենց աղյուսակների հետ, կարող են փոխել ցուցանիշների բանաձևերը, և յուրաքանչյուր պատասխան հետագծվում է մինչև աղբյուր տվյալները. գործակալները վերլուծում են, բայց չեն հաստատում վարկեր և չեն կնքում գործարքներ։ Ըստ Databricks-ի՝ արտադրության, մանրածախ առևտրի և առողջապահության տարբերակները կհայտնվեն 2027 թվականի հունվարին։"
+    },
+    {
+     "h": "Ինչ է սա նշանակում բիզնեսի համար"
+    },
+    {
+     "p": "Ընդհանուր գիծը վերահսկողությունն է։ Նախքան գործակալներին իրական աշխատանք վստահելը, սահմանեք բիզնես-տերմինները, տվյալների աղբյուրները և ստուգման կանոնները, ապա փորձարկեք դրանք հայտնի պատասխաններով հարցերի վրա։ Սկսեք միայն ընթերցման առաջադրանքներից, օրինակ՝ հաշվետվություններից կամ տեղեկատվության որոնումից, և գործողություններ թույլատրեք միայն այն ժամանակ, երբ արդյունքները հուսալի լինեն։ Ստուգեք նաև լիցենզիաները. անվճար տվյալները կամ մոդելները կարող են արգելել առևտրային օգտագործումը։ VA Corporation-ը կարող է օգնել նման պիլոտի պլանավորմանը, բայց առաջին քայլը հստակ և չափելի գործընթացն է։"
+    }
+   ]
+  }
+ },
+ "links": {
+  "AlphaFold Kinome": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+  "Databricks": "https://www.databricks.com/product/genie",
+  "Genie": "https://www.databricks.com/product/genie"
+ }
+}

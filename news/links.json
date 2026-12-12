@@ -72,5 +72,8 @@
  "Google Workspace": "https://workspace.google.com/",
  "Mazda": "https://www.mazda.com",
  "Exa": "https://exa.ai",
- "Menlo Ventures": "https://menlovc.com"
+ "Menlo Ventures": "https://menlovc.com",
+ "Google DeepMind": "https://deepmind.google/",
+ "DeepMind": "https://deepmind.google/",
+ "AlphaFold Database": "https://alphafold.ebi.ac.uk/"
 }
