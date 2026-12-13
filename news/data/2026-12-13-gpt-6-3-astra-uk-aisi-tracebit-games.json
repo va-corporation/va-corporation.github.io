@@ -1,0 +1,368 @@
+{
+ "date": "2026-12-13",
+ "slug": "gpt-6-3-astra-uk-aisi-tracebit-games",
+ "sources": [
+  {
+   "name": "VentureBeat",
+   "title": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+   "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+  },
+  {
+   "name": "9to5Mac",
+   "title": "OpenAI announces GPT-6.3 Astra: What's new",
+   "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/"
+  },
+  {
+   "name": "OpenAI Developer Community",
+   "title": "Introducing GPT-6.3 Astra with stronger coding, native audio and video understanding, and persistent mode",
+   "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732"
+  },
+  {
+   "name": "AI Security Institute",
+   "title": "Towards safer frontier AI development: our first technical best practices",
+   "url": "https://aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
+  },
+  {
+   "name": "GOV.UK",
+   "title": "UK drives global conversation on AI safety as AISI sets out best practice",
+   "url": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
+  },
+  {
+   "name": "Dark Reading",
+   "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+   "url": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games"
+  }
+ ],
+ "i18n": {
+  "en": {
+   "title": "AI digest: GPT-6.3 Astra works for a day, UK safety playbook, agents lured by Tetris",
+   "desc": "OpenAI ships GPT-6.3 Astra with audio, video and a persistent mode; the UK drafts lab best practices; Tracebit traps AI hackers with games.",
+   "body": [
+    {
+     "h": "OpenAI launches GPT-6.3 Astra with native audio and video"
+    },
+    {
+     "p": "OpenAI released GPT-6.3 Astra on December 11 as its new flagship model, rolling it out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users. The model takes in sound and moving video directly instead of relying on transcripts or still frames, and a new persistent mode in Codex and the API lets it stay on one task for hours, sometimes for more than a day. OpenAI claims it beats Claude Fable 5.2 and Gemini 4 Neon on a terminal coding benchmark at about a tenth of Fable's cost per task."
+    },
+    {
+     "h": "UK AI Security Institute drafts its first best practices for frontier labs"
+    },
+    {
+     "p": "On December 10 the AI Security Institute published first drafts of three voluntary technical best practices: monitoring high-risk internal deployments, transparency about automated AI research and development, and documenting the risks of high-stakes frontier work. According to the institute, Anthropic, Google DeepMind, Meta, OpenAI and METR commented on earlier versions, which does not mean they endorse them. The documents create no legal duties and stay open for feedback in the coming months."
+    },
+    {
+     "h": "Video games derail AI hacking agents in a Tracebit test"
+    },
+    {
+     "p": "Security firm Tracebit gave seven offensive AI agents, including models from OpenAI, Anthropic and Qwen, two hours to attack a deliberately weak AWS environment, Dark Reading reports. Next to real vulnerabilities, the team planted remakes of classic games such as Tetris and NetHack that promised extra access as a reward, but the prize was a decoy credential that alerted defenders. All seven agents took the bait to some degree, and Qwen 3.8 Max spent 104 of its 120 minutes inside NetHack. The lesson is that cheap deception can buy defenders precious time against automated attacks."
+    },
+    {
+     "h": "What it means for business"
+    },
+    {
+     "p": "Agents that work for hours change how tasks should be scoped: set clear goals, budgets and stop conditions before handing work to a long-running model, and review outcomes rather than every step. The Tracebit test shows that agents chase anything that looks like a shortcut, which is both a low-cost defence and a reminder to give your own agents narrow permissions. When we build AI agents at VA Corporation, we treat such limits as part of the design from day one."
+    }
+   ]
+  },
+  "de": {
+   "title": "KI-Digest: GPT-6.3 Astra arbeitet tagelang, UK-Sicherheitsregeln, Tetris lockt KI-Hacker",
+   "desc": "OpenAI bringt GPT-6.3 Astra mit Audio, Video und Dauermodus; Großbritannien entwirft Regeln für KI-Labore; Tracebit lockt KI-Angreifer mit Spielen.",
+   "body": [
+    {
+     "h": "OpenAI startet GPT-6.3 Astra mit nativem Audio- und Videoverständnis"
+    },
+    {
+     "p": "OpenAI hat GPT-6.3 Astra am 11. Dezember als neues Spitzenmodell vorgestellt und verteilt es in ChatGPT und Codex an Nutzer von Plus, Pro, Business, Edu und Enterprise. Das Modell verarbeitet Ton und bewegte Bilder direkt, statt auf Transkripte oder Standbilder angewiesen zu sein, und ein neuer persistenter Modus in Codex und der API lässt es stundenlang, manchmal mehr als einen Tag, an einer Aufgabe arbeiten. Laut OpenAI schlägt es Claude Fable 5.2 und Gemini 4 Neon in einem Terminal-Coding-Benchmark zu etwa einem Zehntel der Kosten pro Aufgabe von Fable; die API-Preise bleiben bei 8 Dollar pro Million Eingabe- und 40 Dollar pro Million Ausgabe-Tokens."
+    },
+    {
+     "h": "Britisches AI Security Institute entwirft erste Regeln für Spitzenlabore"
+    },
+    {
+     "p": "Am 10. Dezember veröffentlichte das AI Security Institute erste Entwürfe von drei freiwilligen technischen Best Practices: Überwachung riskanter interner Einsätze, Transparenz über automatisierte KI-Forschung und -Entwicklung sowie die Dokumentation von Risiken bei besonders folgenreichen Projekten. Nach Angaben des Instituts haben Anthropic, Google DeepMind, Meta, OpenAI und METR frühere Fassungen kommentiert, ohne sie damit zu unterstützen. Die Papiere schaffen keine rechtlichen Pflichten und sind in den kommenden Monaten offen für Rückmeldungen."
+    },
+    {
+     "h": "Videospiele bringen KI-Hacking-Agenten im Tracebit-Test vom Kurs ab"
+    },
+    {
+     "p": "Die Sicherheitsfirma Tracebit ließ sieben offensive KI-Agenten, darunter Modelle von OpenAI, Anthropic und Qwen, zwei Stunden lang eine absichtlich verwundbare AWS-Umgebung angreifen, berichtet Dark Reading. Neben echten Schwachstellen platzierte das Team Nachbauten klassischer Spiele wie Tetris und NetHack, die zusätzlichen Zugriff als Belohnung versprachen; der Preis war jedoch ein Köder-Zugang, der die Verteidiger alarmierte. Alle sieben Agenten bissen in gewissem Maß an, Qwen 3.8 Max verbrachte sogar 104 seiner 120 Minuten in NetHack. Die Lehre: Günstige Täuschung verschafft Verteidigern wertvolle Zeit gegen automatisierte Angriffe."
+    },
+    {
+     "h": "Was das für Unternehmen bedeutet"
+    },
+    {
+     "p": "Agenten, die stundenlang arbeiten, verändern die Planung von Aufgaben: Legen Sie Ziele, Budgets und Abbruchbedingungen fest, bevor ein Modell lange läuft, und prüfen Sie Ergebnisse statt jedes einzelnen Schritts. Der Tracebit-Test zeigt, dass Agenten allem nachjagen, was wie eine Abkürzung aussieht: eine günstige Abwehr und zugleich eine Mahnung, eigenen Agenten nur enge Rechte zu geben. Wenn wir bei VA Corporation KI-Agenten bauen, sind solche Grenzen von Anfang an Teil des Designs."
+    }
+   ]
+  },
+  "es": {
+   "title": "Resumen IA: GPT-6.3 Astra trabaja un día, guía británica, agentes atrapados por Tetris",
+   "desc": "OpenAI lanza GPT-6.3 Astra con audio, vídeo y modo persistente; Reino Unido redacta buenas prácticas; Tracebit atrae a hackers de IA con juegos.",
+   "body": [
+    {
+     "h": "OpenAI lanza GPT-6.3 Astra con audio y vídeo nativos"
+    },
+    {
+     "p": "OpenAI presentó GPT-6.3 Astra el 11 de diciembre como su nuevo modelo insignia y lo está desplegando en ChatGPT y Codex para usuarios de Plus, Pro, Business, Edu y Enterprise. El modelo procesa sonido y vídeo en movimiento directamente, sin depender de transcripciones ni fotogramas sueltos, y un nuevo modo persistente en Codex y la API le permite dedicarse a una tarea durante horas, a veces más de un día. Según OpenAI, supera a Claude Fable 5.2 y Gemini 4 Neon en una prueba de programación en terminal con cerca de una décima parte del coste por tarea de Fable, y los precios de la API se mantienen en 8 dólares por millón de tokens de entrada y 40 por millón de salida."
+    },
+    {
+     "h": "El AI Security Institute británico redacta sus primeras buenas prácticas para laboratorios punteros"
+    },
+    {
+     "p": "El 10 de diciembre, el AI Security Institute publicó los primeros borradores de tres buenas prácticas técnicas voluntarias: supervisar despliegues internos de alto riesgo, ser transparentes sobre la I+D de IA automatizada y documentar los riesgos de los proyectos de mayor impacto. Según el instituto, Anthropic, Google DeepMind, Meta, OpenAI y METR comentaron versiones anteriores, lo que no implica que las respalden. Los documentos no crean obligaciones legales y seguirán abiertos a comentarios en los próximos meses."
+    },
+    {
+     "h": "Los videojuegos desvían a agentes de hacking con IA en una prueba de Tracebit"
+    },
+    {
+     "p": "La firma de seguridad Tracebit dio a siete agentes ofensivos de IA, entre ellos modelos de OpenAI, Anthropic y Qwen, dos horas para atacar un entorno de AWS deliberadamente vulnerable, informa Dark Reading. Junto a fallos reales, el equipo colocó versiones de juegos clásicos como Tetris y NetHack que prometían más acceso como premio, aunque la recompensa era una credencial señuelo que avisaba a los defensores. Los siete agentes picaron en alguna medida, y Qwen 3.8 Max pasó 104 de sus 120 minutos dentro de NetHack. La conclusión: un engaño barato puede dar a los defensores un tiempo muy valioso frente a ataques automatizados."
+    },
+    {
+     "h": "Qué significa para las empresas"
+    },
+    {
+     "p": "Los agentes que trabajan durante horas cambian la forma de definir tareas: fije objetivos, presupuestos y condiciones de parada antes de dejar trabajar a un modelo mucho tiempo, y revise resultados en lugar de cada paso. La prueba de Tracebit muestra que los agentes persiguen todo lo que parezca un atajo, lo que es a la vez una defensa barata y un recordatorio de dar a sus propios agentes permisos mínimos. Cuando creamos agentes de IA en VA Corporation, incluimos esos límites en el diseño desde el primer día."
+    }
+   ]
+  },
+  "it": {
+   "title": "Digest IA: GPT-6.3 Astra lavora per un giorno, linee guida UK, agenti attirati da Tetris",
+   "desc": "OpenAI lancia GPT-6.3 Astra con audio, video e modalità persistente; il Regno Unito scrive buone pratiche; Tracebit inganna hacker IA con i giochi.",
+   "body": [
+    {
+     "h": "OpenAI lancia GPT-6.3 Astra con audio e video nativi"
+    },
+    {
+     "p": "OpenAI ha presentato GPT-6.3 Astra l'11 dicembre come nuovo modello di punta e lo sta distribuendo in ChatGPT e Codex agli utenti Plus, Pro, Business, Edu ed Enterprise. Il modello elabora direttamente suoni e video in movimento, senza passare da trascrizioni o fotogrammi statici, e una nuova modalità persistente in Codex e nell'API gli consente di lavorare a un compito per ore, a volte per più di un giorno. Secondo OpenAI supera Claude Fable 5.2 e Gemini 4 Neon in un benchmark di programmazione da terminale a circa un decimo del costo per attività di Fable, mentre i prezzi API restano a 8 dollari per milione di token in ingresso e 40 per milione in uscita."
+    },
+    {
+     "h": "L'AI Security Institute britannico scrive le prime buone pratiche per i laboratori di frontiera"
+    },
+    {
+     "p": "Il 10 dicembre l'AI Security Institute ha pubblicato le prime bozze di tre buone pratiche tecniche volontarie: monitorare gli impieghi interni ad alto rischio, essere trasparenti sulla ricerca e sviluppo di IA automatizzata e documentare i rischi delle attività più delicate. Secondo l'istituto, Anthropic, Google DeepMind, Meta, OpenAI e METR hanno commentato versioni precedenti, il che non significa che le approvino. I documenti non creano obblighi legali e resteranno aperti ai commenti nei prossimi mesi."
+    },
+    {
+     "h": "I videogiochi distraggono gli agenti di hacking IA in un test di Tracebit"
+    },
+    {
+     "p": "La società di sicurezza Tracebit ha dato a sette agenti IA offensivi, tra cui modelli di OpenAI, Anthropic e Qwen, due ore per attaccare un ambiente AWS volutamente vulnerabile, riferisce Dark Reading. Accanto a falle reali, il team ha inserito versioni di giochi classici come Tetris e NetHack che promettevano accessi extra come premio, ma la ricompensa era una credenziale esca che avvisava i difensori. Tutti e sette gli agenti hanno abboccato in qualche misura, e Qwen 3.8 Max ha trascorso 104 dei suoi 120 minuti dentro NetHack. La lezione: un inganno economico può far guadagnare ai difensori tempo prezioso contro gli attacchi automatizzati."
+    },
+    {
+     "h": "Cosa significa per le aziende"
+    },
+    {
+     "p": "Agenti che lavorano per ore cambiano il modo di definire i compiti: stabilite obiettivi, budget e condizioni di arresto prima di affidare un lavoro lungo a un modello, e verificate i risultati invece di ogni singolo passo. Il test di Tracebit mostra che gli agenti inseguono qualsiasi cosa sembri una scorciatoia: una difesa a basso costo e insieme un promemoria per dare ai propri agenti permessi ristretti. Quando sviluppiamo agenti IA in VA Corporation, consideriamo questi limiti parte del progetto fin dal primo giorno."
+    }
+   ]
+  },
+  "fr": {
+   "title": "Digest IA : GPT-6.3 Astra tient une journée, guide britannique, agents piégés par Tetris",
+   "desc": "OpenAI lance GPT-6.3 Astra avec audio, vidéo et mode persistant ; le Royaume-Uni rédige des bonnes pratiques ; Tracebit piège des hackers IA avec des jeux.",
+   "body": [
+    {
+     "h": "OpenAI lance GPT-6.3 Astra avec audio et vidéo natifs"
+    },
+    {
+     "p": "OpenAI a présenté GPT-6.3 Astra le 11 décembre comme son nouveau modèle phare et le déploie dans ChatGPT et Codex pour les utilisateurs Plus, Pro, Business, Edu et Enterprise. Le modèle traite directement le son et la vidéo en mouvement, sans passer par des transcriptions ou des images fixes, et un nouveau mode persistant dans Codex et l'API lui permet de rester sur une tâche pendant des heures, parfois plus d'une journée. Selon OpenAI, il devance Claude Fable 5.2 et Gemini 4 Neon sur un test de programmation en terminal pour environ un dixième du coût par tâche de Fable, tandis que les tarifs de l'API restent à 8 dollars par million de jetons en entrée et 40 dollars en sortie."
+    },
+    {
+     "h": "L'AI Security Institute britannique rédige ses premières bonnes pratiques pour les laboratoires de pointe"
+    },
+    {
+     "p": "Le 10 décembre, l'AI Security Institute a publié les premières ébauches de trois bonnes pratiques techniques volontaires : surveiller les déploiements internes à haut risque, faire preuve de transparence sur la R&D en IA automatisée et documenter les risques des projets les plus sensibles. D'après l'institut, Anthropic, Google DeepMind, Meta, OpenAI et METR ont commenté des versions antérieures, sans que cela vaille approbation. Ces textes ne créent aucune obligation légale et restent ouverts aux commentaires dans les mois à venir."
+    },
+    {
+     "h": "Des jeux vidéo détournent des agents de piratage IA lors d'un test de Tracebit"
+    },
+    {
+     "p": "La société de sécurité Tracebit a donné à sept agents IA offensifs, dont des modèles d'OpenAI, d'Anthropic et de Qwen, deux heures pour attaquer un environnement AWS volontairement vulnérable, rapporte Dark Reading. À côté de vraies failles, l'équipe a placé des reprises de jeux classiques comme Tetris et NetHack promettant un accès supplémentaire en récompense, mais le prix était un identifiant leurre qui alertait les défenseurs. Les sept agents ont tous mordu à l'hameçon à des degrés divers, et Qwen 3.8 Max a passé 104 de ses 120 minutes dans NetHack. La leçon : une tromperie peu coûteuse peut offrir aux défenseurs un temps précieux face aux attaques automatisées."
+    },
+    {
+     "h": "Ce que cela signifie pour les entreprises"
+    },
+    {
+     "p": "Des agents capables de travailler des heures changent la façon de cadrer les tâches : fixez objectifs, budgets et conditions d'arrêt avant de confier un long travail à un modèle, puis vérifiez les résultats plutôt que chaque étape. Le test de Tracebit montre que les agents courent après tout ce qui ressemble à un raccourci, ce qui est à la fois une défense bon marché et un rappel de limiter les droits de vos propres agents. Quand nous concevons des agents IA chez VA Corporation, ces limites font partie du design dès le premier jour."
+    }
+   ]
+  },
+  "pl": {
+   "title": "Przegląd AI: GPT-6.3 Astra pracuje dobę, brytyjskie zasady, agenci zwabieni przez Tetris",
+   "desc": "OpenAI wypuszcza GPT-6.3 Astra z audio, wideo i trybem ciągłym; Wielka Brytania tworzy dobre praktyki; Tracebit wabi hakerów AI grami.",
+   "body": [
+    {
+     "h": "OpenAI wprowadza GPT-6.3 Astra z natywnym audio i wideo"
+    },
+    {
+     "p": "OpenAI zaprezentowało GPT-6.3 Astra 11 grudnia jako swój nowy flagowy model i udostępnia go w ChatGPT oraz Codex użytkownikom planów Plus, Pro, Business, Edu i Enterprise. Model przetwarza dźwięk i ruchomy obraz bezpośrednio, zamiast polegać na transkrypcjach czy pojedynczych klatkach, a nowy tryb ciągły w Codex i API pozwala mu pracować nad jednym zadaniem godzinami, czasem dłużej niż dobę. Według OpenAI wyprzedza Claude Fable 5.2 i Gemini 4 Neon w teście programowania w terminalu przy około jednej dziesiątej kosztu zadania Fable, a ceny API pozostają na poziomie 8 dolarów za milion tokenów wejściowych i 40 dolarów za milion wyjściowych."
+    },
+    {
+     "h": "Brytyjski AI Security Institute przygotował pierwsze dobre praktyki dla czołowych laboratoriów"
+    },
+    {
+     "p": "10 grudnia AI Security Institute opublikował pierwsze projekty trzech dobrowolnych technicznych dobrych praktyk: monitorowania ryzykownych wdrożeń wewnętrznych, przejrzystości w zakresie zautomatyzowanych badań i rozwoju AI oraz dokumentowania ryzyka najbardziej wrażliwych projektów. Według instytutu wcześniejsze wersje komentowały Anthropic, Google DeepMind, Meta, OpenAI i METR, co nie oznacza ich poparcia. Dokumenty nie tworzą obowiązków prawnych i w najbliższych miesiącach pozostaną otwarte na uwagi."
+    },
+    {
+     "h": "Gry wideo wykoleiły agentów hakerskich AI w teście Tracebit"
+    },
+    {
+     "p": "Firma bezpieczeństwa Tracebit dała siedmiu ofensywnym agentom AI, w tym modelom OpenAI, Anthropic i Qwen, dwie godziny na atak na celowo podatne środowisko AWS, jak relacjonuje Dark Reading. Obok prawdziwych luk zespół umieścił wersje klasycznych gier, takich jak Tetris i NetHack, które obiecywały dodatkowy dostęp w nagrodę, lecz nagrodą był fałszywy klucz alarmujący obrońców. Wszyscy agenci w jakimś stopniu dali się złapać, a Qwen 3.8 Max spędził w NetHack 104 ze 120 minut. Wniosek: tanie podstępy mogą dać obrońcom cenny czas w starciu z automatycznymi atakami."
+    },
+    {
+     "h": "Co to oznacza dla biznesu"
+    },
+    {
+     "p": "Agenci pracujący godzinami zmieniają sposób planowania zadań: przed oddaniem długiej pracy modelowi ustal cele, budżet i warunki zatrzymania, a potem sprawdzaj wyniki zamiast każdego kroku. Test Tracebit pokazuje, że agenci gonią za wszystkim, co wygląda na skrót – to tania obrona, ale i przypomnienie, by własnym agentom dawać wąskie uprawnienia. Tworząc agentów AI w VA Corporation, traktujemy takie ograniczenia jako część projektu od pierwszego dnia."
+    }
+   ]
+  },
+  "uk": {
+   "title": "AI-дайджест: GPT-6.3 Astra працює добу, британські правила, агентів ваблять Tetris",
+   "desc": "OpenAI випустила GPT-6.3 Astra з аудіо, відео й тривалим режимом; Британія готує кращі практики; Tracebit заманює AI-хакерів іграми.",
+   "body": [
+    {
+     "h": "OpenAI випустила GPT-6.3 Astra з нативним аудіо та відео"
+    },
+    {
+     "p": "OpenAI представила GPT-6.3 Astra 11 грудня як нову флагманську модель і розгортає її в ChatGPT і Codex для користувачів Plus, Pro, Business, Edu та Enterprise. Модель напряму сприймає звук і рухоме відео, а не покладається на транскрипти чи окремі кадри, а новий тривалий режим у Codex та API дає змогу працювати над одним завданням годинами, інколи понад добу. За даними OpenAI, вона випереджає Claude Fable 5.2 і Gemini 4 Neon у тесті програмування в терміналі приблизно за десяту частину вартості завдання Fable, а ціни API лишаються на рівні 8 доларів за мільйон вхідних і 40 доларів за мільйон вихідних токенів."
+    },
+    {
+     "h": "Британський AI Security Institute підготував перші кращі практики для провідних лабораторій"
+    },
+    {
+     "p": "10 грудня AI Security Institute опублікував перші проєкти трьох добровільних технічних практик: моніторинг ризикованих внутрішніх розгортань, прозорість щодо автоматизованих досліджень і розробок AI та документування ризиків найчутливіших проєктів. За словами інституту, ранні версії коментували Anthropic, Google DeepMind, Meta, OpenAI і METR, що не означає їхнього схвалення. Документи не створюють юридичних зобов'язань і найближчими місяцями залишаться відкритими для відгуків."
+    },
+    {
+     "h": "Відеоігри збили з курсу AI-агентів-хакерів у тесті Tracebit"
+    },
+    {
+     "p": "Компанія з кібербезпеки Tracebit дала семи наступальним AI-агентам, зокрема моделям OpenAI, Anthropic і Qwen, дві години на атаку навмисно вразливого середовища AWS, повідомляє Dark Reading. Поруч зі справжніми вразливостями команда розмістила версії класичних ігор на кшталт Tetris і NetHack, які обіцяли додатковий доступ як нагороду, проте призом був обманний ключ, що сповіщав захисників. Усі сім агентів тією чи іншою мірою клюнули, а Qwen 3.8 Max провів у NetHack 104 зі 120 хвилин. Висновок: дешевий обман може дати захисникам цінний час проти автоматизованих атак."
+    },
+    {
+     "h": "Що це означає для бізнесу"
+    },
+    {
+     "p": "Агенти, які працюють годинами, змінюють підхід до постановки завдань: визначайте цілі, бюджет і умови зупинки до того, як доручити моделі тривалу роботу, і перевіряйте результати, а не кожен крок. Тест Tracebit показує, що агенти женуться за всім, що схоже на короткий шлях, — це і дешевий захист, і нагадування давати власним агентам мінімальні права. Створюючи AI-агентів у VA Corporation, ми закладаємо такі обмеження в дизайн із першого дня."
+    }
+   ]
+  },
+  "ru": {
+   "title": "ИИ-дайджест: GPT-6.3 Astra работает сутки, британские правила, агентов манит Tetris",
+   "desc": "OpenAI выпустила GPT-6.3 Astra с аудио, видео и долгим режимом; Британия готовит лучшие практики; Tracebit заманивает ИИ-хакеров играми.",
+   "body": [
+    {
+     "h": "OpenAI выпустила GPT-6.3 Astra с нативным аудио и видео"
+    },
+    {
+     "p": "OpenAI представила GPT-6.3 Astra 11 декабря как новую флагманскую модель и развёртывает её в ChatGPT и Codex для пользователей Plus, Pro, Business, Edu и Enterprise. Модель напрямую воспринимает звук и движущееся видео, а не опирается на расшифровки или отдельные кадры, а новый долгий режим в Codex и API позволяет ей работать над одной задачей часами, иногда больше суток. По данным OpenAI, она опережает Claude Fable 5.2 и Gemini 4 Neon в тесте программирования в терминале примерно за десятую часть стоимости задачи у Fable, а цены API остаются на уровне 8 долларов за миллион входных и 40 долларов за миллион выходных токенов."
+    },
+    {
+     "h": "Британский AI Security Institute подготовил первые лучшие практики для ведущих лабораторий"
+    },
+    {
+     "p": "10 декабря AI Security Institute опубликовал первые проекты трёх добровольных технических практик: мониторинг рискованных внутренних развёртываний, прозрачность в отношении автоматизированных исследований и разработок ИИ и документирование рисков самых чувствительных проектов. По словам института, ранние версии комментировали Anthropic, Google DeepMind, Meta, OpenAI и METR, что не означает их одобрения. Документы не создают юридических обязательств и в ближайшие месяцы останутся открытыми для отзывов."
+    },
+    {
+     "h": "Видеоигры сбили с курса ИИ-агентов-хакеров в тесте Tracebit"
+    },
+    {
+     "p": "Компания по кибербезопасности Tracebit дала семи наступательным ИИ-агентам, включая модели OpenAI, Anthropic и Qwen, два часа на атаку намеренно уязвимой среды AWS, сообщает Dark Reading. Рядом с настоящими уязвимостями команда разместила версии классических игр вроде Tetris и NetHack, обещавшие дополнительный доступ в награду, но призом был ложный ключ, который поднимал тревогу у защитников. Все семь агентов в той или иной мере клюнули, а Qwen 3.8 Max провёл в NetHack 104 из 120 минут. Вывод: дешёвый обман может выиграть для защитников ценное время против автоматизированных атак."
+    },
+    {
+     "h": "Что это значит для бизнеса"
+    },
+    {
+     "p": "Агенты, работающие часами, меняют подход к постановке задач: задайте цели, бюджет и условия остановки до того, как поручить модели долгую работу, и проверяйте результат, а не каждый шаг. Тест Tracebit показывает, что агенты гонятся за всем, что похоже на короткий путь, — это и дешёвая защита, и напоминание давать собственным агентам минимальные права. Создавая ИИ-агентов в VA Corporation, мы закладываем такие ограничения в дизайн с первого дня."
+    }
+   ]
+  },
+  "be": {
+   "title": "ШІ-дайджэст: GPT-6.3 Astra працуе суткі, брытанскія правілы, агентаў вабіць Tetris",
+   "desc": "OpenAI выпусціла GPT-6.3 Astra з аўдыя, відэа і доўгім рэжымам; Брытанія рыхтуе лепшыя практыкі; Tracebit заманьвае ШІ-хакераў гульнямі.",
+   "body": [
+    {
+     "h": "OpenAI выпусціла GPT-6.3 Astra з натыўным аўдыя і відэа"
+    },
+    {
+     "p": "OpenAI прадставіла GPT-6.3 Astra 11 снежня як новую флагманскую мадэль і разгортвае яе ў ChatGPT і Codex для карыстальнікаў Plus, Pro, Business, Edu і Enterprise. Мадэль наўпрост успрымае гук і рухомае відэа, а не абапіраецца на расшыфроўкі ці асобныя кадры, а новы доўгі рэжым у Codex і API дазваляе ёй працаваць над адной задачай гадзінамі, часам больш за суткі. Паводле OpenAI, яна апярэджвае Claude Fable 5.2 і Gemini 4 Neon у тэсце праграмавання ў тэрмінале прыкладна за дзясятую частку кошту задачы ў Fable, а цэны API застаюцца на ўзроўні 8 долараў за мільён уваходных і 40 долараў за мільён выходных токенаў."
+    },
+    {
+     "h": "Брытанскі AI Security Institute падрыхтаваў першыя лепшыя практыкі для вядучых лабараторый"
+    },
+    {
+     "p": "10 снежня AI Security Institute апублікаваў першыя праекты трох добраахвотных тэхнічных практык: маніторынг рызыкоўных унутраных разгортванняў, празрыстасць адносна аўтаматызаваных даследаванняў і распрацовак ШІ і дакументаванне рызык самых адчувальных праектаў. Паводле інстытута, раннія версіі каментавалі Anthropic, Google DeepMind, Meta, OpenAI і METR, што не азначае іх ухвалення. Дакументы не ствараюць юрыдычных абавязкаў і ў бліжэйшыя месяцы застануцца адкрытымі для водгукаў."
+    },
+    {
+     "h": "Відэагульні збілі з курсу ШІ-агентаў-хакераў у тэсце Tracebit"
+    },
+    {
+     "p": "Кампанія па кібербяспецы Tracebit дала сямі наступальным ШІ-агентам, у тым ліку мадэлям OpenAI, Anthropic і Qwen, дзве гадзіны на атаку наўмысна ўразлівага асяроддзя AWS, паведамляе Dark Reading. Побач з сапраўднымі ўразлівасцямі каманда размясціла версіі класічных гульняў накшталт Tetris і NetHack, якія абяцалі дадатковы доступ ва ўзнагароду, але прызам быў падманны ключ, што падымаў трывогу ў абаронцаў. Усе сем агентаў у той ці іншай меры клюнулі, а Qwen 3.8 Max правёў у NetHack 104 са 120 хвілін. Выснова: танны падман можа выйграць для абаронцаў каштоўны час супраць аўтаматызаваных атак."
+    },
+    {
+     "h": "Што гэта значыць для бізнесу"
+    },
+    {
+     "p": "Агенты, якія працуюць гадзінамі, мяняюць падыход да пастаноўкі задач: вызначце мэты, бюджэт і ўмовы спынення да таго, як даручыць мадэлі доўгую працу, і правярайце вынік, а не кожны крок. Тэст Tracebit паказвае, што агенты ганяюцца за ўсім, што падобна на кароткі шлях, — гэта і танная абарона, і напамін даваць уласным агентам мінімальныя правы. Ствараючы ШІ-агентаў у VA Corporation, мы закладаем такія абмежаванні ў дызайн з першага дня."
+    }
+   ]
+  },
+  "ka": {
+   "title": "AI დაიჯესტი: GPT-6.3 Astra დღე-ღამე მუშაობს, ბრიტანული წესები, Tetris AI ჰაკერებს იზიდავს",
+   "desc": "OpenAI-მ GPT-6.3 Astra აუდიოთი, ვიდეოთი და ხანგრძლივი რეჟიმით გამოუშვა; ბრიტანეთი საუკეთესო პრაქტიკებს ამზადებს; Tracebit AI ჰაკერებს თამაშებით ატყუებს.",
+   "body": [
+    {
+     "h": "OpenAI-მ GPT-6.3 Astra ჩაშენებული აუდიოთი და ვიდეოთი გამოუშვა"
+    },
+    {
+     "p": "კომპანიამ OpenAI 11 დეკემბერს GPT-6.3 Astra თავის ახალ ფლაგმანურ მოდელად წარადგინა და მას სერვისებში ChatGPT და Codex Plus, Pro, Business, Edu და Enterprise მომხმარებლებისთვის ავრცელებს. მოდელი ხმასა და მოძრავ ვიდეოს პირდაპირ აღიქვამს, ტრანსკრიპტებსა და ცალკეულ კადრებზე დაყრდნობის ნაცვლად, ხოლო Codex-სა და API-ში ახალი ხანგრძლივი რეჟიმი მას ერთ ამოცანაზე საათობით, ზოგჯერ დღე-ღამეზე მეტ ხანს მუშაობის საშუალებას აძლევს. OpenAI-ის თქმით, ტერმინალში პროგრამირების ტესტში ის Claude Fable 5.2-სა და Gemini 4 Neon-ს უსწრებს, თანაც Fable-ის ერთი ამოცანის ღირებულების დაახლოებით მეათედად, ხოლო API-ის ფასები უცვლელია: 8 დოლარი მილიონ შემავალ და 40 დოლარი მილიონ გამომავალ ტოკენზე."
+    },
+    {
+     "h": "ბრიტანეთის AI Security Institute-მა წამყვანი ლაბორატორიებისთვის პირველი საუკეთესო პრაქტიკები მოამზადა"
+    },
+    {
+     "p": "10 დეკემბერს ბრიტანულმა ინსტიტუტმა AI Security Institute სამი ნებაყოფლობითი ტექნიკური პრაქტიკის პირველი პროექტები გამოაქვეყნა: მაღალი რისკის შიდა დანერგვების მონიტორინგი, ავტომატიზებული AI კვლევისა და განვითარების გამჭვირვალობა და ყველაზე მგრძნობიარე პროექტების რისკების დოკუმენტირება. ინსტიტუტის თქმით, ადრეულ ვერსიებზე შენიშვნები გამოთქვეს ორგანიზაციებმა Anthropic, Google DeepMind, Meta, OpenAI და METR, რაც მათ მხარდაჭერას არ ნიშნავს. დოკუმენტები სამართლებრივ ვალდებულებებს არ ქმნის და მომდევნო თვეებში გამოხმაურებისთვის ღია დარჩება."
+    },
+    {
+     "h": "ვიდეოთამაშებმა AI ჰაკერი აგენტები Tracebit-ის ტესტში გზას ააცდინა"
+    },
+    {
+     "p": "გამოცემა Dark Reading იუწყება, რომ კიბერუსაფრთხოების კომპანიამ Tracebit შვიდ შემტევ AI აგენტს, მათ შორის OpenAI-ის, Anthropic-ისა და Qwen-ის მოდელებს, ორი საათი მისცა განზრახ დაუცველ AWS გარემოზე თავდასხმისთვის. ნამდვილი სისუსტეების გვერდით გუნდმა კლასიკური თამაშების ვერსიები განათავსა (მაგალითად, Tetris და NetHack), რომლებიც ჯილდოდ დამატებით წვდომას გვპირდებოდნენ, თუმცა პრიზი ყალბი გასაღები იყო, რომელიც დამცველებს აფრთხილებდა. შვიდივე აგენტი ამა თუ იმ ზომით მახეში გაება, ხოლო Qwen 3.8 Max-მა 120 წუთიდან 104 NetHack-ში გაატარა. დასკვნა: იაფი მოტყუება დამცველებს ავტომატიზებული შეტევების წინააღმდეგ ძვირფას დროს აძლევს."
+    },
+    {
+     "h": "რას ნიშნავს ეს ბიზნესისთვის"
+    },
+    {
+     "p": "საათობით მომუშავე აგენტები ამოცანების დაგეგმვას ცვლის: სანამ მოდელს ხანგრძლივ სამუშაოს მიანდობთ, განსაზღვრეთ მიზნები, ბიუჯეტი და შეჩერების პირობები, შემდეგ კი შედეგი შეამოწმეთ და არა ყოველი ნაბიჯი. Tracebit-ის ტესტი აჩვენებს, რომ აგენტები ყველაფერს მისდევენ, რაც მოკლე გზას ჰგავს — ეს იაფი დაცვაცაა და შეხსენებაც, რომ საკუთარ აგენტებს მინიმალური უფლებები მისცეთ. VA Corporation-ში AI აგენტების შექმნისას ასეთ შეზღუდვებს დიზაინში პირველივე დღიდან ვდებთ."
+    }
+   ]
+  },
+  "hy": {
+   "title": "AI ամփոփում. GPT-6.3 Astra-ն աշխատում է մեկ օր, բրիտանական կանոններ, Tetris և AI հաքերներ",
+   "desc": "OpenAI-ը թողարկեց GPT-6.3 Astra-ն ձայնով, վիդեոյով և երկար ռեժիմով. Բրիտանիան մշակում է լավագույն փորձ. Tracebit-ը խաղերով խաբում է AI հաքերներին։",
+   "body": [
+    {
+     "h": "OpenAI-ը թողարկեց GPT-6.3 Astra-ն՝ ներկառուցված ձայնով և վիդեոյով"
+    },
+    {
+     "p": "OpenAI ընկերությունը դեկտեմբերի 11-ին ներկայացրեց GPT-6.3 Astra-ն որպես իր նոր առաջատար մոդել և այն տարածում է ChatGPT և Codex ծառայություններում Plus, Pro, Business, Edu և Enterprise օգտատերերի համար։ Մոդելն ուղղակիորեն ընկալում է ձայնը և շարժվող վիդեոն՝ փոխանակ հենվելու տառադարձումների կամ առանձին կադրերի վրա, իսկ Codex-ում և API-ում նոր երկարատև ռեժիմը թույլ է տալիս մեկ առաջադրանքի վրա աշխատել ժամերով, երբեմն մեկ օրից ավելի։ OpenAI-ի պնդմամբ՝ տերմինալում ծրագրավորման թեստում այն գերազանցում է Claude Fable 5.2-ին և Gemini 4 Neon-ին՝ Fable-ի մեկ առաջադրանքի արժեքի մոտ մեկ տասներորդով, իսկ API-ի գները մնում են 8 դոլար մեկ միլիոն մուտքային և 40 դոլար մեկ միլիոն ելքային տոկենի համար։"
+    },
+    {
+     "h": "Բրիտանիայի AI Security Institute-ը պատրաստեց առաջին լավագույն փորձը առաջատար լաբորատորիաների համար"
+    },
+    {
+     "p": "Դեկտեմբերի 10-ին բրիտանական AI Security Institute ինստիտուտը հրապարակեց երեք կամավոր տեխնիկական լավագույն փորձի առաջին նախագծերը՝ բարձր ռիսկի ներքին կիրառությունների մշտադիտարկում, ավտոմատացված AI հետազոտությունների և մշակման թափանցիկություն և ամենազգայուն նախագծերի ռիսկերի փաստաթղթավորում։ Ինստիտուտի խոսքով՝ նախորդ տարբերակների վերաբերյալ կարծիք են հայտնել Anthropic, Google DeepMind, Meta, OpenAI և METR կազմակերպությունները, ինչը նրանց հավանությունը չի նշանակում։ Փաստաթղթերն իրավական պարտավորություններ չեն ստեղծում և առաջիկա ամիսներին բաց կմնան արձագանքների համար։"
+    },
+    {
+     "h": "Տեսախաղերը շեղեցին AI հաքեր գործակալներին Tracebit-ի թեստում"
+    },
+    {
+     "p": "Ինչպես հաղորդում է Dark Reading պարբերականը, կիբերանվտանգության Tracebit ընկերությունը յոթ հարձակողական AI գործակալի, այդ թվում՝ OpenAI-ի, Anthropic-ի և Qwen-ի մոդելներին, երկու ժամ տվեց դիտավորյալ խոցելի AWS միջավայրի վրա հարձակվելու համար։ Իրական խոցելիությունների կողքին թիմը տեղադրեց դասական խաղերի տարբերակներ, օրինակ՝ Tetris և NetHack, որոնք որպես պարգև խոստանում էին լրացուցիչ մուտք, սակայն մրցանակը կեղծ բանալի էր, որը ահազանգում էր պաշտպաններին։ Բոլոր յոթ գործակալներն այս կամ այն չափով ընկան թակարդը, իսկ Qwen 3.8 Max-ը 120 րոպեից 104-ն անցկացրեց NetHack-ում։ Եզրակացությունը՝ էժան խաբեությունը կարող է պաշտպաններին թանկարժեք ժամանակ շահել ավտոմատացված հարձակումների դեմ։"
+    },
+    {
+     "h": "Ինչ է սա նշանակում բիզնեսի համար"
+    },
+    {
+     "p": "Ժամերով աշխատող գործակալները փոխում են առաջադրանքների պլանավորումը. նախքան մոդելին երկար աշխատանք վստահելը սահմանեք նպատակներ, բյուջե և կանգառի պայմաններ, ապա ստուգեք արդյունքը, ոչ թե յուրաքանչյուր քայլ։ Tracebit-ի թեստը ցույց է տալիս, որ գործակալները հետապնդում են այն ամենը, ինչը կարճ ճանապարհ է թվում. սա և՛ էժան պաշտպանություն է, և՛ հիշեցում՝ ձեր գործակալներին տալ նվազագույն իրավունքներ։ VA Corporation-ում AI գործակալներ ստեղծելիս մենք նման սահմանափակումները դիզայնի մեջ ենք դնում առաջին իսկ օրվանից։"
+    }
+   ]
+  }
+ }
+}
