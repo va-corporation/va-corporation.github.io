@@ -1,0 +1,376 @@
+{
+ "date": "2026-12-14",
+ "slug": "claude-user-survey-openai-riemann-cloudflare-clef-2",
+ "sources": [
+  {
+   "name": "Anthropic",
+   "title": "What do you want from AI? (study announcement, Anthropic Interviewer)",
+   "url": "https://www.anthropic.com/research/your-thoughts-on-ai"
+  },
+  {
+   "name": "Let's Data Science",
+   "title": "Anthropic Interviews 490,074 Claude Users, and Nearly Half Raise Overreliance Worries",
+   "url": "https://letsdatascience.com/news/anthropic-interviews-490074-claude-users-and-nearly-half-rai-e3c09e9e"
+  },
+  {
+   "name": "TechBytes",
+   "title": "Claude users' biggest request is AI safety",
+   "url": "https://techbytes.app/posts/claude-users-biggest-request-is-ai-safety/"
+  },
+  {
+   "name": "The Decoder",
+   "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream\"",
+   "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+  },
+  {
+   "name": "Implicator.ai",
+   "title": "OpenAI's Riemann and abc Proofs Pass an Outside Lean Check",
+   "url": "https://www.implicator.ai/openai-releases-twelve-manuscripts-claiming-solutions-long/"
+  },
+  {
+   "name": "Cloudflare Docs",
+   "title": "clef-2 · Cloudflare Workers AI docs",
+   "url": "https://developers.cloudflare.com/workers-ai/models/clef-2/"
+  },
+  {
+   "name": "MarkTechPost",
+   "title": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
+   "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/"
+  }
+ ],
+ "links": {
+  "Clef 2": "https://developers.cloudflare.com/workers-ai/models/clef-2/"
+ },
+ "i18n": {
+  "en": {
+   "title": "AI digest: 490,000 Claude users speak, OpenAI's Riemann claim, Cloudflare Clef 2",
+   "desc": "Anthropic shares a huge survey of Claude users, OpenAI posts a disputed Riemann proof, and Cloudflare ships the Clef 2 decision model.",
+   "body": [
+    {
+     "h": "Anthropic publishes interviews with 490,000 Claude users"
+    },
+    {
+     "p": "Anthropic has released results from what it describes as its largest qualitative study: 490,074 conversations with Claude and Claude Code users in 180 countries, led by an AI interviewer this autumn. Safer AI was the most frequent request at 32%, followed by better access at 27%. About 44% of participants brought up the risk of relying too much on AI without being prompted, and 62% of that group said they had already seen signs of it. Anthropic also published around 187,000 transcripts as an open dataset, although the sample is self-selected rather than representative."
+    },
+    {
+     "h": "OpenAI posts proofs claiming the extended Riemann hypothesis"
+    },
+    {
+     "p": "On 12 December OpenAI added 12 AI-generated manuscripts to its public math repository on GitHub, among them a roughly 150-page argument for the extended Riemann hypothesis and an explicit bound for the abc conjecture. Mathematician Andrew Sutherland checked the accompanying Lean formalizations with the help of Claude Code, and the Riemann statement passed his tests. Experts point out that such checks confirm only the formal statements, not whether they match the papers, and mathematician Abhishek Saha said the text barely resembles human mathematics. For now the results remain unconfirmed."
+    },
+    {
+     "h": "Cloudflare ships the Clef 2 decision model"
+    },
+    {
+     "p": "Cloudflare has released Clef 2, the second generation of its open-weight decision models, on Workers AI. Instead of writing prose, the model reads text, JSON or up to 32 images and returns probabilities for a set of typed questions, useful for routing and approval steps in agent pipelines. The weights are available on Hugging Face under the Apache 2.0 licence, and the price stays at $0.24 per million input tokens with output free. According to Cloudflare's own benchmarks, Clef 2 leads 9 of 12 tests, while still trailing rivals on some retrieval tasks."
+    },
+    {
+     "h": "What it means for business"
+    },
+    {
+     "p": "First, ask your own staff and customers how they use AI: the overreliance concern in Anthropic's data suggests that training and review habits matter as much as the tools. Second, treat machine output such as code, reports or proofs the way mathematicians treat OpenAI's claims — automated checks are valuable, but a person still has to confirm that the result means what it should. Third, not every agent step needs a large generative model; compact decision models that return probabilities make routing cheaper, faster and easier to audit with clear thresholds. At VA Corporation we design agents with checkpoints like these from the start."
+    }
+   ]
+  },
+  "de": {
+   "title": "KI-Digest: 490.000 Claude-Nutzer, OpenAIs Riemann-Beweis, Cloudflare Clef 2",
+   "desc": "Anthropic veröffentlicht eine riesige Umfrage unter Claude-Nutzern, OpenAI einen umstrittenen Riemann-Beweis, Cloudflare das Entscheidungsmodell Clef 2.",
+   "body": [
+    {
+     "h": "Anthropic veröffentlicht Interviews mit 490.000 Claude-Nutzern"
+    },
+    {
+     "p": "Anthropic hat die Ergebnisse seiner nach eigenen Angaben größten qualitativen Studie vorgelegt: 490.074 Gespräche mit Nutzern von Claude und Claude Code in 180 Ländern, geführt von einem KI-Interviewer zwischen Ende September und Anfang Oktober. Der häufigste Wunsch war sicherere KI mit 32 %, gefolgt von besserem Zugang mit 27 %. Rund 44 % der Teilnehmenden sprachen ungefragt die Gefahr an, sich zu sehr auf KI zu verlassen, und 62 % dieser Gruppe gaben an, erste Anzeichen davon bereits bemerkt zu haben. Zusätzlich stellte Anthropic etwa 187.000 Transkripte als offenen Datensatz bereit – die Stichprobe ist allerdings selbstgewählt und nicht repräsentativ."
+    },
+    {
+     "h": "OpenAI legt Beweise zur erweiterten Riemannschen Vermutung vor"
+    },
+    {
+     "p": "Am 12. Dezember hat OpenAI seinem öffentlichen Mathematik-Repository auf GitHub zwölf KI-generierte Manuskripte hinzugefügt, darunter eine rund 150 Seiten lange Argumentation für die erweiterte Riemannsche Vermutung und eine explizite Schranke für die abc-Vermutung. Der Mathematiker Andrew Sutherland prüfte die zugehörigen Lean-Formalisierungen mithilfe von Claude Code, und die Riemann-Aussage bestand seine Tests. Fachleute betonen, dass solche Prüfungen nur die formalen Aussagen bestätigen, nicht aber deren Übereinstimmung mit den Texten; der Mathematiker Abhishek Saha meinte, der Beweis habe kaum Ähnlichkeit mit menschlicher Mathematik. Sollten die Ergebnisse der Begutachtung standhalten, wären sie historisch – bislang sind sie nicht bestätigt."
+    },
+    {
+     "h": "Cloudflare bringt das Entscheidungsmodell Clef 2"
+    },
+    {
+     "p": "Cloudflare hat mit Clef 2 die zweite Generation seiner Entscheidungsmodelle mit offenen Gewichten auf Workers AI veröffentlicht. Statt Fließtext zu schreiben, liest das Modell Text, JSON oder bis zu 32 Bilder und liefert Wahrscheinlichkeiten für vorgegebene Fragen – ideal für Routing, Klassifizierung und Freigaben in Agenten-Workflows. Die Gewichte liegen unter der Apache-2.0-Lizenz auf Hugging Face, der Preis bleibt bei 0,24 US-Dollar pro Million Eingabe-Tokens, die Ausgabe ist kostenlos. Laut Cloudflares eigenen Benchmarks führt Clef 2 in 9 von 12 Tests, liegt bei einigen Retrieval-Aufgaben aber noch hinter der Konkurrenz."
+    },
+    {
+     "h": "Was das für Unternehmen bedeutet"
+    },
+    {
+     "p": "Erstens: Fragen Sie Ihre eigenen Mitarbeitenden und Kunden, wie sie KI nutzen – die Sorge vor Übervertrauen in Anthropics Daten zeigt, dass Schulung und Prüfroutinen so wichtig sind wie die Werkzeuge. Zweitens: Behandeln Sie maschinelle Ergebnisse wie Code, Berichte oder Beweise so, wie Mathematiker OpenAIs Behauptungen behandeln – automatische Prüfungen helfen, doch ein Mensch muss bestätigen, dass das Ergebnis wirklich das Gemeinte aussagt. Drittens: Nicht jeder Agentenschritt braucht ein großes generatives Modell; kompakte Entscheidungsmodelle mit Wahrscheinlichkeiten machen Routing günstiger, schneller und dank klarer Schwellenwerte leichter überprüfbar. Bei VA Corporation planen wir solche Kontrollpunkte von Anfang an in unsere Agenten ein."
+    }
+   ]
+  },
+  "es": {
+   "title": "Resumen IA: 490.000 usuarios de Claude, la prueba de Riemann de OpenAI y Cloudflare Clef 2",
+   "desc": "Anthropic publica una enorme encuesta a usuarios de Claude, OpenAI una discutida prueba de Riemann y Cloudflare lanza el modelo de decisión Clef 2.",
+   "body": [
+    {
+     "h": "Anthropic publica entrevistas con 490.000 usuarios de Claude"
+    },
+    {
+     "p": "Anthropic ha presentado los resultados de lo que considera su mayor estudio cualitativo: 490.074 conversaciones con usuarios de Claude y Claude Code en 180 países, dirigidas por un entrevistador de IA entre finales de septiembre y principios de octubre. La petición más frecuente fue una IA más segura (32 %), seguida de un mejor acceso (27 %). Cerca del 44 % de los participantes mencionó por iniciativa propia el riesgo de depender demasiado de la IA, y el 62 % de ese grupo dijo haber notado ya señales de ello. Anthropic también publicó unas 187.000 transcripciones como conjunto de datos abierto, aunque la muestra es voluntaria y no representativa."
+    },
+    {
+     "h": "OpenAI publica pruebas sobre la hipótesis de Riemann extendida"
+    },
+    {
+     "p": "El 12 de diciembre OpenAI añadió 12 manuscritos generados por IA a su repositorio público de matemáticas en GitHub, entre ellos un argumento de unas 150 páginas para la hipótesis de Riemann extendida y una cota explícita para la conjetura abc. El matemático Andrew Sutherland revisó las formalizaciones en Lean con ayuda de Claude Code, y el enunciado de Riemann superó sus pruebas. Los expertos recuerdan que estas comprobaciones solo validan los enunciados formales, no que coincidan con los artículos, y el matemático Abhishek Saha opinó que el texto apenas se parece a las matemáticas humanas. Si los resultados resisten la revisión serían históricos, pero por ahora siguen sin confirmarse."
+    },
+    {
+     "h": "Cloudflare lanza el modelo de decisión Clef 2"
+    },
+    {
+     "p": "Cloudflare ha publicado Clef 2, la segunda generación de sus modelos de decisión de pesos abiertos, en Workers AI. En lugar de redactar texto, el modelo lee texto, JSON o hasta 32 imágenes y devuelve probabilidades para un conjunto de preguntas tipadas, algo ideal para enrutar, clasificar y aprobar pasos dentro de flujos de agentes. Los pesos están en Hugging Face con licencia Apache 2.0 y el precio se mantiene en 0,24 dólares por millón de tokens de entrada, con la salida gratuita. Según las pruebas de la propia Cloudflare, Clef 2 lidera 9 de 12 benchmarks, aunque aún va por detrás en algunas tareas de recuperación."
+    },
+    {
+     "h": "Qué significa para las empresas"
+    },
+    {
+     "p": "Primero, pregunte a su propio equipo y a sus clientes cómo usan la IA: la preocupación por la dependencia que muestran los datos de Anthropic indica que la formación y los hábitos de revisión importan tanto como las herramientas. Segundo, trate los resultados de las máquinas —código, informes o demostraciones— como los matemáticos tratan las afirmaciones de OpenAI: las comprobaciones automáticas son valiosas, pero una persona debe confirmar que el resultado significa lo que debe. Tercero, no todos los pasos de un agente necesitan un gran modelo generativo; los modelos de decisión compactos que devuelven probabilidades hacen el enrutamiento más barato, rápido y fácil de auditar con umbrales claros. En VA Corporation diseñamos agentes con puntos de control así desde el principio."
+    }
+   ]
+  },
+  "it": {
+   "title": "Digest IA: 490.000 utenti di Claude, la prova di Riemann di OpenAI, Cloudflare Clef 2",
+   "desc": "Anthropic pubblica un enorme sondaggio sugli utenti di Claude, OpenAI una discussa prova di Riemann e Cloudflare lancia il modello decisionale Clef 2.",
+   "body": [
+    {
+     "h": "Anthropic pubblica le interviste a 490.000 utenti di Claude"
+    },
+    {
+     "p": "Anthropic ha diffuso i risultati di quello che definisce il suo più grande studio qualitativo: 490.074 conversazioni con utenti di Claude e Claude Code in 180 Paesi, condotte da un intervistatore IA tra fine settembre e inizio ottobre. La richiesta più frequente è stata un'IA più sicura (32%), seguita da un accesso migliore (27%). Circa il 44% dei partecipanti ha sollevato spontaneamente il rischio di affidarsi troppo all'IA, e il 62% di questo gruppo ha detto di averne già notato i segnali. Anthropic ha inoltre reso pubbliche circa 187.000 trascrizioni come dataset aperto, anche se il campione è autoselezionato e non rappresentativo."
+    },
+    {
+     "h": "OpenAI pubblica prove sull'ipotesi di Riemann estesa"
+    },
+    {
+     "p": "Il 12 dicembre OpenAI ha aggiunto 12 manoscritti generati dall'IA al suo repository pubblico di matematica su GitHub, tra cui un argomento di circa 150 pagine per l'ipotesi di Riemann estesa e un limite esplicito per la congettura abc. Il matematico Andrew Sutherland ha verificato le formalizzazioni in Lean con l'aiuto di Claude Code, e l'enunciato di Riemann ha superato i suoi test. Gli esperti ricordano che questi controlli confermano solo gli enunciati formali, non la loro corrispondenza con gli articoli, e il matematico Abhishek Saha ha detto che il testo somiglia poco alla matematica umana. Se reggessero alla revisione, i risultati sarebbero storici; per ora restano non confermati."
+    },
+    {
+     "h": "Cloudflare lancia il modello decisionale Clef 2"
+    },
+    {
+     "p": "Cloudflare ha rilasciato su Workers AI Clef 2, la seconda generazione dei suoi modelli decisionali a pesi aperti. Invece di scrivere testo, il modello legge testo, JSON o fino a 32 immagini e restituisce probabilità per un insieme di domande tipizzate, ideale per instradamento, classificazione e approvazioni nei flussi degli agenti. I pesi sono su Hugging Face con licenza Apache 2.0 e il prezzo resta di 0,24 dollari per milione di token in ingresso, con output gratuito. Secondo i benchmark della stessa Cloudflare, Clef 2 è in testa in 9 test su 12, pur restando indietro in alcuni compiti di recupero."
+    },
+    {
+     "h": "Cosa significa per le aziende"
+    },
+    {
+     "p": "Primo, chiedete ai vostri dipendenti e clienti come usano l'IA: il timore di dipendenza emerso dai dati di Anthropic mostra che formazione e abitudini di verifica contano quanto gli strumenti. Secondo, trattate i risultati delle macchine — codice, report o dimostrazioni — come i matematici trattano le affermazioni di OpenAI: i controlli automatici sono utili, ma una persona deve confermare che il risultato significhi ciò che deve. Terzo, non ogni passo di un agente richiede un grande modello generativo; modelli decisionali compatti che restituiscono probabilità rendono l'instradamento più economico, veloce e facile da verificare con soglie chiare. In VA Corporation progettiamo gli agenti con punti di controllo simili fin dall'inizio."
+    }
+   ]
+  },
+  "fr": {
+   "title": "Digest IA : 490 000 usagers de Claude, preuve de Riemann d'OpenAI, Cloudflare Clef 2",
+   "desc": "Anthropic publie une vaste enquête auprès des utilisateurs de Claude, OpenAI une preuve de Riemann contestée, Cloudflare lance le modèle de décision Clef 2.",
+   "body": [
+    {
+     "h": "Anthropic publie des entretiens avec 490 000 utilisateurs de Claude"
+    },
+    {
+     "p": "Anthropic a dévoilé les résultats de ce qu'elle présente comme sa plus grande étude qualitative : 490 074 conversations avec des utilisateurs de Claude et Claude Code dans 180 pays, menées par un intervieweur IA entre fin septembre et début octobre. La demande la plus fréquente était une IA plus sûre (32 %), devant un meilleur accès (27 %). Environ 44 % des participants ont évoqué spontanément le risque de trop dépendre de l'IA, et 62 % d'entre eux disent en avoir déjà vu des signes. Anthropic a aussi publié quelque 187 000 transcriptions en jeu de données ouvert, même si l'échantillon est volontaire et non représentatif."
+    },
+    {
+     "h": "OpenAI publie des preuves de l'hypothèse de Riemann étendue"
+    },
+    {
+     "p": "Le 12 décembre, OpenAI a ajouté 12 manuscrits générés par IA à son dépôt public de mathématiques sur GitHub, dont un argument d'environ 150 pages pour l'hypothèse de Riemann étendue et une borne explicite pour la conjecture abc. Le mathématicien Andrew Sutherland a vérifié les formalisations en Lean avec l'aide de Claude Code, et l'énoncé de Riemann a passé ses tests. Les experts rappellent que ces contrôles ne valident que les énoncés formels, pas leur correspondance avec les articles, et le mathématicien Abhishek Saha juge que le texte ressemble peu aux mathématiques humaines. Si les résultats tiennent après relecture, ils seraient historiques ; pour l'instant, ils restent non confirmés."
+    },
+    {
+     "h": "Cloudflare lance le modèle de décision Clef 2"
+    },
+    {
+     "p": "Cloudflare a publié sur Workers AI Clef 2, la deuxième génération de ses modèles de décision à poids ouverts. Plutôt que de rédiger du texte, le modèle lit du texte, du JSON ou jusqu'à 32 images et renvoie des probabilités pour un ensemble de questions typées, idéal pour le routage, la classification et les validations dans les chaînes d'agents. Les poids sont disponibles sur Hugging Face sous licence Apache 2.0, et le prix reste de 0,24 dollar par million de tokens en entrée, la sortie étant gratuite. Selon les tests de Cloudflare elle-même, Clef 2 arrive en tête sur 9 benchmarks sur 12, mais reste derrière ses rivaux sur certaines tâches de recherche."
+    },
+    {
+     "h": "Ce que cela signifie pour les entreprises"
+    },
+    {
+     "p": "D'abord, interrogez vos propres équipes et clients sur leur usage de l'IA : la crainte de dépendance visible dans les données d'Anthropic montre que la formation et les habitudes de vérification comptent autant que les outils. Ensuite, traitez les productions des machines — code, rapports ou preuves — comme les mathématiciens traitent les affirmations d'OpenAI : les vérifications automatiques sont précieuses, mais une personne doit confirmer que le résultat dit bien ce qu'il doit dire. Enfin, chaque étape d'un agent n'exige pas un grand modèle génératif ; des modèles de décision compacts renvoyant des probabilités rendent le routage moins cher, plus rapide et plus facile à auditer avec des seuils clairs. Chez VA Corporation, nous concevons nos agents avec ce type de points de contrôle dès le départ."
+    }
+   ]
+  },
+  "pl": {
+   "title": "Przegląd AI: 490 000 użytkowników Claude, dowód Riemanna od OpenAI, Cloudflare Clef 2",
+   "desc": "Anthropic publikuje ogromne badanie użytkowników Claude, OpenAI sporny dowód Riemanna, a Cloudflare udostępnia model decyzyjny Clef 2.",
+   "body": [
+    {
+     "h": "Anthropic publikuje wywiady z 490 000 użytkowników Claude"
+    },
+    {
+     "p": "Anthropic przedstawił wyniki badania, które nazywa swoim największym badaniem jakościowym: 490 074 rozmowy z użytkownikami Claude i Claude Code w 180 krajach, przeprowadzone przez ankietera AI na przełomie września i października. Najczęstszą prośbą była bezpieczniejsza AI (32%), a na drugim miejscu lepszy dostęp (27%). Około 44% uczestników samodzielnie poruszyło ryzyko nadmiernego polegania na AI, a 62% z nich twierdzi, że już zauważyło tego oznaki. Anthropic udostępnił też około 187 000 transkrypcji jako otwarty zbiór danych, choć próba jest dobrowolna i niereprezentatywna."
+    },
+    {
+     "h": "OpenAI publikuje dowody rozszerzonej hipotezy Riemanna"
+    },
+    {
+     "p": "12 grudnia OpenAI dodał 12 manuskryptów wygenerowanych przez AI do swojego publicznego repozytorium matematycznego na GitHub, w tym około 150-stronicowy wywód dotyczący rozszerzonej hipotezy Riemanna i jawne oszacowanie dla hipotezy abc. Matematyk Andrew Sutherland sprawdził towarzyszące im formalizacje w Lean z pomocą Claude Code, a twierdzenie Riemanna przeszło jego testy. Eksperci podkreślają, że takie kontrole potwierdzają jedynie formalne sformułowania, a nie ich zgodność z artykułami, zaś matematyk Abhishek Saha ocenił, że tekst niewiele przypomina ludzką matematykę. Jeśli wyniki przetrwają recenzję, będą historyczne — na razie pozostają niepotwierdzone."
+    },
+    {
+     "h": "Cloudflare wypuszcza model decyzyjny Clef 2"
+    },
+    {
+     "p": "Cloudflare udostępnił w Workers AI Clef 2, drugą generację swoich modeli decyzyjnych z otwartymi wagami. Zamiast pisać tekst, model czyta tekst, JSON lub do 32 obrazów i zwraca prawdopodobieństwa dla zestawu typowanych pytań, co dobrze sprawdza się przy routingu, klasyfikacji i zatwierdzaniu kroków w procesach agentów. Wagi są dostępne na Hugging Face na licencji Apache 2.0, a cena pozostaje na poziomie 0,24 USD za milion tokenów wejściowych, przy darmowym wyjściu. Według testów samego Cloudflare Clef 2 prowadzi w 9 z 12 benchmarków, choć w niektórych zadaniach wyszukiwania wciąż ustępuje rywalom."
+    },
+    {
+     "h": "Co to oznacza dla biznesu"
+    },
+    {
+     "p": "Po pierwsze, zapytajcie własnych pracowników i klientów, jak korzystają z AI — obawa przed nadmiernym poleganiem widoczna w danych Anthropic pokazuje, że szkolenia i nawyk weryfikacji są równie ważne jak narzędzia. Po drugie, traktujcie wyniki maszyn — kod, raporty czy dowody — tak, jak matematycy traktują twierdzenia OpenAI: automatyczne kontrole są cenne, ale człowiek musi potwierdzić, że wynik znaczy to, co powinien. Po trzecie, nie każdy krok agenta wymaga dużego modelu generatywnego; kompaktowe modele decyzyjne zwracające prawdopodobieństwa czynią routing tańszym, szybszym i łatwiejszym do audytu dzięki jasnym progom. W VA Corporation projektujemy agentów z takimi punktami kontrolnymi od samego początku."
+    }
+   ]
+  },
+  "uk": {
+   "title": "AI-дайджест: 490 000 користувачів Claude, доведення Рімана від OpenAI, Cloudflare Clef 2",
+   "desc": "Anthropic оприлюднила величезне опитування користувачів Claude, OpenAI — спірне доведення гіпотези Рімана, Cloudflare — модель рішень Clef 2.",
+   "body": [
+    {
+     "h": "Anthropic опублікувала інтерв'ю з 490 000 користувачів Claude"
+    },
+    {
+     "p": "Anthropic представила результати свого, за її словами, найбільшого якісного дослідження: 490 074 розмови з користувачами Claude і Claude Code зі 180 країн, які наприкінці вересня — на початку жовтня провів AI-інтерв'юер. Найчастіше люди просили безпечнішого AI (32%), на другому місці — кращий доступ (27%). Близько 44% учасників самі згадали ризик надмірної залежності від AI, і 62% із них сказали, що вже помічали її ознаки. Також Anthropic відкрила близько 187 000 транскриптів як публічний набір даних, хоча вибірка добровільна й не репрезентативна."
+    },
+    {
+     "h": "OpenAI виклала доведення розширеної гіпотези Рімана"
+    },
+    {
+     "p": "12 грудня OpenAI додала 12 згенерованих AI рукописів до свого публічного математичного репозиторію на GitHub, серед них — приблизно 150-сторінкове міркування щодо розширеної гіпотези Рімана та явна оцінка для abc-гіпотези. Математик Ендрю Сазерленд перевірив супровідні формалізації в Lean за допомогою Claude Code, і твердження Рімана пройшло його тести. Експерти наголошують, що такі перевірки підтверджують лише формальні формулювання, а не їхню відповідність статтям, а математик Абхішек Саха зазначив, що текст мало схожий на людську математику. Якщо результати витримають рецензування, вони стануть історичними, але поки що не підтверджені."
+    },
+    {
+     "h": "Cloudflare випустила модель рішень Clef 2"
+    },
+    {
+     "p": "Cloudflare представила на Workers AI Clef 2 — друге покоління своїх моделей ухвалення рішень із відкритими вагами. Замість того щоб писати текст, модель читає текст, JSON або до 32 зображень і повертає ймовірності для набору типізованих запитань, що добре підходить для маршрутизації, класифікації та погоджень у ланцюжках агентів. Ваги доступні на Hugging Face за ліцензією Apache 2.0, а ціна лишається 0,24 долара за мільйон вхідних токенів, вихід безкоштовний. За власними тестами Cloudflare, Clef 2 лідирує у 9 з 12 бенчмарків, хоча в деяких задачах пошуку ще поступається конкурентам."
+    },
+    {
+     "h": "Що це означає для бізнесу"
+    },
+    {
+     "p": "По-перше, запитайте власних працівників і клієнтів, як вони користуються AI: занепокоєння щодо залежності в даних Anthropic показує, що навчання та звичка перевіряти важать не менше за інструменти. По-друге, ставтеся до машинних результатів — коду, звітів чи доведень — так, як математики ставляться до заяв OpenAI: автоматичні перевірки цінні, але людина має підтвердити, що результат означає саме те, що потрібно. По-третє, не кожен крок агента потребує великої генеративної моделі; компактні моделі рішень, що повертають імовірності, роблять маршрутизацію дешевшою, швидшою та прозорішою завдяки чітким порогам. У VA Corporation ми закладаємо такі контрольні точки в агентів від самого початку."
+    }
+   ]
+  },
+  "ru": {
+   "title": "ИИ-дайджест: 490 000 пользователей Claude, гипотеза Римана от OpenAI, Cloudflare Clef 2",
+   "desc": "Anthropic опубликовала огромный опрос пользователей Claude, OpenAI — спорное доказательство гипотезы Римана, Cloudflare — модель решений Clef 2.",
+   "body": [
+    {
+     "h": "Anthropic опубликовала интервью с 490 000 пользователей Claude"
+    },
+    {
+     "p": "Anthropic представила итоги, по её словам, крупнейшего качественного исследования: 490 074 беседы с пользователями Claude и Claude Code из 180 стран, которые в конце сентября — начале октября провёл ИИ-интервьюер. Чаще всего люди просили более безопасный ИИ (32%), на втором месте — лучший доступ (27%). Около 44% участников сами заговорили о риске чрезмерной зависимости от ИИ, и 62% из них сказали, что уже замечали её признаки. Кроме того, Anthropic открыла около 187 000 расшифровок в виде публичного набора данных, хотя выборка добровольная и не репрезентативная."
+    },
+    {
+     "h": "OpenAI выложила доказательство расширенной гипотезы Римана"
+    },
+    {
+     "p": "12 декабря OpenAI добавила 12 сгенерированных ИИ рукописей в свой публичный математический репозиторий на GitHub, среди них — примерно 150-страничное рассуждение о расширенной гипотезе Римана и явная оценка для abc-гипотезы. Математик Эндрю Сазерленд проверил сопутствующие формализации в Lean с помощью Claude Code, и утверждение Римана прошло его тесты. Эксперты подчёркивают, что такие проверки подтверждают лишь формальные формулировки, а не их соответствие статьям, а математик Абхишек Саха заметил, что текст мало похож на человеческую математику. Если результаты выдержат рецензирование, они станут историческими, но пока остаются неподтверждёнными."
+    },
+    {
+     "h": "Cloudflare выпустила модель решений Clef 2"
+    },
+    {
+     "p": "Cloudflare представила на Workers AI Clef 2 — второе поколение своих моделей принятия решений с открытыми весами. Вместо того чтобы писать текст, модель читает текст, JSON или до 32 изображений и возвращает вероятности для набора типизированных вопросов — это удобно для маршрутизации, классификации и согласований в цепочках агентов. Веса доступны на Hugging Face под лицензией Apache 2.0, а цена остаётся 0,24 доллара за миллион входных токенов при бесплатном выводе. По собственным тестам Cloudflare, Clef 2 лидирует в 9 из 12 бенчмарков, хотя в некоторых задачах поиска пока уступает конкурентам."
+    },
+    {
+     "h": "Что это значит для бизнеса"
+    },
+    {
+     "p": "Во-первых, спросите своих сотрудников и клиентов, как они пользуются ИИ: тревога о зависимости в данных Anthropic показывает, что обучение и привычка перепроверять важны не меньше инструментов. Во-вторых, относитесь к машинным результатам — коду, отчётам или доказательствам — так, как математики относятся к заявлениям OpenAI: автоматические проверки ценны, но человек должен подтвердить, что результат означает именно то, что нужно. В-третьих, не каждому шагу агента нужна большая генеративная модель; компактные модели решений, возвращающие вероятности, делают маршрутизацию дешевле, быстрее и прозрачнее благодаря понятным порогам. В VA Corporation мы закладываем такие контрольные точки в агентов с самого начала."
+    }
+   ]
+  },
+  "be": {
+   "title": "Дайджэст ШІ: 490 000 карыстальнікаў Claude, доказ Рымана ад OpenAI, Cloudflare Clef 2",
+   "desc": "Anthropic апублікавала велізарнае апытанне карыстальнікаў Claude, OpenAI — спрэчны доказ гіпотэзы Рымана, Cloudflare — мадэль рашэнняў Clef 2.",
+   "body": [
+    {
+     "h": "Anthropic апублікавала інтэрв'ю з 490 000 карыстальнікаў Claude"
+    },
+    {
+     "p": "Anthropic прадставіла вынікі, паводле яе слоў, найбуйнейшага якаснага даследавання: 490 074 размовы з карыстальнікамі Claude і Claude Code са 180 краін, якія ў канцы верасня — пачатку кастрычніка правёў AI-інтэрв'юер. Часцей за ўсё людзі прасілі больш бяспечнага AI (32%), на другім месцы — лепшы доступ (27%). Каля 44% удзельнікаў самі згадалі рызыку празмернай залежнасці ад AI, і 62% з іх сказалі, што ўжо заўважалі яе прыкметы. Акрамя таго, Anthropic адкрыла каля 187 000 расшыфровак як публічны набор даных, хоць выбарка добраахвотная і не рэпрэзентатыўная."
+    },
+    {
+     "h": "OpenAI выклала доказ пашыранай гіпотэзы Рымана"
+    },
+    {
+     "p": "12 снежня OpenAI дадала 12 згенераваных AI рукапісаў у свой публічны матэматычны рэпазітарый на GitHub, сярод іх — прыкладна 150-старонкавае разважанне пра пашыраную гіпотэзу Рымана і яўная ацэнка для abc-гіпотэзы. Матэматык Эндру Сазерленд праверыў суправодныя фармалізацыі ў Lean з дапамогай Claude Code, і сцверджанне Рымана прайшло яго тэсты. Эксперты падкрэсліваюць, што такія праверкі пацвярджаюць толькі фармальныя фармулёўкі, а не іх адпаведнасць артыкулам, а матэматык Абхішэк Саха заўважыў, што тэкст мала падобны на чалавечую матэматыку. Калі вынікі вытрымаюць рэцэнзаванне, яны стануць гістарычнымі, але пакуль не пацверджаныя."
+    },
+    {
+     "h": "Cloudflare выпусціла мадэль рашэнняў Clef 2"
+    },
+    {
+     "p": "Cloudflare прадставіла на Workers AI Clef 2 — другое пакаленне сваіх мадэляў прыняцця рашэнняў з адкрытымі вагамі. Замест таго каб пісаць тэкст, мадэль чытае тэкст, JSON або да 32 выяў і вяртае імавернасці для набору тыпізаваных пытанняў — гэта зручна для маршрутызацыі, класіфікацыі і ўзгадненняў у ланцужках агентаў. Вагі даступныя на Hugging Face па ліцэнзіі Apache 2.0, а цана застаецца 0,24 долара за мільён уваходных токенаў пры бясплатным вывадзе. Паводле ўласных тэстаў Cloudflare, Clef 2 лідзіруе ў 9 з 12 бенчмаркаў, хоць у некаторых задачах пошуку пакуль саступае канкурэнтам."
+    },
+    {
+     "h": "Што гэта значыць для бізнесу"
+    },
+    {
+     "p": "Па-першае, спытайце сваіх супрацоўнікаў і кліентаў, як яны карыстаюцца AI: трывога наконт залежнасці ў даных Anthropic паказвае, што навучанне і звычка пераправяраць важаць не менш за інструменты. Па-другое, стаўцеся да машынных вынікаў — кода, справаздач ці доказаў — так, як матэматыкі ставяцца да заяў OpenAI: аўтаматычныя праверкі каштоўныя, але чалавек павінен пацвердзіць, што вынік азначае менавіта тое, што трэба. Па-трэцяе, не кожнаму кроку агента патрэбна вялікая генератыўная мадэль; кампактныя мадэлі рашэнняў, якія вяртаюць імавернасці, робяць маршрутызацыю танней, хутчэй і празрыстай дзякуючы зразумелым парогам. У VA Corporation мы закладаем такія кантрольныя кропкі ў агентаў з самага пачатку."
+    }
+   ]
+  },
+  "ka": {
+   "title": "AI დაიჯესტი: Claude-ის 490 000 მომხმარებელი, OpenAI-ის რიმანის მტკიცება, Cloudflare Clef 2",
+   "desc": "Anthropic აქვეყნებს Claude-ის მომხმარებელთა უზარმაზარ გამოკითხვას, OpenAI — სადავო რიმანის მტკიცებას, Cloudflare კი Clef 2 მოდელს.",
+   "body": [
+    {
+     "h": "Anthropic-მა Claude-ის 490 000 მომხმარებელთან ინტერვიუები გამოაქვეყნა"
+    },
+    {
+     "p": "კომპანიამ Anthropic წარადგინა, მისივე თქმით, ყველაზე დიდი თვისებრივი კვლევის შედეგები: 490 074 საუბარი სერვისების Claude და Claude Code მომხმარებლებთან 180 ქვეყნიდან, რომლებიც სექტემბრის ბოლოსა და ოქტომბრის დასაწყისში AI ინტერვიუერმა ჩაატარა. ყველაზე ხშირი თხოვნა იყო უფრო უსაფრთხო AI (32%), მეორე ადგილზე — უკეთესი ხელმისაწვდომობა (27%). მონაწილეთა დაახლოებით 44%-მა თავად ახსენა AI-ზე ზედმეტად დამოკიდებულების რისკი, ხოლო მათგან 62%-მა თქვა, რომ ამის ნიშნები უკვე შეამჩნია. ამასთან, Anthropic-მა დაახლოებით 187 000 ჩანაწერი ღია მონაცემთა ნაკრების სახით გამოაქვეყნა, თუმცა შერჩევა ნებაყოფლობითია და არარეპრეზენტატიული."
+    },
+    {
+     "h": "OpenAI-მ გაფართოებული რიმანის ჰიპოთეზის მტკიცება გამოაქვეყნა"
+    },
+    {
+     "p": "12 დეკემბერს კომპანიამ OpenAI თავის საჯარო მათემატიკურ რეპოზიტორიუმს (პლატფორმა GitHub) AI-ით შექმნილი 12 ხელნაწერი დაამატა, მათ შორის დაახლოებით 150-გვერდიანი მსჯელობა გაფართოებული რიმანის ჰიპოთეზაზე და ცხადი შეფასება abc ჰიპოთეზისთვის. მათემატიკოსმა ენდრიუ საზერლენდმა თანმხლები Lean ფორმალიზაციები Claude Code-ის დახმარებით შეამოწმა და რიმანის დებულებამ მისი ტესტები გაიარა. ექსპერტები ხაზს უსვამენ, რომ ასეთი შემოწმება მხოლოდ ფორმალურ ფორმულირებებს ადასტურებს და არა მათ შესაბამისობას სტატიებთან, ხოლო მათემატიკოსმა აბჰიშეკ საჰამ აღნიშნა, რომ ტექსტი ადამიანურ მათემატიკას ძალიან ცოტათი ჰგავს. თუ შედეგები რეცენზირებას გაუძლებს, ისინი ისტორიული იქნება, მაგრამ ჯერჯერობით დაუდასტურებელია."
+    },
+    {
+     "h": "Cloudflare-მა Clef 2 გადაწყვეტილების მოდელი გამოუშვა"
+    },
+    {
+     "p": "კომპანიამ Cloudflare პლატფორმაზე Workers AI წარადგინა Clef 2 — ღია წონების მქონე გადაწყვეტილების მოდელების მეორე თაობა. ტექსტის წერის ნაცვლად, მოდელი კითხულობს ტექსტს, JSON-ს ან 32-მდე სურათს და აბრუნებს ალბათობებს ტიპიზებული კითხვების ნაკრებისთვის, რაც მოსახერხებელია აგენტების პროცესებში მარშრუტიზაციისთვის, კლასიფიკაციისა და დამტკიცებისთვის. წონები ხელმისაწვდომია პლატფორმაზე Hugging Face Apache 2.0 ლიცენზიით, ფასი კი რჩება 0,24 დოლარი მილიონ შემავალ ტოკენზე, გამომავალი უფასოა. Cloudflare-ის საკუთარი ტესტებით, Clef 2 12-დან 9 ბენჩმარკში ლიდერობს, თუმცა ძიების ზოგიერთ ამოცანაში ჯერ კიდევ ჩამორჩება კონკურენტებს."
+    },
+    {
+     "h": "რას ნიშნავს ეს ბიზნესისთვის"
+    },
+    {
+     "p": "პირველი, ჰკითხეთ საკუთარ თანამშრომლებსა და კლიენტებს, როგორ იყენებენ AI-ს: Anthropic-ის მონაცემებში დამოკიდებულების შიში აჩვენებს, რომ სწავლება და გადამოწმების ჩვევა ისეთივე მნიშვნელოვანია, როგორც ინსტრუმენტები. მეორე, მანქანურ შედეგებს — კოდს, ანგარიშებს თუ მტკიცებებს — ისე მოეპყარით, როგორც მათემატიკოსები ეპყრობიან OpenAI-ის განცხადებებს: ავტომატური შემოწმება ღირებულია, მაგრამ ადამიანმა უნდა დაადასტუროს, რომ შედეგი ზუსტად იმას ნიშნავს, რაც საჭიროა. მესამე, აგენტის ყველა ნაბიჯს არ სჭირდება დიდი გენერაციული მოდელი; კომპაქტური გადაწყვეტილების მოდელები, რომლებიც ალბათობებს აბრუნებენ, მარშრუტიზაციას იაფს, სწრაფს და მკაფიო ზღვრების წყალობით ადვილად შესამოწმებელს ხდის. VA Corporation-ში ასეთ საკონტროლო წერტილებს აგენტებში თავიდანვე ვდებთ."
+    }
+   ]
+  },
+  "hy": {
+   "title": "AI ամփոփում. Claude-ի 490 000 օգտատեր, OpenAI-ի Ռիմանի ապացույց, Cloudflare Clef 2",
+   "desc": "Anthropic-ը հրապարակում է Claude-ի օգտատերերի հսկայական հարցում, OpenAI-ը՝ վիճելի Ռիմանի ապացույց, Cloudflare-ը՝ Clef 2 մոդելը։",
+   "body": [
+    {
+     "h": "Anthropic-ը հրապարակել է հարցազրույցներ Claude-ի 490 000 օգտատերերի հետ"
+    },
+    {
+     "p": "Anthropic ընկերությունը ներկայացրել է իր խոսքով ամենամեծ որակական հետազոտության արդյունքները՝ 490 074 զրույց Claude և Claude Code ծառայությունների օգտատերերի հետ 180 երկրից, որոնք սեպտեմբերի վերջին և հոկտեմբերի սկզբին անցկացրել է AI հարցազրուցավարը։ Ամենահաճախ խնդրանքը եղել է ավելի անվտանգ AI-ը (32%), երկրորդ տեղում՝ ավելի լավ հասանելիությունը (27%)։ Մասնակիցների մոտ 44%-ը ինքնուրույն նշել է AI-ից չափազանց կախվածության ռիսկը, և նրանց 62%-ն ասել է, որ արդեն նկատել է դրա նշանները։ Բացի այդ, Anthropic-ը մոտ 187 000 սղագրություն հրապարակել է որպես բաց տվյալների հավաքածու, թեև ընտրանքը կամավոր է և ոչ ներկայացուցչական։"
+    },
+    {
+     "h": "OpenAI-ը հրապարակել է ընդլայնված Ռիմանի վարկածի ապացույց"
+    },
+    {
+     "p": "Դեկտեմբերի 12-ին OpenAI ընկերությունը GitHub հարթակում գտնվող իր հանրային մաթեմատիկական պահոցին ավելացրել է AI-ի ստեղծած 12 ձեռագիր, այդ թվում՝ մոտ 150 էջանոց հիմնավորում ընդլայնված Ռիմանի վարկածի վերաբերյալ և բացահայտ գնահատական abc վարկածի համար։ Մաթեմատիկոս Էնդրյու Սազերլենդը ուղեկցող Lean ձևայնացումները ստուգել է Claude Code-ի օգնությամբ, և Ռիմանի պնդումն անցել է նրա թեստերը։ Փորձագետներն ընդգծում են, որ նման ստուգումները հաստատում են միայն ձևական ձևակերպումները, ոչ թե դրանց համապատասխանությունը հոդվածներին, իսկ մաթեմատիկոս Աբհիշեկ Սահան նշել է, որ տեքստը քիչ է նման մարդկային մաթեմատիկային։ Եթե արդյունքները դիմանան գրախոսությանը, դրանք պատմական կլինեն, բայց առայժմ հաստատված չեն։"
+    },
+    {
+     "h": "Cloudflare-ը թողարկել է Clef 2 որոշումների մոդելը"
+    },
+    {
+     "p": "Cloudflare ընկերությունը Workers AI հարթակում ներկայացրել է Clef 2 մոդելը՝ բաց կշիռներով որոշումների մոդելների երկրորդ սերունդը։ Տեքստ գրելու փոխարեն մոդելը կարդում է տեքստ, JSON կամ մինչև 32 պատկեր և վերադարձնում է հավանականություններ տիպավորված հարցերի համար, ինչը հարմար է գործակալների գործընթացներում ուղղորդման, դասակարգման և հաստատումների համար։ Կշիռները հասանելի են Hugging Face հարթակում Apache 2.0 լիցենզիայով, իսկ գինը մնում է 0,24 դոլար մեկ միլիոն մուտքային թոքենի համար, ելքն անվճար է։ Ըստ Cloudflare-ի սեփական թեստերի՝ Clef 2-ը առաջատար է 12-ից 9 բենչմարկում, թեև որոնման որոշ առաջադրանքներում դեռ զիջում է մրցակիցներին։"
+    },
+    {
+     "h": "Ինչ է սա նշանակում բիզնեսի համար"
+    },
+    {
+     "p": "Առաջին՝ հարցրեք ձեր աշխատակիցներին և հաճախորդներին, թե ինչպես են նրանք օգտագործում AI-ը. Anthropic-ի տվյալներում կախվածության մտահոգությունը ցույց է տալիս, որ ուսուցումը և ստուգելու սովորությունը նույնքան կարևոր են, որքան գործիքները։ Երկրորդ՝ մեքենայական արդյունքներին՝ կոդին, հաշվետվություններին կամ ապացույցներին, վերաբերվեք այնպես, ինչպես մաթեմատիկոսները՝ OpenAI-ի պնդումներին. ավտոմատ ստուգումներն արժեքավոր են, բայց մարդը պետք է հաստատի, որ արդյունքը նշանակում է հենց այն, ինչ պետք է։ Երրորդ՝ գործակալի ամեն քայլի համար մեծ գեներատիվ մոդել պետք չէ. հավանականություններ վերադարձնող կոմպակտ որոշումների մոդելներն ուղղորդումը դարձնում են ավելի էժան, արագ և հստակ շեմերի շնորհիվ հեշտ ստուգելի։ VA Corporation-ում նման ստուգման կետերը գործակալների մեջ դնում ենք հենց սկզբից։"
+    }
+   ]
+  }
+ }
+}
