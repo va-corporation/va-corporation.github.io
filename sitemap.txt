@@ -464,6 +464,7 @@ https://va-corporation.github.io/ro/videos/
 https://va-corporation.github.io/sk/videos/
 https://va-corporation.github.io/sl/videos/
 https://va-corporation.github.io/sv/videos/
+https://va-corporation.github.io/videos/2026-12-14-telegram-bot-bakery-en/
 https://va-corporation.github.io/videos/2026-12-13-santa-explosion-en/
 https://va-corporation.github.io/videos/2026-12-13-ai-smm-agent-en/
 https://va-corporation.github.io/videos/2026-12-12-restaurant-ai-agent-en/
