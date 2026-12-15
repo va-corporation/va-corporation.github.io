@@ -1,0 +1,367 @@
+{
+ "date": "2026-12-15",
+ "slug": "openai-skydive-gemini-agent-cma-whatsapp",
+ "sources": [
+  {
+   "name": "OpenAI",
+   "title": "Meet Skydive: Use your computer at the speed of thought",
+   "url": "https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315"
+  },
+  {
+   "name": "9to5Mac",
+   "title": "OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT",
+   "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/"
+  },
+  {
+   "name": "MacRumors",
+   "title": "Gemini for iPhone Gets an Agent That Shops, Calls Businesses, and More",
+   "url": "https://www.macrumors.com/2026/12/14/gemini-ios-agent/"
+  },
+  {
+   "name": "GOV.UK (CMA)",
+   "title": "CMA orders Meta to allow rival AI agents access to WhatsApp",
+   "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
+  },
+  {
+   "name": "GOV.UK (CMA)",
+   "title": "Suspected abuse of a dominant position by Meta in relation to its treatment of third-party AI assistants and agents on its WhatsApp platform in the UK",
+   "url": "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk"
+  }
+ ],
+ "i18n": {
+  "en": {
+   "title": "AI digest: OpenAI Skydive drives your Mac, Gemini agent shops, UK opens WhatsApp",
+   "desc": "OpenAI's Skydive operates a Mac by voice, Google's rebuilt Gemini agent calls and buys, and the UK CMA orders Meta to admit rival AI agents to WhatsApp.",
+   "body": [
+    {
+     "h": "OpenAI's Skydive lets ChatGPT operate a Mac by voice"
+    },
+    {
+     "p": "On December 14 OpenAI started rolling out Skydive, a mode in the ChatGPT desktop app for Mac that clicks, types and switches between apps while the user speaks or types instructions. Rather than relying on occasional screenshots, it follows the screen continuously, and people can interrupt, change course or simply grab the mouse to take over. OpenAI claims it works more than ten times faster than its earlier computer-use feature. Access starts with ChatGPT Pro outside the EEA, UK and Switzerland and with Business Premium worldwide; a Windows version is in development."
+    },
+    {
+     "h": "Google's redesigned Gemini agent can shop and phone businesses"
+    },
+    {
+     "p": "Google has rebuilt the agent in the Gemini app so it runs tasks in the background inside an isolated virtual machine, MacRumors reports. Each morning it can scan a user's mail and calendar, suggest priorities and flag clashes, and it can watch for deals or unpaid invoices. With permission it signs in to websites, pays through Google Pay in the US and calls businesses for quotes or bookings in selected markets. The agent is free and launches first in the US, Canada, Australia and South Korea, putting Google head to head with similar assistants from OpenAI, Anthropic and Meta."
+    },
+    {
+     "h": "UK regulator orders Meta to keep WhatsApp open to rival AI agents"
+    },
+    {
+     "p": "Five days after opening an abuse-of-dominance investigation, the Competition and Markets Authority imposed interim measures on Meta on December 14. Meta must let third-party AI assistants and agents message WhatsApp users with UK numbers on the terms other businesses had before the probe, and change its business platform rules within five working days. The order is temporary and does not prejudge the outcome, but breaches can cost up to 5% of global turnover. It signals that regulators now see access to messaging channels as a competition issue for the agent era."
+    },
+    {
+     "h": "What it means for business"
+    },
+    {
+     "p": "Agents are moving out of chat windows into the places where work happens: the desktop, the inbox and messaging apps. Before letting one act for you, decide which actions need human sign-off, such as payments, outgoing messages or account changes, and keep a log of what the agent did. Avoid tying a customer-facing bot to a single channel or vendor, because platform rules can change fast, as the WhatsApp case shows. Start with one repetitive, measurable workflow and widen the scope once it proves reliable; at VA Corporation we build agents with these controls from day one."
+    }
+   ]
+  },
+  "de": {
+   "title": "KI-Digest: OpenAI Skydive steuert den Mac, Gemini-Agent kauft ein, UK öffnet WhatsApp",
+   "desc": "OpenAIs Skydive bedient den Mac per Sprache, Googles neuer Gemini-Agent telefoniert und kauft ein, und die britische CMA öffnet WhatsApp für fremde KI-Agenten.",
+   "body": [
+    {
+     "h": "OpenAIs Skydive lässt ChatGPT den Mac per Sprache bedienen"
+    },
+    {
+     "p": "Seit dem 14. Dezember verteilt OpenAI Skydive, einen Modus der Desktop-App von ChatGPT für den Mac, der klickt, tippt und zwischen Programmen wechselt, während der Nutzer Anweisungen spricht oder schreibt. Statt gelegentlicher Screenshots verfolgt das System den Bildschirm fortlaufend; man kann jederzeit unterbrechen, umsteuern oder einfach die Maus übernehmen. Laut OpenAI arbeitet Skydive mehr als zehnmal schneller als die bisherige Computersteuerung. Zuerst erhalten es ChatGPT-Pro-Kunden außerhalb von EWR, Großbritannien und der Schweiz sowie Business Premium weltweit; eine Windows-Version ist in Arbeit."
+    },
+    {
+     "h": "Googles überarbeiteter Gemini-Agent kauft ein und ruft Firmen an"
+    },
+    {
+     "p": "Google hat den Agenten in der App Gemini neu gebaut, sodass er Aufgaben im Hintergrund in einer isolierten virtuellen Maschine erledigt, berichtet MacRumors. Morgens kann er Mails und Kalender sichten, Prioritäten vorschlagen und Terminkonflikte melden, außerdem nach Angeboten oder offenen Rechnungen Ausschau halten. Mit Erlaubnis meldet er sich auf Websites an, bezahlt in den USA über Google Pay und ruft in ausgewählten Ländern Unternehmen für Angebote oder Buchungen an. Der Agent ist kostenlos und startet zuerst in den USA, Kanada, Australien und Südkorea – eine direkte Antwort auf ähnliche Assistenten von OpenAI, Anthropic und Meta."
+    },
+    {
+     "h": "Britische Behörde zwingt Meta, WhatsApp für fremde KI-Agenten offen zu halten"
+    },
+    {
+     "p": "Nur fünf Tage nach Eröffnung eines Missbrauchsverfahrens hat die Competition and Markets Authority am 14. Dezember vorläufige Maßnahmen gegen Meta verhängt. Meta muss KI-Assistenten und -Agenten von Drittanbietern erlauben, Nutzer von WhatsApp mit britischen Nummern zu den Bedingungen zu erreichen, die vor dem Verfahren für andere Unternehmen galten, und seine Regeln für die Business-Plattform binnen fünf Werktagen anpassen. Die Anordnung ist befristet und nimmt das Ergebnis nicht vorweg, Verstöße können aber bis zu 5 % des weltweiten Umsatzes kosten. Sie zeigt, dass Regulierer den Zugang zu Messaging-Kanälen inzwischen als Wettbewerbsfrage im Agenten-Zeitalter betrachten."
+    },
+    {
+     "h": "Was das für Unternehmen bedeutet"
+    },
+    {
+     "p": "Agenten verlassen das Chatfenster und arbeiten dort, wo Arbeit tatsächlich passiert: auf dem Desktop, im Postfach und in Messengern. Bevor ein Agent in Ihrem Namen handelt, legen Sie fest, welche Schritte eine menschliche Freigabe brauchen – etwa Zahlungen, ausgehende Nachrichten oder Kontoänderungen – und protokollieren Sie, was er getan hat. Binden Sie einen Kundenbot nicht an einen einzigen Kanal oder Anbieter, denn Plattformregeln können sich schnell ändern, wie der WhatsApp-Fall zeigt. Beginnen Sie mit einem wiederkehrenden, messbaren Ablauf und erweitern Sie erst, wenn er zuverlässig läuft; bei VA Corporation bauen wir solche Kontrollen von Anfang an ein."
+    }
+   ]
+  },
+  "es": {
+   "title": "Resumen IA: OpenAI Skydive maneja tu Mac, el agente Gemini compra y UK abre WhatsApp",
+   "desc": "Skydive de OpenAI controla el Mac por voz, el nuevo agente Gemini de Google llama y compra, y la CMA británica obliga a Meta a abrir WhatsApp a otros agentes.",
+   "body": [
+    {
+     "h": "Skydive de OpenAI permite a ChatGPT manejar un Mac por voz"
+    },
+    {
+     "p": "El 14 de diciembre OpenAI empezó a desplegar Skydive, un modo de la aplicación de escritorio de ChatGPT para Mac que hace clic, escribe y salta entre programas mientras el usuario dicta o teclea instrucciones. En lugar de basarse en capturas de pantalla puntuales, sigue la pantalla de forma continua, y se le puede interrumpir, cambiar de rumbo o simplemente tomar el ratón para recuperar el control. OpenAI asegura que es más de diez veces más rápido que su función anterior de uso del ordenador. Llega primero a ChatGPT Pro fuera del EEE, Reino Unido y Suiza y a Business Premium en todo el mundo; hay una versión para Windows en desarrollo."
+    },
+    {
+     "h": "El agente Gemini rediseñado por Google compra y llama a negocios"
+    },
+    {
+     "p": "Google ha reconstruido el agente de la app Gemini para que ejecute tareas en segundo plano dentro de una máquina virtual aislada, según MacRumors. Cada mañana puede revisar el correo y el calendario, proponer prioridades y avisar de choques de agenda, además de vigilar ofertas o facturas pendientes. Con permiso inicia sesión en webs, paga con Google Pay en EE. UU. y llama a empresas para pedir presupuestos o reservas en mercados seleccionados. Es gratuito y se lanza primero en EE. UU., Canadá, Australia y Corea del Sur, en competencia directa con asistentes similares de OpenAI, Anthropic y Meta."
+    },
+    {
+     "h": "El regulador británico obliga a Meta a mantener WhatsApp abierto a agentes rivales"
+    },
+    {
+     "p": "Cinco días después de abrir una investigación por abuso de posición dominante, la Competition and Markets Authority impuso el 14 de diciembre medidas cautelares a Meta. La empresa debe permitir que asistentes y agentes de IA de terceros envíen mensajes a usuarios de WhatsApp con número británico en las condiciones que tenían otras empresas antes de la investigación, y cambiar las reglas de su plataforma de negocios en cinco días hábiles. La orden es temporal y no prejuzga el resultado, pero incumplirla puede costar hasta el 5 % de la facturación mundial. Muestra que los reguladores ya ven el acceso a los canales de mensajería como una cuestión de competencia en la era de los agentes."
+    },
+    {
+     "h": "Qué significa para las empresas"
+    },
+    {
+     "p": "Los agentes salen de la ventana de chat y se instalan donde ocurre el trabajo: el escritorio, la bandeja de entrada y las apps de mensajería. Antes de dejar que uno actúe en su nombre, decida qué acciones requieren aprobación humana, como pagos, mensajes salientes o cambios de cuenta, y guarde un registro de lo que hizo. No ate un bot de atención al cliente a un solo canal o proveedor, porque las reglas de las plataformas cambian rápido, como demuestra el caso de WhatsApp. Empiece por un proceso repetitivo y medible y amplíe solo cuando funcione de forma fiable; en VA Corporation diseñamos estos controles desde el primer día."
+    }
+   ]
+  },
+  "it": {
+   "title": "Digest IA: OpenAI Skydive guida il Mac, l'agente Gemini fa acquisti, UK apre WhatsApp",
+   "desc": "Skydive di OpenAI usa il Mac a voce, il nuovo agente Gemini di Google telefona e compra, e la CMA britannica apre WhatsApp agli agenti IA rivali.",
+   "body": [
+    {
+     "h": "Skydive di OpenAI fa usare il Mac a ChatGPT con la voce"
+    },
+    {
+     "p": "Dal 14 dicembre OpenAI sta distribuendo Skydive, una modalità dell'app desktop di ChatGPT per Mac che clicca, scrive e passa da un programma all'altro mentre l'utente detta o digita le istruzioni. Invece di basarsi su screenshot occasionali segue lo schermo in modo continuo, e si può interromperla, cambiare direzione o semplicemente riprendere il mouse. OpenAI sostiene che sia oltre dieci volte più veloce della precedente funzione di uso del computer. Arriva prima agli abbonati ChatGPT Pro fuori da SEE, Regno Unito e Svizzera e a Business Premium in tutto il mondo; una versione per Windows è in sviluppo."
+    },
+    {
+     "h": "L'agente Gemini ridisegnato da Google compra e chiama le aziende"
+    },
+    {
+     "p": "Google ha ricostruito l'agente dell'app Gemini perché esegua i compiti in background dentro una macchina virtuale isolata, riferisce MacRumors. Ogni mattina può esaminare posta e calendario, proporre priorità e segnalare sovrapposizioni, oltre a monitorare offerte o fatture non pagate. Con il permesso dell'utente accede ai siti, paga con Google Pay negli Stati Uniti e telefona alle aziende per preventivi o prenotazioni in mercati selezionati. È gratuito e debutta negli Stati Uniti, in Canada, Australia e Corea del Sud, in concorrenza diretta con assistenti simili di OpenAI, Anthropic e Meta."
+    },
+    {
+     "h": "Il regolatore britannico obbliga Meta a tenere WhatsApp aperto agli agenti rivali"
+    },
+    {
+     "p": "Cinque giorni dopo aver avviato un'indagine per abuso di posizione dominante, la Competition and Markets Authority ha imposto il 14 dicembre misure provvisorie a Meta. L'azienda deve consentire ad assistenti e agenti IA di terzi di scrivere agli utenti WhatsApp con numero britannico alle condizioni valide per le altre imprese prima dell'indagine, e modificare le regole della sua piattaforma business entro cinque giorni lavorativi. L'ordine è temporaneo e non anticipa l'esito, ma le violazioni possono costare fino al 5% del fatturato mondiale. Segnala che i regolatori considerano ormai l'accesso ai canali di messaggistica una questione di concorrenza nell'era degli agenti."
+    },
+    {
+     "h": "Cosa significa per le aziende"
+    },
+    {
+     "p": "Gli agenti escono dalla finestra di chat e si spostano dove il lavoro si svolge davvero: il desktop, la casella di posta e le app di messaggistica. Prima di lasciarne agire uno per conto vostro, stabilite quali azioni richiedono un'approvazione umana, come pagamenti, messaggi in uscita o modifiche agli account, e tenete un registro di ciò che ha fatto. Non legate un bot per i clienti a un solo canale o fornitore, perché le regole delle piattaforme possono cambiare in fretta, come mostra il caso WhatsApp. Partite da un processo ripetitivo e misurabile e allargate solo quando si dimostra affidabile; in VA Corporation integriamo questi controlli fin dal primo giorno."
+    }
+   ]
+  },
+  "fr": {
+   "title": "Digest IA : OpenAI Skydive pilote le Mac, l'agent Gemini achète, le R.-U. ouvre WhatsApp",
+   "desc": "Skydive d'OpenAI pilote le Mac à la voix, le nouvel agent Gemini de Google appelle et achète, et la CMA britannique ouvre WhatsApp aux agents IA rivaux.",
+   "body": [
+    {
+     "h": "Skydive d'OpenAI permet à ChatGPT de piloter un Mac à la voix"
+    },
+    {
+     "p": "Depuis le 14 décembre, OpenAI déploie Skydive, un mode de l'application ChatGPT pour Mac qui clique, saisit du texte et passe d'un logiciel à l'autre pendant que l'utilisateur parle ou tape ses consignes. Au lieu de s'appuyer sur des captures d'écran ponctuelles, il suit l'écran en continu, et l'on peut l'interrompre, réorienter la tâche ou simplement reprendre la souris. Selon OpenAI, il est plus de dix fois plus rapide que sa précédente fonction d'utilisation de l'ordinateur. Il arrive d'abord chez les abonnés ChatGPT Pro hors EEE, Royaume-Uni et Suisse, et pour Business Premium dans le monde entier ; une version Windows est en préparation."
+    },
+    {
+     "h": "L'agent Gemini repensé par Google fait des achats et appelle des entreprises"
+    },
+    {
+     "p": "Google a reconstruit l'agent de l'application Gemini pour qu'il exécute des tâches en arrière-plan dans une machine virtuelle isolée, rapporte MacRumors. Chaque matin, il peut parcourir les e-mails et l'agenda, proposer des priorités et signaler les conflits, et surveiller des promotions ou des factures impayées. Avec l'accord de l'utilisateur, il se connecte à des sites, paie via Google Pay aux États-Unis et appelle des entreprises pour des devis ou des réservations dans certains pays. Gratuit, il est lancé d'abord aux États-Unis, au Canada, en Australie et en Corée du Sud, face à des assistants comparables d'OpenAI, Anthropic et Meta."
+    },
+    {
+     "h": "Le régulateur britannique oblige Meta à laisser WhatsApp ouvert aux agents rivaux"
+    },
+    {
+     "p": "Cinq jours après avoir ouvert une enquête pour abus de position dominante, la Competition and Markets Authority a imposé le 14 décembre des mesures provisoires à Meta. Le groupe doit permettre aux assistants et agents IA tiers d'écrire aux utilisateurs WhatsApp dotés d'un numéro britannique aux conditions accordées aux autres entreprises avant l'enquête, et modifier les règles de sa plateforme professionnelle sous cinq jours ouvrés. La décision est temporaire et ne préjuge pas de l'issue, mais une infraction peut coûter jusqu'à 5 % du chiffre d'affaires mondial. Elle montre que les régulateurs voient désormais l'accès aux messageries comme un enjeu de concurrence à l'ère des agents."
+    },
+    {
+     "h": "Ce que cela signifie pour les entreprises"
+    },
+    {
+     "p": "Les agents quittent la fenêtre de chat pour s'installer là où le travail se fait : le bureau, la boîte mail et les messageries. Avant d'en laisser un agir en votre nom, définissez les actions qui exigent une validation humaine, comme les paiements, les messages sortants ou les modifications de compte, et conservez un journal de ce qu'il a fait. Évitez de lier un bot client à un seul canal ou fournisseur, car les règles des plateformes peuvent changer vite, comme le montre le dossier WhatsApp. Commencez par un processus répétitif et mesurable, puis élargissez une fois sa fiabilité prouvée ; chez VA Corporation, nous intégrons ces garde-fous dès le départ."
+    }
+   ]
+  },
+  "pl": {
+   "title": "Przegląd AI: OpenAI Skydive steruje Makiem, agent Gemini robi zakupy, UK otwiera WhatsApp",
+   "desc": "Skydive od OpenAI obsługuje Maca głosem, nowy agent Gemini od Google dzwoni i kupuje, a brytyjski CMA otwiera WhatsApp dla konkurencyjnych agentów AI.",
+   "body": [
+    {
+     "h": "Skydive od OpenAI pozwala ChatGPT obsługiwać Maca głosem"
+    },
+    {
+     "p": "14 grudnia OpenAI zaczęło udostępniać Skydive – tryb aplikacji ChatGPT na Maca, który klika, pisze i przełącza się między programami, gdy użytkownik mówi lub wpisuje polecenia. Zamiast polegać na pojedynczych zrzutach ekranu, śledzi ekran na bieżąco, a człowiek może w każdej chwili przerwać, zmienić kierunek albo po prostu przejąć mysz. OpenAI twierdzi, że działa ponad dziesięć razy szybciej niż wcześniejsza funkcja obsługi komputera. Na start dostają go użytkownicy ChatGPT Pro poza EOG, Wielką Brytanią i Szwajcarią oraz Business Premium na całym świecie; wersja na Windows jest w przygotowaniu."
+    },
+    {
+     "h": "Przebudowany agent Gemini od Google robi zakupy i dzwoni do firm"
+    },
+    {
+     "p": "Google przebudowało agenta w aplikacji Gemini tak, by wykonywał zadania w tle w odizolowanej maszynie wirtualnej – podaje MacRumors. Każdego ranka może przejrzeć pocztę i kalendarz, zaproponować priorytety i wskazać kolizje terminów, a także pilnować promocji czy niezapłaconych faktur. Za zgodą użytkownika loguje się na stronach, płaci przez Google Pay w USA i dzwoni do firm po wyceny lub rezerwacje na wybranych rynkach. Agent jest bezpłatny i debiutuje w USA, Kanadzie, Australii i Korei Południowej, konkurując wprost z podobnymi asystentami OpenAI, Anthropic i Meta."
+    },
+    {
+     "h": "Brytyjski regulator nakazuje Meta utrzymać WhatsApp otwarty dla rywali"
+    },
+    {
+     "p": "Pięć dni po wszczęciu postępowania w sprawie nadużycia pozycji dominującej Competition and Markets Authority nałożył 14 grudnia na Meta środki tymczasowe. Firma musi pozwolić zewnętrznym asystentom i agentom AI pisać do użytkowników WhatsApp z brytyjskimi numerami na warunkach, jakie inne firmy miały przed postępowaniem, oraz zmienić zasady swojej platformy biznesowej w ciągu pięciu dni roboczych. Nakaz jest tymczasowy i nie przesądza wyniku, ale naruszenie może kosztować do 5% globalnych przychodów. To sygnał, że regulatorzy traktują dostęp do komunikatorów jako kwestię konkurencji w erze agentów."
+    },
+    {
+     "h": "Co to oznacza dla biznesu"
+    },
+    {
+     "p": "Agenci wychodzą z okna czatu tam, gdzie naprawdę toczy się praca: na pulpit, do skrzynki pocztowej i komunikatorów. Zanim pozwolisz agentowi działać w swoim imieniu, ustal, które czynności wymagają zatwierdzenia przez człowieka – płatności, wiadomości wychodzące, zmiany w kontach – i prowadź rejestr jego działań. Nie wiąż bota obsługi klienta z jednym kanałem czy dostawcą, bo zasady platform mogą się szybko zmienić, co pokazuje sprawa WhatsApp. Zacznij od jednego powtarzalnego, mierzalnego procesu i rozszerzaj zakres dopiero, gdy okaże się niezawodny; w VA Corporation wbudowujemy takie zabezpieczenia od pierwszego dnia."
+    }
+   ]
+  },
+  "uk": {
+   "title": "AI-дайджест: OpenAI Skydive керує Mac, агент Gemini робить покупки, UK відкриває WhatsApp",
+   "desc": "Skydive від OpenAI керує Mac голосом, новий агент Gemini від Google дзвонить і купує, а британський CMA відкриває WhatsApp для сторонніх AI-агентів.",
+   "body": [
+    {
+     "h": "Skydive від OpenAI дає ChatGPT керувати Mac голосом"
+    },
+    {
+     "p": "14 грудня OpenAI почала розгортати Skydive — режим настільного застосунку ChatGPT для Mac, який клацає, друкує та перемикається між програмами, поки користувач диктує або вводить вказівки. Замість окремих знімків екрана він стежить за екраном безперервно, а людина може будь-коли перервати, змінити завдання чи просто перехопити мишу. За словами OpenAI, режим працює більш ніж удесятеро швидше за попередню функцію керування комп'ютером. Спершу його отримують користувачі ChatGPT Pro поза ЄЕЗ, Великою Британією та Швейцарією, а також Business Premium у всьому світі; версія для Windows у розробці."
+    },
+    {
+     "h": "Оновлений агент Gemini від Google купує і телефонує компаніям"
+    },
+    {
+     "p": "Google перебудувала агента в застосунку Gemini, щоб він виконував завдання у фоні всередині ізольованої віртуальної машини, повідомляє MacRumors. Щоранку він може переглянути пошту й календар, запропонувати пріоритети та попередити про накладки, а також стежити за знижками чи неоплаченими рахунками. З дозволу користувача агент входить на сайти, платить через Google Pay у США й телефонує компаніям по ціни чи бронювання на окремих ринках. Він безкоштовний і стартує в США, Канаді, Австралії та Південній Кореї, напряму конкуруючи з подібними асистентами OpenAI, Anthropic і Meta."
+    },
+    {
+     "h": "Британський регулятор зобов'язав Meta тримати WhatsApp відкритим для конкурентів"
+    },
+    {
+     "p": "Через п'ять днів після відкриття розслідування щодо зловживання домінуванням Competition and Markets Authority 14 грудня запровадив тимчасові заходи проти Meta. Компанія має дозволити стороннім AI-асистентам і агентам писати користувачам WhatsApp з британськими номерами на умовах, які інші бізнеси мали до розслідування, і змінити правила своєї бізнес-платформи протягом п'яти робочих днів. Розпорядження тимчасове й не визначає наперед результату, але порушення може коштувати до 5% світового обороту. Це сигнал, що регулятори вже розглядають доступ до месенджерів як питання конкуренції в епоху агентів."
+    },
+    {
+     "h": "Що це означає для бізнесу"
+    },
+    {
+     "p": "Агенти виходять із вікна чату туди, де відбувається справжня робота: на робочий стіл, у пошту й месенджери. Перш ніж дозволити агенту діяти від вашого імені, визначте, які дії потребують підтвердження людиною — платежі, вихідні повідомлення, зміни в акаунтах, — і ведіть журнал того, що він зробив. Не прив'язуйте клієнтського бота до одного каналу чи постачальника: правила платформ можуть швидко змінитися, як показує історія з WhatsApp. Почніть з одного повторюваного вимірюваного процесу й розширюйтеся, коли він доведе надійність; у VA Corporation ми закладаємо такі механізми контролю з першого дня."
+    }
+   ]
+  },
+  "ru": {
+   "title": "ИИ-дайджест: Skydive от OpenAI управляет Mac, Gemini делает покупки, UK открывает WhatsApp",
+   "desc": "Skydive от OpenAI управляет Mac голосом, новый агент Gemini от Google звонит и покупает, а британский CMA открывает WhatsApp для сторонних ИИ-агентов.",
+   "body": [
+    {
+     "h": "Skydive от OpenAI позволяет ChatGPT управлять Mac голосом"
+    },
+    {
+     "p": "14 декабря OpenAI начала развёртывать Skydive — режим настольного приложения ChatGPT для Mac, который кликает, печатает и переключается между программами, пока пользователь диктует или вводит указания. Вместо отдельных скриншотов он непрерывно следит за экраном, а человек может в любой момент прервать работу, сменить задачу или просто перехватить мышь. По утверждению OpenAI, режим работает более чем в десять раз быстрее прежней функции управления компьютером. Первыми его получают подписчики ChatGPT Pro за пределами ЕЭЗ, Великобритании и Швейцарии, а также клиенты Business Premium по всему миру; версия для Windows в разработке."
+    },
+    {
+     "h": "Обновлённый агент Gemini от Google делает покупки и звонит компаниям"
+    },
+    {
+     "p": "Google перестроила агента в приложении Gemini, чтобы он выполнял задачи в фоне внутри изолированной виртуальной машины, сообщает MacRumors. Каждое утро он может просмотреть почту и календарь, предложить приоритеты и предупредить о накладках, а также следить за скидками или неоплаченными счетами. С разрешения пользователя агент входит на сайты, платит через Google Pay в США и звонит компаниям за расценками или бронированием на отдельных рынках. Он бесплатен и запускается сначала в США, Канаде, Австралии и Южной Корее, напрямую конкурируя с похожими ассистентами OpenAI, Anthropic и Meta."
+    },
+    {
+     "h": "Британский регулятор обязал Meta держать WhatsApp открытым для конкурентов"
+    },
+    {
+     "p": "Через пять дней после начала расследования о злоупотреблении доминирующим положением Competition and Markets Authority 14 декабря ввёл временные меры против Meta. Компания должна позволить сторонним ИИ-ассистентам и агентам писать пользователям WhatsApp с британскими номерами на условиях, которые другие компании имели до расследования, и изменить правила своей бизнес-платформы в течение пяти рабочих дней. Предписание временное и не предрешает итог, но нарушение может стоить до 5% мирового оборота. Это сигнал, что регуляторы уже рассматривают доступ к мессенджерам как вопрос конкуренции в эпоху агентов."
+    },
+    {
+     "h": "Что это значит для бизнеса"
+    },
+    {
+     "p": "Агенты выходят из окна чата туда, где на самом деле идёт работа: на рабочий стол, в почту и мессенджеры. Прежде чем позволить агенту действовать от вашего имени, определите, какие действия требуют подтверждения человеком — платежи, исходящие сообщения, изменения в аккаунтах, — и ведите журнал того, что он сделал. Не привязывайте клиентского бота к одному каналу или поставщику: правила платформ могут быстро меняться, как показывает история с WhatsApp. Начните с одного повторяющегося измеримого процесса и расширяйтесь, когда он докажет надёжность; в VA Corporation мы закладываем такие механизмы контроля с первого дня."
+    }
+   ]
+  },
+  "be": {
+   "title": "ШІ-дайджэст: OpenAI Skydive кіруе Mac, агент Gemini робіць пакупкі, UK адкрывае WhatsApp",
+   "desc": "Skydive ад OpenAI кіруе Mac голасам, новы агент Gemini ад Google тэлефануе і купляе, а брытанскі CMA адкрывае WhatsApp для старонніх AI-агентаў.",
+   "body": [
+    {
+     "h": "Skydive ад OpenAI дазваляе ChatGPT кіраваць Mac голасам"
+    },
+    {
+     "p": "14 снежня OpenAI пачала разгортваць Skydive — рэжым настольнай праграмы ChatGPT для Mac, які пстрыкае, друкуе і пераключаецца паміж праграмамі, пакуль карыстальнік дыктуе або ўводзіць указанні. Замест асобных здымкаў экрана ён бесперапынна сочыць за экранам, а чалавек можа ў любы момант перапыніць працу, змяніць задачу ці проста перахапіць мыш. Паводле OpenAI, рэжым працуе больш чым у дзесяць разоў хутчэй за ранейшую функцыю кіравання камп'ютарам. Першымі яго атрымліваюць падпісчыкі ChatGPT Pro за межамі ЕЭП, Вялікабрытаніі і Швейцарыі, а таксама кліенты Business Premium па ўсім свеце; версія для Windows распрацоўваецца."
+    },
+    {
+     "h": "Абноўлены агент Gemini ад Google робіць пакупкі і тэлефануе кампаніям"
+    },
+    {
+     "p": "Google перабудавала агента ў праграме Gemini, каб ён выконваў задачы ў фоне ўнутры ізаляванай віртуальнай машыны, паведамляе MacRumors. Кожную раніцу ён можа праглядзець пошту і каляндар, прапанаваць прыярытэты і папярэдзіць пра накладкі, а таксама сачыць за зніжкамі ці неаплачанымі рахункамі. З дазволу карыстальніка агент уваходзіць на сайты, плаціць праз Google Pay у ЗША і тэлефануе кампаніям па расцэнкі ці браніраванне на асобных рынках. Ён бясплатны і стартуе ў ЗША, Канадзе, Аўстраліі і Паўднёвай Карэі, наўпрост канкуруючы з падобнымі асістэнтамі OpenAI, Anthropic і Meta."
+    },
+    {
+     "h": "Брытанскі рэгулятар абавязаў Meta трымаць WhatsApp адкрытым для канкурэнтаў"
+    },
+    {
+     "p": "Праз пяць дзён пасля пачатку расследавання пра злоўжыванне дамінуючым становішчам Competition and Markets Authority 14 снежня ўвёў часовыя меры супраць Meta. Кампанія павінна дазволіць староннім AI-асістэнтам і агентам пісаць карыстальнікам WhatsApp з брытанскімі нумарамі на ўмовах, якія іншыя кампаніі мелі да расследавання, і змяніць правілы сваёй бізнес-платформы на працягу пяці працоўных дзён. Прадпісанне часовае і не вызначае загадзя вынік, але парушэнне можа каштаваць да 5% сусветнага абароту. Гэта сігнал, што рэгулятары ўжо разглядаюць доступ да мэсэнджараў як пытанне канкурэнцыі ў эпоху агентаў."
+    },
+    {
+     "h": "Што гэта значыць для бізнесу"
+    },
+    {
+     "p": "Агенты выходзяць з акна чата туды, дзе насамрэч ідзе праца: на працоўны стол, у пошту і мэсэнджары. Перш чым дазволіць агенту дзейнічаць ад вашага імя, вызначце, якія дзеянні патрабуюць пацвярджэння чалавекам — плацяжы, выходныя паведамленні, змены ў акаўнтах, — і вядзіце журнал таго, што ён зрабіў. Не прывязвайце кліенцкага бота да аднаго канала ці пастаўшчыка: правілы платформаў могуць хутка мяняцца, як паказвае гісторыя з WhatsApp. Пачніце з аднаго паўтаральнага вымяральнага працэсу і пашырайцеся, калі ён дакажа надзейнасць; у VA Corporation мы закладваем такія механізмы кантролю з першага дня."
+    }
+   ]
+  },
+  "ka": {
+   "title": "AI დაიჯესტი: OpenAI Skydive მართავს Mac-ს, Gemini აგენტი ყიდულობს, UK ხსნის WhatsApp-ს",
+   "desc": "OpenAI-ის Skydive ხმით მართავს Mac-ს, Google-ის ახალი Gemini აგენტი რეკავს და ყიდულობს, ბრიტანული CMA კი WhatsApp-ს სხვა AI აგენტებისთვის ხსნის.",
+   "body": [
+    {
+     "h": "OpenAI-ის Skydive ChatGPT-ს Mac-ის ხმით მართვის საშუალებას აძლევს"
+    },
+    {
+     "p": "14 დეკემბერს გავრცელება დაიწყო ახალმა რეჟიმმა Skydive — ეს არის ChatGPT-ის Mac-ის დესკტოპ აპლიკაციის რეჟიმი, რომელიც აწკაპუნებს, ბეჭდავს და პროგრამებს შორის გადადის, სანამ მომხმარებელი მითითებებს კარნახობს ან წერს. ცალკეული სქრინშოტების ნაცვლად ის ეკრანს უწყვეტად აკვირდება, ადამიანს კი ნებისმიერ დროს შეუძლია შეაჩეროს, მიმართულება შეცვალოს ან უბრალოდ მაუსი დაიბრუნოს. როგორც OpenAI აცხადებს, რეჟიმი ათზე მეტჯერ უფრო სწრაფია, ვიდრე კომპიუტერის მართვის წინა ფუნქცია. პირველად მას იღებენ ChatGPT Pro-ს მომხმარებლები ევროპის ეკონომიკური ზონის, დიდი ბრიტანეთისა და შვეიცარიის გარეთ, ასევე Business Premium მთელ მსოფლიოში; Windows-ის ვერსია მუშავდება."
+    },
+    {
+     "h": "Google-ის განახლებული Gemini აგენტი ყიდულობს და კომპანიებს ურეკავს"
+    },
+    {
+     "p": "როგორც MacRumors იტყობინება, Google-მა Gemini აპლიკაციის აგენტი თავიდან ააწყო, რათა ამოცანები ფონურ რეჟიმში, იზოლირებულ ვირტუალურ მანქანაში შეასრულოს. ყოველ დილით მას შეუძლია ფოსტისა და კალენდრის გადახედვა, პრიორიტეტების შეთავაზება და დროის კონფლიქტების შესახებ გაფრთხილება, ასევე ფასდაკლებებისა და გადაუხდელი ინვოისების თვალყურის დევნება. მომხმარებლის ნებართვით აგენტი საიტებზე შედის, აშშ-ში იხდის სისტემით Google Pay და შერჩეულ ბაზრებზე კომპანიებს ფასების გასარკვევად ან ჯავშნისთვის ურეკავს. ის უფასოა და პირველად აშშ-ში, კანადაში, ავსტრალიასა და სამხრეთ კორეაში ეშვება, რაც პირდაპირი კონკურენციაა ისეთი კომპანიების მსგავსი ასისტენტებისთვის, როგორებიცაა OpenAI, Anthropic და Meta."
+    },
+    {
+     "h": "ბრიტანელმა რეგულატორმა Meta-ს WhatsApp-ის კონკურენტებისთვის ღიად დატოვება დაავალა"
+    },
+    {
+     "p": "დომინანტური მდგომარეობის ბოროტად გამოყენებაზე გამოძიების დაწყებიდან ხუთი დღის შემდეგ, 14 დეკემბერს, რეგულატორმა Competition and Markets Authority კომპანია Meta-ს დროებითი ზომები დაუწესა. კომპანიამ უნდა მისცეს მესამე მხარის AI ასისტენტებსა და აგენტებს მესენჯერის WhatsApp ბრიტანული ნომრების მქონე მომხმარებლებისთვის წერის უფლება იმ პირობებით, რაც სხვა ბიზნესებს გამოძიებამდე ჰქონდათ, და ხუთ სამუშაო დღეში შეცვალოს თავისი ბიზნეს-პლატფორმის წესები. ბრძანება დროებითია და შედეგს წინასწარ არ განსაზღვრავს, თუმცა დარღვევა მსოფლიო ბრუნვის 5%-მდე შეიძლება დაჯდეს. ეს ნიშნავს, რომ რეგულატორები მესენჯერებზე წვდომას აგენტების ეპოქაში კონკურენციის საკითხად განიხილავენ."
+    },
+    {
+     "h": "რას ნიშნავს ეს ბიზნესისთვის"
+    },
+    {
+     "p": "აგენტები ჩატის ფანჯრიდან იქ გადადიან, სადაც რეალური სამუშაო მიმდინარეობს: დესკტოპზე, ფოსტასა და მესენჯერებში. სანამ აგენტს თქვენი სახელით მოქმედების უფლებას მისცემთ, განსაზღვრეთ, რომელი ქმედებები საჭიროებს ადამიანის დადასტურებას — გადახდები, გამავალი შეტყობინებები, ანგარიშების ცვლილებები — და აწარმოეთ ჟურნალი მისი ქმედებებისა. კლიენტების ბოტს ერთ არხსა ან მომწოდებელზე ნუ მიაბამთ: პლატფორმების წესები სწრაფად იცვლება, რასაც WhatsApp-ის შემთხვევა აჩვენებს. დაიწყეთ ერთი განმეორებადი, გაზომვადი პროცესით და გააფართოვეთ, როცა ის სანდოობას დაამტკიცებს; VA Corporation-ში ასეთ კონტროლის მექანიზმებს პირველივე დღიდან ვდებთ."
+    }
+   ]
+  },
+  "hy": {
+   "title": "AI ամփոփում. OpenAI Skydive, գնումներ անող Gemini գործակալ և բաց WhatsApp UK-ում",
+   "desc": "OpenAI-ի Skydive-ը ձայնով կառավարում է Mac-ը, Google-ի Gemini գործակալը զանգում ու գնում է, CMA-ն WhatsApp-ը բացում է AI գործակալների համար։",
+   "body": [
+    {
+     "h": "OpenAI-ի Skydive-ը ChatGPT-ին թույլ է տալիս ձայնով կառավարել Mac-ը"
+    },
+    {
+     "p": "Դեկտեմբերի 14-ին OpenAI ընկերությունը սկսեց տարածել Skydive ռեժիմը՝ ChatGPT-ի Mac-ի համակարգչային հավելվածի ռեժիմ, որը սեղմում է, տպում և անցնում ծրագրերի միջև, մինչ օգտատերը թելադրում կամ գրում է հրահանգները։ Առանձին սքրինշոթերի փոխարեն այն անընդհատ հետևում է էկրանին, իսկ մարդը ցանկացած պահի կարող է ընդհատել, փոխել ուղղությունը կամ պարզապես վերցնել մկնիկը։ OpenAI-ի պնդմամբ՝ ռեժիմը տասն անգամից ավելի արագ է աշխատում, քան համակարգչի կառավարման նախորդ գործառույթը։ Առաջինը այն ստանում են ChatGPT Pro-ի օգտատերերը ԵՏԳ-ից, Մեծ Բրիտանիայից և Շվեյցարիայից դուրս, ինչպես նաև Business Premium-ը ամբողջ աշխարհում. Windows-ի տարբերակը մշակման փուլում է։"
+    },
+    {
+     "h": "Google-ի վերանախագծված Gemini գործակալը գնումներ է անում և զանգում ընկերություններին"
+    },
+    {
+     "p": "Ինչպես հաղորդում է MacRumors կայքը, Google-ը վերակառուցել է Gemini հավելվածի գործակալը, որպեսզի այն առաջադրանքները կատարի ֆոնային ռեժիմում՝ մեկուսացված վիրտուալ մեքենայի ներսում։ Ամեն առավոտ այն կարող է դիտել փոստն ու օրացույցը, առաջարկել առաջնահերթություններ և զգուշացնել համընկնումների մասին, ինչպես նաև հետևել զեղչերին կամ չվճարված հաշիվներին։ Օգտատիրոջ թույլտվությամբ գործակալը մուտք է գործում կայքեր, ԱՄՆ-ում վճարում Google Pay համակարգով և ընտրված շուկաներում զանգում ընկերություններին՝ գներ իմանալու կամ ամրագրելու համար։ Այն անվճար է և նախ գործարկվում է ԱՄՆ-ում, Կանադայում, Ավստրալիայում և Հարավային Կորեայում՝ ուղղակի մրցակցելով OpenAI, Anthropic և Meta ընկերությունների նմանատիպ օգնականների հետ։"
+    },
+    {
+     "h": "Բրիտանական կարգավորողը Meta-ին պարտավորեցրել է WhatsApp-ը բաց պահել մրցակիցների համար"
+    },
+    {
+     "p": "Գերիշխող դիրքի չարաշահման հետաքննություն սկսելուց հինգ օր անց՝ դեկտեմբերի 14-ին, Competition and Markets Authority կարգավորողը Meta-ի նկատմամբ ժամանակավոր միջոցներ կիրառեց։ Ընկերությունը պետք է թույլ տա երրորդ կողմի AI օգնականներին և գործակալներին գրել բրիտանական համարներով WhatsApp հավելվածի օգտատերերին այն պայմաններով, որոնք այլ բիզնեսներն ունեին մինչև հետաքննությունը, և հինգ աշխատանքային օրվա ընթացքում փոխի իր բիզնես հարթակի կանոնները։ Որոշումը ժամանակավոր է և չի կանխորոշում արդյունքը, սակայն խախտումը կարող է արժենալ համաշխարհային շրջանառության մինչև 5%-ը։ Սա ազդանշան է, որ կարգավորողներն արդեն մեսենջերների հասանելիությունը դիտարկում են որպես մրցակցության հարց գործակալների դարաշրջանում։"
+    },
+    {
+     "h": "Ինչ է սա նշանակում բիզնեսի համար"
+    },
+    {
+     "p": "Գործակալները դուրս են գալիս չաթի պատուհանից և տեղափոխվում այնտեղ, որտեղ իրական աշխատանքն է կատարվում՝ աշխատասեղան, փոստ և մեսենջերներ։ Նախքան գործակալին ձեր անունից գործելու թույլտվություն տալը՝ որոշեք, թե որ գործողություններն են պահանջում մարդու հաստատում՝ վճարումներ, ելքային հաղորդագրություններ, հաշիվների փոփոխություններ, և գրանցամատյան վարեք նրա արածի մասին։ Հաճախորդների բոտը մի կապեք մեկ ալիքի կամ մատակարարի հետ. հարթակների կանոնները կարող են արագ փոխվել, ինչպես ցույց է տալիս WhatsApp-ի դեպքը։ Սկսեք մեկ կրկնվող, չափելի գործընթացից և ընդլայնվեք, երբ այն ապացուցի իր հուսալիությունը. VA Corporation-ում նման վերահսկման մեխանիզմները ներդնում ենք առաջին իսկ օրվանից։"
+    }
+   ]
+  }
+ },
+ "links": {
+  "Skydive": "https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315",
+  "MacRumors": "https://www.macrumors.com/2026/12/14/gemini-ios-agent/"
+ }
+}
