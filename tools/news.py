@@ -17,7 +17,7 @@ Text is plain (HTML is escaped). Names from news/links.json (+ the article's "li
 """
 import json, os, glob, html, datetime
 
-BASE = "https://va-corporation.github.io/"
+BASE = "https://vacorpai.com/"
 PATH = {"be": "by", "uk": "ua", "ka": "ge", "hy": "am"}
 OG = {"en": "en_US", "de": "de_DE", "es": "es_ES", "it": "it_IT", "fr": "fr_FR", "ru": "ru_RU", "be": "be_BY",
       "uk": "uk_UA", "pl": "pl_PL", "ka": "ka_GE", "hy": "hy_AM"}

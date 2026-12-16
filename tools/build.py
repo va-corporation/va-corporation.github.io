@@ -6,7 +6,7 @@ plus sitemap.xml with hreflang alternates.
 """
 import news, pages, videos, extra, legal, re, datetime, os, html as _html
 
-BASE = "https://va-corporation.github.io/"
+BASE = "https://vacorpai.com/"
 LANGS = ["en", "de", "es", "it", "fr", "pl", "uk", "ru", "be", "ka", "hy"]
 OG = {"en": "en_US", "de": "de_DE", "es": "es_ES", "it": "it_IT", "fr": "fr_FR", "ru": "ru_RU", "be": "be_BY", "uk": "uk_UA", "pl": "pl_PL", "ka": "ka_GE", "hy": "hy_AM"}
 META = {
