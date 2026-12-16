@@ -1,0 +1,377 @@
+{
+ "date": "2026-12-16",
+ "slug": "deepseek-computer-use-apple-intelligence-china-cloudflare",
+ "sources": [
+  {
+   "name": "DeepSeek",
+   "title": "DeepSeek | Into the Unknown (V4.1-Flash-1214 update notice)",
+   "url": "https://deepseek.com/en/"
+  },
+  {
+   "name": "MarkTechPost",
+   "title": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
+   "url": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/"
+  },
+  {
+   "name": "TestingCatalog",
+   "title": "DeepSeek releases V4.1-Flash-1214 with computer use",
+   "url": "https://www.testingcatalog.com/deepseek-releases-v4-1-flash-1214-with-better-computer-use/"
+  },
+  {
+   "name": "TechNode",
+   "title": "Apple Intelligence launches in China with Alibaba Qwen integration",
+   "url": "https://technode.com/2026/12/15/apple-intelligence-launches-in-china-with-alibaba-qwen-integration/"
+  },
+  {
+   "name": "iPhone in Canada",
+   "title": "Apple Intelligence Finally Launches in China With iOS 27.3",
+   "url": "https://www.iphoneincanada.ca/2026/12/15/apple-intelligence-finally-launches-in-china-with-ios-27-3/"
+  },
+  {
+   "name": "Apple (China) Newsroom",
+   "title": "Apple Intelligence is coming to users in China",
+   "url": "https://www.apple.com.cn/newsroom/2026/10/apple-intelligence-features-are-coming-to-users-in-china/"
+  },
+  {
+   "name": "Cloudflare (SEC filing)",
+   "title": "Form 8-K, Exhibit 99.1, December 14, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"
+  }
+ ],
+ "i18n": {
+  "en": {
+   "title": "AI digest: DeepSeek Flash gets computer use, Apple AI lands in China, Cloudflare $8.6B",
+   "desc": "DeepSeek's open Flash model learns to drive a desktop, Apple Intelligence launches in China with Qwen, and Cloudflare signs an $8.6B AI compute deal.",
+   "body": [
+    {
+     "h": "DeepSeek's open Flash model learns to operate a desktop"
+    },
+    {
+     "p": "On December 14 DeepSeek released DeepSeek-V4.1-Flash-1214, an update to its open-weight mixture-of-experts model, still MIT-licensed on Hugging Face. It can read the screen and control desktop apps on macOS 14 or Windows 11 through clients such as Claude Code and Codex, and fire several independent tool calls at once, which shortens long agent runs. By DeepSeek's own count it scores 61.1 on Terminal-Bench 4.1, up from 39.2 for the October build, while API prices are unchanged."
+    },
+    {
+     "h": "Apple Intelligence goes live in China with Alibaba's Qwen"
+    },
+    {
+     "p": "With iOS 27.3, iPadOS 27.3 and the matching macOS release on December 15, Apple switched on its AI features for users in mainland China, following regulatory clearance earlier this year. The rollout covers writing tools, photo clean-up and natural-language photo search, live translation in calls and messages, and summaries of mail and notifications, on iPhone 15 Pro and newer models. For text generation and questions about images and documents, Apple hands requests to Alibaba's Qwen, while the next-generation assistant shown at WWDC 2026 is not included yet."
+    },
+    {
+     "h": "Cloudflare signs an $8.6 billion compute deal with an AI company"
+    },
+    {
+     "p": "In a filing dated December 14, Cloudflare disclosed a seven-year agreement worth more than $8.6 billion with an unnamed leading US AI company. It combines $7.9 billion for CPU computing capacity with a pool of more than $750 million for other cloud services. According to Cloudflare, about 45% of the capacity should be running by the end of the second quarter of fiscal 2027 and all of it by year-end, backed by roughly $2.3 billion in extra capital spending. It signals that AI workloads, especially agents that execute code and call tools, are driving demand for ordinary CPU capacity, not only GPUs."
+    },
+    {
+     "h": "What it means for business"
+    },
+    {
+     "p": "Open models with computer use make desktop automation cheaper, but an agent that controls a screen should run on an isolated machine, with per-app permissions and a full action log. With compute deals this large, capacity and prices will keep shifting, so keep your model and cloud choices swappable instead of building around one vendor. Pilot one repetitive task first and measure time saved; at VA Corporation we design agents so the underlying model can be replaced without rewriting the workflow."
+    }
+   ]
+  },
+  "de": {
+   "title": "KI-Digest: DeepSeek Flash steuert den Desktop, Apple-KI startet in China, Cloudflare 8,6 Mrd.",
+   "desc": "DeepSeeks offenes Flash-Modell bedient den Desktop, Apple Intelligence startet in China mit Qwen, Cloudflare schließt einen KI-Rechendeal über 8,6 Mrd. $.",
+   "body": [
+    {
+     "h": "DeepSeeks offenes Flash-Modell lernt, den Desktop zu bedienen"
+    },
+    {
+     "p": "Am 14. Dezember hat DeepSeek DeepSeek-V4.1-Flash-1214 veröffentlicht, eine aufgefrischte Version seines Mixture-of-Experts-Modells mit offenen Gewichten, weiterhin unter der MIT License auf Hugging Face. Das Update erkennt den Bildschirminhalt und steuert Desktop-Programme unter macOS 14 oder Windows 11 über Clients wie Claude Code und Codex; zudem kann es mehrere unabhängige Tool-Aufrufe in einer Runde absetzen, was lange Agentenläufe verkürzt. Nach DeepSeeks eigenen Angaben erreicht es 61,1 Punkte im Terminal-Bench 4.1 gegenüber 39,2 beim Oktober-Build, die API-Preise bleiben gleich."
+    },
+    {
+     "h": "Apple Intelligence startet in China mit Qwen von Alibaba"
+    },
+    {
+     "p": "Mit iOS 27.3, iPadOS 27.3 und dem passenden macOS-Update hat Apple am 15. Dezember seine KI-Funktionen für Nutzer in Festlandchina freigeschaltet, nachdem die Behörden bereits Anfang des Jahres grünes Licht gegeben hatten. Dazu gehören Schreibwerkzeuge, das Bereinigen von Fotos und die Fotosuche in natürlicher Sprache, Live-Übersetzung in Anrufen und Nachrichten sowie Zusammenfassungen von Mails und Mitteilungen, ab dem iPhone 15 Pro. Für Textgenerierung und Fragen zu Bildern und Dokumenten leitet Apple Anfragen an Qwen von Alibaba weiter; der auf der WWDC 2026 gezeigte Assistent der nächsten Generation fehlt vorerst."
+    },
+    {
+     "h": "Cloudflare schließt Rechendeal über 8,6 Milliarden Dollar mit KI-Firma"
+    },
+    {
+     "p": "In einer Pflichtmitteilung vom 14. Dezember hat Cloudflare einen siebenjährigen Vertrag im Wert von mehr als 8,6 Milliarden Dollar mit einem nicht genannten führenden US-KI-Unternehmen offengelegt. Er umfasst 7,9 Milliarden Dollar für CPU-Rechenkapazität und ein Budget von über 750 Millionen Dollar für weitere Cloud-Dienste. Laut Cloudflare sollen etwa 45 % der Kapazität bis Ende des zweiten Quartals des Geschäftsjahres 2027 laufen und der Rest bis Jahresende, unterstützt durch rund 2,3 Milliarden Dollar zusätzliche Investitionen. Der Deal deutet darauf hin, dass KI-Anwendungen, besonders Agenten, die Code ausführen und Tools aufrufen, die Nachfrage nach gewöhnlicher CPU-Leistung antreiben – nicht nur nach GPUs."
+    },
+    {
+     "h": "Was das für Unternehmen bedeutet"
+    },
+    {
+     "p": "Offene Modelle mit Computersteuerung machen Desktop-Automatisierung günstiger, doch ein Agent, der einen Bildschirm bedient, gehört auf eine isolierte Maschine mit Berechtigungen pro Anwendung und einem lückenlosen Aktionsprotokoll. Bei Rechendeals dieser Größenordnung werden sich Kapazitäten und Preise weiter verschieben; halten Sie Modell- und Cloud-Wahl austauschbar, statt sich an einen Anbieter zu binden. Starten Sie mit einer wiederkehrenden Aufgabe und messen Sie die gesparte Zeit; bei VA Corporation bauen wir Agenten so, dass sich das zugrunde liegende Modell ohne Umbau des Workflows wechseln lässt."
+    }
+   ]
+  },
+  "es": {
+   "title": "Resumen IA: DeepSeek Flash controla el escritorio, Apple IA llega a China, Cloudflare 8.600 M$",
+   "desc": "El modelo abierto Flash de DeepSeek maneja el escritorio, Apple Intelligence llega a China con Qwen y Cloudflare firma un acuerdo de cómputo de 8.600 M$.",
+   "body": [
+    {
+     "h": "El modelo abierto Flash de DeepSeek aprende a manejar el escritorio"
+    },
+    {
+     "p": "El 14 de diciembre DeepSeek publicó DeepSeek-V4.1-Flash-1214, una actualización de su modelo de mezcla de expertos con pesos abiertos, que sigue bajo la MIT License en Hugging Face. La nueva versión lee la pantalla y controla aplicaciones de escritorio en macOS 14 o Windows 11 mediante clientes como Claude Code y Codex, y puede lanzar varias llamadas a herramientas independientes en una sola ronda, lo que acorta las tareas largas de los agentes. Según las cifras de la propia DeepSeek, logra 61,1 puntos en Terminal-Bench 4.1 frente a 39,2 de la versión de octubre, y los precios de la API no cambian."
+    },
+    {
+     "h": "Apple Intelligence se activa en China con Qwen de Alibaba"
+    },
+    {
+     "p": "Con iOS 27.3, iPadOS 27.3 y la versión equivalente de macOS, publicadas el 15 de diciembre, Apple activó sus funciones de IA para los usuarios de China continental, tras recibir la autorización regulatoria a principios de año. El paquete incluye herramientas de escritura, limpieza de fotos y búsqueda de imágenes en lenguaje natural, traducción en directo en llamadas y mensajes, y resúmenes de correos y notificaciones, desde el iPhone 15 Pro en adelante. Para generar texto y responder preguntas sobre imágenes y documentos, Apple deriva las peticiones a Qwen de Alibaba, mientras que el asistente de nueva generación mostrado en la WWDC 2026 aún no forma parte del lanzamiento."
+    },
+    {
+     "h": "Cloudflare firma un acuerdo de cómputo de 8.600 millones con una empresa de IA"
+    },
+    {
+     "p": "En un documento oficial fechado el 14 de diciembre, Cloudflare reveló un contrato de siete años por más de 8.600 millones de dólares con una empresa líder de IA estadounidense cuyo nombre no se divulga. Combina 7.900 millones para capacidad de cómputo en CPU con una bolsa de más de 750 millones para otros servicios en la nube. Según Cloudflare, cerca del 45 % de la capacidad estará operativa al final del segundo trimestre del ejercicio 2027 y el total a final de ese año, con unos 2.300 millones de inversión adicional. El acuerdo indica que las cargas de IA, sobre todo los agentes que ejecutan código y usan herramientas, están impulsando la demanda de CPU convencional, no solo de GPU."
+    },
+    {
+     "h": "Qué significa para las empresas"
+    },
+    {
+     "p": "Los modelos abiertos con control del ordenador abaratan la automatización del escritorio, pero un agente que maneja una pantalla debe ejecutarse en una máquina aislada, con permisos por aplicación y un registro completo de acciones. Con acuerdos de cómputo de este tamaño, la capacidad y los precios seguirán moviéndose; mantenga intercambiables sus opciones de modelo y de nube en lugar de depender de un solo proveedor. Empiece con una tarea repetitiva y mida el tiempo ahorrado; en VA Corporation diseñamos agentes cuyo modelo de base puede sustituirse sin reescribir el flujo de trabajo."
+    }
+   ]
+  },
+  "it": {
+   "title": "Digest IA: DeepSeek Flash usa il desktop, l'IA di Apple arriva in Cina, Cloudflare 8,6 mld",
+   "desc": "Il modello aperto Flash di DeepSeek controlla il desktop, Apple Intelligence debutta in Cina con Qwen e Cloudflare firma un accordo di calcolo da 8,6 mld $.",
+   "body": [
+    {
+     "h": "Il modello aperto Flash di DeepSeek impara a usare il desktop"
+    },
+    {
+     "p": "Il 14 dicembre DeepSeek ha rilasciato DeepSeek-V4.1-Flash-1214, un aggiornamento del suo modello mixture-of-experts a pesi aperti, sempre con MIT License su Hugging Face. La nuova versione legge lo schermo e comanda le applicazioni desktop su macOS 14 o Windows 11 tramite client come Claude Code e Codex, e può lanciare più chiamate a strumenti indipendenti in un solo passaggio, accorciando le sessioni lunghe degli agenti. Secondo i dati della stessa DeepSeek, ottiene 61,1 punti su Terminal-Bench 4.1 contro i 39,2 della versione di ottobre, mentre i prezzi dell'API restano invariati."
+    },
+    {
+     "h": "Apple Intelligence attiva in Cina con Qwen di Alibaba"
+    },
+    {
+     "p": "Con iOS 27.3, iPadOS 27.3 e il corrispondente aggiornamento di macOS, usciti il 15 dicembre, Apple ha attivato le sue funzioni di IA per gli utenti della Cina continentale, dopo il via libera delle autorità arrivato all'inizio dell'anno. Il pacchetto comprende strumenti di scrittura, pulizia delle foto e ricerca di immagini in linguaggio naturale, traduzione dal vivo in chiamate e messaggi e riassunti di email e notifiche, dall'iPhone 15 Pro in su. Per generare testo e rispondere a domande su immagini e documenti, Apple inoltra le richieste a Qwen di Alibaba, mentre l'assistente di nuova generazione presentato alla WWDC 2026 per ora resta escluso."
+    },
+    {
+     "h": "Cloudflare firma un accordo di calcolo da 8,6 miliardi con un'azienda di IA"
+    },
+    {
+     "p": "In un documento ufficiale datato 14 dicembre, Cloudflare ha reso noto un contratto di sette anni da oltre 8,6 miliardi di dollari con un'importante azienda di IA statunitense di cui non fa il nome. L'intesa unisce 7,9 miliardi per capacità di calcolo su CPU a un plafond di oltre 750 milioni per altri servizi cloud. Secondo Cloudflare, circa il 45% della capacità sarà operativo entro la fine del secondo trimestre dell'esercizio 2027 e il resto entro fine anno, con circa 2,3 miliardi di investimenti aggiuntivi. L'accordo indica che i carichi di lavoro IA, in particolare gli agenti che eseguono codice e usano strumenti, spingono la domanda di normale potenza CPU e non solo di GPU."
+    },
+    {
+     "h": "Cosa significa per le aziende"
+    },
+    {
+     "p": "I modelli aperti in grado di usare il computer rendono più economica l'automazione del desktop, ma un agente che controlla uno schermo va eseguito su una macchina isolata, con permessi per singola applicazione e un registro completo delle azioni. Con accordi di calcolo di queste dimensioni, capacità e prezzi continueranno a muoversi; mantenete intercambiabili modello e cloud invece di legarvi a un solo fornitore. Partite da un compito ripetitivo e misurate il tempo risparmiato; in VA Corporation progettiamo agenti il cui modello di base si può sostituire senza riscrivere il flusso di lavoro."
+    }
+   ]
+  },
+  "fr": {
+   "title": "Digest IA : DeepSeek Flash pilote le bureau, l'IA d'Apple arrive en Chine, Cloudflare 8,6 Md$",
+   "desc": "Le modèle ouvert Flash de DeepSeek pilote le bureau, Apple Intelligence arrive en Chine avec Qwen et Cloudflare signe un contrat de calcul IA de 8,6 Md$.",
+   "body": [
+    {
+     "h": "Le modèle ouvert Flash de DeepSeek apprend à piloter un ordinateur"
+    },
+    {
+     "p": "Le 14 décembre, DeepSeek a publié DeepSeek-V4.1-Flash-1214, une mise à jour de son modèle mixture-of-experts à poids ouverts, toujours sous MIT License sur Hugging Face. Cette version lit l'écran et commande les applications de bureau sous macOS 14 ou Windows 11 via des clients comme Claude Code et Codex, et elle peut lancer plusieurs appels d'outils indépendants en un seul passage, ce qui raccourcit les longues tâches d'agent. Selon les chiffres de DeepSeek elle-même, elle atteint 61,1 points sur Terminal-Bench 4.1, contre 39,2 pour la version d'octobre, et les tarifs de l'API ne changent pas."
+    },
+    {
+     "h": "Apple Intelligence est lancé en Chine avec Qwen d'Alibaba"
+    },
+    {
+     "p": "Avec iOS 27.3, iPadOS 27.3 et la version macOS correspondante, publiés le 15 décembre, Apple a activé ses fonctions d'IA pour les utilisateurs de Chine continentale, après le feu vert des autorités obtenu plus tôt dans l'année. L'offre comprend des outils d'écriture, le nettoyage des photos et la recherche d'images en langage naturel, la traduction en direct dans les appels et les messages, ainsi que des résumés d'e-mails et de notifications, à partir de l'iPhone 15 Pro. Pour générer du texte et répondre aux questions sur des images ou des documents, Apple transmet les requêtes à Qwen d'Alibaba, tandis que l'assistant de nouvelle génération présenté à la WWDC 2026 n'est pas encore inclus."
+    },
+    {
+     "h": "Cloudflare signe un contrat de calcul de 8,6 milliards avec une entreprise d'IA"
+    },
+    {
+     "p": "Dans un document réglementaire daté du 14 décembre, Cloudflare a dévoilé un accord de sept ans d'une valeur de plus de 8,6 milliards de dollars avec une grande entreprise américaine d'IA non nommée. Il associe 7,9 milliards pour de la capacité de calcul CPU à une enveloppe de plus de 750 millions pour d'autres services cloud. Selon Cloudflare, environ 45 % de la capacité devrait fonctionner fin du deuxième trimestre de l'exercice 2027 et la totalité d'ici la fin de l'année, avec environ 2,3 milliards de dépenses d'investissement supplémentaires. Cet accord montre que les charges d'IA, en particulier les agents qui exécutent du code et appellent des outils, dopent la demande de simple puissance CPU, et pas seulement de GPU."
+    },
+    {
+     "h": "Ce que cela signifie pour les entreprises"
+    },
+    {
+     "p": "Les modèles ouverts capables de piloter un ordinateur rendent l'automatisation du poste de travail moins chère, mais un agent qui contrôle un écran doit tourner sur une machine isolée, avec des autorisations par application et un journal complet de ses actions. Avec des contrats de calcul de cette ampleur, capacités et prix vont continuer de bouger ; gardez vos choix de modèle et de cloud interchangeables plutôt que de dépendre d'un seul fournisseur. Commencez par une tâche répétitive et mesurez le temps gagné ; chez VA Corporation, nous concevons des agents dont le modèle sous-jacent peut être remplacé sans réécrire le processus."
+    }
+   ]
+  },
+  "pl": {
+   "title": "Przegląd AI: DeepSeek Flash obsługuje pulpit, AI Apple w Chinach, Cloudflare za 8,6 mld $",
+   "desc": "Otwarty model Flash od DeepSeek obsługuje pulpit, Apple Intelligence startuje w Chinach z Qwen, a Cloudflare podpisuje umowę obliczeniową na 8,6 mld $.",
+   "body": [
+    {
+     "h": "Otwarty model Flash od DeepSeek uczy się obsługiwać pulpit"
+    },
+    {
+     "p": "14 grudnia DeepSeek udostępnił DeepSeek-V4.1-Flash-1214, odświeżoną wersję swojego modelu mixture-of-experts z otwartymi wagami, nadal na MIT License w serwisie Hugging Face. Aktualizacja odczytuje ekran i steruje aplikacjami na macOS 14 lub Windows 11 za pośrednictwem klientów takich jak Claude Code i Codex, a także wysyła kilka niezależnych wywołań narzędzi w jednej rundzie, co skraca długie zadania agentów. Według danych samego DeepSeek model zdobywa 61,1 pkt w Terminal-Bench 4.1 wobec 39,2 w wersji z października, a ceny API się nie zmieniają."
+    },
+    {
+     "h": "Apple Intelligence rusza w Chinach z Qwen od Alibaba"
+    },
+    {
+     "p": "Wraz z iOS 27.3, iPadOS 27.3 i odpowiednią wersją macOS, wydanymi 15 grudnia, Apple włączył funkcje AI dla użytkowników w Chinach kontynentalnych, po uzyskaniu zgody regulatorów na początku roku. Pakiet obejmuje narzędzia do pisania, czyszczenie zdjęć i wyszukiwanie ich w języku naturalnym, tłumaczenie na żywo w rozmowach i wiadomościach oraz streszczenia e-maili i powiadomień, od iPhone'a 15 Pro wzwyż. Generowanie tekstu i odpowiedzi na pytania o obrazy i dokumenty Apple przekazuje do Qwen od Alibaba, a asystent nowej generacji pokazany na WWDC 2026 na razie nie jest dostępny."
+    },
+    {
+     "h": "Cloudflare podpisuje umowę obliczeniową na 8,6 mld dolarów z firmą AI"
+    },
+    {
+     "p": "W dokumencie z 14 grudnia Cloudflare ujawnił siedmioletnią umowę o wartości ponad 8,6 mld dolarów z nienazwaną czołową amerykańską firmą AI. Obejmuje ona 7,9 mld dolarów za moc obliczeniową CPU oraz pulę ponad 750 mln dolarów na inne usługi chmurowe. Według Cloudflare około 45% mocy ma działać do końca drugiego kwartału roku obrotowego 2027, a całość do końca tego roku, przy dodatkowych nakładach inwestycyjnych rzędu 2,3 mld dolarów. Umowa wskazuje, że obciążenia AI, zwłaszcza agenci uruchamiający kod i narzędzia, napędzają popyt na zwykłą moc CPU, a nie tylko na GPU."
+    },
+    {
+     "h": "Co to oznacza dla biznesu"
+    },
+    {
+     "p": "Otwarte modele potrafiące obsługiwać komputer obniżają koszt automatyzacji pracy na pulpicie, ale agent sterujący ekranem powinien działać na odizolowanej maszynie, z uprawnieniami dla każdej aplikacji osobno i pełnym dziennikiem działań. Przy umowach obliczeniowych tej skali moce i ceny będą się zmieniać; zachowaj możliwość wymiany modelu i chmury zamiast uzależniać się od jednego dostawcy. Zacznij od jednego powtarzalnego zadania i zmierz zaoszczędzony czas; w VA Corporation projektujemy agentów tak, by model bazowy można było wymienić bez przebudowy procesu."
+    }
+   ]
+  },
+  "uk": {
+   "title": "AI-дайджест: DeepSeek Flash керує десктопом, AI Apple у Китаї, Cloudflare на $8,6 млрд",
+   "desc": "Відкрита модель Flash від DeepSeek керує комп’ютером, Apple Intelligence запустили в Китаї з Qwen, а Cloudflare уклала обчислювальну угоду на $8,6 млрд.",
+   "body": [
+    {
+     "h": "Відкрита модель Flash від DeepSeek навчилася керувати комп’ютером"
+    },
+    {
+     "p": "14 грудня DeepSeek випустила DeepSeek-V4.1-Flash-1214 — оновлення своєї моделі mixture-of-experts з відкритими вагами, яка, як і раніше, доступна під MIT License на Hugging Face. Нова версія розпізнає вміст екрана й керує застосунками на macOS 14 або Windows 11 через клієнти на кшталт Claude Code і Codex, а також може робити кілька незалежних викликів інструментів за один крок, що скорочує тривалі сесії агентів. За даними самої DeepSeek, модель набирає 61,1 бала в Terminal-Bench 4.1 проти 39,2 у жовтневої версії, а ціни API не змінилися."
+    },
+    {
+     "h": "Apple Intelligence запрацювала в Китаї разом із Qwen від Alibaba"
+    },
+    {
+     "p": "Разом з iOS 27.3, iPadOS 27.3 і відповідним оновленням macOS, що вийшли 15 грудня, Apple увімкнула свої AI-функції для користувачів материкового Китаю — після того, як регулятори дали дозвіл раніше цього року. До пакета входять інструменти для письма, очищення фото й пошук знімків звичайною мовою, живий переклад у дзвінках і повідомленнях, а також підсумки листів і сповіщень — на iPhone 15 Pro і новіших моделях. Генерацію тексту та відповіді на запитання про зображення й документи Apple передає Qwen від Alibaba, а асистента нового покоління, показаного на WWDC 2026, поки що не додано."
+    },
+    {
+     "h": "Cloudflare уклала обчислювальну угоду на $8,6 млрд з AI-компанією"
+    },
+    {
+     "p": "В офіційному документі від 14 грудня Cloudflare розкрила семирічну угоду вартістю понад $8,6 млрд з неназваною провідною американською AI-компанією. Вона поєднує $7,9 млрд за обчислювальні потужності CPU та пул понад $750 млн на інші хмарні сервіси. За словами Cloudflare, близько 45% потужностей мають запрацювати до кінця другого кварталу 2027 фінансового року, а решта — до кінця року; на це піде приблизно $2,3 млрд додаткових капіталовкладень. Угода свідчить, що AI-навантаження, особливо агенти, які виконують код і викликають інструменти, підживлюють попит на звичайні CPU, а не лише на GPU."
+    },
+    {
+     "h": "Що це означає для бізнесу"
+    },
+    {
+     "p": "Відкриті моделі, здатні керувати комп’ютером, здешевлюють автоматизацію роботи на десктопі, але агента з доступом до екрана варто запускати на ізольованій машині, з дозволами для кожного застосунку окремо та повним журналом дій. За таких масштабних обчислювальних угод потужності й ціни й далі змінюватимуться; тримайте вибір моделі та хмари взаємозамінним, а не прив’язуйтеся до одного постачальника. Почніть з однієї повторюваної задачі та виміряйте зекономлений час; у VA Corporation ми проєктуємо агентів так, щоб базову модель можна було замінити без переписування процесу."
+    }
+   ]
+  },
+  "ru": {
+   "title": "ИИ-дайджест: DeepSeek Flash управляет ПК, ИИ Apple в Китае, Cloudflare на $8,6 млрд",
+   "desc": "Открытая модель Flash от DeepSeek управляет компьютером, Apple Intelligence запустили в Китае с Qwen, а Cloudflare заключила сделку на $8,6 млрд.",
+   "body": [
+    {
+     "h": "Открытая модель Flash от DeepSeek научилась управлять компьютером"
+    },
+    {
+     "p": "14 декабря DeepSeek выпустила DeepSeek-V4.1-Flash-1214 — обновление своей модели mixture-of-experts с открытыми весами, которая по-прежнему распространяется под MIT License на Hugging Face. Новая версия распознаёт содержимое экрана и управляет приложениями на macOS 14 или Windows 11 через клиенты вроде Claude Code и Codex, а также умеет делать несколько независимых вызовов инструментов за один шаг, что сокращает длинные сессии агентов. По данным самой DeepSeek, модель набирает 61,1 балла в Terminal-Bench 4.1 против 39,2 у октябрьской версии, а цены API не изменились."
+    },
+    {
+     "h": "Apple Intelligence заработала в Китае вместе с Qwen от Alibaba"
+    },
+    {
+     "p": "Вместе с iOS 27.3, iPadOS 27.3 и соответствующим обновлением macOS, вышедшими 15 декабря, Apple включила свои ИИ-функции для пользователей материкового Китая — после того как регуляторы дали разрешение ранее в этом году. В пакет входят инструменты для письма, очистка фото и поиск снимков на естественном языке, живой перевод в звонках и сообщениях, а также сводки писем и уведомлений — на iPhone 15 Pro и более новых моделях. Генерацию текста и ответы на вопросы об изображениях и документах Apple передаёт Qwen от Alibaba, а ассистент нового поколения, показанный на WWDC 2026, пока не включён."
+    },
+    {
+     "h": "Cloudflare заключила вычислительную сделку на $8,6 млрд с ИИ-компанией"
+    },
+    {
+     "p": "В официальном документе от 14 декабря Cloudflare раскрыла семилетний контракт стоимостью более $8,6 млрд с неназванной ведущей американской ИИ-компанией. Он объединяет $7,9 млрд за вычислительные мощности CPU и пул более $750 млн на другие облачные сервисы. По словам Cloudflare, около 45% мощностей должны заработать к концу второго квартала 2027 финансового года, а остальное — к концу года; на это потребуется примерно $2,3 млрд дополнительных капитальных затрат. Сделка показывает, что ИИ-нагрузки, особенно агенты, которые выполняют код и вызывают инструменты, подогревают спрос на обычные CPU, а не только на GPU."
+    },
+    {
+     "h": "Что это значит для бизнеса"
+    },
+    {
+     "p": "Открытые модели, умеющие управлять компьютером, удешевляют автоматизацию работы на десктопе, но агента с доступом к экрану стоит запускать на изолированной машине, с разрешениями для каждого приложения и полным журналом действий. При сделках такого масштаба мощности и цены будут продолжать меняться; сохраняйте возможность заменить модель и облако, а не привязывайтесь к одному поставщику. Начните с одной повторяющейся задачи и измерьте сэкономленное время; в VA Corporation мы проектируем агентов так, чтобы базовую модель можно было заменить без переделки процесса."
+    }
+   ]
+  },
+  "be": {
+   "title": "AI-дайджэст: DeepSeek Flash кіруе ПК, AI Apple у Кітаі, Cloudflare на $8,6 млрд",
+   "desc": "Адкрытая мадэль Flash ад DeepSeek кіруе камп’ютарам, Apple Intelligence запусцілі ў Кітаі з Qwen, а Cloudflare заключыла здзелку на $8,6 млрд.",
+   "body": [
+    {
+     "h": "Адкрытая мадэль Flash ад DeepSeek навучылася кіраваць камп’ютарам"
+    },
+    {
+     "p": "14 снежня DeepSeek выпусціла DeepSeek-V4.1-Flash-1214 — абнаўленне сваёй мадэлі mixture-of-experts з адкрытымі вагамі, якая, як і раней, даступная пад MIT License на Hugging Face. Новая версія распазнае змесціва экрана і кіруе праграмамі на macOS 14 або Windows 11 праз кліенты накшталт Claude Code і Codex, а таксама можа рабіць некалькі незалежных выклікаў інструментаў за адзін крок, што скарачае доўгія сесіі агентаў. Паводле даных самой DeepSeek, мадэль набірае 61,1 бала ў Terminal-Bench 4.1 супраць 39,2 у кастрычніцкай версіі, а кошты API не змяніліся."
+    },
+    {
+     "h": "Apple Intelligence запрацавала ў Кітаі разам з Qwen ад Alibaba"
+    },
+    {
+     "p": "Разам з iOS 27.3, iPadOS 27.3 і адпаведным абнаўленнем macOS, якія выйшлі 15 снежня, Apple уключыла свае AI-функцыі для карыстальнікаў мацерыковага Кітая — пасля таго як рэгулятары далі дазвол раней сёлета. У пакет уваходзяць інструменты для пісьма, ачыстка фота і пошук здымкаў звычайнай мовай, жывы пераклад у званках і паведамленнях, а таксама зводкі лістоў і апавяшчэнняў — на iPhone 15 Pro і навейшых мадэлях. Генерацыю тэксту і адказы на пытанні пра выявы і дакументы Apple перадае Qwen ад Alibaba, а асістэнт новага пакалення, паказаны на WWDC 2026, пакуль не ўключаны."
+    },
+    {
+     "h": "Cloudflare заключыла вылічальную здзелку на $8,6 млрд з AI-кампаніяй"
+    },
+    {
+     "p": "У афіцыйным дакуменце ад 14 снежня Cloudflare раскрыла сямігадовы кантракт коштам больш за $8,6 млрд з неназванай вядучай амерыканскай AI-кампаніяй. Ён аб’ядноўвае $7,9 млрд за вылічальныя магутнасці CPU і пул больш за $750 млн на іншыя воблачныя сэрвісы. Паводле Cloudflare, каля 45% магутнасцей павінны запрацаваць да канца другога квартала 2027 фінансавага года, а астатняе — да канца года; на гэта спатрэбіцца прыкладна $2,3 млрд дадатковых капітальных выдаткаў. Здзелка сведчыць, што AI-нагрузкі, асабліва агенты, якія выконваюць код і выклікаюць інструменты, падаграваюць попыт на звычайныя CPU, а не толькі на GPU."
+    },
+    {
+     "h": "Што гэта значыць для бізнесу"
+    },
+    {
+     "p": "Адкрытыя мадэлі, здольныя кіраваць камп’ютарам, робяць аўтаматызацыю працы на дэсктопе таннейшай, але агента з доступам да экрана варта запускаць на ізаляванай машыне, з дазволамі для кожнай праграмы асобна і поўным журналам дзеянняў. Пры здзелках такога маштабу магутнасці і кошты будуць і далей мяняцца; захоўвайце магчымасць замяніць мадэль і воблака, а не прывязвайцеся да аднаго пастаўшчыка. Пачніце з адной паўтаральнай задачы і вымерайце зэканомлены час; у VA Corporation мы праектуем агентаў так, каб базавую мадэль можна было замяніць без перапрацоўкі працэсу."
+    }
+   ]
+  },
+  "ka": {
+   "title": "AI დაიჯესტი: DeepSeek Flash მართავს კომპიუტერს, Apple-ის AI ჩინეთში, Cloudflare $8.6 მლრდ",
+   "desc": "DeepSeek-ის ღია Flash მოდელი კომპიუტერს მართავს, Apple Intelligence ჩინეთში Qwen-ით გაეშვა, Cloudflare-მა $8.6 მლრდ-იანი გამოთვლითი გარიგება დადო.",
+   "body": [
+    {
+     "h": "DeepSeek-ის ღია Flash მოდელმა კომპიუტერის მართვა ისწავლა"
+    },
+    {
+     "p": "14 დეკემბერს DeepSeek-მა გამოუშვა DeepSeek-V4.1-Flash-1214 — თავისი ღია წონების mixture-of-experts მოდელის განახლება, რომელიც კვლავ MIT License-ით ვრცელდება Hugging Face-ზე. ახალი ვერსია ეკრანის შიგთავსს კითხულობს და macOS 14-ზე ან Windows 11-ზე აპლიკაციებს მართავს ისეთი კლიენტების მეშვეობით, როგორიცაა Claude Code და Codex; გარდა ამისა, ერთ ნაბიჯში რამდენიმე დამოუკიდებელ ხელსაწყოს იძახებს, რაც აგენტების ხანგრძლივ სესიებს ამოკლებს. თავად DeepSeek-ის მონაცემებით, მოდელი Terminal-Bench 4.1-ში 61.1 ქულას აგროვებს ოქტომბრის ვერსიის 39.2-ის ნაცვლად, ხოლო API-ის ფასები უცვლელია."
+    },
+    {
+     "h": "Apple Intelligence ჩინეთში Alibaba-ს Qwen-თან ერთად ამოქმედდა"
+    },
+    {
+     "p": "15 დეკემბერს გამოსულ iOS 27.3-თან, iPadOS 27.3-თან და შესაბამის macOS განახლებასთან ერთად Apple-მა მატერიკული ჩინეთის მომხმარებლებისთვის თავისი AI ფუნქციები ჩართო — მას შემდეგ, რაც რეგულატორებმა ნებართვა წლის დასაწყისში გასცეს. პაკეტში შედის წერის ხელსაწყოები, ფოტოების გასუფთავება და ბუნებრივ ენაზე ფოტოების ძებნა, ზარებსა და შეტყობინებებში ცოცხალი თარგმანი, ასევე ელფოსტისა და შეტყობინებების შეჯამებები — iPhone 15 Pro-სა და უფრო ახალ მოდელებზე. ტექსტის გენერაციასა და სურათებსა თუ დოკუმენტებზე კითხვებს Apple Alibaba-ს Qwen-ს გადასცემს, ხოლო WWDC 2026-ზე ნაჩვენები ახალი თაობის ასისტენტი ჯერ არ შედის."
+    },
+    {
+     "h": "Cloudflare-მა AI კომპანიასთან $8.6 მილიარდის გამოთვლითი გარიგება დადო"
+    },
+    {
+     "p": "14 დეკემბრით დათარიღებულ ოფიციალურ დოკუმენტში Cloudflare-მა გაამჟღავნა შვიდწლიანი, $8.6 მილიარდზე მეტი ღირებულების ხელშეკრულება ერთ-ერთ წამყვან ამერიკულ AI კომპანიასთან, რომლის სახელიც არ დასახელებულა. იგი აერთიანებს $7.9 მილიარდს CPU გამოთვლით სიმძლავრეებზე და $750 მილიონზე მეტ ფონდს სხვა ღრუბლოვან სერვისებზე. Cloudflare-ის თქმით, სიმძლავრის დაახლოებით 45% 2027 ფისკალური წლის მეორე კვარტლის ბოლოსთვის ამუშავდება, დანარჩენი კი წლის ბოლომდე, რისთვისაც დაახლოებით $2.3 მილიარდის დამატებითი კაპიტალური დანახარჯი დასჭირდება. გარიგება მიუთითებს, რომ AI დატვირთვები, განსაკუთრებით აგენტები, რომლებიც კოდს უშვებენ და ხელსაწყოებს იძახებენ, ჩვეულებრივ CPU-ზე მოთხოვნას ზრდის და არა მხოლოდ GPU-ზე."
+    },
+    {
+     "h": "რას ნიშნავს ეს ბიზნესისთვის"
+    },
+    {
+     "p": "კომპიუტერის მართვის უნარის მქონე ღია მოდელები დესკტოპზე სამუშაოს ავტომატიზაციას აიაფებს, მაგრამ ეკრანზე წვდომის მქონე აგენტი იზოლირებულ მანქანაზე უნდა მუშაობდეს, თითოეული აპლიკაციისთვის ცალკე ნებართვებითა და მოქმედებების სრული ჟურნალით. ამ მასშტაბის გარიგებების ფონზე სიმძლავრეები და ფასები კვლავ შეიცვლება; შეინარჩუნეთ მოდელისა და ღრუბლის შეცვლის შესაძლებლობა, ნაცვლად ერთ მომწოდებელზე მიბმისა. დაიწყეთ ერთი განმეორებადი ამოცანით და გაზომეთ დაზოგილი დრო; VA Corporation-ში აგენტებს ისე ვაპროექტებთ, რომ საბაზისო მოდელი პროცესის გადაკეთების გარეშე შეიცვალოს."
+    }
+   ]
+  },
+  "hy": {
+   "title": "AI ամփոփում. DeepSeek Flash-ը կառավարում է համակարգիչը, Apple-ի AI-ը Չինաստանում, Cloudflare $8.6 մլրդ",
+   "desc": "DeepSeek-ի բաց Flash մոդելը կառավարում է համակարգիչը, Apple Intelligence-ը մեկնարկեց Չինաստանում Qwen-ով, Cloudflare-ը կնքեց $8.6 մլրդ-ի գործարք։",
+   "body": [
+    {
+     "h": "DeepSeek-ի բաց Flash մոդելը սովորեց կառավարել համակարգիչը"
+    },
+    {
+     "p": "Դեկտեմբերի 14-ին DeepSeek-ը թողարկեց DeepSeek-V4.1-Flash-1214-ը՝ իր բաց կշիռներով mixture-of-experts մոդելի թարմացումը, որը շարունակում է տարածվել MIT License-ով Hugging Face-ում։ Նոր տարբերակը կարդում է էկրանի պարունակությունը և կառավարում է հավելվածները macOS 14-ում կամ Windows 11-ում՝ Claude Code-ի և Codex-ի նման կլիենտների միջոցով, ինչպես նաև մեկ քայլում կարող է կատարել մի քանի անկախ գործիքային կանչ, ինչը կրճատում է գործակալների երկար աշխատանքը։ Ըստ հենց DeepSeek-ի տվյալների՝ մոդելը Terminal-Bench 4.1-ում հավաքում է 61.1 միավոր՝ հոկտեմբերյան տարբերակի 39.2-ի փոխարեն, իսկ API-ի գները չեն փոխվել։"
+    },
+    {
+     "h": "Apple Intelligence-ը գործարկվեց Չինաստանում Alibaba-ի Qwen-ի հետ"
+    },
+    {
+     "p": "Դեկտեմբերի 15-ին թողարկված iOS 27.3-ի, iPadOS 27.3-ի և համապատասխան macOS թարմացման հետ Apple-ը միացրեց իր AI գործառույթները մայրցամաքային Չինաստանի օգտատերերի համար՝ այն բանից հետո, երբ կարգավորողները թույլտվություն էին տվել տարվա սկզբին։ Փաթեթը ներառում է գրելու գործիքներ, լուսանկարների մաքրում և բնական լեզվով լուսանկարների որոնում, զանգերում և հաղորդագրություններում կենդանի թարգմանություն, ինչպես նաև նամակների և ծանուցումների ամփոփումներ՝ iPhone 15 Pro-ի և ավելի նոր մոդելների վրա։ Տեքստի գեներացիան և պատկերների ու փաստաթղթերի մասին հարցերը Apple-ը փոխանցում է Alibaba-ի Qwen-ին, իսկ WWDC 2026-ում ցուցադրված նոր սերնդի օգնականը դեռ ներառված չէ։"
+    },
+    {
+     "h": "Cloudflare-ը AI ընկերության հետ կնքեց $8.6 միլիարդի հաշվողական գործարք"
+    },
+    {
+     "p": "Դեկտեմբերի 14-ով թվագրված պաշտոնական փաստաթղթում Cloudflare-ը բացահայտեց յոթնամյա պայմանագիր՝ ավելի քան $8.6 միլիարդ արժողությամբ, չնշված առաջատար ամերիկյան AI ընկերության հետ։ Այն միավորում է $7.9 միլիարդ CPU հաշվողական հզորությունների համար և ավելի քան $750 միլիոնի ֆոնդ այլ ամպային ծառայությունների համար։ Ըստ Cloudflare-ի՝ հզորությունների մոտ 45%-ը պետք է գործարկվի 2027 ֆինանսական տարվա երկրորդ եռամսյակի վերջին, իսկ մնացածը՝ մինչև տարեվերջ, ինչի համար կպահանջվի մոտ $2.3 միլիարդ լրացուցիչ կապիտալ ծախս։ Գործարքը վկայում է, որ AI ծանրաբեռնվածությունները, հատկապես կոդ կատարող և գործիքներ կանչող գործակալները, մեծացնում են պահանջարկը սովորական CPU-ների, այլ ոչ միայն GPU-ների նկատմամբ։"
+    },
+    {
+     "h": "Ինչ է սա նշանակում բիզնեսի համար"
+    },
+    {
+     "p": "Համակարգիչը կառավարելու ունակությամբ բաց մոդելները էժանացնում են դեսկտոպային աշխատանքի ավտոմատացումը, սակայն էկրանին հասանելիություն ունեցող գործակալը պետք է աշխատի մեկուսացված մեքենայի վրա՝ յուրաքանչյուր հավելվածի համար առանձին թույլտվություններով և գործողությունների ամբողջական մատյանով։ Նման մասշտաբի գործարքների պայմաններում հզորություններն ու գները կշարունակեն փոխվել. պահպանեք մոդելն ու ամպը փոխարինելու հնարավորությունը՝ մեկ մատակարարից կախված չլինելու համար։ Սկսեք մեկ կրկնվող առաջադրանքից և չափեք խնայված ժամանակը. VA Corporation-ում մենք նախագծում ենք գործակալներ այնպես, որ բազային մոդելը հնարավոր լինի փոխել առանց գործընթացը վերաշարադրելու։"
+    }
+   ]
+  }
+ },
+ "links": {
+  "DeepSeek-V4.1-Flash-1214": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+  "Apple": "https://www.apple.com/apple-intelligence/"
+ }
+}
