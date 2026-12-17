@@ -1,0 +1,378 @@
+{
+ "date": "2026-12-17",
+ "slug": "gemini-titanium-anthropic-43000-agents-nemotron-decision",
+ "sources": [
+  {
+   "name": "Google",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  {
+   "name": "TechCrunch",
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+  },
+  {
+   "name": "The Next Web",
+   "title": "Google limits its Gemini Titanium hacking model to vetted defenders",
+   "url": "https://thenextweb.com/news/google-gemini-titanium-cyber-model-fairwind-beacon"
+  },
+  {
+   "name": "Anthropic",
+   "title": "Evidence from scaling agents at Anthropic",
+   "url": "https://www.anthropic.com/institute/scaling-agents"
+  },
+  {
+   "name": "NVIDIA Technical Blog",
+   "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+   "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+  },
+  {
+   "name": "VentureBeat",
+   "title": "Nvidia says about a fifth of AI agent decisions are simple enough to hand to its open Nemotron 3.5 Decision",
+   "url": "https://venturebeat.com/data/nvidia-says-nearly-1-5-of-ai-agent-decisions-are-simple-enough-to-hand-to-its-open-nemotron-3-5-decision"
+  },
+  {
+   "name": "Hugging Face",
+   "title": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+  }
+ ],
+ "i18n": {
+  "en": {
+   "title": "AI digest: Gemini Titanium for cyber defense, 43,000 Anthropic agents, Nvidia Decision",
+   "desc": "Google gates its Gemini Titanium cyber model, Anthropic reports 43,000 agents for 5,300 staff, Nvidia opens Nemotron 3.5 Decision.",
+   "body": [
+    {
+     "h": "Google limits Gemini Titanium cyber model to vetted defenders"
+    },
+    {
+     "p": "On December 16 Google DeepMind unveiled Gemini Titanium, its first model trained specifically for security work, from finding and exploiting vulnerabilities to patching code and analysing malware. Access is limited to Fairwind Beacon, a new, tightly vetted tier for critical-infrastructure operators, allied governments and authorised researchers. Google says five outside research groups found more than 100 zero-day flaws in critical internet systems within 48 hours; its benchmark lead over rivals is self-reported. The gated rollout shows how labs now treat offensive-grade AI: useful for defence, too risky to release openly."
+    },
+    {
+     "h": "Anthropic runs about eight agents per employee"
+    },
+    {
+     "p": "A December 15 report from the Anthropic Institute says roughly 43,000 agents were running at once on the company's busiest internal platform in October, against about 5,300 staff. According to Anthropic, agent work hours rose around 500-fold in a year, and 72% of agents worked in teams of ten or more, up from 1% in March. The catch is oversight: by the company's estimate, reading one week of agent output would have taken an engineer over ten workweeks in May."
+    },
+    {
+     "h": "Nvidia opens Nemotron 3.5 Decision for agent choices"
+    },
+    {
+     "p": "Nvidia released Nemotron 3.5 Decision on December 15, an open 8-billion-parameter model that does not write text but scores options, such as which tool an agent should use next. Nvidia reports a median of about 18 milliseconds per decision on one RTX PRO 6000 GPU; the weights are on Hugging Face, and the model is also offered via OpenRouter. The model card cautions that its confidence scores are not calibrated probabilities. Fast, cheap routers like this can trim the cost of agent workflows built from many small choices."
+    },
+    {
+     "h": "What it means for business"
+    },
+    {
+     "p": "First, AI now finds security holes at scale, so review patching and dependencies before giving agents broad system access. Second, Anthropic's figures show that launching agents is easy while checking their work is hard: decide upfront who reviews output, what gets logged and where a human signs off. Third, not every step needs a frontier model; routing simple choices to a small classifier keeps cost and latency down. If you are planning an agent project, VA Corporation is happy to discuss where such checkpoints belong."
+    }
+   ]
+  },
+  "de": {
+   "title": "KI-Digest: Gemini Titanium für Cyberabwehr, 43.000 Anthropic-Agenten, Nvidia Decision",
+   "desc": "Google gibt Gemini Titanium nur geprüften Verteidigern, Anthropic meldet 43.000 Agenten bei 5.300 Beschäftigten, Nvidia öffnet Nemotron 3.5 Decision.",
+   "body": [
+    {
+     "h": "Google gibt Gemini Titanium nur an geprüfte Verteidiger"
+    },
+    {
+     "p": "Am 16. Dezember stellte Google DeepMind Gemini Titanium vor, sein erstes eigens für Sicherheitsarbeit trainiertes Modell – vom Finden und Ausnutzen von Schwachstellen bis zum Patchen von Code und zur Malware-Analyse. Zugang gibt es nur über Fairwind Beacon, eine neue, streng geprüfte Stufe für Betreiber kritischer Infrastruktur, verbündete Regierungen und autorisierte Forscher. Laut Google fanden fünf externe Forschungsgruppen binnen 48 Stunden mehr als 100 Zero-Day-Lücken in kritischen Internetsystemen; den Benchmark-Vorsprung gegenüber der Konkurrenz gibt das Unternehmen selbst an. Der beschränkte Start zeigt, wie Labore heute mit offensiv nutzbarer KI umgehen: hilfreich für die Abwehr, zu riskant für eine offene Freigabe."
+    },
+    {
+     "h": "Bei Anthropic kommen rund acht Agenten auf jeden Beschäftigten"
+    },
+    {
+     "p": "Laut einem Bericht des Anthropic Institute vom 15. Dezember liefen im Oktober rund 43.000 Agenten gleichzeitig auf der meistgenutzten internen Plattform des Unternehmens – bei etwa 5.300 Beschäftigten. Nach Angaben von Anthropic wuchsen die Arbeitsstunden der Agenten binnen eines Jahres etwa um das 500-Fache, und 72 % der Agenten arbeiteten in Teams von zehn oder mehr, nach 1 % im März. Der Haken ist die Kontrolle: Nach Schätzung des Unternehmens hätte ein Ingenieur im Mai über zehn Arbeitswochen gebraucht, um eine einzige Woche Agenten-Output zu lesen."
+    },
+    {
+     "h": "Nvidia öffnet Nemotron 3.5 Decision für Agenten-Entscheidungen"
+    },
+    {
+     "p": "Nvidia veröffentlichte am 15. Dezember Nemotron 3.5 Decision, ein offenes Modell mit 8 Milliarden Parametern, das keinen Text schreibt, sondern Optionen bewertet – etwa welches Tool ein Agent als Nächstes nutzen sollte. Nvidia nennt einen Median von rund 18 Millisekunden pro Entscheidung auf einer RTX-PRO-6000-GPU; die Gewichte liegen auf Hugging Face, zudem ist das Modell über OpenRouter verfügbar. Die Model Card warnt, dass die Konfidenzwerte keine kalibrierten Wahrscheinlichkeiten sind. Schnelle, günstige Router dieser Art können Agenten-Workflows verbilligen, die aus vielen kleinen Entscheidungen bestehen."
+    },
+    {
+     "h": "Was das für Unternehmen bedeutet"
+    },
+    {
+     "p": "Erstens findet KI Sicherheitslücken inzwischen im großen Stil – prüfen Sie daher Patch-Prozesse und Abhängigkeiten, bevor Agenten breiten Systemzugriff erhalten. Zweitens zeigen die Zahlen von Anthropic: Agenten zu starten ist leicht, ihre Arbeit zu prüfen schwer – legen Sie vorab fest, wer Ergebnisse kontrolliert, was protokolliert wird und wo ein Mensch freigibt. Drittens braucht nicht jeder Schritt ein Frontier-Modell; einfache Entscheidungen an einen kleinen Klassifikator zu geben, senkt Kosten und Latenz. Wenn Sie ein Agentenprojekt planen, bespricht VA Corporation gern mit Ihnen, wo solche Kontrollpunkte hingehören."
+    }
+   ]
+  },
+  "es": {
+   "title": "Resumen IA: Gemini Titanium para ciberdefensa, 43.000 agentes Anthropic, Nvidia Decision",
+   "desc": "Google limita Gemini Titanium a defensores verificados, Anthropic reporta 43.000 agentes para 5.300 empleados y Nvidia abre Nemotron 3.5 Decision.",
+   "body": [
+    {
+     "h": "Google reserva Gemini Titanium a defensores verificados"
+    },
+    {
+     "p": "El 16 de diciembre Google DeepMind presentó Gemini Titanium, su primer modelo entrenado específicamente para seguridad: desde encontrar y explotar vulnerabilidades hasta parchear código y analizar malware. El acceso se limita a Fairwind Beacon, un nuevo nivel con verificación estricta para operadores de infraestructuras críticas, gobiernos aliados e investigadores autorizados. Google afirma que cinco grupos de investigación externos hallaron más de 100 fallos de día cero en sistemas críticos de internet en 48 horas; su ventaja en benchmarks frente a los rivales la declara la propia empresa. Este lanzamiento restringido muestra cómo tratan hoy los laboratorios la IA de nivel ofensivo: útil para la defensa, demasiado arriesgada para abrirla a todos."
+    },
+    {
+     "h": "Anthropic tiene unos ocho agentes por empleado"
+    },
+    {
+     "p": "Un informe del Anthropic Institute del 15 de diciembre indica que en octubre funcionaban a la vez unos 43.000 agentes en la plataforma interna más usada de la compañía, frente a unos 5.300 empleados. Según Anthropic, las horas de trabajo de los agentes se multiplicaron por unas 500 en un año, y el 72 % de los agentes trabajaba en equipos de diez o más, frente al 1 % de marzo. El problema es la supervisión: según la empresa, leer una sola semana de trabajo de los agentes habría llevado a un ingeniero más de diez semanas laborables en mayo."
+    },
+    {
+     "h": "Nvidia abre Nemotron 3.5 Decision para las decisiones de los agentes"
+    },
+    {
+     "p": "Nvidia lanzó el 15 de diciembre Nemotron 3.5 Decision, un modelo abierto de 8.000 millones de parámetros que no escribe texto, sino que puntúa opciones, como qué herramienta debe usar un agente a continuación. Nvidia indica una mediana de unos 18 milisegundos por decisión en una GPU RTX PRO 6000; los pesos están en Hugging Face y el modelo también se ofrece a través de OpenRouter. La ficha del modelo advierte que sus puntuaciones de confianza no son probabilidades calibradas. Enrutadores rápidos y baratos como este pueden abaratar los flujos de agentes formados por muchas decisiones pequeñas."
+    },
+    {
+     "h": "Qué significa para las empresas"
+    },
+    {
+     "p": "Primero, la IA ya encuentra agujeros de seguridad a gran escala, así que conviene revisar parches y dependencias antes de dar a los agentes un acceso amplio a los sistemas. Segundo, las cifras de Anthropic muestran que lanzar agentes es fácil y revisar su trabajo es difícil: decida de antemano quién revisa los resultados, qué se registra y dónde da el visto bueno una persona. Tercero, no todos los pasos necesitan un modelo de frontera; enviar las decisiones sencillas a un clasificador pequeño reduce coste y latencia. Si planea un proyecto con agentes, en VA Corporation estaremos encantados de hablar sobre dónde situar esos controles."
+    }
+   ]
+  },
+  "it": {
+   "title": "Digest IA: Gemini Titanium per la cyberdifesa, 43.000 agenti Anthropic, Nvidia Decision",
+   "desc": "Google riserva Gemini Titanium a difensori verificati, Anthropic conta 43.000 agenti per 5.300 dipendenti, Nvidia apre Nemotron 3.5 Decision.",
+   "body": [
+    {
+     "h": "Google riserva Gemini Titanium ai difensori verificati"
+    },
+    {
+     "p": "Il 16 dicembre Google DeepMind ha presentato Gemini Titanium, il suo primo modello addestrato apposta per la sicurezza: dalla ricerca e dallo sfruttamento delle vulnerabilità fino alle patch del codice e all'analisi dei malware. L'accesso è limitato a Fairwind Beacon, un nuovo livello con controlli severi per gestori di infrastrutture critiche, governi alleati e ricercatori autorizzati. Secondo Google, cinque gruppi di ricerca esterni hanno trovato in 48 ore oltre 100 falle zero-day in sistemi critici di internet; il vantaggio nei benchmark sui rivali è dichiarato dall'azienda stessa. Il rilascio controllato mostra come i laboratori trattano oggi l'IA di livello offensivo: utile alla difesa, troppo rischiosa per una diffusione aperta."
+    },
+    {
+     "h": "In Anthropic circa otto agenti per ogni dipendente"
+    },
+    {
+     "p": "Un rapporto dell'Anthropic Institute del 15 dicembre indica che a ottobre circa 43.000 agenti erano attivi contemporaneamente sulla piattaforma interna più usata dell'azienda, a fronte di circa 5.300 dipendenti. Secondo Anthropic, le ore di lavoro degli agenti sono cresciute di circa 500 volte in un anno e il 72% degli agenti lavorava in team di dieci o più, contro l'1% di marzo. Il nodo è la supervisione: secondo le stime dell'azienda, a maggio un ingegnere avrebbe impiegato oltre dieci settimane lavorative per leggere una sola settimana di output degli agenti."
+    },
+    {
+     "h": "Nvidia apre Nemotron 3.5 Decision per le scelte degli agenti"
+    },
+    {
+     "p": "Il 15 dicembre Nvidia ha rilasciato Nemotron 3.5 Decision, un modello aperto da 8 miliardi di parametri che non scrive testo ma assegna punteggi alle opzioni, per esempio quale strumento un agente dovrebbe usare dopo. Nvidia riporta una mediana di circa 18 millisecondi per decisione su una GPU RTX PRO 6000; i pesi sono su Hugging Face e il modello è disponibile anche tramite OpenRouter. La scheda del modello avverte che i punteggi di confidenza non sono probabilità calibrate. Router veloci ed economici come questo possono ridurre i costi dei flussi di agenti fatti di tante piccole scelte."
+    },
+    {
+     "h": "Cosa significa per le aziende"
+    },
+    {
+     "p": "Primo, l'IA ora trova falle di sicurezza su larga scala, quindi conviene rivedere patch e dipendenze prima di dare agli agenti un ampio accesso ai sistemi. Secondo, i numeri di Anthropic mostrano che avviare agenti è facile, mentre controllarne il lavoro è difficile: stabilite in anticipo chi verifica i risultati, cosa viene registrato e dove una persona dà l'approvazione. Terzo, non ogni passaggio richiede un modello di frontiera; affidare le scelte semplici a un piccolo classificatore riduce costi e latenza. Se state pianificando un progetto con agenti, VA Corporation è disponibile a discutere dove collocare questi punti di controllo."
+    }
+   ]
+  },
+  "fr": {
+   "title": "Digest IA : Gemini Titanium pour la cyberdéfense, 43 000 agents Anthropic, Nvidia Decision",
+   "desc": "Google réserve Gemini Titanium aux défenseurs vérifiés, Anthropic compte 43 000 agents pour 5 300 salariés, Nvidia ouvre Nemotron 3.5 Decision.",
+   "body": [
+    {
+     "h": "Google réserve Gemini Titanium aux défenseurs vérifiés"
+    },
+    {
+     "p": "Le 16 décembre, Google DeepMind a dévoilé Gemini Titanium, son premier modèle entraîné spécifiquement pour la sécurité, de la recherche et l'exploitation de failles jusqu'à la correction de code et l'analyse de logiciels malveillants. L'accès est limité à Fairwind Beacon, un nouveau niveau soumis à une vérification stricte pour les opérateurs d'infrastructures critiques, les gouvernements alliés et les chercheurs autorisés. Selon Google, cinq groupes de recherche externes ont trouvé en 48 heures plus de 100 failles zero-day dans des systèmes critiques d'internet ; l'avance revendiquée sur les concurrents repose sur ses propres tests. Ce lancement restreint montre comment les laboratoires traitent désormais l'IA de niveau offensif : utile pour la défense, trop risquée pour une diffusion ouverte."
+    },
+    {
+     "h": "Anthropic compte environ huit agents par salarié"
+    },
+    {
+     "p": "Selon un rapport de l'Anthropic Institute du 15 décembre, quelque 43 000 agents tournaient simultanément en octobre sur la plateforme interne la plus utilisée de l'entreprise, pour environ 5 300 salariés. D'après Anthropic, les heures de travail des agents ont été multipliées par environ 500 en un an, et 72 % des agents travaillaient en équipes de dix ou plus, contre 1 % en mars. Le revers, c'est la supervision : selon l'entreprise, lire une seule semaine de production des agents aurait demandé plus de dix semaines de travail à un ingénieur en mai."
+    },
+    {
+     "h": "Nvidia ouvre Nemotron 3.5 Decision pour les choix des agents"
+    },
+    {
+     "p": "Nvidia a publié le 15 décembre Nemotron 3.5 Decision, un modèle ouvert de 8 milliards de paramètres qui n'écrit pas de texte mais note des options, par exemple l'outil qu'un agent devrait utiliser ensuite. Nvidia annonce une médiane d'environ 18 millisecondes par décision sur un GPU RTX PRO 6000 ; les poids sont sur Hugging Face et le modèle est aussi proposé via OpenRouter. La fiche du modèle prévient que ses scores de confiance ne sont pas des probabilités calibrées. Des routeurs rapides et bon marché comme celui-ci peuvent réduire le coût des flux d'agents composés de nombreux petits choix."
+    },
+    {
+     "h": "Ce que cela signifie pour les entreprises"
+    },
+    {
+     "p": "D'abord, l'IA trouve désormais des failles à grande échelle : revoyez la gestion des correctifs et des dépendances avant d'ouvrir largement vos systèmes aux agents. Ensuite, les chiffres d'Anthropic montrent qu'il est facile de lancer des agents mais difficile de vérifier leur travail : décidez à l'avance qui contrôle les résultats, ce qui est journalisé et où un humain valide. Enfin, chaque étape n'exige pas un modèle de pointe ; confier les choix simples à un petit classificateur réduit coûts et latence. Si vous préparez un projet d'agents, VA Corporation discutera volontiers avec vous de l'emplacement de ces points de contrôle."
+    }
+   ]
+  },
+  "pl": {
+   "title": "Przegląd AI: Gemini Titanium do cyberobrony, 43 000 agentów Anthropic, Nvidia Decision",
+   "desc": "Google udostępnia Gemini Titanium tylko sprawdzonym obrońcom, Anthropic ma 43 000 agentów na 5300 osób, Nvidia otwiera Nemotron 3.5 Decision.",
+   "body": [
+    {
+     "h": "Google udostępnia Gemini Titanium tylko zweryfikowanym obrońcom"
+    },
+    {
+     "p": "16 grudnia Google DeepMind zaprezentował Gemini Titanium, swój pierwszy model trenowany specjalnie do pracy w bezpieczeństwie – od wyszukiwania i wykorzystywania podatności po łatanie kodu i analizę złośliwego oprogramowania. Dostęp ograniczono do Fairwind Beacon, nowego, ściśle weryfikowanego poziomu dla operatorów infrastruktury krytycznej, sojuszniczych rządów i upoważnionych badaczy. Według Google pięć zewnętrznych grup badawczych znalazło w 48 godzin ponad 100 luk typu zero-day w krytycznych systemach internetowych; przewagę w benchmarkach nad konkurencją firma podaje sama. Ograniczone wdrożenie pokazuje, jak laboratoria traktują dziś AI o ofensywnych możliwościach: przydatną w obronie, zbyt ryzykowną do otwartego udostępnienia."
+    },
+    {
+     "h": "W Anthropic na pracownika przypada około ośmiu agentów"
+    },
+    {
+     "p": "Według raportu Anthropic Institute z 15 grudnia w październiku na najczęściej używanej wewnętrznej platformie firmy działało jednocześnie około 43 000 agentów, przy mniej więcej 5300 pracownikach. Jak podaje Anthropic, liczba godzin pracy agentów wzrosła w ciągu roku około 500-krotnie, a 72% agentów pracowało w zespołach liczących co najmniej dziesięciu członków, wobec 1% w marcu. Problemem jest nadzór: według szacunków firmy przeczytanie jednego tygodnia pracy agentów zajęłoby inżynierowi w maju ponad dziesięć tygodni roboczych."
+    },
+    {
+     "h": "Nvidia otwiera Nemotron 3.5 Decision do decyzji agentów"
+    },
+    {
+     "p": "15 grudnia Nvidia wydała Nemotron 3.5 Decision, otwarty model z 8 miliardami parametrów, który nie pisze tekstu, lecz ocenia opcje, np. z którego narzędzia agent powinien skorzystać w następnym kroku. Nvidia podaje medianę około 18 milisekund na decyzję na jednym GPU RTX PRO 6000; wagi są na Hugging Face, a model jest też dostępny przez OpenRouter. Karta modelu ostrzega, że jego wskaźniki pewności nie są skalibrowanymi prawdopodobieństwami. Szybkie i tanie routery tego typu mogą obniżyć koszt przepływów pracy agentów złożonych z wielu drobnych wyborów."
+    },
+    {
+     "h": "Co to oznacza dla biznesu"
+    },
+    {
+     "p": "Po pierwsze, AI znajduje już luki bezpieczeństwa na dużą skalę, więc warto przejrzeć proces łatania i zależności, zanim agenci dostaną szeroki dostęp do systemów. Po drugie, dane Anthropic pokazują, że uruchomienie agentów jest łatwe, a sprawdzanie ich pracy trudne: ustal z góry, kto weryfikuje wyniki, co jest logowane i gdzie decyzję zatwierdza człowiek. Po trzecie, nie każdy krok wymaga modelu z najwyższej półki; kierowanie prostych wyborów do małego klasyfikatora obniża koszty i opóźnienia. Jeśli planujesz projekt z agentami, VA Corporation chętnie porozmawia o tym, gdzie umieścić takie punkty kontrolne."
+    }
+   ]
+  },
+  "uk": {
+   "title": "AI-дайджест: Gemini Titanium для кіберзахисту, 43 000 агентів Anthropic, Nvidia Decision",
+   "desc": "Google відкриває Gemini Titanium лише перевіреним захисникам, Anthropic має 43 000 агентів на 5300 працівників, Nvidia випустила Nemotron 3.5 Decision.",
+   "body": [
+    {
+     "h": "Google надає Gemini Titanium лише перевіреним захисникам"
+    },
+    {
+     "p": "16 грудня Google DeepMind представила Gemini Titanium — свою першу модель, навчену саме для задач безпеки: від пошуку й експлуатації вразливостей до виправлення коду та аналізу шкідливого ПЗ. Доступ обмежено рівнем Fairwind Beacon — новим, ретельно перевірюваним рівнем для операторів критичної інфраструктури, урядів країн-союзників і авторизованих дослідників. За словами Google, п'ять зовнішніх дослідницьких груп за 48 годин знайшли понад 100 вразливостей нульового дня в критичних інтернет-системах; перевагу над конкурентами в бенчмарках компанія заявляє сама. Обмежений запуск показує, як лабораторії тепер поводяться з AI наступального рівня: корисний для захисту, але надто ризикований для відкритого релізу."
+    },
+    {
+     "h": "В Anthropic приблизно вісім агентів на кожного працівника"
+    },
+    {
+     "p": "У звіті Anthropic Institute від 15 грудня йдеться, що в жовтні на найбільш завантаженій внутрішній платформі компанії одночасно працювали близько 43 000 агентів — при приблизно 5300 співробітниках. За даними Anthropic, робочі години агентів за рік зросли приблизно в 500 разів, а 72% агентів працювали в командах із десяти й більше, тоді як у березні — лише 1%. Проблема — у нагляді: за оцінкою компанії, щоб прочитати лише один тиждень роботи агентів, інженерові в травні знадобилося б понад десять робочих тижнів."
+    },
+    {
+     "h": "Nvidia відкрила Nemotron 3.5 Decision для рішень агентів"
+    },
+    {
+     "p": "15 грудня Nvidia випустила Nemotron 3.5 Decision — відкриту модель на 8 мільярдів параметрів, яка не пише текст, а оцінює варіанти: наприклад, яким інструментом агентові скористатися далі. Nvidia повідомляє про медіану близько 18 мілісекунд на рішення на одному GPU RTX PRO 6000; ваги доступні на Hugging Face, а модель також пропонують через OpenRouter. У картці моделі попереджають, що її оцінки впевненості не є каліброваними ймовірностями. Швидкі й дешеві маршрутизатори на кшталт цього можуть здешевити агентні процеси, що складаються з безлічі дрібних рішень."
+    },
+    {
+     "h": "Що це означає для бізнесу"
+    },
+    {
+     "p": "По-перше, AI уже знаходить діри в безпеці масштабно, тож варто переглянути оновлення й залежності, перш ніж давати агентам широкий доступ до систем. По-друге, цифри Anthropic показують: запустити агентів легко, а перевірити їхню роботу важко — заздалегідь визначте, хто перевіряє результати, що журналюється і де остаточне рішення ухвалює людина. По-третє, не кожен крок потребує передової моделі; прості вибори можна віддати невеликому класифікатору, що знижує витрати й затримки. Якщо ви плануєте проєкт з агентами, VA Corporation охоче обговорить, де розмістити такі контрольні точки."
+    }
+   ]
+  },
+  "ru": {
+   "title": "ИИ-дайджест: Gemini Titanium для киберзащиты, 43 000 агентов Anthropic, Nvidia Decision",
+   "desc": "Google открывает Gemini Titanium только проверенным защитникам, у Anthropic 43 000 агентов на 5300 сотрудников, Nvidia выпустила Nemotron 3.5 Decision.",
+   "body": [
+    {
+     "h": "Google даёт Gemini Titanium только проверенным защитникам"
+    },
+    {
+     "p": "16 декабря Google DeepMind представила Gemini Titanium — свою первую модель, обученную именно для задач безопасности: от поиска и эксплуатации уязвимостей до исправления кода и анализа вредоносного ПО. Доступ ограничен уровнем Fairwind Beacon — новым, тщательно проверяемым уровнем для операторов критической инфраструктуры, правительств союзных стран и авторизованных исследователей. По данным Google, пять внешних исследовательских групп за 48 часов нашли более 100 уязвимостей нулевого дня в критически важных интернет-системах; превосходство над конкурентами в бенчмарках компания заявляет сама. Ограниченный запуск показывает, как лаборатории теперь обращаются с ИИ наступательного уровня: он полезен для защиты, но слишком рискован для открытого релиза."
+    },
+    {
+     "h": "В Anthropic примерно восемь агентов на каждого сотрудника"
+    },
+    {
+     "p": "Согласно отчёту Anthropic Institute от 15 декабря, в октябре на самой загруженной внутренней платформе компании одновременно работали около 43 000 агентов — при примерно 5300 сотрудниках. По данным Anthropic, рабочие часы агентов за год выросли примерно в 500 раз, а 72% агентов работали в командах из десяти и более, тогда как в марте — лишь 1%. Загвоздка — в надзоре: по оценке компании, чтобы прочитать всего одну неделю работы агентов, инженеру в мае понадобилось бы больше десяти рабочих недель."
+    },
+    {
+     "h": "Nvidia открыла Nemotron 3.5 Decision для решений агентов"
+    },
+    {
+     "p": "15 декабря Nvidia выпустила Nemotron 3.5 Decision — открытую модель на 8 миллиардов параметров, которая не пишет текст, а оценивает варианты: например, каким инструментом агенту воспользоваться дальше. Nvidia сообщает о медиане около 18 миллисекунд на решение на одном GPU RTX PRO 6000; веса выложены на Hugging Face, а модель также доступна через OpenRouter. В карточке модели предупреждают, что её оценки уверенности не являются откалиброванными вероятностями. Быстрые и дешёвые маршрутизаторы вроде этого могут удешевить агентные процессы, состоящие из множества мелких решений."
+    },
+    {
+     "h": "Что это значит для бизнеса"
+    },
+    {
+     "p": "Во-первых, ИИ уже находит дыры в безопасности в больших масштабах, поэтому стоит пересмотреть обновления и зависимости, прежде чем давать агентам широкий доступ к системам. Во-вторых, цифры Anthropic показывают: запустить агентов легко, а проверить их работу трудно — заранее определите, кто проверяет результаты, что логируется и где окончательное решение принимает человек. В-третьих, не каждому шагу нужна передовая модель; простые выборы можно отдать небольшому классификатору, что снижает затраты и задержки. Если вы планируете проект с агентами, VA Corporation охотно обсудит, где разместить такие контрольные точки."
+    }
+   ]
+  },
+  "be": {
+   "title": "ШІ-дайджэст: Gemini Titanium для кіберабароны, 43 000 агентаў Anthropic, Nvidia Decision",
+   "desc": "Google адкрывае Gemini Titanium толькі правераным абаронцам, у Anthropic 43 000 агентаў на 5300 супрацоўнікаў, Nvidia выпусціла Nemotron 3.5 Decision.",
+   "body": [
+    {
+     "h": "Google дае Gemini Titanium толькі правераным абаронцам"
+    },
+    {
+     "p": "16 снежня Google DeepMind прадставіла Gemini Titanium — сваю першую мадэль, навучаную менавіта для задач бяспекі: ад пошуку і эксплуатацыі ўразлівасцей да выпраўлення кода і аналізу шкоднаснага ПЗ. Доступ абмежаваны ўзроўнем Fairwind Beacon — новым, старанна правяраемым узроўнем для аператараў крытычнай інфраструктуры, урадаў краін-саюзніц і аўтарызаваных даследчыкаў. Паводле Google, пяць знешніх даследчых груп за 48 гадзін знайшлі больш як 100 уразлівасцей нулявога дня ў крытычна важных інтэрнэт-сістэмах; перавагу над канкурэнтамі ў бенчмарках кампанія заяўляе сама. Абмежаваны запуск паказвае, як лабараторыі цяпер абыходзяцца з ШІ наступальнага ўзроўню: ён карысны для абароны, але занадта рызыкоўны для адкрытага рэлізу."
+    },
+    {
+     "h": "У Anthropic прыкладна восем агентаў на кожнага супрацоўніка"
+    },
+    {
+     "p": "Паводле справаздачы Anthropic Institute ад 15 снежня, у кастрычніку на найбольш загружанай унутранай платформе кампаніі адначасова працавалі каля 43 000 агентаў — пры прыкладна 5300 супрацоўніках. Паводле Anthropic, працоўныя гадзіны агентаў за год выраслі прыкладна ў 500 разоў, а 72% агентаў працавалі ў камандах з дзесяці і больш, тады як у сакавіку — толькі 1%. Праблема — у наглядзе: паводле ацэнкі кампаніі, каб прачытаць толькі адзін тыдзень працы агентаў, інжынеру ў траўні спатрэбілася б больш за дзесяць працоўных тыдняў."
+    },
+    {
+     "h": "Nvidia адкрыла Nemotron 3.5 Decision для рашэнняў агентаў"
+    },
+    {
+     "p": "15 снежня Nvidia выпусціла Nemotron 3.5 Decision — адкрытую мадэль на 8 мільярдаў параметраў, якая не піша тэкст, а ацэньвае варыянты: напрыклад, якім інструментам агенту скарыстацца далей. Nvidia паведамляе пра медыяну каля 18 мілісекунд на рашэнне на адным GPU RTX PRO 6000; вагі выкладзены на Hugging Face, а мадэль таксама даступная праз OpenRouter. У картцы мадэлі папярэджваюць, што яе ацэнкі ўпэўненасці не з'яўляюцца адкалібраванымі верагоднасцямі. Хуткія і танныя маршрутызатары накшталт гэтага могуць патаніць агентныя працэсы, што складаюцца з мноства дробных рашэнняў."
+    },
+    {
+     "h": "Што гэта значыць для бізнесу"
+    },
+    {
+     "p": "Па-першае, ШІ ўжо знаходзіць дзіркі ў бяспецы ў вялікіх маштабах, таму варта перагледзець абнаўленні і залежнасці, перш чым даваць агентам шырокі доступ да сістэм. Па-другое, лічбы Anthropic паказваюць: запусціць агентаў лёгка, а праверыць іх працу цяжка — загадзя вызначце, хто правярае вынікі, што лагіруецца і дзе канчатковае рашэнне прымае чалавек. Па-трэцяе, не кожнаму кроку патрэбна перадавая мадэль; простыя выбары можна аддаць невялікаму класіфікатару, што зніжае выдаткі і затрымкі. Калі вы плануеце праект з агентамі, VA Corporation ахвотна абмяркуе, дзе размясціць такія кантрольныя пункты."
+    }
+   ]
+  },
+  "ka": {
+   "title": "AI დაიჯესტი: Gemini Titanium კიბერთავდაცვისთვის, Anthropic 43 000 აგენტი, Nvidia Decision",
+   "desc": "Google Gemini Titanium მხოლოდ შემოწმებულ დამცველებს აძლევს, Anthropic 5300 თანამშრომელზე 43 000 აგენტს ითვლის, Nvidia Nemotron 3.5 Decision გამოუშვა.",
+   "body": [
+    {
+     "h": "Google Gemini Titanium მოდელს მხოლოდ შემოწმებულ დამცველებს აძლევს"
+    },
+    {
+     "p": "16 დეკემბერს Google DeepMind წარადგინა Gemini Titanium — მისი პირველი მოდელი, რომელიც სპეციალურად უსაფრთხოების სამუშაოსთვის გაიწვრთნა: მოწყვლადობების პოვნიდან და გამოყენებიდან კოდის შესწორებამდე და მავნე პროგრამების ანალიზამდე. წვდომა შეზღუდულია Fairwind Beacon დონით — ეს ახალი, მკაცრად შემოწმებული დონეა კრიტიკული ინფრასტრუქტურის ოპერატორების, მოკავშირე მთავრობებისა და ავტორიზებული მკვლევრებისთვის. Google ამბობს, რომ ხუთმა გარე კვლევითმა ჯგუფმა 48 საათში კრიტიკულ ინტერნეტ-სისტემებში 100-ზე მეტი ნულოვანი დღის ხარვეზი იპოვა; კონკურენტებზე უპირატესობას ბენჩმარკებში კომპანია თავად აცხადებს. შეზღუდული გაშვება აჩვენებს, როგორ ეპყრობიან ლაბორატორიები შეტევითი დონის AI-ს: ის სასარგებლოა თავდაცვისთვის, მაგრამ ღია გამოშვებისთვის ზედმეტად სარისკოა."
+    },
+    {
+     "h": "Anthropic კომპანიაში თითო თანამშრომელზე დაახლოებით რვა აგენტი მოდის"
+    },
+    {
+     "p": "15 დეკემბრის ანგარიშის მიხედვით, რომელიც Anthropic Institute გამოაქვეყნა, ოქტომბერში კომპანიის ყველაზე დატვირთულ შიდა პლატფორმაზე ერთდროულად დაახლოებით 43 000 აგენტი მუშაობდა, დაახლოებით 5300 თანამშრომლის პარალელურად. Anthropic მონაცემებით, აგენტების სამუშაო საათები ერთ წელიწადში დაახლოებით 500-ჯერ გაიზარდა, ხოლო აგენტების 72% ათ- ან მეტწევრიან გუნდებში მუშაობდა, მაშინ როცა მარტში ეს მაჩვენებელი 1% იყო. პრობლემა ზედამხედველობაა: კომპანიის შეფასებით, მაისში ინჟინერს აგენტების მხოლოდ ერთი კვირის ნამუშევრის წასაკითხად ათ სამუშაო კვირაზე მეტი დასჭირდებოდა."
+    },
+    {
+     "h": "Nvidia ხსნის Nemotron 3.5 Decision მოდელს აგენტების არჩევანისთვის"
+    },
+    {
+     "p": "15 დეკემბერს Nvidia გამოუშვა Nemotron 3.5 Decision — 8 მილიარდპარამეტრიანი ღია მოდელი, რომელიც ტექსტს არ წერს, არამედ ვარიანტებს აფასებს: მაგალითად, რომელი ხელსაწყო გამოიყენოს აგენტმა შემდეგ ნაბიჯზე. კომპანიის თქმით, ერთ RTX PRO 6000 GPU-ზე ერთი გადაწყვეტილების მედიანური დრო დაახლოებით 18 მილიწამია; წონები განთავსებულია Hugging Face პლატფორმაზე, ხოლო მოდელი ასევე ხელმისაწვდომია OpenRouter სერვისით. მოდელის ბარათი აფრთხილებს, რომ მისი ნდობის ქულები კალიბრირებული ალბათობები არ არის. ასეთი სწრაფი და იაფი მარშრუტიზატორები ამცირებს იმ აგენტური პროცესების ხარჯს, რომლებიც ბევრი წვრილი არჩევანისგან შედგება."
+    },
+    {
+     "h": "რას ნიშნავს ეს ბიზნესისთვის"
+    },
+    {
+     "p": "პირველი: AI უკვე მასშტაბურად პოულობს უსაფრთხოების ხარვეზებს, ამიტომ ღირს განახლებებისა და დამოკიდებულებების გადახედვა, სანამ აგენტებს სისტემებზე ფართო წვდომას მისცემთ. მეორე: Anthropic ციფრები აჩვენებს, რომ აგენტების გაშვება მარტივია, მათი ნამუშევრის შემოწმება კი რთული — წინასწარ განსაზღვრეთ, ვინ ამოწმებს შედეგს, რა იწერება ჟურნალში და სად იღებს საბოლოო გადაწყვეტილებას ადამიანი. მესამე: ყველა ნაბიჯს არ სჭირდება მოწინავე მოდელი; მარტივი არჩევანის პატარა კლასიფიკატორისთვის გადაცემა ხარჯსა და დაყოვნებას ამცირებს. თუ აგენტებით პროექტს გეგმავთ, VA Corporation სიამოვნებით განიხილავს თქვენთან, სად უნდა განთავსდეს ასეთი საკონტროლო წერტილები."
+    }
+   ]
+  },
+  "hy": {
+   "title": "AI ամփոփում. Gemini Titanium, Anthropic 43 000 գործակալ, Nvidia Decision",
+   "desc": "Google-ը Gemini Titanium-ը տալիս է միայն ստուգված պաշտպաններին, Anthropic-ն ունի 43 000 գործակալ 5300 աշխատակցի դիմաց, Nvidia-ն թողարկեց Nemotron 3.5 Decision։",
+   "body": [
+    {
+     "h": "Google-ը Gemini Titanium մոդելը տալիս է միայն ստուգված պաշտպաններին"
+    },
+    {
+     "p": "Դեկտեմբերի 16-ին Google DeepMind ընկերությունը ներկայացրեց Gemini Titanium մոդելը՝ իր առաջին մոդելը, որը վարժեցվել է հատուկ անվտանգության աշխատանքի համար՝ խոցելիությունների հայտնաբերումից և շահագործումից մինչև կոդի ուղղում և վնասակար ծրագրերի վերլուծություն։ Հասանելիությունը սահմանափակված է Fairwind Beacon մակարդակով՝ նոր, խիստ ստուգմամբ շերտ կրիտիկական ենթակառուցվածքների օպերատորների, դաշնակից կառավարությունների և լիազորված հետազոտողների համար։ Google ընկերության խոսքով՝ հինգ արտաքին հետազոտական խմբեր 48 ժամում կրիտիկական ինտերնետային համակարգերում գտել են զրոյական օրվա ավելի քան 100 խոցելիություն, իսկ մրցակիցների նկատմամբ բենչմարքներում առավելությունը հայտարարում է հենց ընկերությունը։ Սահմանափակ թողարկումը ցույց է տալիս, թե ինչպես են լաբորատորիաներն այժմ վերաբերվում հարձակողական մակարդակի AI-ին՝ օգտակար է պաշտպանության համար, բայց չափազանց ռիսկային՝ բաց թողարկման համար։"
+    },
+    {
+     "h": "Anthropic ընկերությունում յուրաքանչյուր աշխատակցին բաժին է ընկնում մոտ ութ գործակալ"
+    },
+    {
+     "p": "Դեկտեմբերի 15-ի զեկույցի համաձայն, որը հրապարակել է Anthropic Institute կառույցը, հոկտեմբերին ընկերության ամենածանրաբեռնված ներքին հարթակում միաժամանակ աշխատում էր մոտ 43 000 գործակալ՝ շուրջ 5300 աշխատակցի կողքին։ Ըստ Anthropic ընկերության՝ գործակալների աշխատաժամերը մեկ տարում աճել են մոտ 500 անգամ, իսկ գործակալների 72%-ն աշխատում էր տասը և ավելի անդամ ունեցող թիմերում՝ մարտի 1%-ի դիմաց։ Խնդիրը վերահսկողությունն է. ընկերության գնահատմամբ՝ մայիսին ինժեներին գործակալների ընդամենը մեկ շաբաթվա աշխատանքը կարդալու համար կպահանջվեր ավելի քան տասը աշխատանքային շաբաթ։"
+    },
+    {
+     "h": "Nvidia-ն բացեց Nemotron 3.5 Decision մոդելը գործակալների ընտրությունների համար"
+    },
+    {
+     "p": "Դեկտեմբերի 15-ին Nvidia ընկերությունը թողարկեց Nemotron 3.5 Decision մոդելը՝ 8 միլիարդ պարամետրով բաց մոդել, որը տեքստ չի գրում, այլ գնահատում է տարբերակները, օրինակ՝ որ գործիքը պետք է օգտագործի գործակալը հաջորդ քայլում։ Ընկերությունը հայտնում է մեկ RTX PRO 6000 GPU-ի վրա մեկ որոշման մոտ 18 միլիվայրկյան միջնարժեքի մասին. կշիռները տեղադրված են Hugging Face հարթակում, իսկ մոդելը հասանելի է նաև OpenRouter ծառայությամբ։ Մոդելի քարտը զգուշացնում է, որ վստահության միավորները չտրամաչափված հավանականություններ են։ Նման արագ և էժան երթուղավորիչները կարող են նվազեցնել բազմաթիվ մանր ընտրություններից բաղկացած գործակալային գործընթացների ծախսը։"
+    },
+    {
+     "h": "Ինչ է սա նշանակում բիզնեսի համար"
+    },
+    {
+     "p": "Նախ՝ AI-ն արդեն մեծ մասշտաբով գտնում է անվտանգության բացեր, ուստի արժե վերանայել թարմացումներն ու կախվածությունները, նախքան գործակալներին համակարգերի լայն հասանելիություն տալը։ Երկրորդ՝ Anthropic թվերը ցույց են տալիս, որ գործակալներ գործարկելը հեշտ է, իսկ նրանց աշխատանքը ստուգելը՝ դժվար. նախապես որոշեք, թե ով է ստուգում արդյունքները, ինչ է գրանցվում և որտեղ է վերջնական որոշումը կայացնում մարդը։ Երրորդ՝ ամեն քայլի համար առաջատար մոդել պետք չէ. պարզ ընտրությունները փոքր դասակարգչին փոխանցելը նվազեցնում է ծախսն ու ուշացումը։ Եթե պլանավորում եք գործակալներով նախագիծ, VA Corporation ընկերությունը սիրով կքննարկի ձեզ հետ, թե որտեղ տեղադրել նման ստուգման կետերը։"
+    }
+   ]
+  }
+ },
+ "links": {
+  "Gemini Titanium": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "Anthropic Institute": "https://www.anthropic.com/institute/scaling-agents",
+  "Nemotron 3.5 Decision": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+ }
+}
