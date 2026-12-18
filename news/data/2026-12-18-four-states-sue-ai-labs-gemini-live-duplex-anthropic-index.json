@@ -1,0 +1,369 @@
+{
+ "date": "2026-12-18",
+ "slug": "four-states-sue-ai-labs-gemini-live-duplex-anthropic-index",
+ "sources": [
+  {
+   "name": "The Boston Globe (AP)",
+   "title": "R.I., N.H. among four states suing AI companies over lack of safety measures",
+   "url": "https://www.bostonglobe.com/2026/12/16/metro/ai-companies-safety-lawsuit-openai-antropic-meta-google/"
+  },
+  {
+   "name": "PPC Land",
+   "title": "Four states sue OpenAI and 8 other AI firms to force outside safety checks",
+   "url": "https://ppc.land/four-states-sue-openai-and-8-other-ai-firms-to-force-outside-safety-checks/"
+  },
+  {
+   "name": "Google AI Studio",
+   "title": "Gemini Live Duplex 1 - Gemini API",
+   "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1"
+  },
+  {
+   "name": "Google AI Studio",
+   "title": "Full-duplex audio and video with Gemini Live Duplex 1 - Gemini API",
+   "url": "https://aistudio.google.com/docs/live-api/duplex"
+  },
+  {
+   "name": "Anthropic",
+   "title": "Anthropic Economic Index report: Undercurrents",
+   "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+  }
+ ],
+ "i18n": {
+  "en": {
+   "title": "AI digest: four states sue AI labs, Gemini Live Duplex 1, Anthropic jobs data",
+   "desc": "US states seek court-ordered safety monitors for frontier AI, Google ships a full-duplex voice model, and Anthropic measures AI's quiet economic impact.",
+   "body": [
+    {
+     "h": "Four US states take frontier AI labs to federal court"
+    },
+    {
+     "p": "Attorneys general from Rhode Island, Kentucky, New Mexico and New Hampshire filed a joint lawsuit on December 16 in federal court in Rhode Island. The defendants include OpenAI, Anthropic, Google, Meta and SpaceX, plus Chinese developers such as DeepSeek and Alibaba. The states seek no money: they want court-approved independent monitors to clear new high-risk models before release, disclosure of safety incidents and at least 10% of compute reserved for safety work. Anthropic said strong government oversight should be required by law; OpenAI pointed to its earlier safety commitments."
+    },
+    {
+     "h": "Gemini Live Duplex 1 talks and listens at the same time"
+    },
+    {
+     "p": "Google released Gemini Live Duplex 1 in the Gemini API, a model that keeps hearing audio and watching camera or screen frames while it speaks, instead of waiting for strict turns. It copes with interruptions, and a background reasoning model calls tools and Google Search in parallel. According to Google's documentation, it is optimised for English and costs $0.09 per audio minute on paid tiers. For more than 70 languages, Google recommends the companion Gemini Live 1 model."
+    },
+    {
+     "h": "Anthropic finds AI's economic effects are still below the surface"
+    },
+    {
+     "p": "The December Anthropic Economic Index, published on December 15, compares US industries by AI exposure. Labour productivity in highly exposed industries is more than 20% above its late-2022 level, versus about 3% elsewhere, though the authors stress AI is likely not the only cause. They estimate AI has added 0.3 to 1 percentage point a year to US productivity growth since 2025, with no visible rise in unemployment among exposed workers."
+    },
+    {
+     "h": "What it means for business"
+    },
+    {
+     "p": "Independent testing and incident reporting may become normal expectations for AI vendors, so ask suppliers now how they evaluate models and report failures. Real-time voice models make phone and video assistants feel more natural, but Google says Duplex 1 is not meant for always-on use, so start with supervised scenarios. The productivity data shows gains arrive gradually: pick one measurable workflow, track time saved and error rates, and expand only when the numbers hold. VA Corporation follows the same step-by-step approach when building AI agents."
+    }
+   ]
+  },
+  "de": {
+   "title": "KI-Digest: Vier US-Staaten verklagen KI-Labore, Gemini Live Duplex 1, Anthropic-Jobdaten",
+   "desc": "US-Staaten fordern gerichtliche Sicherheitsaufsicht für Frontier-KI, Google bringt ein Vollduplex-Sprachmodell, Anthropic misst die stille Wirkung von KI.",
+   "body": [
+    {
+     "h": "Vier US-Bundesstaaten ziehen gegen führende KI-Labore vor Gericht"
+    },
+    {
+     "p": "Die Generalstaatsanwälte von Rhode Island, Kentucky, New Mexico und New Hampshire haben am 16. Dezember gemeinsam vor einem Bundesgericht in Rhode Island Klage eingereicht. Beklagt sind unter anderem OpenAI, Anthropic, Google, Meta und SpaceX sowie chinesische Entwickler wie DeepSeek und Alibaba. Geld verlangen die Staaten nicht: Sie wollen gerichtlich bestätigte unabhängige Prüfer, die neue Hochrisikomodelle vor dem Start freigeben, eine Offenlegung von Sicherheitsvorfällen und mindestens 10 % der Rechenleistung für Sicherheitsforschung. Anthropic erklärte, eine starke staatliche Aufsicht sollte gesetzlich vorgeschrieben sein; OpenAI verwies auf frühere Sicherheitszusagen."
+    },
+    {
+     "h": "Gemini Live Duplex 1 spricht und hört gleichzeitig"
+    },
+    {
+     "p": "Google hat Gemini Live Duplex 1 in der Gemini API veröffentlicht – ein Modell, das während des Sprechens weiter Audio hört und Kamera- oder Bildschirmbilder auswertet, statt auf feste Gesprächsrunden zu warten. Es kommt mit Unterbrechungen zurecht, und ein Reasoning-Modell im Hintergrund ruft parallel Tools und die Google-Suche auf. Laut Googles Dokumentation ist es für Englisch optimiert und kostet in den bezahlten Stufen 0,09 US-Dollar pro Audiominute. Für mehr als 70 Sprachen empfiehlt Google das Schwestermodell Gemini Live 1."
+    },
+    {
+     "h": "Anthropic: Die wirtschaftlichen Effekte von KI liegen noch unter der Oberfläche"
+    },
+    {
+     "p": "Der am 15. Dezember veröffentlichte Anthropic Economic Index vergleicht US-Branchen danach, wie stark sie KI ausgesetzt sind. In besonders betroffenen Branchen liegt die Arbeitsproduktivität mehr als 20 % über dem Niveau von Ende 2022, in den übrigen nur rund 3 % – wobei die Autoren betonen, dass KI wohl nicht die einzige Ursache ist. Sie schätzen, dass KI seit 2025 jährlich 0,3 bis 1 Prozentpunkt zum US-Produktivitätswachstum beigetragen hat, ohne sichtbaren Anstieg der Arbeitslosigkeit unter betroffenen Beschäftigten."
+    },
+    {
+     "h": "Was das für Unternehmen bedeutet"
+    },
+    {
+     "p": "Unabhängige Tests und Meldungen von Vorfällen könnten bei KI-Anbietern bald zum Standard werden – fragen Sie Ihre Lieferanten also schon jetzt, wie sie Modelle prüfen und Fehler melden. Echtzeit-Sprachmodelle lassen Telefon- und Videoassistenten natürlicher wirken, doch laut Google ist Duplex 1 nicht für den Dauerbetrieb gedacht; beginnen Sie daher mit beaufsichtigten Szenarien. Die Produktivitätsdaten zeigen, dass Gewinne schrittweise kommen: Wählen Sie einen messbaren Prozess, erfassen Sie Zeitersparnis und Fehlerquote und weiten Sie erst aus, wenn die Zahlen stimmen. VA Corporation verfolgt beim Bau von KI-Agenten denselben schrittweisen Ansatz."
+    }
+   ]
+  },
+  "es": {
+   "title": "Resumen IA: cuatro estados demandan a laboratorios de IA, Gemini Live Duplex 1, Anthropic",
+   "desc": "Estados de EE. UU. piden control judicial de la IA avanzada, Google lanza voz full-duplex y Anthropic mide el impacto económico de la IA.",
+   "body": [
+    {
+     "h": "Cuatro estados de EE. UU. llevan a los grandes laboratorios de IA a un tribunal federal"
+    },
+    {
+     "p": "Los fiscales generales de Rhode Island, Kentucky, Nuevo México y New Hampshire presentaron el 16 de diciembre una demanda conjunta ante un tribunal federal de Rhode Island. Entre los demandados figuran OpenAI, Anthropic, Google, Meta y SpaceX, además de desarrolladores chinos como DeepSeek y Alibaba. Los estados no reclaman dinero: piden supervisores independientes aprobados por el tribunal que autoricen los nuevos modelos de alto riesgo antes de su lanzamiento, la divulgación de incidentes de seguridad y que al menos el 10 % de la capacidad de cómputo se dedique a la seguridad. Anthropic afirmó que una supervisión gubernamental sólida debería ser obligatoria por ley; OpenAI se remitió a sus compromisos de seguridad anteriores."
+    },
+    {
+     "h": "Gemini Live Duplex 1 habla y escucha a la vez"
+    },
+    {
+     "p": "Google ha lanzado Gemini Live Duplex 1 en la Gemini API, un modelo que sigue oyendo el audio y analizando imágenes de la cámara o de la pantalla mientras habla, sin esperar turnos rígidos. Gestiona las interrupciones y, en segundo plano, un modelo de razonamiento llama a herramientas y a la Búsqueda de Google en paralelo. Según la documentación de Google, está optimizado para inglés y cuesta 0,09 dólares por minuto de audio en los niveles de pago. Para más de 70 idiomas, Google recomienda el modelo hermano Gemini Live 1."
+    },
+    {
+     "h": "Anthropic: los efectos económicos de la IA siguen bajo la superficie"
+    },
+    {
+     "p": "El Anthropic Economic Index de diciembre, publicado el 15 de diciembre, compara los sectores de EE. UU. según su exposición a la IA. La productividad laboral en los sectores más expuestos supera en más de un 20 % el nivel de finales de 2022, frente a cerca de un 3 % en el resto, aunque los autores subrayan que la IA probablemente no es la única causa. Calculan que la IA ha sumado entre 0,3 y 1 punto porcentual al año al crecimiento de la productividad de EE. UU. desde 2025, sin un aumento visible del desempleo entre los trabajadores expuestos."
+    },
+    {
+     "h": "Qué significa para las empresas"
+    },
+    {
+     "p": "Las pruebas independientes y la notificación de incidentes podrían convertirse en algo habitual para los proveedores de IA, así que conviene preguntar ya a los suyos cómo evalúan los modelos y comunican los fallos. Los modelos de voz en tiempo real hacen que los asistentes telefónicos y de vídeo resulten más naturales, pero Google indica que Duplex 1 no está pensado para un uso permanente, por lo que es mejor empezar con escenarios supervisados. Los datos de productividad muestran que las mejoras llegan poco a poco: elija un proceso medible, registre el tiempo ahorrado y la tasa de errores, y amplíe solo cuando las cifras lo respalden. VA Corporation sigue ese mismo enfoque gradual al crear agentes de IA."
+    }
+   ]
+  },
+  "it": {
+   "title": "Digest IA: quattro stati fanno causa ai laboratori, Gemini Live Duplex 1, dati Anthropic",
+   "desc": "Stati USA chiedono controlli giudiziari sull'IA di frontiera, Google lancia un modello vocale full-duplex, Anthropic misura l'effetto economico.",
+   "body": [
+    {
+     "h": "Quattro stati USA portano i grandi laboratori di IA in tribunale federale"
+    },
+    {
+     "p": "I procuratori generali di Rhode Island, Kentucky, New Mexico e New Hampshire hanno depositato il 16 dicembre una causa congiunta presso un tribunale federale del Rhode Island. Tra i convenuti ci sono OpenAI, Anthropic, Google, Meta e SpaceX, oltre a sviluppatori cinesi come DeepSeek e Alibaba. Gli stati non chiedono denaro: vogliono supervisori indipendenti approvati dal tribunale che autorizzino i nuovi modelli ad alto rischio prima del rilascio, la divulgazione degli incidenti di sicurezza e almeno il 10% della potenza di calcolo destinato alla sicurezza. Anthropic ha dichiarato che una forte supervisione pubblica dovrebbe essere imposta per legge; OpenAI ha richiamato i propri impegni di sicurezza precedenti."
+    },
+    {
+     "h": "Gemini Live Duplex 1 parla e ascolta allo stesso tempo"
+    },
+    {
+     "p": "Google ha rilasciato Gemini Live Duplex 1 nella Gemini API: un modello che continua ad ascoltare l'audio e a osservare i fotogrammi della fotocamera o dello schermo mentre parla, senza attendere turni rigidi. Gestisce le interruzioni, mentre un modello di ragionamento in background richiama in parallelo strumenti e la Ricerca Google. Secondo la documentazione di Google, è ottimizzato per l'inglese e costa 0,09 dollari al minuto di audio nei piani a pagamento. Per oltre 70 lingue Google consiglia il modello gemello Gemini Live 1."
+    },
+    {
+     "h": "Anthropic: gli effetti economici dell'IA restano sotto la superficie"
+    },
+    {
+     "p": "L'Anthropic Economic Index di dicembre, pubblicato il 15 dicembre, confronta i settori statunitensi in base all'esposizione all'IA. Nei settori più esposti la produttività del lavoro supera di oltre il 20% il livello di fine 2022, contro circa il 3% negli altri, anche se gli autori sottolineano che l'IA probabilmente non è l'unica causa. Stimano che dal 2025 l'IA abbia aggiunto da 0,3 a 1 punto percentuale all'anno alla crescita della produttività negli Stati Uniti, senza un aumento visibile della disoccupazione tra i lavoratori esposti."
+    },
+    {
+     "h": "Cosa significa per le aziende"
+    },
+    {
+     "p": "Test indipendenti e segnalazione degli incidenti potrebbero diventare requisiti normali per i fornitori di IA: conviene chiedere già oggi ai propri fornitori come valutano i modelli e comunicano i problemi. I modelli vocali in tempo reale rendono più naturali gli assistenti telefonici e video, ma Google precisa che Duplex 1 non è pensato per un uso continuo, quindi è meglio partire da scenari supervisionati. I dati sulla produttività mostrano che i benefici arrivano gradualmente: scegliete un processo misurabile, monitorate tempo risparmiato e tasso di errore ed estendete solo quando i numeri reggono. VA Corporation adotta lo stesso approccio graduale nella creazione di agenti IA."
+    }
+   ]
+  },
+  "fr": {
+   "title": "Digest IA : quatre États attaquent les labos d'IA, Gemini Live Duplex 1, Anthropic",
+   "desc": "Des États veulent un contrôle judiciaire de l'IA de pointe, Google lance un modèle vocal full-duplex, Anthropic mesure l'effet économique de l'IA.",
+   "body": [
+    {
+     "h": "Quatre États américains poursuivent les grands laboratoires d'IA devant la justice fédérale"
+    },
+    {
+     "p": "Les procureurs généraux du Rhode Island, du Kentucky, du Nouveau-Mexique et du New Hampshire ont déposé le 16 décembre une plainte commune devant un tribunal fédéral du Rhode Island. Parmi les défendeurs figurent OpenAI, Anthropic, Google, Meta et SpaceX, ainsi que des développeurs chinois comme DeepSeek et Alibaba. Les États ne réclament pas d'argent : ils demandent des contrôleurs indépendants agréés par le tribunal pour valider les nouveaux modèles à haut risque avant leur sortie, la divulgation des incidents de sécurité et au moins 10 % de la puissance de calcul consacrés à la sécurité. Anthropic estime qu'une forte supervision publique devrait être imposée par la loi ; OpenAI a renvoyé à ses engagements de sécurité antérieurs."
+    },
+    {
+     "h": "Gemini Live Duplex 1 parle et écoute en même temps"
+    },
+    {
+     "p": "Google a publié Gemini Live Duplex 1 dans la Gemini API, un modèle qui continue d'écouter l'audio et d'analyser les images de la caméra ou de l'écran pendant qu'il parle, au lieu d'attendre des tours de parole stricts. Il gère les interruptions, tandis qu'un modèle de raisonnement en arrière-plan appelle en parallèle des outils et la recherche Google. Selon la documentation de Google, il est optimisé pour l'anglais et coûte 0,09 dollar par minute d'audio dans les offres payantes. Pour plus de 70 langues, Google recommande le modèle jumeau Gemini Live 1."
+    },
+    {
+     "h": "Anthropic : les effets économiques de l'IA restent sous la surface"
+    },
+    {
+     "p": "L'Anthropic Economic Index de décembre, publié le 15 décembre, compare les secteurs américains selon leur exposition à l'IA. Dans les secteurs les plus exposés, la productivité du travail dépasse de plus de 20 % son niveau de fin 2022, contre environ 3 % ailleurs, même si les auteurs soulignent que l'IA n'en est probablement pas la seule cause. Ils estiment que l'IA ajoute depuis 2025 entre 0,3 et 1 point de pourcentage par an à la croissance de la productivité américaine, sans hausse visible du chômage chez les travailleurs exposés."
+    },
+    {
+     "h": "Ce que cela signifie pour les entreprises"
+    },
+    {
+     "p": "Les tests indépendants et le signalement des incidents pourraient devenir la norme pour les fournisseurs d'IA : demandez dès maintenant aux vôtres comment ils évaluent leurs modèles et rendent compte des défaillances. Les modèles vocaux en temps réel rendent les assistants téléphoniques et vidéo plus naturels, mais Google précise que Duplex 1 n'est pas conçu pour un usage permanent ; commencez donc par des scénarios supervisés. Les données de productivité montrent que les gains arrivent progressivement : choisissez un processus mesurable, suivez le temps gagné et le taux d'erreurs, et n'élargissez que lorsque les chiffres tiennent. VA Corporation applique la même démarche progressive pour concevoir des agents IA."
+    }
+   ]
+  },
+  "pl": {
+   "title": "Przegląd AI: cztery stany pozywają laboratoria AI, Gemini Live Duplex 1, dane Anthropic",
+   "desc": "Stany USA chcą sądowego nadzoru nad czołową AI, Google wypuszcza model głosowy full-duplex, a Anthropic mierzy cichy wpływ AI na gospodarkę.",
+   "body": [
+    {
+     "h": "Cztery stany USA pozywają czołowe laboratoria AI przed sądem federalnym"
+    },
+    {
+     "p": "Prokuratorzy generalni Rhode Island, Kentucky, Nowego Meksyku i New Hampshire złożyli 16 grudnia wspólny pozew w sądzie federalnym w Rhode Island. Wśród pozwanych są OpenAI, Anthropic, Google, Meta i SpaceX, a także chińscy twórcy modeli, m.in. DeepSeek i Alibaba. Stany nie domagają się pieniędzy: chcą niezależnych, zatwierdzonych przez sąd nadzorców, którzy dopuszczaliby nowe modele wysokiego ryzyka przed premierą, ujawniania incydentów bezpieczeństwa i przeznaczenia co najmniej 10% mocy obliczeniowej na badania nad bezpieczeństwem. Anthropic stwierdził, że silny nadzór państwa powinien wynikać z prawa; OpenAI odesłał do swoich wcześniejszych zobowiązań."
+    },
+    {
+     "h": "Gemini Live Duplex 1 mówi i słucha jednocześnie"
+    },
+    {
+     "p": "Google udostępnił w Gemini API model Gemini Live Duplex 1, który podczas mówienia nadal słucha dźwięku i analizuje obraz z kamery lub ekranu, zamiast czekać na sztywne kolejki wypowiedzi. Radzi sobie z przerywaniem, a działający w tle model rozumujący równolegle wywołuje narzędzia i wyszukiwarkę Google. Według dokumentacji Google model jest zoptymalizowany pod angielski i w płatnych planach kosztuje 0,09 USD za minutę audio. Dla ponad 70 języków Google poleca siostrzany model Gemini Live 1."
+    },
+    {
+     "h": "Anthropic: ekonomiczne skutki AI wciąż są pod powierzchnią"
+    },
+    {
+     "p": "Grudniowy Anthropic Economic Index, opublikowany 15 grudnia, porównuje branże w USA pod kątem ekspozycji na AI. W najbardziej narażonych branżach wydajność pracy jest o ponad 20% wyższa niż pod koniec 2022 roku, wobec około 3% w pozostałych, choć autorzy podkreślają, że AI raczej nie jest jedyną przyczyną. Szacują, że od 2025 roku AI dodaje od 0,3 do 1 punktu procentowego rocznie do wzrostu wydajności w USA, bez widocznego wzrostu bezrobocia wśród narażonych pracowników."
+    },
+    {
+     "h": "Co to oznacza dla biznesu"
+    },
+    {
+     "p": "Niezależne testy i raportowanie incydentów mogą stać się standardem dla dostawców AI, dlatego warto już teraz pytać swoich dostawców, jak oceniają modele i zgłaszają awarie. Modele głosowe czasu rzeczywistego sprawiają, że asystenci telefoniczni i wideo brzmią naturalniej, ale Google zaznacza, że Duplex 1 nie jest przeznaczony do pracy bez przerwy, więc lepiej zacząć od nadzorowanych scenariuszy. Dane o wydajności pokazują, że korzyści przychodzą stopniowo: wybierz jeden mierzalny proces, śledź zaoszczędzony czas i odsetek błędów, a rozszerzaj wdrożenie dopiero wtedy, gdy liczby się potwierdzą. VA Corporation stosuje to samo stopniowe podejście przy budowie agentów AI."
+    }
+   ]
+  },
+  "uk": {
+   "title": "AI-дайджест: чотири штати судяться з AI-лабораторіями, Gemini Live Duplex 1, дані Anthropic",
+   "desc": "Штати США вимагають судового нагляду за передовим AI, Google випускає повнодуплексну голосову модель, а Anthropic вимірює тихий економічний вплив AI.",
+   "body": [
+    {
+     "h": "Чотири штати США подали до федерального суду на провідні AI-лабораторії"
+    },
+    {
+     "p": "Генеральні прокурори Род-Айленда, Кентуккі, Нью-Мексико та Нью-Гемпширу 16 грудня подали спільний позов до федерального суду в Род-Айленді. Серед відповідачів — OpenAI, Anthropic, Google, Meta і SpaceX, а також китайські розробники, зокрема DeepSeek та Alibaba. Грошей штати не вимагають: вони хочуть, щоб незалежні наглядачі, схвалені судом, допускали нові високоризикові моделі до релізу, щоб компанії розкривали інциденти безпеки та виділяли щонайменше 10% обчислювальних потужностей на безпеку. В Anthropic заявили, що сильний державний нагляд має бути закріплений законом; OpenAI послалася на свої попередні зобов'язання."
+    },
+    {
+     "h": "Gemini Live Duplex 1 говорить і слухає водночас"
+    },
+    {
+     "p": "Google випустила в Gemini API модель Gemini Live Duplex 1, яка під час мовлення продовжує слухати звук і аналізувати кадри з камери чи екрана, а не чекає на чергу в розмові. Вона справляється з перебиваннями, а фонова модель міркувань паралельно викликає інструменти та пошук Google. За документацією Google, модель оптимізована для англійської і коштує 0,09 долара за хвилину аудіо на платних тарифах. Для понад 70 мов Google радить споріднену модель Gemini Live 1."
+    },
+    {
+     "h": "Anthropic: економічний ефект AI поки що прихований"
+    },
+    {
+     "p": "Грудневий Anthropic Economic Index, опублікований 15 грудня, порівнює галузі США за рівнем впливу AI. У найбільш залучених галузях продуктивність праці більш ніж на 20% вища за рівень кінця 2022 року, тоді як в інших — лише приблизно на 3%, хоча автори наголошують, що AI, імовірно, не єдина причина. За їхньою оцінкою, з 2025 року AI додає від 0,3 до 1 відсоткового пункту на рік до зростання продуктивності в США, без помітного зростання безробіття серед відповідних працівників."
+    },
+    {
+     "h": "Що це означає для бізнесу"
+    },
+    {
+     "p": "Незалежне тестування та звітування про інциденти можуть стати звичною вимогою до постачальників AI, тож варто вже зараз запитати своїх постачальників, як вони перевіряють моделі й повідомляють про збої. Голосові моделі реального часу роблять телефонних і відеоасистентів природнішими, але Google зазначає, що Duplex 1 не призначена для постійної роботи, тому краще почати з контрольованих сценаріїв. Дані про продуктивність показують, що вигода приходить поступово: оберіть один вимірюваний процес, відстежуйте зекономлений час і частку помилок і розширюйте впровадження лише тоді, коли цифри це підтверджують. VA Corporation дотримується такого ж поетапного підходу під час створення AI-агентів."
+    }
+   ]
+  },
+  "ru": {
+   "title": "ИИ-дайджест: четыре штата судятся с ИИ-лабораториями, Gemini Live Duplex 1, данные Anthropic",
+   "desc": "Штаты США требуют судебного надзора за передовым ИИ, Google выпускает полнодуплексную голосовую модель, а Anthropic измеряет тихий экономический эффект ИИ.",
+   "body": [
+    {
+     "h": "Четыре штата США подали в федеральный суд на ведущие ИИ-лаборатории"
+    },
+    {
+     "p": "Генеральные прокуроры Род-Айленда, Кентукки, Нью-Мексико и Нью-Гэмпшира 16 декабря подали совместный иск в федеральный суд в Род-Айленде. Среди ответчиков — OpenAI, Anthropic, Google, Meta и SpaceX, а также китайские разработчики, в том числе DeepSeek и Alibaba. Денег штаты не требуют: они хотят, чтобы независимые наблюдатели, одобренные судом, допускали новые модели высокого риска к выпуску, чтобы компании раскрывали инциденты безопасности и отдавали не менее 10% вычислительных мощностей на исследования безопасности. В Anthropic заявили, что сильный государственный надзор должен быть закреплён законом; OpenAI сослалась на свои прежние обязательства."
+    },
+    {
+     "h": "Gemini Live Duplex 1 говорит и слушает одновременно"
+    },
+    {
+     "p": "Google выпустила в Gemini API модель Gemini Live Duplex 1, которая во время речи продолжает слушать звук и анализировать кадры с камеры или экрана, а не ждёт своей очереди в разговоре. Она справляется с перебиваниями, а фоновая модель рассуждений параллельно вызывает инструменты и поиск Google. Согласно документации Google, модель оптимизирована для английского и стоит 0,09 доллара за минуту аудио на платных тарифах. Для более чем 70 языков Google рекомендует родственную модель Gemini Live 1."
+    },
+    {
+     "h": "Anthropic: экономический эффект ИИ пока скрыт от глаз"
+    },
+    {
+     "p": "Декабрьский Anthropic Economic Index, опубликованный 15 декабря, сравнивает отрасли США по степени влияния ИИ. В наиболее затронутых отраслях производительность труда более чем на 20% выше уровня конца 2022 года, тогда как в остальных — примерно на 3%, хотя авторы подчёркивают, что ИИ, вероятно, не единственная причина. По их оценке, с 2025 года ИИ добавляет от 0,3 до 1 процентного пункта в год к росту производительности в США, при этом заметного роста безработицы среди затронутых работников нет."
+    },
+    {
+     "h": "Что это значит для бизнеса"
+    },
+    {
+     "p": "Независимое тестирование и отчёты об инцидентах могут стать обычным требованием к поставщикам ИИ, поэтому стоит уже сейчас спросить своих поставщиков, как они проверяют модели и сообщают о сбоях. Голосовые модели реального времени делают телефонных и видеоассистентов естественнее, но Google отмечает, что Duplex 1 не предназначена для круглосуточной работы, так что начинать лучше с контролируемых сценариев. Данные о производительности показывают, что выгода приходит постепенно: выберите один измеримый процесс, отслеживайте сэкономленное время и долю ошибок и расширяйте внедрение, только когда цифры подтверждают результат. VA Corporation придерживается такого же поэтапного подхода при создании ИИ-агентов."
+    }
+   ]
+  },
+  "be": {
+   "title": "AI-дайджэст: чатыры штаты судзяцца з AI-лабараторыямі, Gemini Live Duplex 1, даныя Anthropic",
+   "desc": "Штаты ЗША патрабуюць судовага нагляду за перадавым AI, Google выпускае поўнадуплексную галасавую мадэль, а Anthropic вымярае ціхі эканамічны ўплыў AI.",
+   "body": [
+    {
+     "h": "Чатыры штаты ЗША падалі ў федэральны суд на вядучыя AI-лабараторыі"
+    },
+    {
+     "p": "Генеральныя пракуроры Род-Айленда, Кентукі, Нью-Мексіка і Нью-Гэмпшыра 16 снежня падалі сумесны пазоў у федэральны суд у Род-Айлендзе. Сярод адказчыкаў — OpenAI, Anthropic, Google, Meta і SpaceX, а таксама кітайскія распрацоўшчыкі, у тым ліку DeepSeek і Alibaba. Грошай штаты не патрабуюць: яны хочуць, каб незалежныя назіральнікі, ухваленыя судом, дапускалі новыя мадэлі высокай рызыкі да выпуску, каб кампаніі раскрывалі інцыдэнты бяспекі і аддавалі не менш за 10% вылічальных магутнасцей на бяспеку. У Anthropic заявілі, што моцны дзяржаўны нагляд павінен быць замацаваны законам; OpenAI спаслалася на свае ранейшыя абавязацельствы."
+    },
+    {
+     "h": "Gemini Live Duplex 1 гаворыць і слухае адначасова"
+    },
+    {
+     "p": "Google выпусціла ў Gemini API мадэль Gemini Live Duplex 1, якая падчас маўлення працягвае слухаць гук і аналізаваць кадры з камеры ці экрана, а не чакае сваёй чаргі ў размове. Яна спраўляецца з перабіваннямі, а фонавая мадэль разважанняў паралельна выклікае інструменты і пошук Google. Паводле дакументацыі Google, мадэль аптымізавана для англійскай і каштуе 0,09 долара за хвіліну аўдыя на платных тарыфах. Для больш чым 70 моў Google раіць роднасную мадэль Gemini Live 1."
+    },
+    {
+     "h": "Anthropic: эканамічны эфект AI пакуль схаваны"
+    },
+    {
+     "p": "Снежаньскі Anthropic Economic Index, апублікаваны 15 снежня, параўноўвае галіны ЗША паводле ступені ўплыву AI. У найбольш закранутых галінах прадукцыйнасць працы больш чым на 20% вышэйшая за ўзровень канца 2022 года, тады як у астатніх — прыкладна на 3%, хоць аўтары падкрэсліваюць, што AI, верагодна, не адзіная прычына. Паводле іх ацэнкі, з 2025 года AI дадае ад 0,3 да 1 працэнтнага пункта ў год да росту прадукцыйнасці ў ЗША без прыкметнага росту беспрацоўя сярод закранутых работнікаў."
+    },
+    {
+     "h": "Што гэта азначае для бізнесу"
+    },
+    {
+     "p": "Незалежнае тэсціраванне і справаздачы пра інцыдэнты могуць стаць звычайным патрабаваннем да пастаўшчыкоў AI, таму варта ўжо цяпер спытаць сваіх пастаўшчыкоў, як яны правяраюць мадэлі і паведамляюць пра збоі. Галасавыя мадэлі рэальнага часу робяць тэлефонных і відэаасістэнтаў больш натуральнымі, але Google адзначае, што Duplex 1 не прызначана для бесперапыннай працы, таму пачынаць лепш з кантраляваных сцэнарыяў. Даныя пра прадукцыйнасць паказваюць, што выгада прыходзіць паступова: абярыце адзін вымяральны працэс, адсочвайце зэканомлены час і долю памылак і пашырайце ўкараненне, толькі калі лічбы гэта пацвярджаюць. VA Corporation прытрымліваецца такога ж паэтапнага падыходу пры стварэнні AI-агентаў."
+    }
+   ]
+  },
+  "ka": {
+   "title": "AI დაიჯესტი: ოთხი შტატი AI ლაბორატორიებს უჩივის, Gemini Live Duplex 1, Anthropic",
+   "desc": "აშშ-ის შტატები მოწინავე AI-ზე სასამართლო ზედამხედველობას ითხოვენ, Google სრულდუპლექსურ ხმოვან მოდელს უშვებს, Anthropic კი AI-ის ფარულ ეკონომიკურ გავლენას ზომავს.",
+   "body": [
+    {
+     "h": "აშშ-ის ოთხმა შტატმა წამყვან AI ლაბორატორიებს ფედერალურ სასამართლოში უჩივლა"
+    },
+    {
+     "p": "როდ-აილენდის, კენტუკის, ნიუ-მექსიკოსა და ნიუ-ჰემპშირის გენერალურმა პროკურორებმა 16 დეკემბერს როდ-აილენდის ფედერალურ სასამართლოში ერთობლივი სარჩელი შეიტანეს. მოპასუხეებს შორის არიან OpenAI, Anthropic, Google, Meta და SpaceX, ასევე ჩინელი დეველოპერები, მათ შორის DeepSeek და Alibaba. შტატები ფულს არ ითხოვენ: მათ სურთ, რომ სასამართლოს მიერ დამტკიცებულმა დამოუკიდებელმა ზედამხედველებმა ახალი მაღალი რისკის მოდელები გამოშვებამდე შეამოწმონ, კომპანიებმა უსაფრთხოების ინციდენტები გაასაჯაროონ და გამოთვლითი სიმძლავრის სულ მცირე 10% უსაფრთხოებას დაუთმონ. Anthropic-ში განაცხადეს, რომ ძლიერი სახელმწიფო ზედამხედველობა კანონით უნდა იყოს სავალდებულო; OpenAI-მ თავის ადრინდელ ვალდებულებებზე მიუთითა."
+    },
+    {
+     "h": "Gemini Live Duplex 1 ერთდროულად ლაპარაკობს და უსმენს"
+    },
+    {
+     "p": "Google-მა Gemini API-ში გამოუშვა Gemini Live Duplex 1 — მოდელი, რომელიც ლაპარაკის დროსაც აგრძელებს ხმის მოსმენას და კამერის ან ეკრანის კადრების ანალიზს და საუბარში რიგს არ ელოდება. ის შეწყვეტინებასაც უმკლავდება, ფონურ რეჟიმში კი მსჯელობის მოდელი პარალელურად იძახებს ინსტრუმენტებსა და Google-ის ძიებას. Google-ის დოკუმენტაციის მიხედვით, მოდელი ინგლისურისთვისაა ოპტიმიზებული და ფასიან ტარიფებზე აუდიოს ერთი წუთი 0,09 დოლარი ღირს. 70-ზე მეტი ენისთვის Google მონათესავე მოდელს, Gemini Live 1-ს გვირჩევს."
+    },
+    {
+     "h": "Anthropic: AI-ის ეკონომიკური ეფექტი ჯერ კიდევ ზედაპირქვეშაა"
+    },
+    {
+     "p": "15 დეკემბერს გამოქვეყნებული Anthropic Economic Index აშშ-ის დარგებს AI-ის გავლენის ხარისხის მიხედვით ადარებს. ყველაზე მეტად გავლენის ქვეშ მყოფ დარგებში შრომის პროდუქტიულობა 2022 წლის ბოლოს დონეს 20%-ზე მეტით აღემატება, დანარჩენებში კი დაახლოებით 3%-ით, თუმცა ავტორები ხაზს უსვამენ, რომ AI, სავარაუდოდ, ერთადერთი მიზეზი არ არის. მათი შეფასებით, 2025 წლიდან AI აშშ-ის პროდუქტიულობის ზრდას წელიწადში 0,3-დან 1 პროცენტულ პუნქტამდე მატებს, ხოლო შესაბამის მუშაკებში უმუშევრობის შესამჩნევი ზრდა არ ფიქსირდება."
+    },
+    {
+     "h": "რას ნიშნავს ეს ბიზნესისთვის"
+    },
+    {
+     "p": "დამოუკიდებელი ტესტირება და ინციდენტების შესახებ ანგარიშგება შეიძლება AI მომწოდებლებისთვის ჩვეულებრივ მოთხოვნად იქცეს, ამიტომ ღირს უკვე ახლა ჰკითხოთ თქვენს მომწოდებლებს, როგორ ამოწმებენ მოდელებს და როგორ აცნობებენ შეფერხებებს. რეალურ დროში მომუშავე ხმოვანი მოდელები სატელეფონო და ვიდეოასისტენტებს უფრო ბუნებრივს ხდის, თუმცა Google აღნიშნავს, რომ Duplex 1 უწყვეტი მუშაობისთვის არ არის განკუთვნილი, ამიტომ ჯობს კონტროლირებადი სცენარებით დაიწყოთ. პროდუქტიულობის მონაცემები აჩვენებს, რომ სარგებელი თანდათან მოდის: აირჩიეთ ერთი გაზომვადი პროცესი, თვალი ადევნეთ დაზოგილ დროსა და შეცდომების წილს და დანერგვა მხოლოდ მაშინ გააფართოვეთ, როცა ციფრები ამას ადასტურებს. VA Corporation AI აგენტების შექმნისას იმავე ეტაპობრივ მიდგომას იყენებს."
+    }
+   ]
+  },
+  "hy": {
+   "title": "AI ամփոփում. 4 նահանգ ընդդեմ AI լաբորատորիաների, Gemini Live Duplex 1, Anthropic",
+   "desc": "ԱՄՆ նահանգները պահանջում են առաջատար AI-ի դատական վերահսկողություն, Google-ը թողարկում է լրիվ դուպլեքս ձայնային մոդել, Anthropic-ը չափում է AI-ի լուռ տնտեսական ազդեցությունը։",
+   "body": [
+    {
+     "h": "ԱՄՆ չորս նահանգ առաջատար AI լաբորատորիաներին դատի է տվել դաշնային դատարանում"
+    },
+    {
+     "p": "Ռոդ Այլենդի, Կենտուկիի, Նյու Մեքսիկոյի և Նյու Հեմփշիրի գլխավոր դատախազները դեկտեմբերի 16-ին Ռոդ Այլենդի դաշնային դատարան են ներկայացրել համատեղ հայց։ Պատասխանողների թվում են OpenAI-ը, Anthropic-ը, Google-ը, Meta-ն և SpaceX-ը, ինչպես նաև չինական մշակողներ, այդ թվում՝ DeepSeek-ը և Alibaba-ն։ Նահանգները գումար չեն պահանջում. նրանք ուզում են, որ դատարանի կողմից հաստատված անկախ վերահսկիչները նոր բարձր ռիսկի մոդելները թողարկումից առաջ ստուգեն, ընկերությունները բացահայտեն անվտանգության միջադեպերը և հաշվողական հզորության առնվազն 10%-ը հատկացնեն անվտանգությանը։ Anthropic-ը հայտարարել է, որ պետական ուժեղ վերահսկողությունը պետք է օրենքով պարտադիր լինի, իսկ OpenAI-ը հղում է կատարել իր նախկին պարտավորություններին։"
+    },
+    {
+     "h": "Gemini Live Duplex 1-ը միաժամանակ խոսում է և լսում"
+    },
+    {
+     "p": "Google-ը Gemini API-ում թողարկել է Gemini Live Duplex 1-ը՝ մոդել, որը խոսելու ընթացքում շարունակում է լսել ձայնը և վերլուծել տեսախցիկի կամ էկրանի կադրերը՝ առանց զրույցում իր հերթին սպասելու։ Այն հաղթահարում է ընդհատումները, իսկ ֆոնային դատողության մոդելը զուգահեռ կանչում է գործիքներ և Google-ի որոնումը։ Google-ի փաստաթղթերի համաձայն՝ մոդելը օպտիմալացված է անգլերենի համար, և վճարովի սակագներով աուդիոյի մեկ րոպեն արժե 0,09 դոլար։ 70-ից ավելի լեզուների համար Google-ը խորհուրդ է տալիս ազգակից Gemini Live 1 մոդելը։"
+    },
+    {
+     "h": "Anthropic. AI-ի տնտեսական ազդեցությունը դեռ թաքնված է"
+    },
+    {
+     "p": "Դեկտեմբերի 15-ին հրապարակված Anthropic Economic Index-ը համեմատում է ԱՄՆ ոլորտները՝ ըստ AI-ի ազդեցության աստիճանի։ Ամենաշատ ազդեցության ենթարկված ոլորտներում աշխատանքի արտադրողականությունը 20%-ից ավելի բարձր է 2022 թվականի վերջի մակարդակից, մինչդեռ մյուսներում՝ մոտ 3%-ով, թեև հեղինակներն ընդգծում են, որ AI-ը, հավանաբար, միակ պատճառը չէ։ Նրանց գնահատմամբ՝ 2025 թվականից ի վեր AI-ը տարեկան 0,3-ից 1 տոկոսային կետ է ավելացնում ԱՄՆ արտադրողականության աճին, առանց համապատասխան աշխատողների շրջանում գործազրկության նկատելի աճի։"
+    },
+    {
+     "h": "Ինչ է սա նշանակում բիզնեսի համար"
+    },
+    {
+     "p": "Անկախ թեստավորումը և միջադեպերի մասին հաշվետվությունը կարող են դառնալ AI մատակարարների սովորական պահանջ, ուստի արժե արդեն հիմա հարցնել ձեր մատակարարներին, թե ինչպես են նրանք ստուգում մոդելները և հաղորդում խափանումների մասին։ Իրական ժամանակի ձայնային մոդելները հեռախոսային և տեսաօգնականներին ավելի բնական են դարձնում, բայց Google-ը նշում է, որ Duplex 1-ը նախատեսված չէ անընդհատ աշխատանքի համար, ուստի ավելի լավ է սկսել վերահսկվող սցենարներից։ Արտադրողականության տվյալները ցույց են տալիս, որ օգուտը գալիս է աստիճանաբար. ընտրեք մեկ չափելի գործընթաց, հետևեք խնայված ժամանակին և սխալների մասնաբաժնին և ընդլայնեք ներդրումը միայն այն ժամանակ, երբ թվերը դա հաստատեն։ VA Corporation-ը AI գործակալներ ստեղծելիս կիրառում է նույն փուլային մոտեցումը։"
+    }
+   ]
+  }
+ },
+ "links": {
+  "Gemini Live Duplex 1": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+  "Gemini Live 1": "https://aistudio.google.com/docs/live-api/duplex",
+  "Gemini API": "https://aistudio.google.com/docs/live-api/duplex",
+  "Anthropic Economic Index": "https://www.anthropic.com/research/economic-index-december-2026-report"
+ }
+}
