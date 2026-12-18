@@ -5,7 +5,7 @@
 (function () {
   var CFG = {
     metaPixel: '1173640052020235',      // Meta (Facebook/Instagram) Pixel ID, e.g. '123456789012345'
-    googleTag: ''       // Google Ads / GA4 tag ID, e.g. 'AW-123456789' or 'G-XXXXXXX'
+    googleTag: 'G-840KNQ92BN'     // Google Ads / GA4 tag ID, e.g. 'AW-123456789' or 'G-XXXXXXX'
   };
   if (!CFG.metaPixel && !CFG.googleTag) return;
 
@@ -29,6 +29,10 @@
       document.head.appendChild(s);
       window.dataLayer = window.dataLayer || []; window.gtag = function () { dataLayer.push(arguments); };
       gtag('js', new Date()); gtag('config', CFG.googleTag);
+      document.addEventListener('click', function (ev) {
+        var a = ev.target.closest && ev.target.closest('a[href*="wa.me"],a[href*="t.me"]');
+        if (a) gtag('event', 'generate_lead', { method: a.href.indexOf('wa.me') > -1 ? 'whatsapp' : 'telegram', link_url: a.href });
+      });
     }
   }
 
