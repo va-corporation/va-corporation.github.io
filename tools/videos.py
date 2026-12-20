@@ -3,7 +3,7 @@
 Entry: {"id", "date": "YYYY-MM-DD", "lang", "title", "description", "video": mp4 URL, "cover": jpg URL or "", "duration": seconds}
 The reel task prepends a new entry after each published reel and runs tools/build.py.
 """
-import json, os
+import json, os, datetime
 import news
 
 e = news.e
@@ -69,12 +69,27 @@ def home_block(vids, l):
 
 
 def phone(vids):
-    """Newest reel in the AI video agent phone mock-up."""
-    if not vids:
-        return ""
-    v = vids[0]
-    poster = f' poster="{e(v["cover"])}"' if v.get("cover") else ""
-    return f'<video src="{e(v["video"])}"{poster} muted loop playsinline autoplay preload="metadata" aria-label="{e(v["title"])}"></video>'
+    """Home-page phone mock-up: pinned reel from videos/phone.json inside its date window
+    (checked again in the browser, so it switches off on time without a rebuild), else the newest reel."""
+    def vtag(v, hidden=False):
+        poster = f' poster="{e(v["cover"])}"' if v.get("cover") else ""
+        hid = ' hidden' if hidden else ''
+        return f'<video{hid} src="{e(v["video"])}"{poster} muted loop playsinline autoplay preload="metadata" aria-label="{e(v["title"])}"></video>'
+    base = vtag(vids[0]) if vids else ""
+    try:
+        pin = json.load(open("videos/phone.json", encoding="utf-8"))
+    except (OSError, ValueError):
+        return base
+    today = datetime.date.today().isoformat()
+    if not (pin["from"] <= today <= pin["until"]):
+        return base
+    pinned = (f'<a class="vpin" href="{e(pin["href"])}" target="_blank" rel="noopener" aria-label="{e(pin["title"])} — TikTok">'
+              + vtag(pin) + '<span class="vtt">TikTok ↗</span></a>')
+    fallback = vtag(vids[0], True) if vids else ""
+    js = ('<script>(function(){var d=new Date().toLocaleDateString("sv-SE",{timeZone:"Europe/Vienna"});'
+          f'if(d>"{pin["until"]}"||d<"{pin["from"]}"){{var a=document.querySelector(".vpin"),v=a&&a.parentNode.querySelector("video[hidden]");'
+          'if(a&&v){a.remove();v.hidden=false;var p=v.play();p&&p.catch&&p.catch(function(){})}}})();</script>')
+    return pinned + fallback + js
 
 
 def build_all(langs):
