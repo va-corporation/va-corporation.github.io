@@ -1,0 +1,174 @@
+{
+ "id": "online-shop",
+ "path": "online-shop/",
+ "kind": "landing",
+ "order": 2,
+ "i18n": {
+  "ru": {
+   "title": "Интернет-магазин под ключ — создать интернет-магазин с оплатой картой | VA Corporation",
+   "desc": "Создание интернет-магазина под ключ: каталог, корзина, оплата картой через Stripe, доставка, многоязычность и SEO. Цена после бесплатной консультации.",
+   "h1": "Интернет-магазин под ключ",
+   "lead": "Каталог товаров, корзина, оплата картой и уведомления о заказах — мы создаём интернет-магазин, которым удобно пользоваться с телефона и который находят в Google.",
+   "body": [
+    {
+     "h": "Что вы получаете"
+    },
+    {
+     "p": "Каталог с фильтрами и поиском, карточки товаров с фото и вариантами, корзину, оформление заказа, оплату картой через Stripe, письма покупателю и уведомления вам в Telegram или на почту."
+    },
+    {
+     "h": "Магазин на нескольких языках"
+    },
+    {
+     "p": "Продаёте в Австрии, Германии и других странах? Магазин может работать на русском, немецком, английском и любых других языках, с правильной разметкой для Google в каждой стране."
+    },
+    {
+     "h": "Цена и сроки"
+    },
+    {
+     "p": "Цена зависит от количества товаров, способов оплаты и доставки, поэтому мы называем фиксированную сумму после бесплатной консультации. Срок — от 3 недель."
+    },
+    {
+     "h": "Дополнительно"
+    },
+    {
+     "p": "ИИ-консультант, который отвечает покупателям 24/7, Telegram-бот для заказов, импорт товаров из таблицы, учёт заказов в простом дашборде."
+    }
+   ],
+   "faq": [
+    [
+     "Сколько стоит интернет-магазин?",
+     "Фиксированная цена после бесплатной консультации: она зависит от числа товаров, оплаты и доставки."
+    ],
+    [
+     "Какие способы оплаты можно подключить?",
+     "Оплату картой, Apple Pay и Google Pay через Stripe и другие сервисы по согласованию."
+    ],
+    [
+     "Сколько времени занимает создание?",
+     "От 3 недель в зависимости от объёма."
+    ],
+    [
+     "Цены с НДС?",
+     "Цены указаны без НДС. Точную сумму вы получаете до начала работы, после бесплатной консультации."
+    ],
+    [
+     "Кому принадлежит сайт?",
+     "Вам: сайт, домен и все тексты. Никаких обязательных ежемесячных платежей конструкторам."
+    ]
+   ],
+   "link_label": "Обсудить магазин"
+  },
+  "de": {
+   "title": "Online-Shop erstellen lassen — mit Kartenzahlung & SEO | VA Corporation",
+   "desc": "Online-Shop erstellen lassen: Katalog, Warenkorb, Kartenzahlung über Stripe, Versand, mehrsprachig und SEO-optimiert. Festpreis nach kostenloser Beratung.",
+   "h1": "Online-Shop erstellen lassen",
+   "lead": "Produktkatalog, Warenkorb, Kartenzahlung und Bestellbenachrichtigungen: Wir bauen Ihren Online-Shop mobil optimiert und so, dass er bei Google gefunden wird.",
+   "body": [
+    {
+     "h": "Das bekommen Sie"
+    },
+    {
+     "p": "Katalog mit Filter und Suche, Produktseiten mit Fotos und Varianten, Warenkorb, Checkout, Kartenzahlung über Stripe, Bestätigungs-E-Mails und Benachrichtigungen per Telegram oder E-Mail."
+    },
+    {
+     "h": "Mehrsprachiger Shop"
+    },
+    {
+     "p": "Sie verkaufen in Österreich, Deutschland und darüber hinaus? Ihr Shop kann auf Deutsch, Englisch, Russisch und weiteren Sprachen laufen, mit sauberer Google-Struktur pro Sprache."
+    },
+    {
+     "h": "Preis und Dauer"
+    },
+    {
+     "p": "Der Preis hängt von Sortiment, Zahlungs- und Versandarten ab. Sie erhalten einen Festpreis nach der kostenlosen Beratung. Umsetzung ab 3 Wochen."
+    },
+    {
+     "h": "Optional"
+    },
+    {
+     "p": "KI-Berater, der Kundenfragen rund um die Uhr beantwortet, Telegram-Bot für Bestellungen, Produktimport aus Tabellen und ein einfaches Bestell-Dashboard."
+    }
+   ],
+   "faq": [
+    [
+     "Was kostet ein Online-Shop?",
+     "Festpreis nach kostenloser Beratung, abhängig von Sortiment, Zahlung und Versand."
+    ],
+    [
+     "Welche Zahlungsarten sind möglich?",
+     "Kartenzahlung, Apple Pay und Google Pay über Stripe sowie weitere Anbieter nach Absprache."
+    ],
+    [
+     "Wie lange dauert es?",
+     "Ab 3 Wochen, je nach Umfang."
+    ],
+    [
+     "Sind die Preise inkl. MwSt.?",
+     "Die Preise verstehen sich zzgl. MwSt. Den genauen Betrag erhalten Sie vor Projektstart, nach der kostenlosen Beratung."
+    ],
+    [
+     "Wem gehört die Website?",
+     "Ihnen: Website, Domain und alle Texte. Keine Pflicht-Abos bei Baukasten-Anbietern."
+    ]
+   ],
+   "link_label": "Shop besprechen"
+  },
+  "en": {
+   "title": "Online Shop Development — Card Payments, Multilingual & SEO | VA Corporation",
+   "desc": "Turnkey online shop: catalogue, cart, card payments via Stripe, shipping, multilingual and SEO-ready. Fixed price after a free consultation.",
+   "h1": "Online shop development",
+   "lead": "Product catalogue, cart, card payments and order notifications: we build your online shop mobile-first and ready to be found on Google.",
+   "body": [
+    {
+     "h": "What you get"
+    },
+    {
+     "p": "Catalogue with filters and search, product pages with photos and variants, cart, checkout, card payments via Stripe, confirmation emails and order alerts by Telegram or email."
+    },
+    {
+     "h": "Sell in several languages"
+    },
+    {
+     "p": "Selling across Europe? Your shop can run in English, German, Russian and more, with a clean Google setup for each language."
+    },
+    {
+     "h": "Price and timeline"
+    },
+    {
+     "p": "The price depends on your range, payment and shipping options, so you get a fixed quote after the free consultation. Delivery from 3 weeks."
+    },
+    {
+     "h": "Optional extras"
+    },
+    {
+     "p": "An AI assistant that answers shoppers 24/7, a Telegram ordering bot, product import from spreadsheets and a simple orders dashboard."
+    }
+   ],
+   "faq": [
+    [
+     "How much does an online shop cost?",
+     "A fixed quote after the free consultation, based on products, payments and shipping."
+    ],
+    [
+     "Which payment methods can I offer?",
+     "Cards, Apple Pay and Google Pay via Stripe, and other providers on request."
+    ],
+    [
+     "How long does it take?",
+     "From 3 weeks, depending on scope."
+    ],
+    [
+     "Do prices include VAT?",
+     "Prices are plus VAT. You get the exact amount before work starts, after the free consultation."
+    ],
+    [
+     "Who owns the website?",
+     "You do: the site, the domain and all texts. No mandatory monthly fees to website builders."
+    ]
+   ],
+   "link_label": "Discuss your shop"
+  }
+ },
+ "updated": "2026-12-21"
+}

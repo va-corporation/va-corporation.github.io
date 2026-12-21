@@ -1,0 +1,175 @@
+{
+ "id": "landing-page",
+ "path": "landing-page/",
+ "kind": "landing",
+ "order": 1,
+ "price": 390,
+ "i18n": {
+  "ru": {
+   "title": "Лендинг под ключ от 390 € — заказать лендинг за 5–7 дней | VA Corporation",
+   "desc": "Создание лендинга под ключ: дизайн, тексты, форма заявки, WhatsApp и Telegram, адаптация под телефон и SEO. От 390 €, готово за 5–7 дней.",
+   "h1": "Лендинг под ключ — от 390 €",
+   "lead": "Одна продающая страница под услугу, товар или акцию. Мы делаем лендинг под ключ: структура, тексты, дизайн, форма заявки и кнопки мессенджеров. Через 5–7 дней страница готова принимать клиентов.",
+   "body": [
+    {
+     "h": "Что входит в лендинг"
+    },
+    {
+     "p": "Первый экран с понятным предложением и кнопкой заявки, блоки с выгодами, ценами, этапами работы, вопросами и ответами, контакты. Кнопки WhatsApp и Telegram в один клик, форма заявки, подключение Google Analytics и Search Console."
+    },
+    {
+     "h": "Для кого подходит"
+    },
+    {
+     "p": "Для мастеров и частных специалистов, салонов, клиник, ремесленников, онлайн-школ, запуска нового товара или рекламной кампании в Google, Instagram и TikTok. Лендинг — самый быстрый способ начать получать заявки из рекламы."
+    },
+    {
+     "h": "Сколько стоит и сколько делается"
+    },
+    {
+     "p": "Лендинг — от 390 €. Срок — 5–7 дней. Перевод на другие языки, ИИ-чат для ответов посетителям и онлайн-запись — по желанию."
+    },
+    {
+     "h": "Лендинг или полноценный сайт?"
+    },
+    {
+     "p": "Если у вас одна главная услуга, начните с лендинга: это дешевле и быстрее. Когда услуг станет больше, лендинг можно вырастить в сайт компании без потери позиций в Google."
+    }
+   ],
+   "faq": [
+    [
+     "Сколько стоит лендинг?",
+     "От 390 € + НДС. Точная цена зависит от количества блоков и языков."
+    ],
+    [
+     "Как быстро будет готов лендинг?",
+     "Обычно за 5–7 дней. Первый вариант дизайна — через несколько дней."
+    ],
+    [
+     "Нужны ли мне свои тексты и фото?",
+     "Нет. Мы можем подготовить тексты и подобрать или создать изображения."
+    ],
+    [
+     "Цены с НДС?",
+     "Цены указаны без НДС. Точную сумму вы получаете до начала работы, после бесплатной консультации."
+    ],
+    [
+     "Кому принадлежит сайт?",
+     "Вам: сайт, домен и все тексты. Никаких обязательных ежемесячных платежей конструкторам."
+    ]
+   ],
+   "link_label": "Заказать лендинг"
+  },
+  "de": {
+   "title": "Landingpage erstellen lassen ab 390 € — fertig in 5–7 Tagen | VA Corporation",
+   "desc": "Landingpage erstellen lassen: Design, Texte, Anfrageformular, WhatsApp & Telegram, mobil optimiert und SEO-ready. Ab 390 €, fertig in 5–7 Tagen.",
+   "h1": "Landingpage erstellen lassen — ab 390 €",
+   "lead": "Eine Seite, ein Angebot, ein klares Ziel: Anfragen. Wir erstellen Ihre Landingpage schlüsselfertig mit Struktur, Texten, Design, Anfrageformular und Messenger-Buttons. In 5–7 Tagen ist sie online.",
+   "body": [
+    {
+     "h": "Das ist enthalten"
+    },
+    {
+     "p": "Ein starker erster Bildschirm mit Angebot und Button, Vorteile, Preise, Ablauf, FAQ und Kontakt. WhatsApp- und Telegram-Buttons mit einem Klick, Anfrageformular, Google Analytics und Search Console."
+    },
+    {
+     "h": "Für wen?"
+    },
+    {
+     "p": "Für Handwerker, Selbstständige, Salons, Praxen, Online-Kurse, Produktlaunches und Werbekampagnen in Google, Instagram oder TikTok. Eine Landingpage ist der schnellste Weg von der Anzeige zur Anfrage."
+    },
+    {
+     "h": "Preis und Dauer"
+    },
+    {
+     "p": "Landingpage ab 390 €, Umsetzung in 5–7 Tagen. Optional: weitere Sprachen, KI-Chat für Besucherfragen und Online-Terminbuchung."
+    },
+    {
+     "h": "Landingpage oder komplette Website?"
+    },
+    {
+     "p": "Mit einer Hauptleistung starten Sie am besten mit einer Landingpage. Später wächst sie zur Firmenwebsite, ohne Google-Rankings zu verlieren."
+    }
+   ],
+   "faq": [
+    [
+     "Was kostet eine Landingpage?",
+     "Ab 390 € zzgl. MwSt., abhängig von Umfang und Sprachen."
+    ],
+    [
+     "Wie schnell ist sie fertig?",
+     "Meist in 5–7 Tagen, der erste Entwurf kommt nach wenigen Tagen."
+    ],
+    [
+     "Brauche ich eigene Texte und Fotos?",
+     "Nein. Wir schreiben die Texte und wählen oder erstellen passende Bilder."
+    ],
+    [
+     "Sind die Preise inkl. MwSt.?",
+     "Die Preise verstehen sich zzgl. MwSt. Den genauen Betrag erhalten Sie vor Projektstart, nach der kostenlosen Beratung."
+    ],
+    [
+     "Wem gehört die Website?",
+     "Ihnen: Website, Domain und alle Texte. Keine Pflicht-Abos bei Baukasten-Anbietern."
+    ]
+   ],
+   "link_label": "Landingpage anfragen"
+  },
+  "en": {
+   "title": "Landing Page Development from €390 — Ready in 5–7 Days | VA Corporation",
+   "desc": "Turnkey landing page: design, copy, lead form, WhatsApp & Telegram buttons, mobile-first and SEO-ready. From €390, ready in 5–7 days.",
+   "h1": "Landing page development — from €390",
+   "lead": "One page, one offer, one goal: leads. We build your landing page end to end — structure, copy, design, lead form and messenger buttons. It goes live in 5–7 days.",
+   "body": [
+    {
+     "h": "What's included"
+    },
+    {
+     "p": "A clear hero section with your offer and a call to action, benefits, prices, process, FAQ and contacts. One-tap WhatsApp and Telegram buttons, a lead form, Google Analytics and Search Console."
+    },
+    {
+     "h": "Who it's for"
+    },
+    {
+     "p": "Tradespeople, freelancers, salons, clinics, online courses, product launches and ad campaigns on Google, Instagram or TikTok. A landing page is the fastest way from an ad to an enquiry."
+    },
+    {
+     "h": "Price and timeline"
+    },
+    {
+     "p": "From €390, delivered in 5–7 days. Optional: more languages, an AI chat that answers visitors and online booking."
+    },
+    {
+     "h": "Landing page or full website?"
+    },
+    {
+     "p": "With one main service, start with a landing page. Later it can grow into a full company website without losing Google rankings."
+    }
+   ],
+   "faq": [
+    [
+     "How much does a landing page cost?",
+     "From €390 plus VAT, depending on sections and languages."
+    ],
+    [
+     "How fast is it ready?",
+     "Usually 5–7 days; you see the first design after a few days."
+    ],
+    [
+     "Do I need my own copy and photos?",
+     "No. We write the copy and choose or create the images."
+    ],
+    [
+     "Do prices include VAT?",
+     "Prices are plus VAT. You get the exact amount before work starts, after the free consultation."
+    ],
+    [
+     "Who owns the website?",
+     "You do: the site, the domain and all texts. No mandatory monthly fees to website builders."
+    ]
+   ],
+   "link_label": "Order a landing page"
+  }
+ },
+ "updated": "2026-12-21"
+}

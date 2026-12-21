@@ -1,0 +1,157 @@
+{
+ "id": "multilingual-website",
+ "path": "multilingual-website/",
+ "kind": "landing",
+ "order": 4,
+ "price": 990,
+ "i18n": {
+  "ru": {
+   "title": "Многоязычный сайт с SEO от 990 € — сайт на нескольких языках | VA Corporation",
+   "desc": "Создание многоязычного сайта: русский, немецкий, английский и другие языки, отдельные адреса для Google, hreflang, SEO под каждую страну. От 990 €.",
+   "h1": "Многоязычный сайт с SEO — от 990 €",
+   "lead": "Сайт, который говорит с клиентом на его языке и находится в Google в каждой стране. Мы делаем многоязычные сайты правильно: отдельная страница на каждом языке, а не автоматический переводчик поверх.",
+   "body": [
+    {
+     "h": "Как устроен наш многоязычный сайт"
+    },
+    {
+     "p": "У каждого языка свой адрес (например, /de/, /ru/), свои заголовки и описания для Google, разметка hreflang и общая карта сайта. Так Google показывает немцу немецкую версию, а русскоязычному клиенту — русскую."
+    },
+    {
+     "h": "Опыт на своём сайте"
+    },
+    {
+     "p": "Наш собственный сайт работает на 29 языках — мы знаем, как поддерживать переводы в порядке и не терять позиции при обновлениях."
+    },
+    {
+     "h": "Цена и сроки"
+    },
+    {
+     "p": "От 990 € за сайт на трёх языках с базовым SEO. Каждый дополнительный язык — по запросу. Срок — 2–4 недели."
+    }
+   ],
+   "faq": [
+    [
+     "Какие языки можно добавить?",
+     "Любые: немецкий, английский, русский, украинский, испанский и другие."
+    ],
+    [
+     "Переводы делает машина?",
+     "Мы используем ИИ для скорости, а затем вычитываем тексты, особенно заголовки и ключевые фразы для Google."
+    ],
+    [
+     "Как Google поймёт, какую версию показать?",
+     "Для этого настраиваются hreflang-разметка, отдельные адреса и карта сайта."
+    ],
+    [
+     "Цены с НДС?",
+     "Цены указаны без НДС. Точную сумму вы получаете до начала работы, после бесплатной консультации."
+    ],
+    [
+     "Кому принадлежит сайт?",
+     "Вам: сайт, домен и все тексты. Никаких обязательных ежемесячных платежей конструкторам."
+    ]
+   ],
+   "link_label": "Обсудить сайт"
+  },
+  "de": {
+   "title": "Mehrsprachige Website erstellen lassen ab 990 € — mit SEO | VA Corporation",
+   "desc": "Mehrsprachige Website: Deutsch, Englisch, Russisch und mehr, eigene URLs pro Sprache, hreflang und SEO für jedes Land. Ab 990 €.",
+   "h1": "Mehrsprachige Website mit SEO — ab 990 €",
+   "lead": "Eine Website, die Kunden in ihrer Sprache anspricht und in jedem Land bei Google gefunden wird — mit echten Sprachversionen statt eines Übersetzungs-Plugins.",
+   "body": [
+    {
+     "h": "So ist sie aufgebaut"
+    },
+    {
+     "p": "Jede Sprache hat eigene URLs (z. B. /de/, /en/), eigene Titel und Beschreibungen, hreflang-Auszeichnung und eine gemeinsame Sitemap. So zeigt Google jedem Nutzer die passende Version."
+    },
+    {
+     "h": "Erfahrung aus eigener Praxis"
+    },
+    {
+     "p": "Unsere eigene Website läuft in 29 Sprachen. Wir wissen, wie man Übersetzungen pflegt, ohne Rankings zu verlieren."
+    },
+    {
+     "h": "Preis und Dauer"
+    },
+    {
+     "p": "Ab 990 € für drei Sprachen mit Basis-SEO, weitere Sprachen auf Anfrage. Umsetzung in 2–4 Wochen."
+    }
+   ],
+   "faq": [
+    [
+     "Welche Sprachen sind möglich?",
+     "Alle: Deutsch, Englisch, Russisch, Ukrainisch, Spanisch und weitere."
+    ],
+    [
+     "Übersetzt das eine Maschine?",
+     "Wir nutzen KI für Tempo und prüfen die Texte danach, vor allem Titel und Suchbegriffe."
+    ],
+    [
+     "Woher weiß Google, welche Version es zeigen soll?",
+     "Über hreflang, eigene URLs je Sprache und die Sitemap."
+    ],
+    [
+     "Sind die Preise inkl. MwSt.?",
+     "Die Preise verstehen sich zzgl. MwSt. Den genauen Betrag erhalten Sie vor Projektstart, nach der kostenlosen Beratung."
+    ],
+    [
+     "Wem gehört die Website?",
+     "Ihnen: Website, Domain und alle Texte. Keine Pflicht-Abos bei Baukasten-Anbietern."
+    ]
+   ],
+   "link_label": "Projekt besprechen"
+  },
+  "en": {
+   "title": "Multilingual Website Development with SEO from €990 | VA Corporation",
+   "desc": "Multilingual website: English, German, Russian and more, separate URLs per language, hreflang and SEO for each country. From €990.",
+   "h1": "Multilingual website with SEO — from €990",
+   "lead": "A website that speaks to customers in their language and ranks on Google in every country — built with real language versions, not a translation widget.",
+   "body": [
+    {
+     "h": "How it's built"
+    },
+    {
+     "p": "Each language gets its own URLs (e.g. /de/, /ru/), titles and descriptions, hreflang tags and a shared sitemap, so Google shows every visitor the right version."
+    },
+    {
+     "h": "We run one ourselves"
+    },
+    {
+     "p": "Our own website runs in 29 languages, so we know how to keep translations tidy without losing rankings."
+    },
+    {
+     "h": "Price and timeline"
+    },
+    {
+     "p": "From €990 for three languages with basic SEO; more languages on request. Delivered in 2–4 weeks."
+    }
+   ],
+   "faq": [
+    [
+     "Which languages can I add?",
+     "Any: German, English, Russian, Ukrainian, Spanish and more."
+    ],
+    [
+     "Is it machine-translated?",
+     "We use AI for speed, then review the texts, especially titles and search phrases."
+    ],
+    [
+     "How does Google know which version to show?",
+     "Through hreflang, separate URLs per language and the sitemap."
+    ],
+    [
+     "Do prices include VAT?",
+     "Prices are plus VAT. You get the exact amount before work starts, after the free consultation."
+    ],
+    [
+     "Who owns the website?",
+     "You do: the site, the domain and all texts. No mandatory monthly fees to website builders."
+    ]
+   ],
+   "link_label": "Discuss your site"
+  }
+ },
+ "updated": "2026-12-21"
+}

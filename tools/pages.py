@@ -3,7 +3,8 @@
 Data: pages/data/<id>.json
 {
   "id": "ai-agents", "path": "ai-agents/",        # URL path under the language prefix
-  "kind": "service" | "case",
+  "kind": "service" | "case" | "landing" (landing = keyword/city page: footer + related links only, not in the home services list),
+  "area": "Vienna" (optional areaServed), "price": 390 (optional starting price, EUR),
   "image": "/assets/kulak-kombat.jpg" (optional), "link": "https://..." (optional external button),
   "i18n": {lang: {"title", "desc", "h1", "lead", "body": [{"h"}, {"p"}...], "faq": [[q, a], ...], "link_label"?}}
 }
@@ -44,7 +45,7 @@ def load():
     out = []
     for f in sorted(glob.glob("pages/data/*.json")):
         out.append(json.load(open(f, encoding="utf-8")))
-    order = {"service": 0, "case": 1}
+    order = {"service": 0, "landing": 1, "case": 2}
     out.sort(key=lambda p: (order.get(p["kind"], 2), p.get("order", 9)))
     return out
 
@@ -73,7 +74,7 @@ def build_all(langs):
                 f'<a href="/{news.prefix(l)}{o["path"]}">{e(o["i18n"][l]["h1"])}<span>{e(u["more"])} →</span></a>' for o in others) + "</nav>") if others else ""
             switch = '<nav class="langs" aria-label="Language">' + "".join(
                 f'<a href="/{news.prefix(o)}{p["path"]}" hreflang="{o}"{" aria-current=\"true\"" if o == l else ""}>{news.LANG_NAME[o]}</a>' for o in have) + "</nav>"
-            section = u["services"] if p["kind"] == "service" else u["cases"]
+            section = u["services"] if p["kind"] in ("service", "landing") else u["cases"]
             body = (f'<p class="crumbs"><a href="{news.home_url(l)}">{e(u["crumbs"])}</a> › {e(section)}</p>'
                     f'<h1 style="margin-top:14px">{e(t["h1"])}</h1><p class="lead">{e(t["lead"])}</p>{img}{ext}{blocks}{faq}'
                     f'{news.cta(l)}{rel}{switch}')
@@ -81,9 +82,10 @@ def build_all(langs):
             graph = [{"@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": u["crumbs"], "item": news.home_url(l)},
                 {"@type": "ListItem", "position": 2, "name": t["h1"], "item": canon}]}]
-            if p["kind"] == "service":
+            if p["kind"] in ("service", "landing"):
                 graph.append({"@type": "Service", "name": t["h1"], "description": t["desc"], "url": canon, "inLanguage": l,
-                              "provider": {"@type": "Organization", "name": "VA Corporation", "url": BASE}, "areaServed": "Worldwide"})
+                              "provider": {"@type": "Organization", "name": "VA Corporation", "url": BASE}, "areaServed": p.get("area", "Worldwide"),
+                              **({"offers": {"@type": "Offer", "price": p["price"], "priceCurrency": "EUR"}} if p.get("price") else {})})
             else:
                 graph.append({"@type": "CreativeWork", "name": t["h1"], "description": t["desc"], "url": canon, "inLanguage": l,
                               "creator": {"@type": "Organization", "name": "VA Corporation", "url": BASE}})

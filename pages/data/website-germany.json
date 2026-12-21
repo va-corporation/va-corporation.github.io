@@ -1,0 +1,164 @@
+{
+ "id": "website-germany",
+ "path": "website-germany/",
+ "kind": "landing",
+ "order": 7,
+ "area": "Germany",
+ "price": 390,
+ "i18n": {
+  "ru": {
+   "title": "Сайт под ключ в Германии — создать сайт от 390 € | VA Corporation",
+   "desc": "Создание сайтов в Германии: лендинг от 390 €, сайт компании, интернет-магазин, многоязычный сайт с SEO от 990 €. На русском, немецком и английском.",
+   "h1": "Сайт под ключ в Германии",
+   "lead": "Делаем сайты для бизнеса в Германии: от лендинга до многоязычного сайта компании. Общаемся на русском, немецком и английском, работаем онлайн — встречи по видеосвязи, без лишних поездок.",
+   "body": [
+    {
+     "h": "Сайты для бизнеса в Германии"
+    },
+    {
+     "p": "Лендинги, сайты-визитки, сайты компаний, интернет-магазины и веб-приложения. Работаем с клиентами по всей Германии и учитываем местные требования: импрессум, DSGVO, тексты на немецком."
+    },
+    {
+     "h": "Цены"
+    },
+    {
+     "p": "Лендинг и сайт-визитка — от 390 €, бизнес-дашборд — от 590 €, многоязычный сайт с SEO — от 990 €, интернет-магазин — после бесплатной консультации. Цены + НДС."
+    },
+    {
+     "h": "Чтобы вас находили местные клиенты"
+    },
+    {
+     "p": "Настраиваем SEO под запросы с названием города, разметку для Google, Search Console и помогаем оформить карточку компании в Google Maps, чтобы вас находили по запросам «услуга + Германия»."
+    },
+    {
+     "h": "Как начать"
+    },
+    {
+     "p": "Напишите в WhatsApp или Telegram — бесплатная консультация, затем структура и дизайн на согласование, разработка и запуск."
+    }
+   ],
+   "faq": [
+    [
+     "Вы работаете с клиентами в Германии?",
+     "Да, онлайн: консультации и согласования проходят по видеосвязи и в мессенджерах."
+    ],
+    [
+     "Можно ли сделать сайт на немецком и русском?",
+     "Да, это наша специализация — многоязычные сайты с отдельной версией для каждого языка."
+    ],
+    [
+     "Цены с НДС?",
+     "Цены указаны без НДС. Точную сумму вы получаете до начала работы, после бесплатной консультации."
+    ],
+    [
+     "Кому принадлежит сайт?",
+     "Вам: сайт, домен и все тексты. Никаких обязательных ежемесячных платежей конструкторам."
+    ]
+   ],
+   "link_label": "Бесплатная консультация"
+  },
+  "de": {
+   "title": "Website erstellen lassen Deutschland — ab 390 € | VA Corporation",
+   "desc": "Website erstellen lassen in Deutschland: Landingpage ab 390 €, Firmenwebsite, Online-Shop, mehrsprachige Website mit SEO ab 990 €. Deutsch, Englisch, Russisch.",
+   "h1": "Website erstellen lassen in Deutschland",
+   "lead": "Wir erstellen Websites für Unternehmen in Deutschland: von der Landingpage bis zur mehrsprachigen Firmenwebsite. Beratung auf Deutsch, Englisch oder Russisch — online per Videocall, ohne Anfahrt.",
+   "body": [
+    {
+     "h": "Websites für Unternehmen in Deutschland"
+    },
+    {
+     "p": "Landingpages, Visitenkarten-Websites, Firmenwebsites, Online-Shops und Web-Apps. Wir arbeiten mit Kunden in ganz Deutschland und berücksichtigen Impressum, DSGVO und deutschsprachige Inhalte."
+    },
+    {
+     "h": "Preise"
+    },
+    {
+     "p": "Landingpage und Visitenkarten-Website ab 390 €, Business-Dashboard ab 590 €, mehrsprachige Website mit SEO ab 990 €, Online-Shop nach kostenloser Beratung. Preise zzgl. MwSt."
+    },
+    {
+     "h": "Lokal gefunden werden"
+    },
+    {
+     "p": "Wir optimieren für Suchanfragen mit Ortsbezug, richten Google-Strukturdaten und die Search Console ein und unterstützen beim Google-Unternehmensprofil — damit Sie bei „Leistung + Deutschland“ erscheinen."
+    },
+    {
+     "h": "So starten wir"
+    },
+    {
+     "p": "Schreiben Sie uns per WhatsApp oder Telegram: kostenlose Beratung, dann Struktur und Design zur Freigabe, Umsetzung und Launch."
+    }
+   ],
+   "faq": [
+    [
+     "Arbeiten Sie mit Kunden in Deutschland?",
+     "Ja, online: Beratung und Abstimmung laufen per Videocall und Messenger."
+    ],
+    [
+     "Geht die Website auf Deutsch und Englisch?",
+     "Ja, mehrsprachige Websites mit eigener Version pro Sprache sind unsere Spezialität."
+    ],
+    [
+     "Sind die Preise inkl. MwSt.?",
+     "Die Preise verstehen sich zzgl. MwSt. Den genauen Betrag erhalten Sie vor Projektstart, nach der kostenlosen Beratung."
+    ],
+    [
+     "Wem gehört die Website?",
+     "Ihnen: Website, Domain und alle Texte. Keine Pflicht-Abos bei Baukasten-Anbietern."
+    ]
+   ],
+   "link_label": "Kostenlose Beratung"
+  },
+  "en": {
+   "title": "Web Design Germany — Website Development from €390 | VA Corporation",
+   "desc": "Website development for businesses in Germany: landing page from €390, company website, online shop, multilingual site with SEO from €990. English, German, Russian.",
+   "h1": "Website development in Germany",
+   "lead": "We build websites for businesses in Germany, from landing pages to multilingual company sites. Consultations in English, German or Russian — online by video call.",
+   "body": [
+    {
+     "h": "Websites for businesses in Germany"
+    },
+    {
+     "p": "Landing pages, business card sites, company websites, online shops and web apps. We work with clients across Germany and cover the imprint (Impressum), GDPR and German-language content."
+    },
+    {
+     "h": "Prices"
+    },
+    {
+     "p": "Landing page and business card site from €390, business dashboard from €590, multilingual website with SEO from €990, online shop after a free consultation. Prices plus VAT."
+    },
+    {
+     "h": "Get found locally"
+    },
+    {
+     "p": "We optimise for searches with your city name, set up Google structured data and Search Console, and help with your Google Business Profile so you appear for “service + Germany”."
+    },
+    {
+     "h": "How we start"
+    },
+    {
+     "p": "Message us on WhatsApp or Telegram: free consultation, then structure and design for approval, development and launch."
+    }
+   ],
+   "faq": [
+    [
+     "Do you work with clients in Germany?",
+     "Yes, online: consultations and approvals happen by video call and messenger."
+    ],
+    [
+     "Can the site be in German and English?",
+     "Yes, multilingual websites with a separate version per language are our speciality."
+    ],
+    [
+     "Do prices include VAT?",
+     "Prices are plus VAT. You get the exact amount before work starts, after the free consultation."
+    ],
+    [
+     "Who owns the website?",
+     "You do: the site, the domain and all texts. No mandatory monthly fees to website builders."
+    ]
+   ],
+   "link_label": "Free consultation"
+  }
+ },
+ "updated": "2026-12-21"
+}

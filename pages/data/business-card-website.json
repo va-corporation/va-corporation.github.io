@@ -1,0 +1,145 @@
+{
+ "id": "business-card-website",
+ "path": "business-card-website/",
+ "kind": "landing",
+ "order": 3,
+ "price": 390,
+ "i18n": {
+  "ru": {
+   "title": "Сайт-визитка под ключ от 390 € — создать сайт-визитку | VA Corporation",
+   "desc": "Сайт-визитка для специалиста или небольшой компании: услуги, цены, контакты, карта, WhatsApp и Telegram. От 390 €, готово за 5–7 дней.",
+   "h1": "Сайт-визитка под ключ — от 390 €",
+   "lead": "Аккуратный сайт, где клиент за минуту узнаёт, кто вы, что делаете, сколько это стоит и как с вами связаться. Идеальный старт для мастера, специалиста или небольшой компании.",
+   "body": [
+    {
+     "h": "Что будет на сайте-визитке"
+    },
+    {
+     "p": "О вас или компании, услуги и цены, примеры работ, отзывы (только реальные), адрес и карта, кнопки WhatsApp, Telegram и звонка. Всё на одной или нескольких страницах."
+    },
+    {
+     "h": "Почему не профиль в соцсети"
+    },
+    {
+     "p": "Соцсеть не находится в Google по запросу «услуга + город», а сайт находится. Свой сайт и домен вызывают больше доверия и принадлежат только вам."
+    },
+    {
+     "h": "Цена и сроки"
+    },
+    {
+     "p": "От 390 €, готово за 5–7 дней. Версия на втором языке и ИИ-чат — по желанию."
+    }
+   ],
+   "faq": [
+    [
+     "Чем сайт-визитка отличается от лендинга?",
+     "Лендинг продаёт одну услугу, визитка рассказывает о вас и всех услугах. Цена одинаковая — от 390 €."
+    ],
+    [
+     "Можно ли потом расширить сайт?",
+     "Да, визитку легко превратить в полноценный сайт компании."
+    ],
+    [
+     "Цены с НДС?",
+     "Цены указаны без НДС. Точную сумму вы получаете до начала работы, после бесплатной консультации."
+    ],
+    [
+     "Кому принадлежит сайт?",
+     "Вам: сайт, домен и все тексты. Никаких обязательных ежемесячных платежей конструкторам."
+    ]
+   ],
+   "link_label": "Заказать визитку"
+  },
+  "de": {
+   "title": "Visitenkarten-Website erstellen lassen ab 390 € | VA Corporation",
+   "desc": "Visitenkarten-Website für Selbstständige und kleine Firmen: Leistungen, Preise, Kontakt, Karte, WhatsApp & Telegram. Ab 390 €, fertig in 5–7 Tagen.",
+   "h1": "Visitenkarten-Website — ab 390 €",
+   "lead": "Eine klare Website, auf der Kunden in einer Minute sehen, wer Sie sind, was Sie anbieten, was es kostet und wie sie Sie erreichen. Der ideale Start für Selbstständige und kleine Betriebe.",
+   "body": [
+    {
+     "h": "Inhalte"
+    },
+    {
+     "p": "Über Sie, Leistungen und Preise, Referenzen, echte Bewertungen, Adresse mit Karte, WhatsApp-, Telegram- und Anruf-Button — auf einer oder wenigen Seiten."
+    },
+    {
+     "h": "Warum nicht nur Social Media?"
+    },
+    {
+     "p": "Ein Social-Media-Profil erscheint bei Google kaum für „Leistung + Stadt“, eine Website schon. Eigene Website und Domain wirken seriöser und gehören Ihnen."
+    },
+    {
+     "h": "Preis und Dauer"
+    },
+    {
+     "p": "Ab 390 €, fertig in 5–7 Tagen. Zweite Sprache und KI-Chat optional."
+    }
+   ],
+   "faq": [
+    [
+     "Was ist der Unterschied zur Landingpage?",
+     "Eine Landingpage verkauft ein Angebot, die Visitenkarte stellt Sie und alle Leistungen vor. Beide ab 390 €."
+    ],
+    [
+     "Kann die Website später wachsen?",
+     "Ja, sie lässt sich jederzeit zur Firmenwebsite ausbauen."
+    ],
+    [
+     "Sind die Preise inkl. MwSt.?",
+     "Die Preise verstehen sich zzgl. MwSt. Den genauen Betrag erhalten Sie vor Projektstart, nach der kostenlosen Beratung."
+    ],
+    [
+     "Wem gehört die Website?",
+     "Ihnen: Website, Domain und alle Texte. Keine Pflicht-Abos bei Baukasten-Anbietern."
+    ]
+   ],
+   "link_label": "Website anfragen"
+  },
+  "en": {
+   "title": "Business Card Website from €390 — Simple Small Business Site | VA Corporation",
+   "desc": "A simple business card website for freelancers and small businesses: services, prices, contact, map, WhatsApp & Telegram. From €390, ready in 5–7 days.",
+   "h1": "Business card website — from €390",
+   "lead": "A clean site where customers see in one minute who you are, what you offer, what it costs and how to reach you. The ideal start for freelancers and small businesses.",
+   "body": [
+    {
+     "h": "What's on it"
+    },
+    {
+     "p": "About you, services and prices, portfolio, real reviews, address and map, WhatsApp, Telegram and call buttons — on one or a few pages."
+    },
+    {
+     "h": "Why not just social media?"
+    },
+    {
+     "p": "A social profile rarely shows up on Google for “service + city”; a website does. Your own site and domain build trust and belong to you."
+    },
+    {
+     "h": "Price and timeline"
+    },
+    {
+     "p": "From €390, ready in 5–7 days. A second language and an AI chat are optional."
+    }
+   ],
+   "faq": [
+    [
+     "How is it different from a landing page?",
+     "A landing page sells one offer; a business card site presents you and all services. Both start at €390."
+    ],
+    [
+     "Can it grow later?",
+     "Yes, it can become a full company website at any time."
+    ],
+    [
+     "Do prices include VAT?",
+     "Prices are plus VAT. You get the exact amount before work starts, after the free consultation."
+    ],
+    [
+     "Who owns the website?",
+     "You do: the site, the domain and all texts. No mandatory monthly fees to website builders."
+    ]
+   ],
+   "link_label": "Order your website"
+  }
+ },
+ "updated": "2026-12-21"
+}
