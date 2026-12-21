@@ -165,6 +165,11 @@ def fit(text, n):
     return cut + "…"
 
 
+# News pages stay online for visitors but are kept out of Google's index and the sitemaps while the
+# new domain (vacorpai.com, since 16.12.2026) gets its main and service pages indexed. Set False to re-enable.
+NOINDEX_NEWS = True
+
+
 def page(lang, title, desc, canon, alternates, body, ld, ogtype="website", news_vt=False):
     u = UI[lang]
     for suf in (" — VA Corporation", " | VA Corporation"):  # drop the brand suffix when the title is too long
@@ -197,7 +202,7 @@ def page(lang, title, desc, canon, alternates, body, ld, ogtype="website", news_
 <link rel="apple-touch-icon" href="/assets/logo.png"><link rel="icon" type="image/png" sizes="512x512" href="/assets/app/tile-512.png"><link rel="icon" type="image/png" sizes="192x192" href="/assets/app/tile-192.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <script>if('serviceWorker' in navigator)addEventListener('load',function(){{navigator.serviceWorker.register('/sw.js').catch(function(){{}})}})</script>
-<style>{CSS}{VT_CSS if news_vt else ""}</style>
+{'<meta name="robots" content="noindex,follow">' if (news_vt and NOINDEX_NEWS) else ''}<style>{CSS}{VT_CSS if news_vt else ""}</style>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
 <body>
@@ -305,6 +310,8 @@ def build_all(langs):
         open(prefix(l) + "news/feed.xml", "w", encoding="utf-8").write(
             f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>VA Corporation — {e(u["head"])}</title>'
             f'<link>{index_url(l)}</link><description>{e(u["intro"])}</description><language>{l}</language>{items}</channel></rss>\n')
+    if NOINDEX_NEWS:
+        return [], arts
     return entries, arts
 
 
