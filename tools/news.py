@@ -237,6 +237,8 @@ def related_services(a, l):
         return sum(txt.count(k) for k in _SVC_KEYS.get(x["id"], []))
     cand = [x for x in _SVC if l in x["i18n"] or "en" in x["i18n"]]
     cand.sort(key=lambda x: (-score(x), x.get("order", 9)))
+    # owner 21.12.2026: main money keyword is website creation, so every article links to it first
+    cand.sort(key=lambda x: x["id"] != "web-development")
     links = ""
     for x in cand[:3]:
         ll = l if l in x["i18n"] else "en"

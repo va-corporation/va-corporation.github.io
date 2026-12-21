@@ -4,7 +4,7 @@ Run from the repo root:  python3 tools/build.py
 Output: index.html (English, x-default) and <lang>/index.html for every other language,
 plus sitemap.xml with hreflang alternates.
 """
-import news, pages, videos, extra, legal, re, datetime, os, html as _html
+import re, news, pages, videos, extra, legal, datetime, os, html as _html
 
 BASE = "https://vacorpai.com/"
 LANGS = ["en", "de", "es", "it", "fr", "pl", "uk", "ru", "be", "ka", "hy"]
@@ -107,6 +107,17 @@ def home(tpl, l, arts, pgs):
     h = h.replace("</head>", pages.faq_ld(h, l) + "\n</head>", 1)
     return h
 
+
+def fill_alts(html):
+    """Give every content image with an empty alt the text of the heading that follows it (per language, SEO)."""
+    def rep(m):
+        h = re.search(r"<h3[^>]*>(.*?)</h3>", html[m.end():m.end() + 2500], re.S)
+        if not h:
+            return m.group(0)
+        txt = re.sub(r"<[^>]+>", "", h.group(1)).strip().replace('"', "&quot;")
+        return m.group(0).replace('alt=""', f'alt="{txt} — VA Corporation"', 1) if txt else m.group(0)
+    return re.sub(r'<img src="/assets/(?:projects|site)/[^"]+" alt=""', rep, html)
+
 def main():
     tpl = open("src/site.html", encoding="utf-8").read()
     opts = "".join(f'<option value="{c}">{_html.escape(d["name"])}</option>' for c, d in EXTRA.items())
@@ -122,7 +133,7 @@ def main():
     for l in LANGS:
         out = "index.html" if l == "en" else f"{PATH.get(l, l)}/index.html"
         os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
-        open(out, "w", encoding="utf-8").write(home(tpl, l, arts, pgs).replace("<!--REELS-->", videos.home_block(vids, l)).replace("<!--VPHONE-->", videos.phone(vids)))
+        open(out, "w", encoding="utf-8").write(fill_alts(home(tpl, l, arts, pgs).replace("<!--REELS-->", videos.home_block(vids, l)).replace("<!--VPHONE-->", videos.phone(vids))))
     for l in LANGS:  # short, hashtag-free links for social posts: /<lang>/prices/ -> /<lang>/#prices
         t = "/" if l == "en" else f"/{PATH.get(l, l)}/"
         d = "prices" if l == "en" else f"{PATH.get(l, l)}/prices"
