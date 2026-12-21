@@ -1,7 +1,7 @@
 {
-  "_note": "Pinned reel in the home-page phone (AI video agent section). Shown from 'from' to 'until' inclusive (Europe/Vienna dates); outside the window the newest reel from data.json is shown. Clicking opens 'href'.",
+  "_note": "Pinned reel in the home-page phone. Owner 21.12.2026: keep only the giraffe agent here, permanently (reels strip removed from the home page). Shown from 'from' to 'until'; outside the window the newest reel from data.json is shown. Clicking opens 'href'.",
   "from": "2026-12-20",
-  "until": "2027-01-08",
+  "until": "2099-12-31",
   "title": "Happy New Year 2027 — VA Corporation",
   "video": "https://benzogamesltd-ops.github.io/va-media/reels/2026-12-20-giraffe-agent-2027.mp4",
   "cover": "https://benzogamesltd-ops.github.io/va-media/covers/2026-12-20-giraffe-agent-2027.jpg",
