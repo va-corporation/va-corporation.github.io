@@ -1,0 +1,120 @@
+{
+ "id": "free-website-check",
+ "path": "free-website-check/",
+ "kind": "landing",
+ "order": 0,
+ "i18n": {
+  "ru": {
+   "title": "Бесплатная проверка сайта — 3–5 советов в WhatsApp | VA Corporation",
+   "desc": "Пришлите адрес сайта и получите 3–5 конкретных советов: телефон, скорость, Google и заявки. Бесплатно и без обязательств.",
+   "h1": "Бесплатная проверка сайта",
+   "lead": "Пришлите адрес, и мы напишем 3–5 вещей, которые мешают вашему сайту приводить клиентов. Бесплатно и без обязательств.",
+   "body": [
+    {
+     "html": "<form class=\"calc\" id=\"chk\"><label for=\"u\" style=\"display:block;padding:0;min-height:0;font-weight:700\">Адрес вашего сайта</label><input id=\"u\" type=\"text\" inputmode=\"url\" autocapitalize=\"off\" required placeholder=\"например, mein-salon.at\"><button class=\"btn\" type=\"submit\">Отправить в WhatsApp →</button></form><script>document.getElementById(\"chk\").addEventListener(\"submit\",function(ev){ev.preventDefault();window.gtag&&gtag(\"event\",\"generate_lead\",{method:\"site_check\"});window.open(\"https://wa.me/34641387122?text=\"+encodeURIComponent(\"Здравствуйте! Проверьте, пожалуйста, мой сайт: \"+document.getElementById(\"u\").value.trim()),\"_blank\",\"noopener\")})</script>"
+    },
+    {
+     "h": "Что мы смотрим"
+    },
+    {
+     "p": "Удобно ли на телефоне. Понятно ли за пять секунд, что вы предлагаете. Легко ли вам написать. Видит ли сайт Google. Есть ли импрессум и правильное окно cookie. Не слишком ли долго всё загружается."
+    },
+    {
+     "h": "Что вы получите"
+    },
+    {
+     "p": "Короткое сообщение простыми словами: что исправить в первую очередь и зачем. Советы можно передать любому разработчику, заказывать у нас необязательно."
+    }
+   ],
+   "faq": [
+    [
+     "Это правда бесплатно?",
+     "Да. Если захотите, чтобы исправили мы, назовём цену отдельно."
+    ],
+    [
+     "Нужны ли вам пароли?",
+     "Нет, никогда. Для проверки достаточно адреса сайта."
+    ],
+    [
+     "У меня нет сайта.",
+     "Тогда напишите, чем занимаетесь: подскажем, какой сайт подойдёт и сколько он стоит."
+    ]
+   ]
+  },
+  "de": {
+   "title": "Kostenloser Website-Check — 3–5 Tipps per WhatsApp | VA Corporation",
+   "desc": "Schicken Sie uns Ihre Website-Adresse und erhalten Sie 3–5 konkrete Tipps zu Handy, Tempo, Google und Anfragen. Kostenlos und unverbindlich.",
+   "h1": "Kostenloser Website-Check",
+   "lead": "Schicken Sie uns die Adresse, und wir nennen Ihnen 3–5 Punkte, die Ihre Website Kunden kosten. Kostenlos und unverbindlich.",
+   "body": [
+    {
+     "html": "<form class=\"calc\" id=\"chk\"><label for=\"u\" style=\"display:block;padding:0;min-height:0;font-weight:700\">Adresse Ihrer Website</label><input id=\"u\" type=\"text\" inputmode=\"url\" autocapitalize=\"off\" required placeholder=\"z. B. mein-salon.at\"><button class=\"btn\" type=\"submit\">Per WhatsApp senden →</button></form><script>document.getElementById(\"chk\").addEventListener(\"submit\",function(ev){ev.preventDefault();window.gtag&&gtag(\"event\",\"generate_lead\",{method:\"site_check\"});window.open(\"https://wa.me/34641387122?text=\"+encodeURIComponent(\"Hallo! Bitte prüfen Sie meine Website: \"+document.getElementById(\"u\").value.trim()),\"_blank\",\"noopener\")})</script>"
+    },
+    {
+     "h": "Was wir ansehen"
+    },
+    {
+     "p": "Ob die Seite am Handy bequem ist. Ob in fünf Sekunden klar wird, was Sie anbieten. Ob man Ihnen leicht schreiben kann. Ob Google die Seite sieht. Ob Impressum und Cookie-Hinweis da sind. Und ob alles schnell genug lädt."
+    },
+    {
+     "h": "Was Sie bekommen"
+    },
+    {
+     "p": "Eine kurze Nachricht in einfachen Worten: was Sie zuerst verbessern sollten und warum. Die Tipps können Sie jedem Entwickler geben, ein Auftrag an uns ist keine Bedingung."
+    }
+   ],
+   "faq": [
+    [
+     "Ist das wirklich kostenlos?",
+     "Ja. Wenn wir die Punkte umsetzen sollen, nennen wir dafür einen eigenen Preis."
+    ],
+    [
+     "Brauchen Sie Passwörter?",
+     "Nein, nie. Die Adresse der Website genügt."
+    ],
+    [
+     "Ich habe noch keine Website.",
+     "Schreiben Sie uns, was Sie machen: Wir sagen Ihnen, welche Website passt und was sie kostet."
+    ]
+   ]
+  },
+  "en": {
+   "title": "Free Website Check — 3–5 Tips on WhatsApp | VA Corporation",
+   "desc": "Send us your website address and get 3–5 concrete tips on mobile, speed, Google and enquiries. Free, with no obligation.",
+   "h1": "Free website check",
+   "lead": "Send us the address and we will name 3–5 things that cost your website customers. Free, with no obligation.",
+   "body": [
+    {
+     "html": "<form class=\"calc\" id=\"chk\"><label for=\"u\" style=\"display:block;padding:0;min-height:0;font-weight:700\">Your website address</label><input id=\"u\" type=\"text\" inputmode=\"url\" autocapitalize=\"off\" required placeholder=\"e.g. mein-salon.at\"><button class=\"btn\" type=\"submit\">Send via WhatsApp →</button></form><script>document.getElementById(\"chk\").addEventListener(\"submit\",function(ev){ev.preventDefault();window.gtag&&gtag(\"event\",\"generate_lead\",{method:\"site_check\"});window.open(\"https://wa.me/34641387122?text=\"+encodeURIComponent(\"Hello! Please check my website: \"+document.getElementById(\"u\").value.trim()),\"_blank\",\"noopener\")})</script>"
+    },
+    {
+     "h": "What we look at"
+    },
+    {
+     "p": "Whether the site is comfortable on a phone. Whether it is clear within five seconds what you offer. Whether it is easy to message you. Whether Google can see it. Whether the imprint and cookie notice are there. And whether it loads fast enough."
+    },
+    {
+     "h": "What you get"
+    },
+    {
+     "p": "A short message in plain words: what to fix first and why. You can hand the tips to any developer; ordering from us is not a condition."
+    }
+   ],
+   "faq": [
+    [
+     "Is it really free?",
+     "Yes. If you want us to make the changes, we quote that separately."
+    ],
+    [
+     "Do you need passwords?",
+     "No, never. The website address is enough."
+    ],
+    [
+     "I don't have a website yet.",
+     "Tell us what you do, and we will suggest a suitable site and what it costs."
+    ]
+   ]
+  }
+ },
+ "updated": "2026-12-21"
+}

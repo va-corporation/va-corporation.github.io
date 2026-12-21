@@ -42,18 +42,19 @@
 
   var L = (document.documentElement.lang || 'en').slice(0, 2);
   var TX = {
-    en: ['We use cookies to show you our offers on other sites (Meta, Google). OK?', 'Accept', 'Decline', 'Privacy'],
-    de: ['Wir nutzen Cookies, um Ihnen unsere Angebote auf anderen Seiten (Meta, Google) zu zeigen. Einverstanden?', 'Akzeptieren', 'Ablehnen', 'Datenschutz'],
-    ru: ['Мы используем cookie, чтобы показывать вам наши предложения на других сайтах (Meta, Google). Согласны?', 'Принять', 'Отклонить', 'Конфиденциальность']
-  }[L] || null;
-  if (!TX) TX = ['We use cookies to show you our offers on other sites (Meta, Google). OK?', 'Accept', 'Decline', 'Privacy'];
+    en: ['Cookies for statistics and ads (Google, Meta)?', 'Accept', 'Decline', 'Privacy'],
+    de: ['Cookies für Statistik und Werbung (Google, Meta)?', 'Akzeptieren', 'Ablehnen', 'Datenschutz'],
+    ru: ['Cookie для статистики и рекламы (Google, Meta)?', 'Принять', 'Отклонить', 'Подробнее']
+  }[L];
+  if (!TX) TX = ['Cookies for statistics and ads (Google, Meta)?', 'Accept', 'Decline', 'Privacy'];
   var priv = L === 'de' ? '/de/privacy/' : L === 'ru' ? '/ru/privacy/' : '/privacy/';
 
   var b = document.createElement('div');
   b.setAttribute('role', 'dialog'); b.setAttribute('aria-label', 'Cookies');
-  b.style.cssText = 'position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:560px;margin:auto;background:#0B1033;color:#F2F5FA;border:1px solid rgba(125,211,252,.4);border-radius:16px;padding:14px 16px;font:14px/1.4 Inter,system-ui,sans-serif;box-shadow:0 10px 40px rgba(0,0,0,.4)';
-  b.innerHTML = '<div style="margin-bottom:10px"></div><div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><button data-a="yes" style="background:#FFC15E;color:#1a1200;border:0;border-radius:10px;padding:9px 16px;font-weight:700;cursor:pointer"></button><button data-a="no" style="background:transparent;color:#F2F5FA;border:1px solid rgba(242,245,250,.4);border-radius:10px;padding:9px 16px;cursor:pointer"></button><a style="color:#7DD3FC;margin-left:auto"></a></div>';
-  b.children[0].textContent = TX[0];
+  b.style.cssText = 'position:fixed;left:8px;right:8px;bottom:8px;z-index:9999;max-width:620px;margin:auto;background:#0B1033;color:#F2F5FA;border:1px solid rgba(125,211,252,.4);border-radius:14px;padding:8px 12px;font:13px/1.3 Inter,system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.4);display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px';
+  var bs = 'flex:1 1 90px;min-height:38px;border-radius:9px;padding:0 12px;font:700 13px Inter,system-ui,sans-serif;cursor:pointer;background:#1B2356;color:#F2F5FA;border:1px solid rgba(242,245,250,.45)';
+  b.innerHTML = '<span style="flex:1 1 250px"><span></span> <a style="color:#7DD3FC;white-space:nowrap"></a></span><span style="display:flex;gap:8px;flex:1 1 210px"><button data-a="no" style="' + bs + '"></button><button data-a="yes" style="' + bs + '"></button></span>';
+  b.querySelector('span span').textContent = TX[0];
   b.querySelector('[data-a="yes"]').textContent = TX[1];
   b.querySelector('[data-a="no"]').textContent = TX[2];
   var a = b.querySelector('a'); a.textContent = TX[3]; a.href = priv;

@@ -101,7 +101,7 @@ def home(tpl, l, arts, pgs):
     svc, case = pages.home_links(pgs, l)
     h = h.replace("<!--SVCLINKS-->", svc).replace("<!--CASELINKS-->", case)
     foot = '<nav class="footlinks">' + "".join(
-        f'<a href="/{news.prefix(l)}{p["path"]}">{news.e(p["i18n"][l]["h1"])}</a>' for p in pgs if l in p["i18n"]) + \
+        f'<a href="/{news.prefix(l)}{p["path"]}">{news.e(p["i18n"][l]["h1"])}</a>' for p in pgs if l in p["i18n"] and not p.get("noindex")) + \
         f'<a href="/{"" if l in EXTRA else news.prefix(l)}news/">{news.e(news.UI[l]["news"])}</a><a href="/{news.prefix(l)}videos/">{news.e(videos.UI[l][0])}</a>' + legal.links(l) + '</nav>'
     h = h.replace("<!--FOOTLINKS-->", foot)
     h = h.replace("</head>", pages.faq_ld(h, l) + "\n</head>", 1)

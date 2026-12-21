@@ -1,0 +1,170 @@
+{
+ "id": "website-cost-vienna",
+ "path": "website-cost-vienna/",
+ "kind": "landing",
+ "order": 0,
+ "area": "Vienna",
+ "price": 390,
+ "i18n": {
+  "ru": {
+   "title": "Сколько стоит сайт в Вене — калькулятор цены | VA Corporation",
+   "desc": "Сколько стоит создать сайт в Вене: калькулятор за 10 секунд, сравнение с ценами агентств и список расходов после запуска. Лендинг от 390 €.",
+   "h1": "Сколько стоит сайт в Вене",
+   "lead": "Выберите, что вам нужно, и сразу увидите стартовую цену. Ниже — сравнение с агентствами и расходы, о которых часто забывают.",
+   "body": [
+    {
+     "html": "<div class=\"calc\" id=\"calc\"><fieldset><legend>Какой сайт нужен?</legend><label><input type=\"radio\" name=\"t\" value=\"390\" data-n=\"Лендинг\" checked><span>Лендинг</span><span>от 390 €</span></label><label><input type=\"radio\" name=\"t\" value=\"390\" data-n=\"Сайт-визитка\"><span>Сайт-визитка</span><span>от 390 €</span></label><label><input type=\"radio\" name=\"t\" value=\"590\" data-n=\"Бизнес-дашборд\"><span>Бизнес-дашборд</span><span>от 590 €</span></label><label><input type=\"radio\" name=\"t\" value=\"990\" data-n=\"Многоязычный сайт с SEO (3 языка)\"><span>Многоязычный сайт с SEO (3 языка)</span><span>от 990 €</span></label><label><input type=\"radio\" name=\"t\" value=\"0\" data-n=\"Интернет-магазин\"><span>Интернет-магазин</span><span>после консультации</span></label></fieldset><fieldset><legend>Добавить</legend><label><input type=\"checkbox\" value=\"190\" data-n=\"Telegram-бот\"><span>Telegram-бот</span><span>от 190 €</span></label><label><input type=\"checkbox\" value=\"490\" data-n=\"ИИ-агент для ответов клиентам\"><span>ИИ-агент для ответов клиентам</span><span>от 490 €</span></label></fieldset><div class=\"sum\" aria-live=\"polite\"></div><a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://wa.me/34641387122\">Отправить в WhatsApp →</a><p style=\"margin:14px 0 0;color:var(--muted);font-size:14px\">Цена зависит от объёма. Точную сумму + НДС назовём до начала работы.</p></div><script>(function(){var f=document.getElementById(\"calc\"),L=[\"от\", \"после консультации\", \"Итого: \", \"Здравствуйте! Хочу сайт: \"],o=f.querySelector(\".sum\"),a=f.querySelector(\"a.btn\");function u(){var s=0,n=[],q=false;f.querySelectorAll(\"input:checked\").forEach(function(i){var v=+i.value;s+=v;if(!v)q=true;n.push(i.dataset.n)});var t=q?(s?L[1]+\" + \"+L[0]+\" \"+s+\" €\":L[1]):L[0]+\" \"+s+\" €\";o.textContent=L[2]+t;a.href=\"https://wa.me/34641387122?text=\"+encodeURIComponent(L[3]+n.join(\", \")+\" (\"+t+\")\")}f.addEventListener(\"change\",u);u()})()</script>"
+    },
+    {
+     "h": "Сравнение с агентствами"
+    },
+    {
+     "html": "<table class=\"ptab\"><tr><th>Что</th><th>Агентство, ориентир</th><th>У нас</th></tr><tr><td>Одна страница</td><td>1.000–2.500 €</td><td>от 390 €</td></tr><tr><td>Сайт на 5 страниц</td><td>2.500–5.000 €</td><td style=\"white-space:normal\">Мы называем цену после консультации</td></tr></table><p style=\"font-size:14px;color:var(--muted)\">Ориентиры рынка: <a href=\"https://kopfundstift.de/webdesign-kostet/\" rel=\"noopener nofollow\" target=\"_blank\">немецкое агентство, опубликованный прайс</a>.</p>"
+    },
+    {
+     "h": "От чего зависит цена"
+    },
+    {
+     "p": "Количество страниц и языков, кто пишет тексты, нужны ли оплата, запись или личный кабинет. Дизайн с нуля стоит дороже готовой структуры, а чужие системы (касса, бронирование) требуют отдельной настройки."
+    },
+    {
+     "h": "Расходы после запуска"
+    },
+    {
+     "p": "Домен, почта и хостинг. Хостинг большинства небольших сайтов бесплатный или стоит несколько евро в месяц. Поддержка — по желанию, её цену согласуем заранее."
+    },
+    {
+     "h": "Как не переплатить"
+    },
+    {
+     "p": "Попросите фиксированную цену письменно, спросите, кому принадлежат сайт и домен, и сколько стоят правки после запуска. Начните с одной страницы: её можно расширить, когда пойдут заявки."
+    }
+   ],
+   "faq": [
+    [
+     "Почему у вас дешевле?",
+     "Рутинную работу у нас делают ИИ-инструменты, а решения и проверка остаются за человеком. На это уходит меньше часов."
+    ],
+    [
+     "Нужна ли предоплата?",
+     "Да: 50 % перед началом и 50 % перед запуском."
+    ],
+    [
+     "Цены с НДС?",
+     "Цены указаны без НДС. Точную сумму вы получаете до начала работы, после бесплатной консультации."
+    ],
+    [
+     "Кому принадлежит сайт?",
+     "Вам: сайт, домен и все тексты. Никаких обязательных ежемесячных платежей конструкторам."
+    ]
+   ]
+  },
+  "de": {
+   "title": "Was kostet eine Website in Wien? Preisrechner | VA Corporation",
+   "desc": "Was kostet eine Website in Wien? Preisrechner in 10 Sekunden, Vergleich mit Agenturpreisen und laufende Kosten nach dem Start. Landingpage ab 390 €.",
+   "h1": "Was kostet eine Website in Wien?",
+   "lead": "Wählen Sie aus, was Sie brauchen, und sehen Sie sofort den Einstiegspreis. Darunter: Vergleich mit Agenturen und Kosten, die oft vergessen werden.",
+   "body": [
+    {
+     "html": "<div class=\"calc\" id=\"calc\"><fieldset><legend>Welche Website brauchen Sie?</legend><label><input type=\"radio\" name=\"t\" value=\"390\" data-n=\"Landingpage\" checked><span>Landingpage</span><span>ab 390 €</span></label><label><input type=\"radio\" name=\"t\" value=\"390\" data-n=\"Visitenkarten-Website\"><span>Visitenkarten-Website</span><span>ab 390 €</span></label><label><input type=\"radio\" name=\"t\" value=\"590\" data-n=\"Business-Dashboard\"><span>Business-Dashboard</span><span>ab 590 €</span></label><label><input type=\"radio\" name=\"t\" value=\"990\" data-n=\"Mehrsprachige Website mit SEO (3 Sprachen)\"><span>Mehrsprachige Website mit SEO (3 Sprachen)</span><span>ab 990 €</span></label><label><input type=\"radio\" name=\"t\" value=\"0\" data-n=\"Online-Shop\"><span>Online-Shop</span><span>nach Beratung</span></label></fieldset><fieldset><legend>Dazu</legend><label><input type=\"checkbox\" value=\"190\" data-n=\"Telegram-Bot\"><span>Telegram-Bot</span><span>ab 190 €</span></label><label><input type=\"checkbox\" value=\"490\" data-n=\"KI-Agent für Kundenanfragen\"><span>KI-Agent für Kundenanfragen</span><span>ab 490 €</span></label></fieldset><div class=\"sum\" aria-live=\"polite\"></div><a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://wa.me/34641387122\">Per WhatsApp senden →</a><p style=\"margin:14px 0 0;color:var(--muted);font-size:14px\">Der Preis hängt vom Umfang ab. Den genauen Betrag zzgl. MwSt. nennen wir vor Projektstart.</p></div><script>(function(){var f=document.getElementById(\"calc\"),L=[\"ab\", \"nach Beratung\", \"Gesamt: \", \"Hallo! Ich möchte eine Website: \"],o=f.querySelector(\".sum\"),a=f.querySelector(\"a.btn\");function u(){var s=0,n=[],q=false;f.querySelectorAll(\"input:checked\").forEach(function(i){var v=+i.value;s+=v;if(!v)q=true;n.push(i.dataset.n)});var t=q?(s?L[1]+\" + \"+L[0]+\" \"+s+\" €\":L[1]):L[0]+\" \"+s+\" €\";o.textContent=L[2]+t;a.href=\"https://wa.me/34641387122?text=\"+encodeURIComponent(L[3]+n.join(\", \")+\" (\"+t+\")\")}f.addEventListener(\"change\",u);u()})()</script>"
+    },
+    {
+     "h": "Vergleich mit Agenturen"
+    },
+    {
+     "html": "<table class=\"ptab\"><tr><th>Was</th><th>Agentur, Richtwert</th><th>Bei uns</th></tr><tr><td>Eine Seite</td><td>1.000–2.500 €</td><td>ab 390 €</td></tr><tr><td>Website mit 5 Seiten</td><td>2.500–5.000 €</td><td style=\"white-space:normal\">Preis nach Beratung</td></tr></table><p style=\"font-size:14px;color:var(--muted)\">Richtwerte: <a href=\"https://kopfundstift.de/webdesign-kostet/\" rel=\"noopener nofollow\" target=\"_blank\">veröffentlichte Preise einer deutschen Agentur</a>.</p>"
+    },
+    {
+     "h": "Wovon der Preis abhängt"
+    },
+    {
+     "p": "Zahl der Seiten und Sprachen, wer die Texte schreibt, ob Zahlung, Terminbuchung oder Kundenbereich nötig sind. Ein Design von Grund auf kostet mehr als eine fertige Struktur, und fremde Systeme wie Kassa oder Reservierung müssen eigens angebunden werden."
+    },
+    {
+     "h": "Kosten nach dem Start"
+    },
+    {
+     "p": "Domain, E-Mail und Hosting. Das Hosting kleiner Websites ist meist kostenlos oder kostet wenige Euro im Monat. Betreuung ist optional, den Preis vereinbaren wir vorher."
+    },
+    {
+     "h": "So zahlen Sie nicht zu viel"
+    },
+    {
+     "p": "Lassen Sie sich einen Festpreis schriftlich geben. Fragen Sie, wem Website und Domain gehören und was Änderungen nach dem Start kosten. Beginnen Sie mit einer Seite: Sie lässt sich erweitern, sobald Anfragen kommen."
+    }
+   ],
+   "faq": [
+    [
+     "Warum sind Sie günstiger?",
+     "Routinearbeit erledigen bei uns KI-Werkzeuge, Entscheidungen und Prüfung bleiben beim Menschen. Das spart Stunden."
+    ],
+    [
+     "Gibt es eine Anzahlung?",
+     "Ja: 50 % vor Beginn und 50 % vor dem Launch."
+    ],
+    [
+     "Sind die Preise inkl. MwSt.?",
+     "Die Preise verstehen sich zzgl. MwSt. Den genauen Betrag erhalten Sie vor Projektstart, nach der kostenlosen Beratung."
+    ],
+    [
+     "Wem gehört die Website?",
+     "Ihnen: Website, Domain und alle Texte. Keine Pflicht-Abos bei Baukasten-Anbietern."
+    ]
+   ]
+  },
+  "en": {
+   "title": "How Much Does a Website Cost in Vienna? Calculator | VA Corporation",
+   "desc": "How much does a website cost in Vienna? A 10-second calculator, a comparison with agency prices and the running costs after launch. Landing page from €390.",
+   "h1": "How much does a website cost in Vienna?",
+   "lead": "Pick what you need and see the starting price right away. Below: how agencies compare and the costs people often forget.",
+   "body": [
+    {
+     "html": "<div class=\"calc\" id=\"calc\"><fieldset><legend>Which website do you need?</legend><label><input type=\"radio\" name=\"t\" value=\"390\" data-n=\"Landing page\" checked><span>Landing page</span><span>from 390 €</span></label><label><input type=\"radio\" name=\"t\" value=\"390\" data-n=\"Business card website\"><span>Business card website</span><span>from 390 €</span></label><label><input type=\"radio\" name=\"t\" value=\"590\" data-n=\"Business dashboard\"><span>Business dashboard</span><span>from 590 €</span></label><label><input type=\"radio\" name=\"t\" value=\"990\" data-n=\"Multilingual website with SEO (3 languages)\"><span>Multilingual website with SEO (3 languages)</span><span>from 990 €</span></label><label><input type=\"radio\" name=\"t\" value=\"0\" data-n=\"Online shop\"><span>Online shop</span><span>after a consultation</span></label></fieldset><fieldset><legend>Add</legend><label><input type=\"checkbox\" value=\"190\" data-n=\"Telegram bot\"><span>Telegram bot</span><span>from 190 €</span></label><label><input type=\"checkbox\" value=\"490\" data-n=\"AI agent that answers customers\"><span>AI agent that answers customers</span><span>from 490 €</span></label></fieldset><div class=\"sum\" aria-live=\"polite\"></div><a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://wa.me/34641387122\">Send via WhatsApp →</a><p style=\"margin:14px 0 0;color:var(--muted);font-size:14px\">The price depends on the scope. We name the exact amount plus VAT before work starts.</p></div><script>(function(){var f=document.getElementById(\"calc\"),L=[\"from\", \"after a consultation\", \"Total: \", \"Hello! I would like a website: \"],o=f.querySelector(\".sum\"),a=f.querySelector(\"a.btn\");function u(){var s=0,n=[],q=false;f.querySelectorAll(\"input:checked\").forEach(function(i){var v=+i.value;s+=v;if(!v)q=true;n.push(i.dataset.n)});var t=q?(s?L[1]+\" + \"+L[0]+\" \"+s+\" €\":L[1]):L[0]+\" \"+s+\" €\";o.textContent=L[2]+t;a.href=\"https://wa.me/34641387122?text=\"+encodeURIComponent(L[3]+n.join(\", \")+\" (\"+t+\")\")}f.addEventListener(\"change\",u);u()})()</script>"
+    },
+    {
+     "h": "Compared with agencies"
+    },
+    {
+     "html": "<table class=\"ptab\"><tr><th>What</th><th>Agency, guide price</th><th>With us</th></tr><tr><td>One page</td><td>1.000–2.500 €</td><td>from €390</td></tr><tr><td>5-page website</td><td>2.500–5.000 €</td><td style=\"white-space:normal\">Quote after a consultation</td></tr></table><p style=\"font-size:14px;color:var(--muted)\">Guide prices: <a href=\"https://kopfundstift.de/webdesign-kostet/\" rel=\"noopener nofollow\" target=\"_blank\">published price list of a German agency</a>.</p>"
+    },
+    {
+     "h": "What the price depends on"
+    },
+    {
+     "p": "The number of pages and languages, who writes the texts, and whether you need payments, booking or a customer area. A design from scratch costs more than a ready structure, and outside systems such as a till or reservations need to be connected separately."
+    },
+    {
+     "h": "Costs after launch"
+    },
+    {
+     "p": "Domain, email and hosting. Hosting for most small sites is free or costs a few euros a month. Support is optional, and we agree the price in advance."
+    },
+    {
+     "h": "How not to overpay"
+    },
+    {
+     "p": "Get a fixed price in writing. Ask who owns the site and the domain, and what changes cost after launch. Start with one page: it can grow once enquiries come in."
+    }
+   ],
+   "faq": [
+    [
+     "Why are you cheaper?",
+     "AI tools do our routine work, while people make the decisions and check the result. That saves hours."
+    ],
+    [
+     "Is there a deposit?",
+     "Yes: 50% before work starts and 50% before launch."
+    ],
+    [
+     "Do prices include VAT?",
+     "Prices are plus VAT. You get the exact amount before work starts, after the free consultation."
+    ],
+    [
+     "Who owns the website?",
+     "You do: the site, the domain and all texts. No mandatory monthly fees to website builders."
+    ]
+   ]
+  }
+ },
+ "updated": "2026-12-21"
+}

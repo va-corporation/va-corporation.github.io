@@ -7,44 +7,61 @@
  "price": 390,
  "i18n": {
   "ru": {
-   "title": "Создать сайт в Вене под ключ — от 390 € | VA Corporation",
+   "title": "Создать сайт в Вене — от 390 €, на русском и немецком | VA Corporation",
    "desc": "Создание сайтов в Вене: лендинг от 390 €, сайт компании, интернет-магазин, многоязычный сайт с SEO от 990 €. На русском, немецком и английском.",
    "h1": "Создать сайт в Вене — под ключ",
-   "lead": "Делаем сайты для бизнеса в Вене: от лендинга до многоязычного сайта компании. Общаемся на русском, немецком и английском, работаем онлайн — встречи по видеосвязи, без лишних поездок.",
+   "lead": "Ресторан, салон, практика или мастерская: в Вене клиент сначала ищет в телефоне. Мы делаем сайты, где он сразу видит цену, адрес и кнопку, чтобы написать вам.",
    "body": [
     {
-     "h": "Сайты для бизнеса в Вене"
+     "h": "Что венские клиенты ищут на сайте"
     },
     {
-     "p": "Лендинги, сайты-визитки, сайты компаний, интернет-магазины и веб-приложения. Знаем требования австрийского рынка: импрессум, защита данных (DSGVO), немецкий язык."
+     "p": "Обычно четыре вещи: сколько стоит, где находится, когда открыто и как связаться. Эти ответы должны быть на первом экране, а не в PDF. Рядом — кнопка WhatsApp, звонка или записи."
+    },
+    {
+     "h": "Вы говорите по-русски, клиенты — по-немецки"
+    },
+    {
+     "p": "Объясняете задачу на русском, а сайт получаете на немецком, английском и любом другом языке. У каждого языка своя страница, поэтому Google находит их отдельно: немецкую — для местных, русскую — для русскоязычных жителей Вены."
+    },
+    {
+     "h": "Австрийские требования, о которых легко забыть"
+    },
+    {
+     "p": "Импрессум с данными фирмы, политика конфиденциальности и окно cookie, где отказаться так же легко, как согласиться. Для интернет-магазинов с июня 2025 года может действовать и закон о доступности (Barrierefreiheitsgesetz). Мы готовим страницы технически, а юридическую проверку делает ваш юрист или палата."
+    },
+    {
+     "h": "Чтобы вас находили на Google Картах"
+    },
+    {
+     "p": "По запросам вроде «Friseur 1060» или «Installateur Wien» карточка компании в Google часто важнее самого сайта. Мы согласуем их между собой: один адрес, один телефон, те же услуги, фото и ссылка для отзывов."
     },
     {
      "h": "Цены"
     },
     {
-     "p": "Лендинг и сайт-визитка — от 390 €, бизнес-дашборд — от 590 €, многоязычный сайт с SEO — от 990 €, интернет-магазин — после бесплатной консультации. Цены + НДС."
+     "p": "Лендинг или сайт-визитка — от 390 €, многоязычный сайт с SEO — от 990 €, интернет-магазин — после бесплатной консультации. Все цены + НДС."
     },
     {
-     "h": "Чтобы вас находили местные клиенты"
-    },
-    {
-     "p": "Настраиваем SEO под запросы с названием города, разметку для Google, Search Console и помогаем оформить карточку компании в Google Maps, чтобы вас находили по запросам «услуга + Вена»."
-    },
-    {
-     "h": "Как начать"
-    },
-    {
-     "p": "Напишите в WhatsApp или Telegram — бесплатная консультация, затем структура и дизайн на согласование, разработка и запуск."
+     "html": "<p><a class=\"btn\" href=\"/ru/website-cost-vienna/\">Рассчитать цену →</a></p>"
     }
    ],
    "faq": [
     [
-     "Вы работаете с клиентами в Вене?",
-     "Да, онлайн: консультации и согласования проходят по видеосвязи и в мессенджерах."
+     "Нужно ли приезжать на встречу?",
+     "Нет. Обсуждение, макеты и согласование проходят по видеосвязи, в WhatsApp или Telegram."
     ],
     [
-     "Можно ли сделать сайт на немецком и русском?",
-     "Да, это наша специализация — многоязычные сайты с отдельной версией для каждого языка."
+     "Что нужно от меня для старта?",
+     "Название, услуги, цены, адрес и несколько фото. Если текстов или картинок нет, подготовим их сами."
+    ],
+    [
+     "Я плохо говорю по-немецки. Кто напишет тексты?",
+     "Мы. Вы проверяете смысл на русском, на сайт идёт немецкая версия."
+    ],
+    [
+     "Как быстро сайт заработает?",
+     "Лендинг обычно за 5–7 дней, многоязычный сайт за 2–4 недели."
     ],
     [
      "Цены с НДС?",
@@ -61,41 +78,54 @@
    "title": "Website erstellen lassen Wien — ab 390 € | VA Corporation",
    "desc": "Website erstellen lassen in Wien: Landingpage ab 390 €, Firmenwebsite, Online-Shop, mehrsprachige Website mit SEO ab 990 €. Deutsch, Englisch, Russisch.",
    "h1": "Website erstellen lassen in Wien",
-   "lead": "Wir erstellen Websites für Unternehmen in Wien: von der Landingpage bis zur mehrsprachigen Firmenwebsite. Beratung auf Deutsch, Englisch oder Russisch — online per Videocall, ohne Anfahrt.",
+   "lead": "Restaurant, Salon, Praxis oder Handwerksbetrieb: In Wien suchen Kunden zuerst am Handy. Wir bauen Websites, auf denen sie sofort Preis, Adresse und einen Button zum Schreiben finden.",
    "body": [
     {
-     "h": "Websites für Unternehmen in Wien"
+     "h": "Was Wiener Kunden auf einer Website suchen"
     },
     {
-     "p": "Landingpages, Visitenkarten-Websites, Firmenwebsites, Online-Shops und Web-Apps. Wir kennen die Anforderungen in Österreich: Impressum, DSGVO und österreichisches Deutsch."
+     "p": "Meist sind es vier Dinge: Was kostet es, wo ist es, wann ist offen und wie erreiche ich jemanden. Diese Antworten gehören auf den ersten Bildschirm und nicht in ein PDF. Dazu kommt ein Button für WhatsApp, Anruf oder Terminbuchung."
+    },
+    {
+     "h": "Mehrere Sprachen, eine Stadt"
+    },
+    {
+     "p": "In Wien leben und arbeiten Menschen aus der ganzen Welt, dazu kommen Gäste. Je nach Branche lohnt sich neben Deutsch auch Englisch, Russisch, Ukrainisch oder eine andere Sprache. Jede Sprache bekommt bei uns eine eigene Seite, damit Google sie einzeln finden kann."
+    },
+    {
+     "h": "Österreichische Pflichten, an die wir denken"
+    },
+    {
+     "p": "Impressum mit Ihren Firmendaten, Datenschutzerklärung und ein Cookie-Hinweis, bei dem Ablehnen genauso leicht ist wie Akzeptieren. Für Online-Shops kann seit Juni 2025 auch das Barrierefreiheitsgesetz gelten. Wir bereiten die Seiten technisch vor; die rechtliche Prüfung macht Ihr Anwalt oder Ihre Kammer."
+    },
+    {
+     "h": "In Google Maps gefunden werden"
+    },
+    {
+     "p": "Für „Friseur 1060“ oder „Installateur Wien“ zählt das Google-Unternehmensprofil oft mehr als die Website. Wir stimmen beides aufeinander ab: gleiche Adresse, gleiche Telefonnummer, passende Leistungen, Fotos und ein Link für Bewertungen."
     },
     {
      "h": "Preise"
     },
     {
-     "p": "Landingpage und Visitenkarten-Website ab 390 €, Business-Dashboard ab 590 €, mehrsprachige Website mit SEO ab 990 €, Online-Shop nach kostenloser Beratung. Preise zzgl. MwSt."
+     "p": "Landingpage oder Visitenkarten-Website ab 390 €, mehrsprachige Website mit SEO ab 990 €, Online-Shop nach kostenloser Beratung. Alle Preise zzgl. MwSt."
     },
     {
-     "h": "Lokal gefunden werden"
-    },
-    {
-     "p": "Wir optimieren für Suchanfragen mit Ortsbezug, richten Google-Strukturdaten und die Search Console ein und unterstützen beim Google-Unternehmensprofil — damit Sie bei „Leistung + Wien“ erscheinen."
-    },
-    {
-     "h": "So starten wir"
-    },
-    {
-     "p": "Schreiben Sie uns per WhatsApp oder Telegram: kostenlose Beratung, dann Struktur und Design zur Freigabe, Umsetzung und Launch."
+     "html": "<p><a class=\"btn\" href=\"/de/website-cost-vienna/\">Preis berechnen →</a></p>"
     }
    ],
    "faq": [
     [
-     "Arbeiten Sie mit Kunden in Wien?",
-     "Ja, online: Beratung und Abstimmung laufen per Videocall und Messenger."
+     "Muss ich zu einem Termin kommen?",
+     "Nein. Besprechung, Entwürfe und Freigaben laufen per Videocall, WhatsApp oder Telegram."
     ],
     [
-     "Geht die Website auf Deutsch und Englisch?",
-     "Ja, mehrsprachige Websites mit eigener Version pro Sprache sind unsere Spezialität."
+     "Was brauchen Sie von mir für den Start?",
+     "Name, Leistungen, Preise, Adresse und ein paar Fotos. Fehlen Texte oder Bilder, bereiten wir sie vor."
+    ],
+    [
+     "Wie schnell ist die Seite online?",
+     "Eine Landingpage meist in 5–7 Tagen, eine mehrsprachige Website in 2–4 Wochen."
     ],
     [
      "Sind die Preise inkl. MwSt.?",
@@ -109,44 +139,57 @@
    "link_label": "Kostenlose Beratung"
   },
   "en": {
-   "title": "Web Design Vienna — Website Development from €390 | VA Corporation",
+   "title": "Website Development in Vienna from €390 | VA Corporation",
    "desc": "Website development for businesses in Vienna: landing page from €390, company website, online shop, multilingual site with SEO from €990. English, German, Russian.",
    "h1": "Website development in Vienna",
-   "lead": "We build websites for businesses in Vienna, from landing pages to multilingual company sites. Consultations in English, German or Russian — online by video call.",
+   "lead": "Restaurant, salon, practice or workshop: in Vienna, customers look you up on their phone first. We build websites that show your price, address and a button to message you right away.",
    "body": [
     {
-     "h": "Websites for businesses in Vienna"
+     "h": "What customers in Vienna look for"
     },
     {
-     "p": "Landing pages, business card sites, company websites, online shops and web apps. We know Austrian requirements: imprint (Impressum), GDPR and German-language content."
+     "p": "Usually four things: what it costs, where it is, when it is open and how to get in touch. Those answers belong on the first screen, not in a PDF, next to a button for WhatsApp, a call or a booking."
+    },
+    {
+     "h": "You brief us in English, your customers read German"
+    },
+    {
+     "p": "Explain your business in English and get a website in German, English and any other language you need. Every language has its own page, so Google can find each one separately."
+    },
+    {
+     "h": "Austrian requirements that are easy to miss"
+    },
+    {
+     "p": "An imprint (Impressum) with your company details, a privacy policy and a cookie notice where declining is as easy as accepting. Since June 2025 the accessibility act (Barrierefreiheitsgesetz) can also apply to online shops. We prepare the pages technically; the legal check is done by your lawyer or chamber."
+    },
+    {
+     "h": "Getting found on Google Maps"
+    },
+    {
+     "p": "For searches like “Friseur 1060” or “Installateur Wien”, the Google Business Profile often matters more than the website. We keep the two in step: same address, same phone number, same services, photos and a link for reviews."
     },
     {
      "h": "Prices"
     },
     {
-     "p": "Landing page and business card site from €390, business dashboard from €590, multilingual website with SEO from €990, online shop after a free consultation. Prices plus VAT."
+     "p": "Landing page or business card site from €390, multilingual website with SEO from €990, online shop after a free consultation. All prices plus VAT."
     },
     {
-     "h": "Get found locally"
-    },
-    {
-     "p": "We optimise for searches with your city name, set up Google structured data and Search Console, and help with your Google Business Profile so you appear for “service + Vienna”."
-    },
-    {
-     "h": "How we start"
-    },
-    {
-     "p": "Message us on WhatsApp or Telegram: free consultation, then structure and design for approval, development and launch."
+     "html": "<p><a class=\"btn\" href=\"/website-cost-vienna/\">Calculate the price →</a></p>"
     }
    ],
    "faq": [
     [
-     "Do you work with clients in Vienna?",
-     "Yes, online: consultations and approvals happen by video call and messenger."
+     "Do I need to come to a meeting?",
+     "No. We discuss, show drafts and get your approval by video call, WhatsApp or Telegram."
     ],
     [
-     "Can the site be in German and English?",
-     "Yes, multilingual websites with a separate version per language are our speciality."
+     "What do you need from me to start?",
+     "Your name, services, prices, address and a few photos. If texts or pictures are missing, we prepare them."
+    ],
+    [
+     "How soon is the site online?",
+     "A landing page usually in 5–7 days, a multilingual website in 2–4 weeks."
     ],
     [
      "Do prices include VAT?",

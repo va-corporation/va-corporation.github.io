@@ -135,6 +135,7 @@ header{border-bottom:1px solid var(--line);background:rgba(7,10,34,.7);backdrop-
 .nav{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:68px;flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:12px;color:#fff;font:800 18px Montserrat,Inter,sans-serif}
 .sun{width:38px;height:38px;border-radius:50%;background:radial-gradient(circle at 42% 35%,#FFF7DE 0%,#FFC15E 48%,#F07A1A 100%);box-shadow:0 0 22px 5px rgba(255,190,90,.4);display:flex;align-items:center;justify-content:center;color:#3A1A00;font-weight:800;font-size:13px}
+.hcons{display:flex;gap:8px}.hc{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;color:#fff}.hc.wa,.cbtn.wa{background:#128C4A}.hc.tg,.cbtn.tg{background:#1B7FB3}.consult{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 22px}.cbtn{display:inline-flex;align-items:center;gap:10px;padding:10px 20px;border-radius:16px;color:#fff!important;min-height:54px;text-decoration:none}.cbtn span{display:flex;flex-direction:column;line-height:1.15}.cbtn b{font-size:16px}.cbtn small{font-size:12px;opacity:.9}
 .links{display:flex;gap:18px;font-weight:600;font-size:15px}.links a{color:var(--muted)}.links a:hover,.links a[aria-current]{color:#fff}
 h1,h2,h3{font-family:Montserrat,Inter,"Noto Sans Georgian","Noto Sans Armenian",sans-serif;line-height:1.2}
 h1{font-size:clamp(30px,5vw,46px);margin:46px 0 14px}
@@ -153,7 +154,7 @@ article h2{font-size:24px;margin:34px 0 10px}article p{font-size:17.5px;margin:0
 .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:999px;font-weight:800;background:linear-gradient(90deg,var(--gold),var(--amber));color:#0B1033;min-height:48px}.btn:hover{color:#0B1033;filter:brightness(1.08)}
 .langs{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 0}.langs a{padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;font-weight:700;color:var(--muted)}.langs a[aria-current]{background:var(--cyan);color:#06122B;border-color:var(--cyan)}
 footer{border-top:1px solid var(--line);margin-top:50px;padding:26px 0;color:var(--muted);font-size:14px}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-@media(max-width:600px){.links{gap:14px;font-size:14px}.logo{font-size:16px}article p{font-size:17px}}
+@media(max-width:600px){.nav{padding-top:8px;padding-bottom:8px}.links{order:3;width:100%}.cbtn{flex:1 1 100%;justify-content:center}.links{gap:14px;font-size:14px}.logo{font-size:16px}article p{font-size:17px}}
 """
 
 
@@ -204,12 +205,13 @@ def page(lang, title, desc, canon, alternates, body, ld, ogtype="website", news_
 <header><div class="wrap nav">
  <a class="logo notranslate" translate="no" href="{home_url(lang)}"><span class="sun notranslate" translate="no">VA</span>VA Corporation</a>
  <nav class="links"><a href="{home_url(lang)}">{e(u['home'])}</a><a href="{index_url(lang)}" aria-current="page">{e(u['news'])}</a><a href="{home_url(lang)}#contact">{e(u['cta'])}</a></nav>
+ <div class="hcons"><a class="hc wa" href="{WA_URL}" target="_blank" rel="noopener" aria-label="WhatsApp">{WA_SVG}</a><a class="hc tg" href="{TG_URL}" target="_blank" rel="noopener" aria-label="Telegram">{TG_SVG}</a></div>
 </div></header>
 <main class="wrap">
 {body}
 </main>
 <footer><div class="wrap"><span>© {datetime.date.today().year} VA Corporation</span><span>AI agents · Games · Software</span><span><a href="/{"" if lang == "en" else (prefix(lang) if lang in ("de", "ru") else "")}terms/">Terms</a> · <a href="/{"" if lang == "en" else (prefix(lang) if lang in ("de", "ru") else "")}privacy/">Privacy</a></span></div></footer>
-<script src="/track.js?v=2" defer></script></body>
+<script src="/track.js?v=3" defer></script></body>
 </html>
 """
 
@@ -247,6 +249,19 @@ def related_services(a, l):
             '<style>.relsvc .rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:14px 0}'
             '.relsvc .rel a{display:block;padding:18px 20px;border-radius:18px;background:var(--glass);border:1px solid var(--line);color:var(--text);font-weight:700}'
             '.relsvc .rel a span{display:block;color:var(--gold);font-size:13px;margin-top:6px}</style>') if links else ""
+
+
+WA_SVG = '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg>'
+TG_SVG = '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.8-3.6-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.4 13.1 1.7 11.6c-1-.3-1-1 .2-1.5l18.5-7.1c.9-.3 1.6.2 1.5 1.3z"/></svg>'
+WA_URL, TG_URL = "https://wa.me/34641387122", "https://t.me/vladimiramelchenko33"
+FREE = {'en': 'Free consultation', 'de': 'Kostenlose Beratung', 'ru': 'Бесплатная консультация', 'es': 'Consulta gratuita', 'it': 'Consulenza gratuita', 'fr': 'Consultation gratuite', 'be': 'Бясплатная кансультацыя', 'uk': 'Безкоштовна консультація', 'pl': 'Bezpłatna konsultacja', 'ka': 'უფასო კონსულტაცია', 'hy': 'Անվճար խորհրդատվություն'}
+
+
+def contact_buttons(lang):
+    """Two big messenger buttons shown at the top of every service page."""
+    t = e(FREE.get(lang, FREE["en"]))
+    return (f'<div class="consult"><a class="cbtn wa" href="{WA_URL}" target="_blank" rel="noopener">{WA_SVG}<span><b>{t}</b><small>WhatsApp</small></span></a>'
+            f'<a class="cbtn tg" href="{TG_URL}" target="_blank" rel="noopener">{TG_SVG}<span><b>{t}</b><small>Telegram</small></span></a></div>')
 
 
 def cta(lang):

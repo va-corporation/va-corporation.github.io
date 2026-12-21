@@ -4,6 +4,8 @@ Data: pages/data/<id>.json
 {
   "id": "ai-agents", "path": "ai-agents/",        # URL path under the language prefix
   "kind": "service" | "case" | "landing" (landing = keyword/city page: footer + related links only, not in the home services list),
+  "noindex": true (optional: page stays online but is kept out of Google and the sitemaps),
+  body blocks may also be {"html": "..."} for calculators and forms,
   "area": "Vienna" (optional areaServed), "price": 390 (optional starting price, EUR),
   "image": "/assets/kulak-kombat.jpg" (optional), "link": "https://..." (optional external button),
   "i18n": {lang: {"title", "desc", "h1", "lead", "body": [{"h"}, {"p"}...], "faq": [[q, a], ...], "link_label"?}}
@@ -37,6 +39,7 @@ EXTRA_CSS = """
 .rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:14px 0}
 .rel a{display:block;padding:18px 20px;border-radius:18px;background:var(--glass);border:1px solid var(--line);color:var(--text);font-weight:700}
 .rel a:hover{border-color:rgba(103,232,249,.55)}.rel a span{display:block;color:var(--gold);font-size:13px;margin-top:6px}
+.calc{background:var(--glass);border:1px solid var(--line);border-radius:20px;padding:20px;margin:18px 0}.calc fieldset{border:0;padding:0;margin:0 0 14px}.calc legend{font-weight:700;margin-bottom:8px}.calc label{display:flex;gap:10px;align-items:center;padding:9px 0;min-height:44px;cursor:pointer}.calc label span:last-child{margin-left:auto;color:var(--gold);font-weight:700;white-space:nowrap}.calc input[type=radio],.calc input[type=checkbox]{width:20px;height:20px;accent-color:#FFC15E;flex:none}.calc input[type=text],.calc input[type=url]{width:100%;min-height:48px;border-radius:12px;border:1px solid var(--line);background:#0b1033;color:#fff;font:16px Inter,sans-serif;padding:0 14px;margin:6px 0 14px}.calc .sum{font:800 26px Montserrat,Inter,sans-serif;margin:6px 0 14px}.calc .btn{border:0;cursor:pointer;font:700 16px Inter,sans-serif}.ptab{width:100%;border-collapse:collapse;margin:14px 0}.ptab td,.ptab th{text-align:left;padding:11px 8px;border-bottom:1px solid var(--line);vertical-align:top}.ptab td:last-child{white-space:nowrap;font-weight:700}
 .btn.ghost{background:var(--glass);border:1px solid var(--line);color:#fff}
 """
 
@@ -62,21 +65,21 @@ def build_all(langs):
         alts = [(l, url(p, l)) for l in have]
         for l in have:
             t, u = p["i18n"][l], UI[l]
-            blocks = "".join(f"<h2>{e(b['h'])}</h2>" if "h" in b else f"<p>{e(b['p'])}</p>" for b in t["body"])
+            blocks = "".join(b["html"] if "html" in b else f"<h2>{e(b['h'])}</h2>" if "h" in b else f"<p>{e(b['p'])}</p>" for b in t["body"])
             img = f'<img class="hero-img" src="{p["image"]}" alt="{e(t["h1"])}" loading="lazy">' if p.get("image") else ""
             ext = f'<p><a class="btn" href="{e(p["link"])}" target="_blank" rel="noopener">{e(t.get("link_label", "Open"))} →</a></p>' if p.get("link") else ""
             faq = ""
             if t.get("faq"):
                 faq = f'<h2>{e(u["faq"])}</h2><div class="faq">' + "".join(
                     f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in t["faq"]) + "</div>"
-            others = [o for o in pages if o is not p and l in o["i18n"]]
+            others = [o for o in pages if o is not p and l in o["i18n"] and not o.get("noindex")]
             rel = ('<h2>' + e(u["ours"]) + '</h2><nav class="rel">' + "".join(
                 f'<a href="/{news.prefix(l)}{o["path"]}">{e(o["i18n"][l]["h1"])}<span>{e(u["more"])} →</span></a>' for o in others) + "</nav>") if others else ""
             switch = '<nav class="langs" aria-label="Language">' + "".join(
                 f'<a href="/{news.prefix(o)}{p["path"]}" hreflang="{o}"{" aria-current=\"true\"" if o == l else ""}>{news.LANG_NAME[o]}</a>' for o in have) + "</nav>"
             section = u["services"] if p["kind"] in ("service", "landing") else u["cases"]
             body = (f'<p class="crumbs"><a href="{news.home_url(l)}">{e(u["crumbs"])}</a> › {e(section)}</p>'
-                    f'<h1 style="margin-top:14px">{e(t["h1"])}</h1><p class="lead">{e(t["lead"])}</p>{img}{ext}{blocks}{faq}'
+                    f'<h1 style="margin-top:14px">{e(t["h1"])}</h1><p class="lead">{e(t["lead"])}</p>{news.contact_buttons(l)}{img}{ext}{blocks}{faq}'
                     f'{news.cta(l)}{rel}{switch}')
             canon = url(p, l)
             graph = [{"@type": "BreadcrumbList", "itemListElement": [
@@ -96,10 +99,13 @@ def build_all(langs):
             h = news.page(l, t["title"], t["desc"], canon, alts, body, ld)
             h = h.replace("</style>", EXTRA_CSS + "</style>", 1)
             h = h.replace(f'<a href="{news.index_url(l)}" aria-current="page">', f'<a href="{news.index_url(l)}">', 1)
+            if p.get("noindex"):
+                h = h.replace('<link rel="canonical"', '<meta name="robots" content="noindex,follow">\n<link rel="canonical"', 1)
             out = news.prefix(l) + p["path"] + "index.html"
             os.makedirs(os.path.dirname(out), exist_ok=True)
             open(out, "w", encoding="utf-8").write(h)
-            entries.append((canon, p.get("updated", "2026-11-22"), alts))
+            if not p.get("noindex"):
+                entries.append((canon, p.get("updated", "2026-11-22"), alts))
     return entries, pages
 
 
