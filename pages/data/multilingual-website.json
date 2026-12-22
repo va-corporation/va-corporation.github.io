@@ -3,12 +3,12 @@
  "path": "multilingual-website/",
  "kind": "landing",
  "order": 4,
- "price": 990,
+ "price": "multi",
  "i18n": {
   "ru": {
-   "title": "Многоязычный сайт с SEO от 990 € — сайт на нескольких языках | VA Corporation",
-   "desc": "Создание многоязычного сайта: русский, немецкий, английский и другие языки, отдельные адреса для Google, hreflang, SEO под каждую страну. От 990 €.",
-   "h1": "Многоязычный сайт с SEO — от 990 €",
+   "title": "Многоязычный сайт с SEO от {p:multi} € — сайт на нескольких языках | VA Corporation",
+   "desc": "Создание многоязычного сайта: русский, немецкий, английский и другие языки, отдельные адреса для Google, hreflang, SEO под каждую страну. От {p:multi} €.",
+   "h1": "Многоязычный сайт с SEO — от {p:multi} €",
    "lead": "Сайт, который говорит с клиентом на его языке и находится в Google в каждой стране. Мы делаем многоязычные сайты правильно: отдельная страница на каждом языке, а не автоматический переводчик поверх.",
    "body": [
     {
@@ -27,7 +27,7 @@
      "h": "Цена и сроки"
     },
     {
-     "p": "От 990 € за сайт на трёх языках с базовым SEO. Каждый дополнительный язык — по запросу. Срок — 2–4 недели."
+     "p": "От {p:multi} € за сайт на трёх языках с базовым SEO. Каждый дополнительный язык — по запросу. Срок — 2–4 недели."
     }
    ],
    "faq": [
@@ -55,9 +55,9 @@
    "link_label": "Обсудить сайт"
   },
   "de": {
-   "title": "Mehrsprachige Website erstellen lassen ab 990 € — mit SEO | VA Corporation",
-   "desc": "Mehrsprachige Website: Deutsch, Englisch, Russisch und mehr, eigene URLs pro Sprache, hreflang und SEO für jedes Land. Ab 990 €.",
-   "h1": "Mehrsprachige Website mit SEO — ab 990 €",
+   "title": "Mehrsprachige Website erstellen lassen ab {p:multi} € — mit SEO | VA Corporation",
+   "desc": "Mehrsprachige Website: Deutsch, Englisch, Russisch und mehr, eigene URLs pro Sprache, hreflang und SEO für jedes Land. Ab {p:multi} €.",
+   "h1": "Mehrsprachige Website mit SEO — ab {p:multi} €",
    "lead": "Eine Website, die Kunden in ihrer Sprache anspricht und in jedem Land bei Google gefunden wird — mit echten Sprachversionen statt eines Übersetzungs-Plugins.",
    "body": [
     {
@@ -76,7 +76,7 @@
      "h": "Preis und Dauer"
     },
     {
-     "p": "Ab 990 € für drei Sprachen mit Basis-SEO, weitere Sprachen auf Anfrage. Umsetzung in 2–4 Wochen."
+     "p": "Ab {p:multi} € für drei Sprachen mit Basis-SEO, weitere Sprachen auf Anfrage. Umsetzung in 2–4 Wochen."
     }
    ],
    "faq": [
@@ -104,9 +104,9 @@
    "link_label": "Projekt besprechen"
   },
   "en": {
-   "title": "Multilingual Website Development with SEO from €990 | VA Corporation",
-   "desc": "Multilingual website: English, German, Russian and more, separate URLs per language, hreflang and SEO for each country. From €990.",
-   "h1": "Multilingual website with SEO — from €990",
+   "title": "Multilingual Website Development with SEO from €{p:multi} | VA Corporation",
+   "desc": "Multilingual website: English, German, Russian and more, separate URLs per language, hreflang and SEO for each country. From €{p:multi}.",
+   "h1": "Multilingual website with SEO — from €{p:multi}",
    "lead": "A website that speaks to customers in their language and ranks on Google in every country — built with real language versions, not a translation widget.",
    "body": [
     {
@@ -125,7 +125,7 @@
      "h": "Price and timeline"
     },
     {
-     "p": "From €990 for three languages with basic SEO; more languages on request. Delivered in 2–4 weeks."
+     "p": "From €{p:multi} for three languages with basic SEO; more languages on request. Delivered in 2–4 weeks."
     }
    ],
    "faq": [

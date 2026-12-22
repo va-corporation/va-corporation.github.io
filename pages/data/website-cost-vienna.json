@@ -4,22 +4,41 @@
  "kind": "landing",
  "order": 0,
  "area": "Vienna",
- "price": 390,
+ "price": "landing",
  "i18n": {
   "ru": {
-   "title": "Сколько стоит сайт в Вене — калькулятор цены | VA Corporation",
-   "desc": "Сколько стоит создать сайт в Вене: калькулятор за 10 секунд, сравнение с ценами агентств и список расходов после запуска. Лендинг от 390 €.",
+   "title": "Сколько стоит сайт в Вене? Калькулятор и цены 2026",
+   "desc": "Сколько стоит создать сайт в Вене: калькулятор за 10 секунд, сравнение с ценами агентств и список расходов после запуска. Лендинг от {p:landing} €.",
    "h1": "Сколько стоит сайт в Вене",
    "lead": "Выберите, что вам нужно, и сразу увидите стартовую цену. Ниже — сравнение с агентствами и расходы, о которых часто забывают.",
    "body": [
     {
-     "html": "<div class=\"calc\" id=\"calc\"><fieldset><legend>Какой сайт нужен?</legend><label><input type=\"radio\" name=\"t\" value=\"390\" data-n=\"Лендинг\" checked><span>Лендинг</span><span>от 390 €</span></label><label><input type=\"radio\" name=\"t\" value=\"390\" data-n=\"Сайт-визитка\"><span>Сайт-визитка</span><span>от 390 €</span></label><label><input type=\"radio\" name=\"t\" value=\"590\" data-n=\"Бизнес-дашборд\"><span>Бизнес-дашборд</span><span>от 590 €</span></label><label><input type=\"radio\" name=\"t\" value=\"990\" data-n=\"Многоязычный сайт с SEO (3 языка)\"><span>Многоязычный сайт с SEO (3 языка)</span><span>от 990 €</span></label><label><input type=\"radio\" name=\"t\" value=\"0\" data-n=\"Интернет-магазин\"><span>Интернет-магазин</span><span>после консультации</span></label></fieldset><fieldset><legend>Добавить</legend><label><input type=\"checkbox\" value=\"190\" data-n=\"Telegram-бот\"><span>Telegram-бот</span><span>от 190 €</span></label><label><input type=\"checkbox\" value=\"490\" data-n=\"ИИ-агент для ответов клиентам\"><span>ИИ-агент для ответов клиентам</span><span>от 490 €</span></label></fieldset><div class=\"sum\" aria-live=\"polite\"></div><a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://wa.me/34641387122\">Отправить в WhatsApp →</a><p style=\"margin:14px 0 0;color:var(--muted);font-size:14px\">Цена зависит от объёма. Точную сумму + НДС назовём до начала работы.</p></div><script>(function(){var f=document.getElementById(\"calc\"),L=[\"от\", \"после консультации\", \"Итого: \", \"Здравствуйте! Хочу сайт: \"],o=f.querySelector(\".sum\"),a=f.querySelector(\"a.btn\");function u(){var s=0,n=[],q=false;f.querySelectorAll(\"input:checked\").forEach(function(i){var v=+i.value;s+=v;if(!v)q=true;n.push(i.dataset.n)});var t=q?(s?L[1]+\" + \"+L[0]+\" \"+s+\" €\":L[1]):L[0]+\" \"+s+\" €\";o.textContent=L[2]+t;a.href=\"https://wa.me/34641387122?text=\"+encodeURIComponent(L[3]+n.join(\", \")+\" (\"+t+\")\")}f.addEventListener(\"change\",u);u()})()</script>"
+     "widget": "calc"
     },
     {
      "h": "Сравнение с агентствами"
     },
     {
-     "html": "<table class=\"ptab\"><tr><th>Что</th><th>Агентство, ориентир</th><th>У нас</th></tr><tr><td>Одна страница</td><td>1.000–2.500 €</td><td>от 390 €</td></tr><tr><td>Сайт на 5 страниц</td><td>2.500–5.000 €</td><td style=\"white-space:normal\">Мы называем цену после консультации</td></tr></table><p style=\"font-size:14px;color:var(--muted)\">Ориентиры рынка: <a href=\"https://kopfundstift.de/webdesign-kostet/\" rel=\"noopener nofollow\" target=\"_blank\">немецкое агентство, опубликованный прайс</a>.</p>"
+     "table": [
+      [
+       "Что",
+       "Ориентир по рынку Австрии",
+       "У нас"
+      ],
+      [
+       "Одна страница",
+       "499–1 900 €",
+       "от {p:landing} €"
+      ],
+      [
+       "Сайт до 5 страниц",
+       "799–2 900 €",
+       "от {p:site5} €"
+      ]
+     ]
+    },
+    {
+     "p": "Ориентиры для Австрии, без НДС, сентябрь 2026 года: обзор цен handwerker-webseite.at."
     },
     {
      "h": "От чего зависит цена"
@@ -42,6 +61,10 @@
    ],
    "faq": [
     [
+     "Сколько стоит сайт для малого бизнеса в Австрии?",
+     "У нас одна страница от {p:landing} €, сайт до 5 страниц от {p:site5} €, интернет-магазин от {p:shop} €, всё без НДС. По рынку одна страница обычно стоит 499–1 900 €."
+    ],
+    [
      "Почему у вас дешевле?",
      "Рутинную работу у нас делают ИИ-инструменты, а решения и проверка остаются за человеком. На это уходит меньше часов."
     ],
@@ -60,19 +83,38 @@
    ]
   },
   "de": {
-   "title": "Was kostet eine Website in Wien? Preisrechner | VA Corporation",
-   "desc": "Was kostet eine Website in Wien? Preisrechner in 10 Sekunden, Vergleich mit Agenturpreisen und laufende Kosten nach dem Start. Landingpage ab 390 €.",
+   "title": "Was kostet eine Website in Wien? Preisrechner & Preise 2026",
+   "desc": "Was kostet eine Website in Wien? Preisrechner in 10 Sekunden, Vergleich mit Agenturpreisen und laufende Kosten nach dem Start. Landingpage ab {p:landing} €.",
    "h1": "Was kostet eine Website in Wien?",
    "lead": "Wählen Sie aus, was Sie brauchen, und sehen Sie sofort den Einstiegspreis. Darunter: Vergleich mit Agenturen und Kosten, die oft vergessen werden.",
    "body": [
     {
-     "html": "<div class=\"calc\" id=\"calc\"><fieldset><legend>Welche Website brauchen Sie?</legend><label><input type=\"radio\" name=\"t\" value=\"390\" data-n=\"Landingpage\" checked><span>Landingpage</span><span>ab 390 €</span></label><label><input type=\"radio\" name=\"t\" value=\"390\" data-n=\"Visitenkarten-Website\"><span>Visitenkarten-Website</span><span>ab 390 €</span></label><label><input type=\"radio\" name=\"t\" value=\"590\" data-n=\"Business-Dashboard\"><span>Business-Dashboard</span><span>ab 590 €</span></label><label><input type=\"radio\" name=\"t\" value=\"990\" data-n=\"Mehrsprachige Website mit SEO (3 Sprachen)\"><span>Mehrsprachige Website mit SEO (3 Sprachen)</span><span>ab 990 €</span></label><label><input type=\"radio\" name=\"t\" value=\"0\" data-n=\"Online-Shop\"><span>Online-Shop</span><span>nach Beratung</span></label></fieldset><fieldset><legend>Dazu</legend><label><input type=\"checkbox\" value=\"190\" data-n=\"Telegram-Bot\"><span>Telegram-Bot</span><span>ab 190 €</span></label><label><input type=\"checkbox\" value=\"490\" data-n=\"KI-Agent für Kundenanfragen\"><span>KI-Agent für Kundenanfragen</span><span>ab 490 €</span></label></fieldset><div class=\"sum\" aria-live=\"polite\"></div><a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://wa.me/34641387122\">Per WhatsApp senden →</a><p style=\"margin:14px 0 0;color:var(--muted);font-size:14px\">Der Preis hängt vom Umfang ab. Den genauen Betrag zzgl. MwSt. nennen wir vor Projektstart.</p></div><script>(function(){var f=document.getElementById(\"calc\"),L=[\"ab\", \"nach Beratung\", \"Gesamt: \", \"Hallo! Ich möchte eine Website: \"],o=f.querySelector(\".sum\"),a=f.querySelector(\"a.btn\");function u(){var s=0,n=[],q=false;f.querySelectorAll(\"input:checked\").forEach(function(i){var v=+i.value;s+=v;if(!v)q=true;n.push(i.dataset.n)});var t=q?(s?L[1]+\" + \"+L[0]+\" \"+s+\" €\":L[1]):L[0]+\" \"+s+\" €\";o.textContent=L[2]+t;a.href=\"https://wa.me/34641387122?text=\"+encodeURIComponent(L[3]+n.join(\", \")+\" (\"+t+\")\")}f.addEventListener(\"change\",u);u()})()</script>"
+     "widget": "calc"
     },
     {
      "h": "Vergleich mit Agenturen"
     },
     {
-     "html": "<table class=\"ptab\"><tr><th>Was</th><th>Agentur, Richtwert</th><th>Bei uns</th></tr><tr><td>Eine Seite</td><td>1.000–2.500 €</td><td>ab 390 €</td></tr><tr><td>Website mit 5 Seiten</td><td>2.500–5.000 €</td><td style=\"white-space:normal\">Preis nach Beratung</td></tr></table><p style=\"font-size:14px;color:var(--muted)\">Richtwerte: <a href=\"https://kopfundstift.de/webdesign-kostet/\" rel=\"noopener nofollow\" target=\"_blank\">veröffentlichte Preise einer deutschen Agentur</a>.</p>"
+     "table": [
+      [
+       "Was",
+       "Richtwert Österreich",
+       "Bei uns"
+      ],
+      [
+       "One-Pager",
+       "499–1.900 €",
+       "ab {p:landing} €"
+      ],
+      [
+       "Website bis 5 Seiten",
+       "799–2.900 €",
+       "ab {p:site5} €"
+      ]
+     ]
+    },
+    {
+     "p": "Richtwerte für Österreich, netto, September 2026: Preisübersicht von handwerker-webseite.at."
     },
     {
      "h": "Wovon der Preis abhängt"
@@ -95,6 +137,10 @@
    ],
    "faq": [
     [
+     "Was kostet eine Website für kleine Betriebe in Österreich?",
+     "Bei uns ein One-Pager ab {p:landing} €, eine Website bis 5 Seiten ab {p:site5} €, ein Online-Shop ab {p:shop} €, jeweils zzgl. MwSt. Am Markt liegen One-Pager meist bei 499 bis 1.900 €."
+    ],
+    [
      "Warum sind Sie günstiger?",
      "Routinearbeit erledigen bei uns KI-Werkzeuge, Entscheidungen und Prüfung bleiben beim Menschen. Das spart Stunden."
     ],
@@ -113,19 +159,38 @@
    ]
   },
   "en": {
-   "title": "How Much Does a Website Cost in Vienna? Calculator | VA Corporation",
-   "desc": "How much does a website cost in Vienna? A 10-second calculator, a comparison with agency prices and the running costs after launch. Landing page from €390.",
+   "title": "How Much Does a Website Cost in Vienna? Calculator 2026",
+   "desc": "How much does a website cost in Vienna? A 10-second calculator, a comparison with agency prices and the running costs after launch. Landing page from €{p:landing}.",
    "h1": "How much does a website cost in Vienna?",
    "lead": "Pick what you need and see the starting price right away. Below: how agencies compare and the costs people often forget.",
    "body": [
     {
-     "html": "<div class=\"calc\" id=\"calc\"><fieldset><legend>Which website do you need?</legend><label><input type=\"radio\" name=\"t\" value=\"390\" data-n=\"Landing page\" checked><span>Landing page</span><span>from 390 €</span></label><label><input type=\"radio\" name=\"t\" value=\"390\" data-n=\"Business card website\"><span>Business card website</span><span>from 390 €</span></label><label><input type=\"radio\" name=\"t\" value=\"590\" data-n=\"Business dashboard\"><span>Business dashboard</span><span>from 590 €</span></label><label><input type=\"radio\" name=\"t\" value=\"990\" data-n=\"Multilingual website with SEO (3 languages)\"><span>Multilingual website with SEO (3 languages)</span><span>from 990 €</span></label><label><input type=\"radio\" name=\"t\" value=\"0\" data-n=\"Online shop\"><span>Online shop</span><span>after a consultation</span></label></fieldset><fieldset><legend>Add</legend><label><input type=\"checkbox\" value=\"190\" data-n=\"Telegram bot\"><span>Telegram bot</span><span>from 190 €</span></label><label><input type=\"checkbox\" value=\"490\" data-n=\"AI agent that answers customers\"><span>AI agent that answers customers</span><span>from 490 €</span></label></fieldset><div class=\"sum\" aria-live=\"polite\"></div><a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://wa.me/34641387122\">Send via WhatsApp →</a><p style=\"margin:14px 0 0;color:var(--muted);font-size:14px\">The price depends on the scope. We name the exact amount plus VAT before work starts.</p></div><script>(function(){var f=document.getElementById(\"calc\"),L=[\"from\", \"after a consultation\", \"Total: \", \"Hello! I would like a website: \"],o=f.querySelector(\".sum\"),a=f.querySelector(\"a.btn\");function u(){var s=0,n=[],q=false;f.querySelectorAll(\"input:checked\").forEach(function(i){var v=+i.value;s+=v;if(!v)q=true;n.push(i.dataset.n)});var t=q?(s?L[1]+\" + \"+L[0]+\" \"+s+\" €\":L[1]):L[0]+\" \"+s+\" €\";o.textContent=L[2]+t;a.href=\"https://wa.me/34641387122?text=\"+encodeURIComponent(L[3]+n.join(\", \")+\" (\"+t+\")\")}f.addEventListener(\"change\",u);u()})()</script>"
+     "widget": "calc"
     },
     {
      "h": "Compared with agencies"
     },
     {
-     "html": "<table class=\"ptab\"><tr><th>What</th><th>Agency, guide price</th><th>With us</th></tr><tr><td>One page</td><td>1.000–2.500 €</td><td>from €390</td></tr><tr><td>5-page website</td><td>2.500–5.000 €</td><td style=\"white-space:normal\">Quote after a consultation</td></tr></table><p style=\"font-size:14px;color:var(--muted)\">Guide prices: <a href=\"https://kopfundstift.de/webdesign-kostet/\" rel=\"noopener nofollow\" target=\"_blank\">published price list of a German agency</a>.</p>"
+     "table": [
+      [
+       "What",
+       "Guide price in Austria",
+       "With us"
+      ],
+      [
+       "One page",
+       "€499–1,900",
+       "from €{p:landing}"
+      ],
+      [
+       "Website, up to 5 pages",
+       "€799–2,900",
+       "from €{p:site5}"
+      ]
+     ]
+    },
+    {
+     "p": "Guide prices for Austria, net, September 2026: price overview by handwerker-webseite.at."
     },
     {
      "h": "What the price depends on"
@@ -148,6 +213,10 @@
    ],
    "faq": [
     [
+     "What does a small business website cost in Austria?",
+     "With us, one page costs from €{p:landing}, a website of up to 5 pages from €{p:site5} and an online shop from €{p:shop}, all plus VAT. On the market, one-page sites usually cost €499 to €1,900."
+    ],
+    [
      "Why are you cheaper?",
      "AI tools do our routine work, while people make the decisions and check the result. That saves hours."
     ],
@@ -166,5 +235,5 @@
    ]
   }
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }

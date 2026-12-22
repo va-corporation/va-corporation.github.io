@@ -11,7 +11,7 @@
    "lead": "Пришлите адрес, и мы напишем 3–5 вещей, которые мешают вашему сайту приводить клиентов. Бесплатно и без обязательств.",
    "body": [
     {
-     "html": "<form class=\"calc\" id=\"chk\"><label for=\"u\" style=\"display:block;padding:0;min-height:0;font-weight:700\">Адрес вашего сайта</label><input id=\"u\" type=\"text\" inputmode=\"url\" autocapitalize=\"off\" required placeholder=\"например, mein-salon.at\"><button class=\"btn\" type=\"submit\">Отправить в WhatsApp →</button></form><script>document.getElementById(\"chk\").addEventListener(\"submit\",function(ev){ev.preventDefault();window.gtag&&gtag(\"event\",\"generate_lead\",{method:\"site_check\"});window.open(\"https://wa.me/34641387122?text=\"+encodeURIComponent(\"Здравствуйте! Проверьте, пожалуйста, мой сайт: \"+document.getElementById(\"u\").value.trim()),\"_blank\",\"noopener\")})</script>"
+     "widget": "check"
     },
     {
      "h": "Что мы смотрим"
@@ -48,7 +48,7 @@
    "lead": "Schicken Sie uns die Adresse, und wir nennen Ihnen 3–5 Punkte, die Ihre Website Kunden kosten. Kostenlos und unverbindlich.",
    "body": [
     {
-     "html": "<form class=\"calc\" id=\"chk\"><label for=\"u\" style=\"display:block;padding:0;min-height:0;font-weight:700\">Adresse Ihrer Website</label><input id=\"u\" type=\"text\" inputmode=\"url\" autocapitalize=\"off\" required placeholder=\"z. B. mein-salon.at\"><button class=\"btn\" type=\"submit\">Per WhatsApp senden →</button></form><script>document.getElementById(\"chk\").addEventListener(\"submit\",function(ev){ev.preventDefault();window.gtag&&gtag(\"event\",\"generate_lead\",{method:\"site_check\"});window.open(\"https://wa.me/34641387122?text=\"+encodeURIComponent(\"Hallo! Bitte prüfen Sie meine Website: \"+document.getElementById(\"u\").value.trim()),\"_blank\",\"noopener\")})</script>"
+     "widget": "check"
     },
     {
      "h": "Was wir ansehen"
@@ -85,7 +85,7 @@
    "lead": "Send us the address and we will name 3–5 things that cost your website customers. Free, with no obligation.",
    "body": [
     {
-     "html": "<form class=\"calc\" id=\"chk\"><label for=\"u\" style=\"display:block;padding:0;min-height:0;font-weight:700\">Your website address</label><input id=\"u\" type=\"text\" inputmode=\"url\" autocapitalize=\"off\" required placeholder=\"e.g. mein-salon.at\"><button class=\"btn\" type=\"submit\">Send via WhatsApp →</button></form><script>document.getElementById(\"chk\").addEventListener(\"submit\",function(ev){ev.preventDefault();window.gtag&&gtag(\"event\",\"generate_lead\",{method:\"site_check\"});window.open(\"https://wa.me/34641387122?text=\"+encodeURIComponent(\"Hello! Please check my website: \"+document.getElementById(\"u\").value.trim()),\"_blank\",\"noopener\")})</script>"
+     "widget": "check"
     },
     {
      "h": "What we look at"
@@ -116,5 +116,5 @@
    ]
   }
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }

@@ -5,8 +5,8 @@
  "order": 2,
  "i18n": {
   "ru": {
-   "title": "Интернет-магазин под ключ — создать интернет-магазин с оплатой картой | VA Corporation",
-   "desc": "Создание интернет-магазина под ключ: каталог, корзина, оплата картой через Stripe, доставка, многоязычность и SEO. Цена после бесплатной консультации.",
+   "title": "Интернет-магазин под ключ от {p:shop} € — оплата картой, SEO",
+   "desc": "Создать интернет-магазин под ключ от {p:shop} €: до 20 товаров, корзина, оплата картой через Stripe, доставка, подготовка к Google. Цена фиксируется заранее, без НДС.",
    "h1": "Интернет-магазин под ключ",
    "lead": "Каталог товаров, корзина, оплата картой и уведомления о заказах — мы создаём интернет-магазин, которым удобно пользоваться с телефона и который находят в Google.",
    "body": [
@@ -26,7 +26,7 @@
      "h": "Цена и сроки"
     },
     {
-     "p": "Цена зависит от количества товаров, способов оплаты и доставки, поэтому мы называем фиксированную сумму после бесплатной консультации. Срок — от 3 недель."
+     "p": "Магазин для старта стоит от {p:shop} € без НДС: до 20 товаров, категории, корзина, оплата картой, доставка по Австрии и Германии, письма о заказах. Больше товаров, варианты или связь со складом и кассой считаем заранее и называем фиксированную сумму. Срок от 3 недель. Комиссию за платежи Stripe берёт с вас напрямую."
     },
     {
      "h": "Дополнительно"
@@ -38,7 +38,7 @@
    "faq": [
     [
      "Сколько стоит интернет-магазин?",
-     "Фиксированная цена после бесплатной консультации: она зависит от числа товаров, оплаты и доставки."
+     "От {p:shop} € без НДС: до 20 товаров, оплата картой и доставка. Для большего каталога назовём фиксированную цену после бесплатной консультации."
     ],
     [
      "Какие способы оплаты можно подключить?",
@@ -60,9 +60,9 @@
    "link_label": "Обсудить магазин"
   },
   "de": {
-   "title": "Online-Shop erstellen lassen — mit Kartenzahlung & SEO | VA Corporation",
-   "desc": "Online-Shop erstellen lassen: Katalog, Warenkorb, Kartenzahlung über Stripe, Versand, mehrsprachig und SEO-optimiert. Festpreis nach kostenloser Beratung.",
-   "h1": "Online-Shop erstellen lassen",
+   "title": "Online-Shop erstellen lassen ab {p:shop} € — Kartenzahlung & SEO",
+   "desc": "Online-Shop erstellen lassen ab {p:shop} €: bis 20 Produkte, Warenkorb, Kartenzahlung über Stripe, Versand und Google-Optimierung. Fixpreis vorab, zzgl. MwSt.",
+   "h1": "Online-Shop erstellen lassen — ab {p:shop} €",
    "lead": "Produktkatalog, Warenkorb, Kartenzahlung und Bestellbenachrichtigungen: Wir bauen Ihren Online-Shop mobil optimiert und so, dass er bei Google gefunden wird.",
    "body": [
     {
@@ -81,7 +81,7 @@
      "h": "Preis und Dauer"
     },
     {
-     "p": "Der Preis hängt von Sortiment, Zahlungs- und Versandarten ab. Sie erhalten einen Festpreis nach der kostenlosen Beratung. Umsetzung ab 3 Wochen."
+     "p": "Der Start-Shop kostet ab {p:shop} € zzgl. MwSt.: bis zu 20 Produkte, Kategorien, Warenkorb, Kartenzahlung, Versandkosten für Österreich und Deutschland und Bestell-E-Mails. Mehr Produkte, Varianten oder eine Anbindung an Lager und Kassa kalkulieren wir vorab als Fixpreis. Umsetzung ab 3 Wochen. Die Gebühren für Zahlungen verrechnet Stripe direkt mit Ihnen."
     },
     {
      "h": "Optional"
@@ -93,7 +93,11 @@
    "faq": [
     [
      "Was kostet ein Online-Shop?",
-     "Festpreis nach kostenloser Beratung, abhängig von Sortiment, Zahlung und Versand."
+     "Ab {p:shop} € zzgl. MwSt. für bis zu 20 Produkte mit Kartenzahlung und Versand. Bei größeren Sortimenten nennen wir den Fixpreis nach der kostenlosen Beratung."
+    ],
+    [
+     "Muss mein Online-Shop barrierefrei sein?",
+     "Seit Juni 2025 kann für Online-Shops in Österreich das Barrierefreiheitsgesetz gelten, für manche Kleinstunternehmen gibt es Ausnahmen. Wir bauen Shops gut lesbar und per Tastatur bedienbar, die rechtliche Einordnung klärt Ihre Kammer."
     ],
     [
      "Welche Zahlungsarten sind möglich?",
@@ -115,8 +119,8 @@
    "link_label": "Shop besprechen"
   },
   "en": {
-   "title": "Online Shop Development — Card Payments, Multilingual & SEO | VA Corporation",
-   "desc": "Turnkey online shop: catalogue, cart, card payments via Stripe, shipping, multilingual and SEO-ready. Fixed price after a free consultation.",
+   "title": "Online Shop Development from €{p:shop} — Card Payments & SEO",
+   "desc": "Online shop from €{p:shop} plus VAT: up to 20 products, cart, card payments via Stripe, shipping and Google setup. Fixed price agreed before we start.",
    "h1": "Online shop development",
    "lead": "Product catalogue, cart, card payments and order notifications: we build your online shop mobile-first and ready to be found on Google.",
    "body": [
@@ -136,7 +140,7 @@
      "h": "Price and timeline"
     },
     {
-     "p": "The price depends on your range, payment and shipping options, so you get a fixed quote after the free consultation. Delivery from 3 weeks."
+     "p": "The starter shop costs from €{p:shop} plus VAT: up to 20 products, categories, cart, card payments, shipping rates for Austria and Germany, and order emails. More products, variants or a link to your stock or till system get a fixed quote in advance. Delivery from 3 weeks. Stripe charges its payment fees to you directly."
     },
     {
      "h": "Optional extras"
@@ -148,7 +152,7 @@
    "faq": [
     [
      "How much does an online shop cost?",
-     "A fixed quote after the free consultation, based on products, payments and shipping."
+     "From €{p:shop} plus VAT for up to 20 products with card payments and shipping. For a larger range we give you a fixed price after the free consultation."
     ],
     [
      "Which payment methods can I offer?",
@@ -170,5 +174,6 @@
    "link_label": "Discuss your shop"
   }
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-22",
+ "price": "shop"
 }

@@ -2,119 +2,337 @@
  "id": "website-vienna",
  "path": "website-vienna/",
  "kind": "landing",
- "order": 5,
+ "order": -2,
  "area": "Vienna",
- "price": 390,
+ "price": "landing",
  "i18n": {
   "ru": {
-   "title": "Создать сайт в Вене — от 390 €, на русском и немецком | VA Corporation",
-   "desc": "Создание сайтов в Вене: лендинг от 390 €, сайт компании, интернет-магазин, многоязычный сайт с SEO от 990 €. На русском, немецком и английском.",
-   "h1": "Создать сайт в Вене — под ключ",
-   "lead": "Ресторан, салон, практика или мастерская: в Вене клиент сначала ищет в телефоне. Мы делаем сайты, где он сразу видит цену, адрес и кнопку, чтобы написать вам.",
+   "title": "Создать сайт в Вене от {p:landing} € — на русском и немецком",
+   "desc": "Создание сайтов в Вене: одна страница от {p:landing} €, сайт компании до 5 страниц от {p:site5} €, интернет-магазин от {p:shop} €. Объясняете по-русски, сайт получаете на немецком.",
+   "h1": "Создать сайт в Вене",
+   "lead": "Вы объясняете задачу по-русски, а сайт получаете на немецком, русском и любом другом языке. Цену называем до начала работы, сайт и домен принадлежат вам.",
    "body": [
     {
-     "h": "Что венские клиенты ищут на сайте"
+     "h": "Сколько стоит сайт"
     },
     {
-     "p": "Обычно четыре вещи: сколько стоит, где находится, когда открыто и как связаться. Эти ответы должны быть на первом экране, а не в PDF. Рядом — кнопка WhatsApp, звонка или записи."
+     "table": [
+      [
+       "Что",
+       "Для кого",
+       "Срок",
+       "Цена"
+      ],
+      [
+       "**Одна страница**: [лендинг](/ru/landing-page/) или [визитка](/ru/business-card-website/)",
+       "Одна услуга, акция, частный мастер",
+       "5–7 дней",
+       "от {p:landing} €"
+      ],
+      [
+       "**Сайт компании** до 5 страниц",
+       "Главная, услуги, о нас, работы, контакты",
+       "2–4 недели",
+       "от {p:site5} €"
+      ],
+      [
+       "**[Сайт на трёх языках](/ru/multilingual-website/)** с SEO",
+       "Клиенты говорят на разных языках",
+       "2–4 недели",
+       "от {p:multi} €"
+      ],
+      [
+       "**[Интернет-магазин](/ru/online-shop/)** до 20 товаров",
+       "Оплата картой, доставка, письма о заказах",
+       "от 3 недель",
+       "от {p:shop} €"
+      ]
+     ]
     },
     {
-     "h": "Вы говорите по-русски, клиенты — по-немецки"
+     "p": "Цены без НДС. Точную сумму вы получаете письменно до старта. Прикинуть свой вариант можно в [калькуляторе](/ru/website-cost-vienna/), это занимает десять секунд."
     },
     {
-     "p": "Объясняете задачу на русском, а сайт получаете на немецком, английском и любом другом языке. У каждого языка своя страница, поэтому Google находит их отдельно: немецкую — для местных, русскую — для русскоязычных жителей Вены."
+     "h": "Что входит в любой сайт"
     },
     {
-     "h": "Австрийские требования, о которых легко забыть"
+     "ul": [
+      "Дизайн в ваших цветах, сначала под телефон",
+      "Кнопки звонка, WhatsApp и Telegram, форма заявки",
+      "Тексты по вашим заметкам и картинки, если своих нет",
+      "Заголовки, описания и разметка для Google, подключение Search Console",
+      "Страницы для импрессума и политики конфиденциальности с вашими данными",
+      "Передача: сайт и домен оформлены на вас"
+     ]
     },
     {
-     "p": "Импрессум с данными фирмы, политика конфиденциальности и окно cookie, где отказаться так же легко, как согласиться. Для интернет-магазинов с июня 2025 года может действовать и закон о доступности (Barrierefreiheitsgesetz). Мы готовим страницы технически, а юридическую проверку делает ваш юрист или палата."
+     "p": "Отдельно оплачиваются домен (обычно 10–25 € в год), почтовые ящики, платные фотографии, юридическая проверка и поддержка после запуска. Хостинг небольшого сайта чаще всего бесплатный или стоит несколько евро в месяц."
     },
     {
-     "h": "Чтобы вас находили на Google Картах"
+     "h": "Вы говорите по-русски, клиенты по-немецки"
     },
     {
-     "p": "По запросам вроде «Friseur 1060» или «Installateur Wien» карточка компании в Google часто важнее самого сайта. Мы согласуем их между собой: один адрес, один телефон, те же услуги, фото и ссылка для отзывов."
+     "p": "Немецкие тексты мы пишем так, как ищут местные: Friseur, Installateur, Hausbetreuung, Kosmetikstudio. Дословный перевод с русского часто промахивается мимо этих слов. У каждого языка свой адрес, поэтому Google показывает немецкую страницу венцам, а русскую тем, кто ищет на русском."
     },
     {
-     "h": "Цены"
+     "h": "Сайты для разных профессий"
     },
     {
-     "p": "Лендинг или сайт-визитка — от 390 €, многоязычный сайт с SEO — от 990 €, интернет-магазин — после бесплатной консультации. Все цены + НДС."
+     "h3": "Салоны красоты, парикмахерские, барбершопы"
     },
     {
-     "html": "<p><a class=\"btn\" href=\"/ru/website-cost-vienna/\">Рассчитать цену →</a></p>"
+     "p": "Прайс, фотографии ваших работ и кнопка записи. Если хотите, [ИИ-агент](/ru/ai-agents/) покажет свободное время и запишет клиента сам, даже в воскресенье вечером."
+    },
+    {
+     "h3": "Рестораны, кафе, доставка"
+    },
+    {
+     "p": "Меню обычной страницей вместо PDF: его удобно читать с телефона, и блюда находит Google. Часы работы, бронь столика, английская версия для туристов."
+    },
+    {
+     "h3": "Стройка, ремонт, уборка"
+    },
+    {
+     "p": "Клиент хочет увидеть район работы, примеры и номер, который набирается одним нажатием. Фото поломки или квартиры он пришлёт в WhatsApp, и вы оцените работу без лишнего выезда."
+    },
+    {
+     "h3": "Врачи, психологи, репетиторы, консультанты"
+    },
+    {
+     "p": "Услуги простыми словами, языки приёма, как добраться, как записаться. Врачам важно сразу написать: по страховой кассе или частно."
+    },
+    {
+     "h3": "Недвижимость и аренда"
+    },
+    {
+     "p": "Объекты с фотографиями и картой, заявка на нескольких языках. Покупатель из другой страны получает ответ на своём."
+    },
+    {
+     "h": "Как мы работаем"
+    },
+    {
+     "ul": [
+      "**Разговор, бесплатно.** В WhatsApp, Telegram или по видео: цель, объём, цена.",
+      "**Первый вариант.** Через несколько дней вы открываете его в браузере.",
+      "**Работа.** Тексты, фото, формы, языки. Правки пишете прямо в чат.",
+      "**Запуск.** Подключаем домен, добавляем сайт в Google, проверяем на разных телефонах.",
+      "**Дальше.** Правки по необходимости или поддержка каждый месяц."
+     ]
+    },
+    {
+     "p": "Оплата двумя частями: 50 % перед началом и 50 % перед запуском."
+    },
+    {
+     "h": "Если сайт уже есть"
+    },
+    {
+     "p": "Google помнит адреса старых страниц. Поэтому при переделке мы направляем их на новые, сохраняем удачные тексты и заранее смотрим, какие страницы приводят людей. Не уверены, стоит ли переделывать? Пришлите адрес на [бесплатную проверку](/ru/free-website-check/)."
+    },
+    {
+     "h": "Чтобы вас находили в Вене"
+    },
+    {
+     "p": "По запросам «Friseur 1060» или «Installateur Wien» карточка на Google Картах часто важнее самого сайта. Мы согласуем их между собой: один адрес, один телефон, те же услуги и ссылка для отзывов."
+    },
+    {
+     "p": "Пишите на сайте только те районы, где вы действительно работаете, лучше с примером из каждого. Список из всех 23 районов не помогает ни людям, ни Google."
+    },
+    {
+     "h": "Австрийские требования"
+    },
+    {
+     "p": "Нужны импрессум с данными фирмы, политика конфиденциальности и окно cookie, где отказаться так же легко, как согласиться. Для интернет-магазинов с июня 2025 года может действовать и закон о доступности (Barrierefreiheitsgesetz). Мы готовим страницы технически, юридическую проверку делает ваш юрист или палата."
+    },
+    {
+     "p": "Работаете не только в Вене? Прочитайте про [сайты в Австрии на русском языке](/ru/website-austria/)."
     }
    ],
    "faq": [
     [
-     "Нужно ли приезжать на встречу?",
-     "Нет. Обсуждение, макеты и согласование проходят по видеосвязи, в WhatsApp или Telegram."
+     "Сколько стоит создать сайт в Вене?",
+     "У нас одна страница стоит от {p:landing} €, сайт до 5 страниц от {p:site5} €, сайт на трёх языках от {p:multi} €, интернет-магазин от {p:shop} €. Цены без НДС."
     ],
     [
-     "Что нужно от меня для старта?",
-     "Название, услуги, цены, адрес и несколько фото. Если текстов или картинок нет, подготовим их сами."
+     "Можно ли дешевле?",
+     "Да, на конструкторе, если есть время и вы сами займётесь текстами, картинками и Google. Но платить придётся каждый месяц, а сайт останется у конструктора."
     ],
     [
-     "Я плохо говорю по-немецки. Кто напишет тексты?",
-     "Мы. Вы проверяете смысл на русском, на сайт идёт немецкая версия."
+     "Сколько языков можно сделать?",
+     "Сколько нужно. Чаще всего в Вене берут немецкий, русский и английский."
     ],
     [
-     "Как быстро сайт заработает?",
-     "Лендинг обычно за 5–7 дней, многоязычный сайт за 2–4 недели."
+     "Нужно ли встречаться лично?",
+     "Нет. Обсуждение, показ и правки проходят в WhatsApp, Telegram или по видео."
     ],
     [
-     "Цены с НДС?",
-     "Цены указаны без НДС. Точную сумму вы получаете до начала работы, после бесплатной консультации."
+     "Что нужно от меня для начала?",
+     "Название, услуги, цены, адрес и несколько фотографий. Если текстов или картинок нет, подготовим."
+    ],
+    [
+     "Как быстро будет готов сайт?",
+     "Одна страница обычно за 5–7 дней, сайт компании или сайт на трёх языках за 2–4 недели, магазин от 3 недель."
+    ],
+    [
+     "Вы гарантируете первое место в Google?",
+     "Нет, такого честно не обещает никто. Мы делаем так, чтобы Google нашёл и понял ваши страницы. Скорость роста зависит от отрасли, конкурентов и отзывов."
     ],
     [
      "Кому принадлежит сайт?",
-     "Вам: сайт, домен и все тексты. Никаких обязательных ежемесячных платежей конструкторам."
+     "Вам: сайт, домен и все тексты."
     ]
    ],
    "link_label": "Бесплатная консультация"
   },
   "de": {
-   "title": "Website erstellen lassen Wien — ab 390 € | VA Corporation",
-   "desc": "Website erstellen lassen in Wien: Landingpage ab 390 €, Firmenwebsite, Online-Shop, mehrsprachige Website mit SEO ab 990 €. Deutsch, Englisch, Russisch.",
+   "title": "Website erstellen lassen Wien ab {p:landing} € — Webdesign zum Fixpreis",
+   "desc": "Website erstellen lassen in Wien: One-Pager ab {p:landing} €, Firmenwebsite bis 5 Seiten ab {p:site5} €, Online-Shop ab {p:shop} €. Preis vorab schriftlich, Beratung kostenlos.",
    "h1": "Website erstellen lassen in Wien",
-   "lead": "Restaurant, Salon, Praxis oder Handwerksbetrieb: In Wien suchen Kunden zuerst am Handy. Wir bauen Websites, auf denen sie sofort Preis, Adresse und einen Button zum Schreiben finden.",
+   "lead": "Webdesign für Wiener Betriebe, vom One-Pager ab {p:landing} € bis zum Online-Shop. Den Preis kennen Sie vor dem Start, die Website gehört Ihnen, und Kunden erreichen Sie mit einem Tipp per WhatsApp oder Telefon.",
    "body": [
     {
-     "h": "Was Wiener Kunden auf einer Website suchen"
+     "h": "Was kostet eine Website bei uns?"
     },
     {
-     "p": "Meist sind es vier Dinge: Was kostet es, wo ist es, wann ist offen und wie erreiche ich jemanden. Diese Antworten gehören auf den ersten Bildschirm und nicht in ein PDF. Dazu kommt ein Button für WhatsApp, Anruf oder Terminbuchung."
+     "table": [
+      [
+       "Paket",
+       "Wofür",
+       "Dauer",
+       "Preis"
+      ],
+      [
+       "**One-Pager**: [Landingpage](/de/landing-page/) oder [Visitenkarte](/de/business-card-website/)",
+       "Eine Leistung, ein Angebot, ein Ziel",
+       "5–7 Tage",
+       "ab {p:landing} €"
+      ],
+      [
+       "**Firmenwebsite** bis 5 Seiten",
+       "Start, Leistungen, Über uns, Referenzen, Kontakt",
+       "2–4 Wochen",
+       "ab {p:site5} €"
+      ],
+      [
+       "**[Mehrsprachige Website](/de/multilingual-website/)**",
+       "Drei Sprachen mit eigenen Adressen und SEO",
+       "2–4 Wochen",
+       "ab {p:multi} €"
+      ],
+      [
+       "**[Online-Shop](/de/online-shop/)** bis 20 Produkte",
+       "Kartenzahlung, Versand, Bestell-E-Mails",
+       "ab 3 Wochen",
+       "ab {p:shop} €"
+      ]
+     ]
     },
     {
-     "h": "Mehrere Sprachen, eine Stadt"
+     "p": "Alle Preise zzgl. MwSt. Den Endpreis bekommen Sie schriftlich, bevor wir anfangen. Im [Preisrechner](/de/website-cost-vienna/) sehen Sie Ihre Variante in zehn Sekunden."
     },
     {
-     "p": "In Wien leben und arbeiten Menschen aus der ganzen Welt, dazu kommen Gäste. Je nach Branche lohnt sich neben Deutsch auch Englisch, Russisch, Ukrainisch oder eine andere Sprache. Jede Sprache bekommt bei uns eine eigene Seite, damit Google sie einzeln finden kann."
+     "h": "Das ist in jedem Paket dabei"
+    },
+    {
+     "ul": [
+      "Design in Ihren Farben, zuerst fürs Handy gestaltet",
+      "Buttons für Anruf und WhatsApp, dazu ein Anfrageformular",
+      "Texte aus Ihren Stichworten und passende Bilder, falls Sie keine haben",
+      "Seitentitel, Beschreibungen, strukturierte Daten und Anmeldung in der Google Search Console",
+      "Seiten für Impressum und Datenschutz mit Ihren Angaben",
+      "Übergabe: Website und Domain laufen auf Ihren Namen"
+     ]
+    },
+    {
+     "p": "Nicht enthalten sind die Domain (je nach Endung meist 10 bis 25 € im Jahr), E-Mail-Postfächer, gekaufte Fotos, die rechtliche Prüfung und die laufende Betreuung. Das Hosting kleiner Websites ist meist kostenlos oder kostet wenige Euro im Monat."
+    },
+    {
+     "h": "Homepage, Webseite oder Website: was brauchen Sie?"
+    },
+    {
+     "p": "Im Alltag meinen alle dasselbe. Genau genommen ist die Homepage die Startseite, eine Webseite eine einzelne Seite und die Website das Ganze. Wichtiger ist, wie viele Seiten Sie brauchen."
+    },
+    {
+     "p": "Wer eine einzige Leistung verkauft, kommt mit einem One-Pager gut aus. Wer mehrere anbietet, gibt am besten jeder eine eigene Seite: Google zeigt lieber die Seite „Balayage Wien“ als eine Startseite, auf der Balayage in einem Nebensatz vorkommt."
+    },
+    {
+     "h": "Webdesign für Wiener Branchen"
+    },
+    {
+     "h3": "Friseure, Kosmetik und Barbershops"
+    },
+    {
+     "p": "Preisliste, echte Fotos Ihrer Arbeiten und ein Button zum Termin. Auf Wunsch zeigt ein [KI-Agent](/de/ai-agents/) freie Zeiten und trägt den Termin selbst ein, auch am Sonntagabend."
+    },
+    {
+     "h3": "Restaurants, Cafés und Bars"
+    },
+    {
+     "p": "Die Speisekarte steht als normale Seite online statt als PDF. So ist sie am Handy lesbar, und Google findet die Gerichte. Dazu kommen Öffnungszeiten, Reservierung und eine englische Version für Gäste."
+    },
+    {
+     "h3": "Handwerk, Reinigung und Hausbetreuung"
+    },
+    {
+     "p": "Installateur, Elektriker, Maler: Kunden suchen das Einsatzgebiet, Beispiele und eine Nummer, die sofort wählt. Fotos vom Schaden kommen per WhatsApp, das spart oft die erste Besichtigung."
+    },
+    {
+     "h3": "Ordinationen, Therapie und Beratung"
+    },
+    {
+     "p": "Leistungen in einfachen Worten, Kasse oder Wahlarzt klar angegeben, Anfahrt mit den Öffis und Hinweise zur Barrierefreiheit. Termine laufen weiter über Ihr bestehendes System."
+    },
+    {
+     "h3": "Immobilien und Ferienwohnungen"
+    },
+    {
+     "p": "Objekte mit Fotos, Lage und Anfrage in mehreren Sprachen. Wer sich im Ausland interessiert, bekommt die Antwort in seiner Sprache."
+    },
+    {
+     "h": "So läuft das Projekt ab"
+    },
+    {
+     "ul": [
+      "**Gespräch, kostenlos.** Per Videocall, WhatsApp oder Telegram klären wir Ziel, Umfang und Preis.",
+      "**Entwurf.** Nach wenigen Tagen sehen Sie die erste Version direkt im Browser.",
+      "**Umsetzung.** Texte, Fotos, Formulare, Sprachen. Ihre Wünsche schreiben Sie einfach in den Chat.",
+      "**Start.** Wir verbinden die Domain, melden die Website bei Google an und testen sie auf mehreren Handys.",
+      "**Danach.** Änderungen nach Aufwand oder mit monatlicher Betreuung, wie Sie möchten."
+     ]
+    },
+    {
+     "p": "Bezahlt wird in zwei Teilen: 50 % zu Beginn und 50 % vor dem Start."
+    },
+    {
+     "h": "Alte Homepage erneuern"
+    },
+    {
+     "p": "Läuft Ihre Seite schon länger, kennt Google ihre Adressen. Beim Relaunch leiten wir die alten Adressen auf die neuen um, übernehmen gute Texte und sehen vorher nach, welche Seiten Besucher bringen. Sie sind unsicher, ob sich das lohnt? Schicken Sie uns die Adresse für den [kostenlosen Website-Check](/de/free-website-check/)."
+    },
+    {
+     "h": "In Wien gefunden werden"
+    },
+    {
+     "p": "Bei Suchen wie „Friseur 1060“ oder „Installateur Wien“ zählt das Google-Unternehmensprofil oft mehr als die Website. Wir stimmen beides aufeinander ab: gleiche Adresse, gleiche Telefonnummer, gleiche Leistungen, Fotos und ein Link für Bewertungen."
+    },
+    {
+     "p": "Nennen Sie auf der Website die Bezirke, in denen Sie wirklich arbeiten, am besten mit einem Beispiel aus jedem. Eine bloße Liste aller 23 Bezirke hilft weder Kunden noch Google."
     },
     {
      "h": "Österreichische Pflichten, an die wir denken"
     },
     {
-     "p": "Impressum mit Ihren Firmendaten, Datenschutzerklärung und ein Cookie-Hinweis, bei dem Ablehnen genauso leicht ist wie Akzeptieren. Für Online-Shops kann seit Juni 2025 auch das Barrierefreiheitsgesetz gelten. Wir bereiten die Seiten technisch vor; die rechtliche Prüfung macht Ihr Anwalt oder Ihre Kammer."
-    },
-    {
-     "h": "In Google Maps gefunden werden"
-    },
-    {
-     "p": "Für „Friseur 1060“ oder „Installateur Wien“ zählt das Google-Unternehmensprofil oft mehr als die Website. Wir stimmen beides aufeinander ab: gleiche Adresse, gleiche Telefonnummer, passende Leistungen, Fotos und ein Link für Bewertungen."
-    },
-    {
-     "h": "Preise"
-    },
-    {
-     "p": "Landingpage oder Visitenkarten-Website ab 390 €, mehrsprachige Website mit SEO ab 990 €, Online-Shop nach kostenloser Beratung. Alle Preise zzgl. MwSt."
-    },
-    {
-     "html": "<p><a class=\"btn\" href=\"/de/website-cost-vienna/\">Preis berechnen →</a></p>"
+     "p": "Impressum mit Ihren Firmendaten, Datenschutzerklärung und ein Cookie-Hinweis, bei dem Ablehnen genauso leicht ist wie Akzeptieren. Für Online-Shops kann seit Juni 2025 auch das Barrierefreiheitsgesetz gelten. Wir bereiten die Seiten technisch vor, die rechtliche Prüfung macht Ihr Anwalt oder Ihre Kammer."
     }
    ],
    "faq": [
+    [
+     "Was kostet es, in Wien eine Website erstellen zu lassen?",
+     "Bei uns ab {p:landing} € für eine Seite, ab {p:site5} € für bis zu 5 Seiten, ab {p:multi} € für drei Sprachen und ab {p:shop} € für einen Online-Shop, jeweils zzgl. MwSt."
+    ],
+    [
+     "Geht es noch günstiger?",
+     "Ja, mit einem Baukasten, wenn Sie Zeit haben und Texte, Bilder und Google selbst übernehmen. Dafür zahlen Sie jeden Monat, und die Website bleibt beim Anbieter."
+    ],
     [
      "Muss ich zu einem Termin kommen?",
      "Nein. Besprechung, Entwürfe und Freigaben laufen per Videocall, WhatsApp oder Telegram."
@@ -124,23 +342,31 @@
      "Name, Leistungen, Preise, Adresse und ein paar Fotos. Fehlen Texte oder Bilder, bereiten wir sie vor."
     ],
     [
-     "Wie schnell ist die Seite online?",
-     "Eine Landingpage meist in 5–7 Tagen, eine mehrsprachige Website in 2–4 Wochen."
+     "Wie schnell ist die Website online?",
+     "Ein One-Pager meist in 5–7 Tagen, eine Firmenwebsite oder mehrsprachige Website in 2–4 Wochen, ein Online-Shop ab 3 Wochen."
     ],
     [
-     "Sind die Preise inkl. MwSt.?",
-     "Die Preise verstehen sich zzgl. MwSt. Den genauen Betrag erhalten Sie vor Projektstart, nach der kostenlosen Beratung."
+     "Kann ich Texte später selbst ändern?",
+     "Ja. Auf Wunsch richten wir eine einfache Bearbeitung ein. Oder Sie schicken uns die Änderung, und wir erledigen sie."
+    ],
+    [
+     "Arbeiten Sie auch außerhalb von Wien?",
+     "Ja, online für Betriebe in Niederösterreich, im Burgenland, in ganz Österreich und in Deutschland."
+    ],
+    [
+     "Garantieren Sie Platz 1 bei Google?",
+     "Nein, das kann niemand seriös versprechen. Wir sorgen dafür, dass Google Ihre Seiten findet und versteht. Wie schnell sie steigen, hängt von Branche, Mitbewerbern und Bewertungen ab."
     ],
     [
      "Wem gehört die Website?",
-     "Ihnen: Website, Domain und alle Texte. Keine Pflicht-Abos bei Baukasten-Anbietern."
+     "Ihnen: Website, Domain und alle Texte."
     ]
    ],
    "link_label": "Kostenlose Beratung"
   },
   "en": {
-   "title": "Website Development in Vienna from €390 | VA Corporation",
-   "desc": "Website development for businesses in Vienna: landing page from €390, company website, online shop, multilingual site with SEO from €990. English, German, Russian.",
+   "title": "Website Development in Vienna from €{p:landing} | VA Corporation",
+   "desc": "Website development in Vienna: one page from €{p:landing}, company website up to 5 pages from €{p:site5}, online shop from €{p:shop} plus VAT. English, German, Russian.",
    "h1": "Website development in Vienna",
    "lead": "Restaurant, salon, practice or workshop: in Vienna, customers look you up on their phone first. We build websites that show your price, address and a button to message you right away.",
    "body": [
@@ -172,10 +398,45 @@
      "h": "Prices"
     },
     {
-     "p": "Landing page or business card site from €390, multilingual website with SEO from €990, online shop after a free consultation. All prices plus VAT."
+     "table": [
+      [
+       "Package",
+       "Best for",
+       "Time",
+       "Price"
+      ],
+      [
+       "**One page**: [landing page](/landing-page/) or [business card site](/business-card-website/)",
+       "One service or offer",
+       "5–7 days",
+       "from €{p:landing}"
+      ],
+      [
+       "**Company website**, up to 5 pages",
+       "Home, services, about, work, contact",
+       "2–4 weeks",
+       "from €{p:site5}"
+      ],
+      [
+       "**[Multilingual website](/multilingual-website/)**",
+       "Three languages with SEO",
+       "2–4 weeks",
+       "from €{p:multi}"
+      ],
+      [
+       "**[Online shop](/online-shop/)**, up to 20 products",
+       "Card payments, shipping, order emails",
+       "from 3 weeks",
+       "from €{p:shop}"
+      ]
+     ]
     },
     {
-     "html": "<p><a class=\"btn\" href=\"/website-cost-vienna/\">Calculate the price →</a></p>"
+     "p": "All prices plus VAT. You get the exact amount in writing before work starts."
+    },
+    {
+     "btn": "Calculate the price",
+     "href": "/website-cost-vienna/"
     }
    ],
    "faq": [
@@ -203,5 +464,5 @@
    "link_label": "Free consultation"
   }
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }

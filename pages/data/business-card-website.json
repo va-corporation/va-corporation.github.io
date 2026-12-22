@@ -3,12 +3,12 @@
  "path": "business-card-website/",
  "kind": "landing",
  "order": 3,
- "price": 390,
+ "price": "landing",
  "i18n": {
   "ru": {
-   "title": "Сайт-визитка под ключ от 390 € — создать сайт-визитку | VA Corporation",
-   "desc": "Сайт-визитка для специалиста или небольшой компании: услуги, цены, контакты, карта, WhatsApp и Telegram. От 390 €, готово за 5–7 дней.",
-   "h1": "Сайт-визитка под ключ — от 390 €",
+   "title": "Сайт-визитка под ключ от {p:landing} € — создать сайт-визитку | VA Corporation",
+   "desc": "Сайт-визитка для специалиста или небольшой компании: услуги, цены, контакты, карта, WhatsApp и Telegram. От {p:landing} €, готово за 5–7 дней.",
+   "h1": "Сайт-визитка под ключ — от {p:landing} €",
    "lead": "Аккуратный сайт, где клиент за минуту узнаёт, кто вы, что делаете, сколько это стоит и как с вами связаться. Идеальный старт для мастера, специалиста или небольшой компании.",
    "body": [
     {
@@ -27,13 +27,13 @@
      "h": "Цена и сроки"
     },
     {
-     "p": "От 390 €, готово за 5–7 дней. Версия на втором языке и ИИ-чат — по желанию."
+     "p": "От {p:landing} €, готово за 5–7 дней. Версия на втором языке и ИИ-чат — по желанию."
     }
    ],
    "faq": [
     [
      "Чем сайт-визитка отличается от лендинга?",
-     "Лендинг продаёт одну услугу, визитка рассказывает о вас и всех услугах. Цена одинаковая — от 390 €."
+     "Лендинг продаёт одну услугу, визитка рассказывает о вас и всех услугах. Цена одинаковая — от {p:landing} €."
     ],
     [
      "Можно ли потом расширить сайт?",
@@ -51,9 +51,9 @@
    "link_label": "Заказать визитку"
   },
   "de": {
-   "title": "Visitenkarten-Website erstellen lassen ab 390 € | VA Corporation",
-   "desc": "Visitenkarten-Website für Selbstständige und kleine Firmen: Leistungen, Preise, Kontakt, Karte, WhatsApp & Telegram. Ab 390 €, fertig in 5–7 Tagen.",
-   "h1": "Visitenkarten-Website — ab 390 €",
+   "title": "Visitenkarten-Website erstellen lassen ab {p:landing} € | VA Corporation",
+   "desc": "Visitenkarten-Website für Selbstständige und kleine Firmen: Leistungen, Preise, Kontakt, Karte, WhatsApp & Telegram. Ab {p:landing} €, fertig in 5–7 Tagen.",
+   "h1": "Visitenkarten-Website — ab {p:landing} €",
    "lead": "Eine klare Website, auf der Kunden in einer Minute sehen, wer Sie sind, was Sie anbieten, was es kostet und wie sie Sie erreichen. Der ideale Start für Selbstständige und kleine Betriebe.",
    "body": [
     {
@@ -72,13 +72,13 @@
      "h": "Preis und Dauer"
     },
     {
-     "p": "Ab 390 €, fertig in 5–7 Tagen. Zweite Sprache und KI-Chat optional."
+     "p": "Ab {p:landing} €, fertig in 5–7 Tagen. Zweite Sprache und KI-Chat optional."
     }
    ],
    "faq": [
     [
      "Was ist der Unterschied zur Landingpage?",
-     "Eine Landingpage verkauft ein Angebot, die Visitenkarte stellt Sie und alle Leistungen vor. Beide ab 390 €."
+     "Eine Landingpage verkauft ein Angebot, die Visitenkarte stellt Sie und alle Leistungen vor. Beide ab {p:landing} €."
     ],
     [
      "Kann die Website später wachsen?",
@@ -96,9 +96,9 @@
    "link_label": "Website anfragen"
   },
   "en": {
-   "title": "Business Card Website from €390 — Simple Small Business Site | VA Corporation",
-   "desc": "A simple business card website for freelancers and small businesses: services, prices, contact, map, WhatsApp & Telegram. From €390, ready in 5–7 days.",
-   "h1": "Business card website — from €390",
+   "title": "Business Card Website from €{p:landing} — Simple Small Business Site | VA Corporation",
+   "desc": "A simple business card website for freelancers and small businesses: services, prices, contact, map, WhatsApp & Telegram. From €{p:landing}, ready in 5–7 days.",
+   "h1": "Business card website — from €{p:landing}",
    "lead": "A clean site where customers see in one minute who you are, what you offer, what it costs and how to reach you. The ideal start for freelancers and small businesses.",
    "body": [
     {
@@ -117,13 +117,13 @@
      "h": "Price and timeline"
     },
     {
-     "p": "From €390, ready in 5–7 days. A second language and an AI chat are optional."
+     "p": "From €{p:landing}, ready in 5–7 days. A second language and an AI chat are optional."
     }
    ],
    "faq": [
     [
      "How is it different from a landing page?",
-     "A landing page sells one offer; a business card site presents you and all services. Both start at €390."
+     "A landing page sells one offer; a business card site presents you and all services. Both start at €{p:landing}."
     ],
     [
      "Can it grow later?",

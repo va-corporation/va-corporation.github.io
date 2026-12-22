@@ -3,7 +3,7 @@
  "path": "ai-agents/",
  "kind": "service",
  "order": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-22",
  "i18n": {
   "en": {
    "title": "AI Agent Development for Business — from €490 | VA Corporation",
@@ -89,8 +89,8 @@
    ]
   },
   "de": {
-   "title": "KI-Agenten erstellen lassen ab 490 € | VA Corporation",
-   "desc": "KI-Agenten für Unternehmen erstellen lassen: KI-Agenten und KI-Chatbots beantworten Kundenanfragen rund um die Uhr. Ab 490 € zzgl. MwSt.",
+   "title": "KI-Agent kaufen oder entwickeln lassen ab 490 € | VA Corporation",
+   "desc": "KI-Agenten für Unternehmen kaufen oder entwickeln lassen: beantwortet Anfragen, bucht Termine, arbeitet rund um die Uhr. Pilot ab 490 € zzgl. MwSt. Wien & Österreich.",
    "h1": "KI-Agenten für Unternehmen erstellen lassen",
    "lead": "Individuelle KI-Assistenten übernehmen Routinearbeit — Kundenanfragen, Bearbeitung von Aufträgen, Daten und Dokumente —, damit sich Ihr Team auf das Wesentliche konzentrieren kann.",
    "body": [
@@ -122,6 +122,45 @@
      "p": "Auch im Hintergrund nimmt ein Agent viel Arbeit ab: E-Mails vorsortieren und Antworten entwerfen, Bestellungen in Tabellen oder ein CRM übertragen, Rechnungen und Berichte vorbereiten, Social-Media-Beiträge erstellen und veröffentlichen. Unser eigener KI-SMM-Agent produziert zum Beispiel jeden Tag Reels für Instagram, Facebook und TikTok."
     },
     {
+     "h": "KI-Agent kaufen, mieten oder entwickeln lassen?"
+    },
+    {
+     "table": [
+      [
+       "Weg",
+       "Passt, wenn",
+       "Kosten"
+      ],
+      [
+       "**Fertiges Tool mieten**",
+       "Ihre Aufgabe Standard ist und Sie die Einrichtung selbst übernehmen",
+       "monatliches Abo, solange Sie es nutzen"
+      ],
+      [
+       "**KI-Agent kaufen**",
+       "Sie einen Agenten wollen, der Ihre Preise, Texte und Abläufe kennt",
+       "Pilot ab 490 € einmalig, dazu Modellkosten"
+      ],
+      [
+       "**Agenten entwickeln lassen**",
+       "mehrere Kanäle, CRM oder eigene Software dazugehören",
+       "Festpreis nach Beratung"
+      ]
+     ]
+    },
+    {
+     "p": "Einen KI-Agenten von der Stange kaufen und sofort loslegen klappt selten: Er muss Ihre Leistungen, Öffnungszeiten und Regeln kennen. Deshalb verkaufen wir einen Piloten, der eine Aufgabe wirklich erledigt. Funktioniert er, kommen weitere dazu."
+    },
+    {
+     "h": "KI-Agenten für Betriebe in Wien und Österreich"
+    },
+    {
+     "p": "Viele kleine Betriebe verlieren Anfragen, weil niemand ans Telefon kann. Ein Agent auf der Website oder in WhatsApp antwortet auf Deutsch, Englisch, Russisch oder in einer anderen Sprache, schlägt einen Termin vor und gibt schwierige Fälle an Sie weiter. Dass eine KI antwortet, sagen wir den Kunden offen."
+    },
+    {
+     "p": "Noch keine passende Website? Ein [One-Pager ab {p:landing} €](/de/landing-page/) reicht, um den Agenten einzubauen. Für Bestellungen und Buchungen im Messenger eignet sich ein [Telegram-Bot](/de/telegram-bots/)."
+    },
+    {
      "h": "Ablauf und Dauer"
     },
     {
@@ -144,6 +183,10 @@
     [
      "Was kostet es, einen KI-Agenten erstellen zu lassen?",
      "Ein Pilot-KI-Agent für eine Aufgabe startet ab 490 € zzgl. MwSt., ein KI-Kundenservice-Agent rund um die Uhr ab 790 € zzgl. MwSt. Das genaue Angebot folgt nach einer kurzen kostenlosen Beratung; die monatliche Wartung hängt von der Komplexität des Projekts ab."
+    ],
+    [
+     "Kann ich einen fertigen KI-Agenten kaufen?",
+     "Ja. Sie bekommen einen Piloten für eine Aufgabe, der mit Ihren Texten, Preisen und Regeln eingerichtet ist. Den Piloten zahlen Sie einmal, laufend kommen Modellkosten und die Betreuung nach Umfang dazu."
     ],
     [
      "Was ist der Unterschied zwischen einem KI-Agenten und einem KI-Chatbot für Unternehmen?",
@@ -352,8 +395,8 @@
    ]
   },
   "ru": {
-   "title": "Разработка ИИ-агентов для бизнеса — от 490 € | VA Corporation",
-   "desc": "Разработка ИИ-агентов на заказ: ИИ-агент и чат-бот для бизнеса отвечают клиентам, обрабатывают заявки и работают с данными 24/7. От 490 € + НДС.",
+   "title": "ИИ-агент для бизнеса: купить или заказать от 490 €",
+   "desc": "Разработка ИИ-агентов на заказ: отвечает клиентам, записывает на приём, ведёт таблицы и CRM. Пилот от 490 € без НДС за 1–2 недели. Вена, Австрия, вся Европа.",
    "h1": "Разработка ИИ-агентов для бизнеса",
    "lead": "Индивидуальные ИИ-ассистенты берут на себя рутину — ответы клиентам, обработку заявок, работу с данными и документами, — чтобы команда занималась главным.",
    "body": [
@@ -374,12 +417,103 @@
     },
     {
      "p": "Агент получает только тот доступ, который ему действительно нужен. Важные действия могут требовать подтверждения человеком, а каждый шаг — записываться в журнал, так что вы всегда знаете, что сделал агент."
+    },
+    {
+     "h": "Где агент полезен"
+    },
+    {
+     "h3": "Ответы клиентам"
+    },
+    {
+     "p": "Цены, часы работы, доставка, наличие: в WhatsApp, Instagram, Telegram и на сайте, на языке того, кто спрашивает."
+    },
+    {
+     "h3": "Запись на приём"
+    },
+    {
+     "p": "Салоны, врачи, рестораны: агент показывает свободное время, записывает, напоминает и принимает отмены."
+    },
+    {
+     "h3": "Недвижимость и аренда"
+    },
+    {
+     "p": "Уточняет бюджет, район и дату переезда, договаривается о просмотре. Гостям апартаментов рассказывает про заезд, парковку и завтрак."
+    },
+    {
+     "h3": "Работа внутри фирмы"
+    },
+    {
+     "p": "Сортирует почту и готовит черновики ответов, переносит заказы в таблицу, собирает отчёты, делает посты. Наш собственный агент каждый день готовил ролики для Instagram, Facebook и TikTok."
+    },
+    {
+     "h": "Купить готового, арендовать или заказать разработку?"
+    },
+    {
+     "table": [
+      [
+       "Вариант",
+       "Когда подходит",
+       "Цена"
+      ],
+      [
+       "**Арендовать готовый сервис**",
+       "Задача типовая, настраиваете сами",
+       "подписка каждый месяц"
+      ],
+      [
+       "**Купить ИИ-агента**",
+       "Нужен агент, который знает ваши цены, тексты и правила",
+       "пилот от 490 €, плюс расходы на модель"
+      ],
+      [
+       "**Заказать разработку**",
+       "Несколько каналов, CRM или своя программа",
+       "фиксированная цена после консультации"
+      ]
+     ]
+    },
+    {
+     "p": "Агент «из коробки» редко работает сразу: ему нужно знать ваши услуги, часы и правила. Поэтому мы продаём пилот, который полностью закрывает одну задачу. Сработал, добавляем следующую."
+    },
+    {
+     "h": "Цены"
+    },
+    {
+     "ul": [
+      "**Пилот для одной задачи**: от 490 €",
+      "**Агент для записи клиентов**: от 690 €",
+      "**Поддержка клиентов 24/7**: от 790 €"
+     ]
+    },
+    {
+     "p": "Цены без НДС. Отдельно оплачиваются работа ИИ-модели, для малого бизнеса это обычно несколько евро в месяц, и обслуживание, его цена зависит от объёма."
+    },
+    {
+     "h": "Сроки и порядок"
+    },
+    {
+     "ul": [
+      "**Консультация, 30 минут, бесплатно.** Выбираем задачу и решаем, как поймём, что агент справляется.",
+      "**Пилот за 1–2 недели.** Один канал, одна задача, ваши данные.",
+      "**Проверка на настоящих вопросах** и правка ответов.",
+      "**Запуск и обслуживание.** Следим за качеством, добавляем знания и каналы."
+     ]
+    },
+    {
+     "h": "Для бизнеса в Вене и Австрии"
+    },
+    {
+     "p": "Агент отвечает по-немецки, а настраиваете вы его по-русски. Сложные вопросы он передаёт вам. Клиентов честно предупреждаем, что им пишет ИИ. Если сайта ещё нет, хватит [одной страницы от {p:landing} €](/ru/landing-page/). Для заказов в мессенджере подойдёт [Telegram-бот](/ru/telegram-bots/)."
     }
    ],
    "faq": [
     [
      "Сколько стоит разработка ИИ-агента?",
      "Пилотный ИИ-агент для одной задачи — от 490 € + НДС, ИИ-агент поддержки клиентов 24/7 — от 790 € + НДС. Точная цена — после короткой бесплатной консультации; ежемесячное обслуживание зависит от сложности проекта."
+    ],
+    [
+     "Можно ли купить готового ИИ-агента?",
+     "Да. Вы получаете пилот для одной задачи, настроенный на ваши тексты, цены и правила. За него платите один раз, дальше идут расходы на модель и обслуживание."
     ],
     [
      "Чем ИИ-агент отличается от чат-бота для бизнеса?",
@@ -392,6 +526,18 @@
     [
      "С какими сервисами работает агент?",
      "С мессенджерами, почтой, сайтами, таблицами, CRM и многими другими сервисами, у которых есть API или подключение через платформы автоматизации, например n8n."
+    ],
+    [
+     "Сколько времени занимает разработка?",
+     "Пилот обычно готов за 1–2 недели. Агент с несколькими каналами и подключениями занимает 3–6 недель."
+    ],
+    [
+     "Это соответствует GDPR?",
+     "Мы берём только нужные данные, задаём сроки хранения, по возможности используем серверы в ЕС и заключаем договор об обработке данных с сервисами."
+    ],
+    [
+     "На каких языках отвечает агент?",
+     "На языке клиента: немецкий, русский, английский, украинский, испанский и многие другие. Информацию вы ведёте один раз."
     ]
    ]
   },

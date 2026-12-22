@@ -4,34 +4,34 @@ Run from the repo root:  python3 tools/build.py
 Output: index.html (English, x-default) and <lang>/index.html for every other language,
 plus sitemap.xml with hreflang alternates.
 """
-import re, news, pages, videos, extra, legal, datetime, os, html as _html
+import re, news, pages, videos, extra, legal, prices, datetime, os, html as _html
 
 BASE = "https://vacorpai.com/"
 LANGS = ["en", "de", "es", "it", "fr", "pl", "uk", "ru", "be", "ka", "hy"]
 OG = {"en": "en_US", "de": "de_DE", "es": "es_ES", "it": "it_IT", "fr": "fr_FR", "ru": "ru_RU", "be": "be_BY", "uk": "uk_UA", "pl": "pl_PL", "ka": "ka_GE", "hy": "hy_AM"}
 META = {
-    "en": ("Website Development & AI Agents — VA Corporation",
-           "Need a website? We build websites of any complexity: landing page from €390, multilingual site with SEO from €990, plus AI agents, chatbots and games. Free consultation."),
-    "de": ("Website erstellen lassen & KI-Agenten — VA Corporation",
-           "Website erstellen lassen in Österreich & Deutschland: Landingpage ab 390 €, mehrsprachige Website mit SEO ab 990 €, dazu KI-Agenten, Chatbots und Spiele. Kostenlose Beratung."),
-    "es": ("VA Corporation — agentes de IA, juegos y software",
-           "VA Corporation crea agentes de IA, juegos y software: asistentes de IA para empresas, agentes de vídeo con IA, automatización, webs y bots."),
-    "it": ("VA Corporation — agenti IA, giochi e software",
-           "VA Corporation crea agenti IA, giochi e software: assistenti IA per le aziende, agenti video IA, automazione, siti web e bot."),
-    "fr": ("VA Corporation — agents IA, jeux et logiciels",
-           "VA Corporation crée des agents IA, des jeux et des logiciels : assistants IA pour les entreprises, agents vidéo IA, automatisation, sites web et bots."),
-    "ru": ("Создать сайт под ключ — заказать сайт от 390 € | VA Corporation",
-           "Сделать сайт любой сложности: лендинг от 390 €, сайт компании, интернет-магазин, многоязычный сайт с SEO от 990 €. Создание сайтов в Европе на русском, немецком и английском. Бесплатная консультация."),
-    "be": ("VA Corporation — AI-агенты, гульні і софт",
-           "VA Corporation стварае AI-агентаў, гульні і софт: AI-асістэнты для бізнесу, AI-відэаагенты, аўтаматызацыя, сайты і боты."),
-    "uk": ("VA Corporation — AI-агенти, ігри та софт",
-           "VA Corporation створює AI-агентів, ігри та софт: AI-асистенти для бізнесу, AI-відеоагенти, автоматизація, сайти й боти."),
-    "pl": ("VA Corporation — agenci AI, gry i oprogramowanie",
-           "VA Corporation tworzy agentów AI, gry i oprogramowanie: asystentów AI dla firm, agentów wideo AI, automatyzację, strony i boty."),
-    "ka": ("VA Corporation — AI აგენტები, თამაშები და პროგრამები",
-           "VA Corporation ქმნის AI აგენტებს, თამაშებს და პროგრამებს: AI ასისტენტები ბიზნესისთვის, AI ვიდეო-აგენტები, ავტომატიზაცია, საიტები და ბოტები."),
-    "hy": ("VA Corporation — AI գործակալներ, խաղեր և ծրագրեր",
-           "VA Corporation-ը ստեղծում է AI գործակալներ, խաղեր և ծրագրեր՝ AI օգնականներ բիզնեսի համար, AI վիդեո գործակալներ, ավտոմատացում, կայքեր և բոտեր։"),
+    "en": ("Website Development & AI Agents in Vienna — VA Corporation",
+           "Vienna-based web studio: landing page from €{p:landing}, company website from €{p:site5}, online shop from €{p:shop}, plus AI agents, chatbots and games. Free consultation."),
+    "de": ("Webdesign Wien: Websites ab {p:landing} € & KI-Agenten",
+           "Webdesign in Wien: One-Pager ab {p:landing} €, Firmenwebsite ab {p:site5} €, Online-Shop ab {p:shop} €. Dazu KI-Agenten, Chatbots und Spiele. Kostenlose Beratung."),
+    "es": ("Diseño web y agentes de IA — VA Corporation",
+           "VA Corporation es un estudio de Viena que crea sitios web, agentes de IA, chatbots y juegos. Trabajamos con empresas de Austria, Alemania y toda Europa. Landing page: desde {p:landing} €."),
+    "it": ("Siti web e agenti IA per aziende — VA Corporation",
+           "VA Corporation è uno studio di Vienna che realizza siti web, agenti IA, chatbot e giochi. Lavoriamo con aziende in Austria, Germania e in tutta Europa. Landing page: da {p:landing} €."),
+    "fr": ("Création de sites web et agents IA — VA Corporation",
+           "VA Corporation est un studio viennois spécialisé dans les sites web, les agents IA, les chatbots et les jeux. Nous travaillons avec des entreprises en Autriche, en Allemagne et dans toute l'Europe. Landing page: dès {p:landing} €."),
+    "ru": ("Создать сайт под ключ от {p:landing} € — студия в Вене",
+           "Создание сайтов в Вене и по всей Европе: лендинг от {p:landing} €, сайт компании от {p:site5} €, интернет-магазин от {p:shop} €, ИИ-агенты и чат-боты. Консультация бесплатно."),
+    "be": ("Стварэнне сайтаў і AI-агентаў — VA Corporation",
+           "VA Corporation — студыя ў Вене: сайты, AI-агенты, чат-боты і гульні. Працуем з бізнесам у Аўстрыі, Германіі і па ўсёй Еўропе. Лендынг: ад {p:landing} €."),
+    "uk": ("Створення сайтів та AI-агентів — VA Corporation",
+           "VA Corporation — студія у Відні: сайти, AI-агенти, чат-боти та ігри. Працюємо з бізнесом в Австрії, Німеччині та по всій Європі. Лендинг: від {p:landing} €."),
+    "pl": ("Strony internetowe i agenci AI — VA Corporation",
+           "VA Corporation to studio z Wiednia: strony internetowe, agenci AI, chatboty i gry. Pracujemy z firmami w Austrii, Niemczech i całej Europie. Landing page: od {p:landing} €."),
+    "ka": ("საიტების დამზადება და AI აგენტები — VA Corporation",
+           "VA Corporation არის სტუდია ვენაში: ვებსაიტები, AI აგენტები, ჩატბოტები და თამაშები. ვმუშაობთ ბიზნესებთან ავსტრიაში, გერმანიასა და მთელ ევროპაში. ლენდინგი: {p:landing} €-დან."),
+    "hy": ("Կայքերի ստեղծում և AI գործակալներ — VA Corporation",
+           "VA Corporation-ը ստուդիա է Վիեննայում՝ կայքեր, AI գործակալներ, չաթբոտներ և խաղեր։ Աշխատում ենք Ավստրիայի, Գերմանիայի և ողջ Եվրոպայի բիզնեսների հետ։ Լենդինգ: {p:landing} €-ից."),
 }
 
 PATH = {"be": "by", "uk": "ua", "ka": "ge", "hy": "am"}
@@ -99,7 +99,7 @@ def home(tpl, l, arts, pgs):
         h = h.replace("</head>", f'<style>[data-l="{l}"]{{display:revert}}</style>\n</head>', 1)
         h = h.replace("OK={en:", "OK={" + l + ":" + repr(EXTRA[l].get("ok", "Copied!")) + ",en:", 1)
     svc, case = pages.home_links(pgs, l)
-    h = h.replace("<!--SVCLINKS-->", svc).replace("<!--CASELINKS-->", case)
+    h = h.replace("<!--SVCLINKS-->", svc).replace("<!--CASELINKS-->", case).replace("<!--WEBLINKS-->", pages.web_links(pgs, l))
     foot = '<nav class="footlinks">' + "".join(
         f'<a href="/{news.prefix(l)}{p["path"]}">{news.e(p["i18n"][l]["h1"])}</a>' for p in pgs if l in p["i18n"] and not p.get("noindex")) + \
         f'<a href="/{"" if l in EXTRA else news.prefix(l)}news/">{news.e(news.UI[l]["news"])}</a><a href="/{news.prefix(l)}videos/">{news.e(videos.UI[l][0])}</a>' + legal.links(l) + '</nav>'
@@ -133,7 +133,7 @@ def main():
     for l in LANGS:
         out = "index.html" if l == "en" else f"{PATH.get(l, l)}/index.html"
         os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
-        open(out, "w", encoding="utf-8").write(fill_alts(home(tpl, l, arts, pgs).replace("<!--REELS-->", videos.home_block(vids, l)).replace("<!--VPHONE-->", videos.phone(vids))))
+        open(out, "w", encoding="utf-8").write(prices.fill(fill_alts(home(tpl, l, arts, pgs).replace("<!--REELS-->", videos.home_block(vids, l)).replace("<!--VPHONE-->", videos.phone(vids))), l))
     for l in LANGS:  # short, hashtag-free links for social posts: /<lang>/prices/ -> /<lang>/#prices
         t = "/" if l == "en" else f"/{PATH.get(l, l)}/"
         d = "prices" if l == "en" else f"{PATH.get(l, l)}/prices"

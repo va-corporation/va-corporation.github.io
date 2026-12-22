@@ -3,7 +3,7 @@
  "path": "game-development/",
  "kind": "service",
  "order": 4,
- "updated": "2026-12-08",
+ "updated": "2026-12-22",
  "i18n": {
   "en": {
    "title": "Game Development Studio — Custom Browser Games | VA Corporation",
@@ -88,9 +88,9 @@
    ]
   },
   "de": {
-   "title": "Spiel entwickeln lassen — Spieleentwicklung | VA Corporation",
-   "desc": "Spiel entwickeln lassen: individuelle Browserspiele für Smartphone und PC, vom Prototyp bis zum Release. Mini-Games ab 1.490 € zzgl. MwSt.",
-   "h1": "Spiel entwickeln lassen",
+   "title": "Browserspiel entwickeln lassen ab 1.490 € | VA Corporation",
+   "desc": "Browserspiel oder Werbespiel entwickeln lassen: für Handy und PC, ohne Download, spielbarer Prototyp in 1–2 Wochen. Mini-Game ab 1.490 € zzgl. MwSt.",
+   "h1": "Browserspiel entwickeln lassen",
    "lead": "Von der ersten Idee und dem Prototyp bis zum fertigen Spiel, das im Browser auf Smartphones und Computern läuft.",
    "body": [
     {
@@ -100,10 +100,10 @@
      "p": "Wir entwerfen den zentralen Spielablauf, Figuren, Fortschritt und die kleinen Details, die ein Spiel immer wieder spielenswert machen."
     },
     {
-     "h": "Aktuelles Projekt: Mafia Online"
+     "h": "Beispiel: Mafia Online"
     },
     {
-     "p": "Mafia Online ist unser Partyspiel für Freunde und Bots mit 12 Rollen, Online-Tischen für 5–12 Spieler, automatisch übersetztem Chat (Deutsch, Englisch, Russisch), Shop, Glücksrad und Saisons. Kostenlos spielen unter benzogames.com."
+     "p": "Mafia Online ist unser Partyspiel für Freunde und Bots mit 12 Rollen, Online-Tischen für 5–12 Spieler, automatisch übersetztem Chat (Deutsch, Englisch, Russisch), Shop, Glücksrad und Saisons. Kostenlos spielen: [benzogames.com](https://benzogames.com)."
     },
     {
      "h": "Zuerst der Prototyp"
@@ -121,7 +121,7 @@
      "h": "Welche Spiele wir entwickeln"
     },
     {
-     "p": "Browserspiele in HTML5, die ohne Download auf Smartphone, Tablet und PC laufen: Arcade- und Kampfspiele, Puzzle- und Casual-Games, Quiz- und Lernspiele, Multiplayer-Partyspiele wie unser kommendes Mafia Online sowie Werbespiele für Marken, Events und Gewinnspiele. Auch Telegram-Spiele und Mini Apps sind möglich."
+     "p": "Browserspiele in HTML5, die ohne Download auf Smartphone, Tablet und PC laufen: Arcade- und Kampfspiele, Puzzle- und Casual-Games, Quiz- und Lernspiele, Multiplayer-Partyspiele wie unser [Mafia Online](https://benzogames.com) sowie Werbespiele für Marken, Events und Gewinnspiele. Auch Telegram-Spiele und Mini Apps sind möglich."
     },
     {
      "h": "Spiele für Marketing und Unternehmen"
@@ -350,10 +350,10 @@
    ]
   },
   "ru": {
-   "title": "Разработка игр на заказ — браузерные игры | VA Corporation",
-   "desc": "Разработка игр на заказ: браузерные игры для телефона и ПК, от прототипа до релиза. Мини-игра — от 1 490 € + НДС.",
-   "h1": "Разработка игр на заказ",
-   "lead": "От первой идеи и прототипа до готовой игры, которая запускается в браузере на телефоне и компьютере.",
+   "title": "Разработка браузерных игр на заказ от 1 490 €",
+   "desc": "Браузерная игра на заказ: для телефона и компьютера, без установки, играбельный прототип за 1–2 недели. Мини-игра от 1 490 €, рекламная игра от 1 990 € без НДС.",
+   "h1": "Разработка браузерных игр на заказ",
+   "lead": "Игра, которая открывается по ссылке на телефоне и компьютере. Делаем всё: идею, прототип, графику, звук и запуск.",
    "body": [
     {
      "h": "Геймдизайн и механики"
@@ -368,10 +368,79 @@
      "p": "Первым делом делаем играбельный прототип, чтобы проверить идею заранее — до больших вложений."
     },
     {
+     "h": "Пример: Мафия Онлайн"
+    },
+    {
+     "p": "Наша игра для компании друзей и ботов: 12 ролей, онлайн-столы на 5–12 игроков, чат с автоматическим переводом на русский, английский и немецкий, магазин, колесо фортуны и сезоны. Играть бесплатно: [benzogames.com](https://benzogames.com)."
+    },
+    {
      "h": "Пример: Кулак Комбат"
     },
     {
      "p": "Наш сатирический браузерный файтинг: 10 героев, мировой тур, комбо-удары, щиты и магазин. Работает на телефоне и компьютере."
+    },
+    {
+     "h": "Какие игры можно заказать"
+    },
+    {
+     "ul": [
+      "**Аркады, драки, гонки** с простым управлением пальцем",
+      "**Головоломки и казуальные игры** на пару минут",
+      "**Викторины и обучающие игры** для школ, курсов и сотрудников",
+      "**Игры на компанию** с онлайн-столами и чатом",
+      "**Рекламные игры** для бренда, акции или розыгрыша",
+      "**Игры в Telegram** и мини-приложения"
+     ]
+    },
+    {
+     "h": "Игра для рекламы"
+    },
+    {
+     "p": "Баннер пролистывают, а в игру играют несколько минут. Гость набирает очки, делится результатом и оставляет почту ради приза. Такие игры хорошо работают на выставках, к праздникам и при запуске товара."
+    },
+    {
+     "h": "Цены и сроки"
+    },
+    {
+     "table": [
+      [
+       "Игра",
+       "Срок",
+       "Цена"
+      ],
+      [
+       "**Браузерная мини-игра**",
+       "3–4 недели",
+       "от 1 490 €"
+      ],
+      [
+       "**Рекламная игра с таблицей рекордов**",
+       "3–4 недели",
+       "от 1 990 €"
+      ],
+      [
+       "**Большая игра**, как Kulak Kombat",
+       "2–3 месяца",
+       "от 4 900 €"
+      ]
+     ]
+    },
+    {
+     "p": "Цены без НДС. После консультации вы получаете фиксированную сумму."
+    },
+    {
+     "h": "Как проходит работа"
+    },
+    {
+     "ul": [
+      "**Бесплатная консультация** и короткое описание игры",
+      "**Играбельный прототип за 1–2 недели:** проверяем, весело ли",
+      "**Графика, звук, уровни, баланс**",
+      "**Запуск в сети**, при желании с рекордами, магазином и статистикой"
+     ]
+    },
+    {
+     "p": "Нужна ещё и страница для игры? Сделаем [лендинг](/ru/landing-page/) с кнопкой «Играть»."
     }
    ],
    "faq": [
@@ -386,6 +455,18 @@
     [
      "Можно ли использовать ИИ в играх?",
      "Да — например, для персонажей, которые реагируют на игрока, генерации контента или автоматического тестирования."
+    ],
+    [
+     "Сколько времени занимает разработка?",
+     "Мини-игра обычно 3–4 недели, большая браузерная игра 2–3 месяца. Прототип, в который можно поиграть, готов за 1–2 недели."
+    ],
+    [
+     "Игра будет принадлежать мне?",
+     "Да. После полной оплаты вы получаете права на использование игры и исходный код по договору."
+    ],
+    [
+     "Можно ли на игре зарабатывать?",
+     "Да: покупки внутри игры, реклама, спонсоры или заявки, если игра рекламирует ваш бизнес."
     ]
    ]
   },

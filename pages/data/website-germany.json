@@ -4,11 +4,11 @@
  "kind": "landing",
  "order": 7,
  "area": "Germany",
- "price": 390,
+ "price": "landing",
  "i18n": {
   "ru": {
-   "title": "Сайт под ключ в Германии — создать сайт от 390 € | VA Corporation",
-   "desc": "Создание сайтов в Германии: лендинг от 390 €, сайт компании, интернет-магазин, многоязычный сайт с SEO от 990 €. На русском, немецком и английском.",
+   "title": "Сайт под ключ в Германии — создать сайт от {p:landing} € | VA Corporation",
+   "desc": "Создание сайтов в Германии: лендинг от {p:landing} €, сайт компании, интернет-магазин, многоязычный сайт с SEO от {p:multi} €. На русском, немецком и английском.",
    "h1": "Сайт под ключ в Германии",
    "lead": "Делаем сайты для бизнеса в Германии: от лендинга до многоязычного сайта компании. Общаемся на русском, немецком и английском, работаем онлайн — встречи по видеосвязи, без лишних поездок.",
    "body": [
@@ -22,7 +22,7 @@
      "h": "Цены"
     },
     {
-     "p": "Лендинг и сайт-визитка — от 390 €, бизнес-дашборд — от 590 €, многоязычный сайт с SEO — от 990 €, интернет-магазин — после бесплатной консультации. Цены + НДС."
+     "p": "Лендинг и сайт-визитка — от {p:landing} €, бизнес-дашборд — от {p:dashboard} €, многоязычный сайт с SEO — от {p:multi} €, интернет-магазин — от {p:shop} €. Цены + НДС."
     },
     {
      "h": "Чтобы вас находили местные клиенты"
@@ -58,8 +58,8 @@
    "link_label": "Бесплатная консультация"
   },
   "de": {
-   "title": "Website erstellen lassen Deutschland — ab 390 € | VA Corporation",
-   "desc": "Website erstellen lassen in Deutschland: Landingpage ab 390 €, Firmenwebsite, Online-Shop, mehrsprachige Website mit SEO ab 990 €. Deutsch, Englisch, Russisch.",
+   "title": "Website erstellen lassen Deutschland — ab {p:landing} € | VA Corporation",
+   "desc": "Website erstellen lassen in Deutschland: Landingpage ab {p:landing} €, Firmenwebsite, Online-Shop, mehrsprachige Website mit SEO ab {p:multi} €. Deutsch, Englisch, Russisch.",
    "h1": "Website erstellen lassen in Deutschland",
    "lead": "Wir erstellen Websites für Unternehmen in Deutschland: von der Landingpage bis zur mehrsprachigen Firmenwebsite. Beratung auf Deutsch, Englisch oder Russisch — online per Videocall, ohne Anfahrt.",
    "body": [
@@ -73,7 +73,7 @@
      "h": "Preise"
     },
     {
-     "p": "Landingpage und Visitenkarten-Website ab 390 €, Business-Dashboard ab 590 €, mehrsprachige Website mit SEO ab 990 €, Online-Shop nach kostenloser Beratung. Preise zzgl. MwSt."
+     "p": "Landingpage und Visitenkarten-Website ab {p:landing} €, Business-Dashboard ab {p:dashboard} €, mehrsprachige Website mit SEO ab {p:multi} €, Online-Shop ab {p:shop} €. Preise zzgl. MwSt."
     },
     {
      "h": "Lokal gefunden werden"
@@ -109,8 +109,8 @@
    "link_label": "Kostenlose Beratung"
   },
   "en": {
-   "title": "Web Design Germany — Website Development from €390 | VA Corporation",
-   "desc": "Website development for businesses in Germany: landing page from €390, company website, online shop, multilingual site with SEO from €990. English, German, Russian.",
+   "title": "Web Design Germany — Website Development from €{p:landing} | VA Corporation",
+   "desc": "Website development for businesses in Germany: landing page from €{p:landing}, company website, online shop, multilingual site with SEO from €{p:multi}. English, German, Russian.",
    "h1": "Website development in Germany",
    "lead": "We build websites for businesses in Germany, from landing pages to multilingual company sites. Consultations in English, German or Russian — online by video call.",
    "body": [
@@ -124,7 +124,7 @@
      "h": "Prices"
     },
     {
-     "p": "Landing page and business card site from €390, business dashboard from €590, multilingual website with SEO from €990, online shop after a free consultation. Prices plus VAT."
+     "p": "Landing page and business card site from €{p:landing}, business dashboard from €{p:dashboard}, multilingual website with SEO from €{p:multi}, online shop from €{p:shop}. Prices plus VAT."
     },
     {
      "h": "Get found locally"

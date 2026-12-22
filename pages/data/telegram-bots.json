@@ -3,7 +3,7 @@
  "path": "telegram-bots/",
  "kind": "service",
  "order": 3,
- "updated": "2026-12-08",
+ "updated": "2026-12-22",
  "i18n": {
   "en": {
    "title": "AI Chatbot for Business & Telegram Bots | VA Corporation",
@@ -72,9 +72,9 @@
    ]
   },
   "de": {
-   "title": "KI-Chatbot & Telegram-Bot erstellen lassen | VA Corporation",
-   "desc": "KI-Chatbots für Unternehmen und Telegram-Bots erstellen lassen: Antworten, Anfragen, Buchungen und Zahlungen. Telegram-Bot ab 190 € zzgl. MwSt.",
-   "h1": "KI-Chatbots für Unternehmen & Telegram-Bots",
+   "title": "Telegram-Bot erstellen lassen ab 190 € — Wien & Österreich",
+   "desc": "Telegram-Bot und KI-Chatbot erstellen lassen: Termine, Bestellungen, Kartenzahlung. Einfacher Bot ab 190 €, mit Katalog ab 490 € zzgl. MwSt. Für Wien und ganz Österreich.",
+   "h1": "Telegram-Bot & KI-Chatbot erstellen lassen",
    "lead": "Bots, die mit Ihren Kunden dort sprechen, wo sie ohnehin sind — in Telegram, auf Ihrer Website und in anderen Messengern.",
    "body": [
     {
@@ -106,6 +106,57 @@
     },
     {
      "p": "Telegram eignet sich besonders für Kataloge, Buttons, Zahlungen und Mini Apps und ist günstig im Betrieb. Ein Chat auf der Website fängt Besucher ab, die sonst ohne Anfrage wieder gehen. WhatsApp ist in Österreich und Deutschland am weitesten verbreitet. Oft verbinden wir alle drei Kanäle mit einem gemeinsamen KI-Wissen, sodass Sie Antworten nur einmal pflegen."
+    },
+    {
+     "h": "Was kostet ein Telegram-Bot?"
+    },
+    {
+     "table": [
+      [
+       "Bot",
+       "Was er kann",
+       "Dauer",
+       "Preis"
+      ],
+      [
+       "**Einfacher Bot**",
+       "Fragen beantworten, Anfragen sammeln, Sie benachrichtigen",
+       "3–5 Tage",
+       "ab 190 €"
+      ],
+      [
+       "**Bot mit Katalog und Zahlung**",
+       "Produkte mit Fotos, Warenkorb, Kartenzahlung",
+       "1–2 Wochen",
+       "ab 490 €"
+      ],
+      [
+       "**Telegram Mini App**",
+       "eigene Oberfläche in Telegram, etwa für Buchung oder Spiel",
+       "nach Umfang",
+       "ab 1.490 €"
+      ]
+     ]
+    },
+    {
+     "p": "Preise zzgl. MwSt. Telegram selbst verlangt für Bots keine Grundgebühr. Bei KI-Antworten kommen die Kosten des Modells dazu, bei kleinen Betrieben meist wenige Euro im Monat."
+    },
+    {
+     "h": "Telegram-Bots für Wien und ganz Österreich"
+    },
+    {
+     "p": "Telegram ist besonders dort stark, wo Kunden Ukrainisch, Russisch oder eine andere Sprache aus Osteuropa sprechen, dazu in Kursen, Vereinen und Communities. Ein Bot antwortet jedem in seiner Sprache, und Sie pflegen Ihre Angaben nur einmal. Wir arbeiten online, Besprechungen laufen auf Deutsch, Englisch oder Russisch."
+    },
+    {
+     "h": "So sieht ein Ablauf im Bot aus"
+    },
+    {
+     "ul": [
+      "Der Kunde tippt auf „Termin“ und wählt Leistung und Tag.",
+      "Der Bot zeigt freie Zeiten und fragt Name und Telefon ab.",
+      "Sie bekommen eine Nachricht mit allen Angaben.",
+      "Am Vortag schickt der Bot eine Erinnerung. Sagt der Kunde ab, wird die Zeit wieder frei."
+     ]
     },
     {
      "h": "Ablauf"
@@ -318,9 +369,9 @@
    ]
   },
   "ru": {
-   "title": "Чат-бот для бизнеса и Telegram-бот от 190 € | VA Corporation",
-   "desc": "Чат-боты для бизнеса и создание Telegram-ботов: ответы, заявки, бронирования и оплата. Telegram-бот — от 190 € + НДС.",
-   "h1": "Чат-боты для бизнеса и Telegram-боты",
+   "title": "Создать Telegram-бота от 190 € — чат-бот для бизнеса",
+   "desc": "Создание Telegram-ботов и чат-ботов для бизнеса: заявки, запись, каталог, оплата картой. Простой бот от 190 € за 3–5 дней, с каталогом от 490 €. Без НДС.",
+   "h1": "Создание Telegram-ботов и чат-ботов для бизнеса",
    "lead": "Боты, которые общаются с вашими клиентами там, где они уже есть, — в Telegram, на сайте и в других мессенджерах.",
    "body": [
     {
@@ -340,6 +391,85 @@
     },
     {
      "p": "Бот передаёт данные в таблицы, CRM, почту или платформы автоматизации, чтобы ни одна заявка не потерялась."
+    },
+    {
+     "h": "Сколько стоит Telegram-бот"
+    },
+    {
+     "table": [
+      [
+       "Бот",
+       "Что умеет",
+       "Срок",
+       "Цена"
+      ],
+      [
+       "**Простой бот**",
+       "Отвечает на вопросы, собирает заявки, пишет вам",
+       "3–5 дней",
+       "от 190 €"
+      ],
+      [
+       "**С каталогом и оплатой**",
+       "Товары с фото, корзина, оплата картой",
+       "1–2 недели",
+       "от 490 €"
+      ],
+      [
+       "**Telegram Mini App**",
+       "Своё приложение внутри Telegram: бронь, кабинет, игра",
+       "зависит от объёма",
+       "от 1 490 €"
+      ]
+     ]
+    },
+    {
+     "p": "Цены без НДС. Сам Telegram за бота абонентскую плату не берёт. Если в боте есть ИИ, добавляется оплата модели, для малого бизнеса обычно несколько евро в месяц."
+    },
+    {
+     "h": "Примеры для разного бизнеса"
+    },
+    {
+     "h3": "Цветы, торты, выпечка"
+    },
+    {
+     "p": "Бот показывает фото и цены, спрашивает дату и адрес, принимает заказ и присылает ссылку на оплату. Перед праздниками телефон не разрывается."
+    },
+    {
+     "h3": "Салон, мастер, репетитор"
+    },
+    {
+     "p": "Клиент выбирает услугу и время, накануне получает напоминание. Отменил, и время снова свободно."
+    },
+    {
+     "h3": "Курсы и закрытые каналы"
+    },
+    {
+     "p": "Доступ открывается после оплаты и закрывается, когда срок закончился."
+    },
+    {
+     "h3": "Ремонт и услуги на дому"
+    },
+    {
+     "p": "Клиент присылает фото и адрес, бот задаёт нужные вопросы, вы получаете готовую заявку."
+    },
+    {
+     "h": "Telegram, WhatsApp или чат на сайте?"
+    },
+    {
+     "p": "Telegram лучше всего подходит для каталогов, кнопок, оплаты и мини-приложений, и держать бота в нём недорого. В Австрии и Германии местные клиенты чаще пишут в WhatsApp. Чат на сайте ловит тех, кто иначе закрыл бы страницу. Каналы можно соединить: ответы вы ведёте в одном месте."
+    },
+    {
+     "h": "Telegram-боты в Вене и Австрии"
+    },
+    {
+     "p": "Среди русскоязычных и украинских клиентов Telegram открыт весь день, поэтому бот здесь часто работает лучше формы на сайте. Он отвечает каждому на его языке, а заявку вы получаете на русском. Нужен ещё и сайт? Посмотрите [сайты в Австрии на русском языке](/ru/website-austria/)."
+    },
+    {
+     "h": "Порядок работы"
+    },
+    {
+     "p": "После бесплатной консультации вы за несколько дней получаете демо с вашими товарами и текстами. Пробуете, говорите, что поменять, и мы запускаем. Дальше по желанию обслуживаем и добавляем функции. Если бот должен сам принимать решения и работать с CRM, вам нужен [ИИ-агент](/ru/ai-agents/)."
     }
    ],
    "faq": [
@@ -354,6 +484,18 @@
     [
      "Можно сначала попробовать бота?",
      "Да — напишите нам в WhatsApp или Telegram на +34 641 387 122, и мы покажем демо."
+    ],
+    [
+     "Может ли бот принимать оплату?",
+     "Да, картой через Stripe или Telegram Payments. О каждом заказе вы сразу получаете сообщение."
+    ],
+    [
+     "Как быстро будет готов бот?",
+     "Простой за 3–5 дней, с каталогом и оплатой за 1–2 недели."
+    ],
+    [
+     "Чем чат-бот отличается от ИИ-агента?",
+     "Бот идёт по сценарию: кнопки, вопросы, заявка. ИИ-агент понимает свободный текст и сам выполняет действия, например записывает клиента или заполняет CRM."
     ]
    ]
   },
