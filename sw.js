@@ -3,11 +3,11 @@
    if the network takes longer than 1.5 s, the saved copy is shown at once and refreshed in the background.
    Same-origin static files (fonts, images, icons): served from cache, refreshed in the background.
    Other sites (videos, Telegram, Instagram) and non-GET requests are not touched. */
-const VERSION = 'va-v35';
+const VERSION = 'va-v36';
 const PAGES = VERSION + '-pages';
 const STATIC = VERSION + '-static';
 const OFFLINE = '/offline.html';
-const PRECACHE = ['/', OFFLINE, '/assets/app/icon-192.png'];
+const PRECACHE = ['/', OFFLINE, '/assets/app/logo2-192.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(STATIC).then((c) => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
