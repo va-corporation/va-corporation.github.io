@@ -3,20 +3,24 @@
    if the network takes longer than 1.5 s, the saved copy is shown at once and refreshed in the background.
    Same-origin static files (fonts, images, icons): served from cache, refreshed in the background.
    Other sites (videos, Telegram, Instagram) and non-GET requests are not touched. */
-const VERSION = 'va-v36';
+const VERSION = 'va-v37';
 const PAGES = VERSION + '-pages';
 const STATIC = VERSION + '-static';
+const APP = 'va-app-3';   // logo and start animation: versioned file names, kept between releases
 const OFFLINE = '/offline.html';
-const PRECACHE = ['/', OFFLINE, '/assets/app/logo2-192.png'];
+const PRECACHE = ['/', OFFLINE];
+const PREAPP = ['/assets/app/logo3-192.png'];
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(STATIC).then((c) => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
+  e.waitUntil(
+    Promise.all([caches.open(STATIC).then((c) => c.addAll(PRECACHE)), caches.open(APP).then((c) => c.addAll(PREAPP))]).then(() => self.skipWaiting())
+  );
 });
 
 self.addEventListener('activate', (e) => {
   e.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => !k.startsWith(VERSION)).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => !k.startsWith(VERSION) && k !== APP).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -41,6 +45,17 @@ self.addEventListener('fetch', (e) => {
         const slow = new Promise((r) => setTimeout(() => r(hit), 1500));
         return Promise.race([net.catch(() => hit), slow]);
       })
+    );
+    return;
+  }
+
+  // Logo and start animation of the installed app: once loaded, always from the phone, so they show at once.
+  if (url.pathname.startsWith('/assets/app/')) {
+    e.respondWith(
+      caches.open(APP).then((c) => c.match(req).then((hit) => hit || fetch(req).then((res) => {
+        if (res.ok) c.put(req, res.clone());
+        return res;
+      })))
     );
     return;
   }
