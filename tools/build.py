@@ -92,6 +92,11 @@ def latest_extra(arts, l, n=3):
             f'<div class="ngrid">{cards}</div><p style="margin-top:22px"><a class="btn ghost" href="/news/">{e(u["all"])} →</a></p></div></section>')
 
 
+# logna.online speaks six languages: Russian on "/", the others under /<lang>
+def logna(l):
+    return "https://logna.online/" + ("" if l in ("ru", "be") else l if l in ("de", "it", "es", "fr") else "en")
+
+
 def home(tpl, l, arts, pgs):
     h = build(tpl, l).replace("<!--NEWS-->", latest_extra(arts, l) if l in EXTRA else news.latest_block(arts, l))
     if l in EXTRA:
@@ -99,7 +104,7 @@ def home(tpl, l, arts, pgs):
         h = h.replace("</head>", f'<style>[data-l="{l}"]{{display:revert}}</style>\n</head>', 1)
         h = h.replace("OK={en:", "OK={" + l + ":" + repr(EXTRA[l].get("ok", "Copied!")) + ",en:", 1)
     svc, case = pages.home_links(pgs, l)
-    h = h.replace("<!--SVCLINKS-->", svc).replace("<!--CASELINKS-->", case).replace("<!--WEBLINKS-->", pages.web_links(pgs, l))
+    h = h.replace("{logna}", logna(l)).replace("<!--SVCLINKS-->", svc).replace("<!--CASELINKS-->", case).replace("<!--WEBLINKS-->", pages.web_links(pgs, l))
     foot = '<nav class="footlinks">' + "".join(
         f'<a href="/{news.prefix(l)}{p["path"]}">{news.e(p["i18n"][l]["h1"])}</a>' for p in pgs if l in p["i18n"] and not p.get("noindex")) + \
         f'<a href="/{"" if l in EXTRA else news.prefix(l)}news/">{news.e(news.UI[l]["news"])}</a><a href="/{news.prefix(l)}videos/">{news.e(videos.UI[l][0])}</a>' + legal.links(l) + '</nav>'

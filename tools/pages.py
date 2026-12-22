@@ -64,7 +64,7 @@ def url(p, l):
 
 def inline(s):
     """Escapes text and turns [words](/path/) into links and **words** into bold."""
-    s = re.sub(r"\[([^\]]+)\]\((/[^)\s]*|https?://[^)\s]+)\)", lambda m: f'<a href="{m.group(2)}"' + (' rel="noopener nofollow" target="_blank"' if m.group(2).startswith("http") else "") + f">{m.group(1)}</a>", e(s))
+    s = re.sub(r"\[([^\]]+)\]\((/[^)\s]*|https?://[^)\s]+)\)", lambda m: f'<a href="{m.group(2)}"' + (' rel="noopener nofollow" target="_blank"' if m.group(2).startswith("http") and not re.match(r"https://(logna\.online|benzogames\.com)", m.group(2)) else ' target="_blank" rel="noopener"' if m.group(2).startswith("http") else "") + f">{m.group(1)}</a>", e(s))
     return re.sub(r"\*\*([^*]+)\*\*", r"<b>\1</b>", s)
 
 
