@@ -7,17 +7,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>(function(w,d,n){var H=d.documentElement,P={be:'by',uk:'ua',ka:'ge',hy:'am'},i,c,g='en',s=null,L;
 var SUP=['en','de','es','it','fr','pl','uk','ru','be','ka','hy','bg','cs','da','el','et','fi','ga','hr','hu','lt','lv','mt','nl','pt','ro','sk','sl','sv'];
+/* installed app: start animation once per launch (#intro shows it in a normal browser) */
+var go='',app=n.standalone===true||(w.matchMedia&&matchMedia('(display-mode: standalone)').matches);
+try{if(sessionStorage.getItem('va-intro'))app=false}catch(e){}
+if(location.hash==='#intro')app=true;
 /* first visit to the root: open the visitor's device language (or the one they picked before) before anything is drawn */
 if(H.lang==='en'&&location.pathname==='/'&&!/bot|crawl|spider|slurp|lighthouse/i.test(n.userAgent)){
 try{s=localStorage.getItem('va-lang')}catch(e){}
 L=s?[s]:n.languages&&n.languages.length?n.languages:[n.language||'en'];
 for(i=0;i<L.length;i++){c=String(L[i]).toLowerCase().slice(0,2);if(SUP.indexOf(c)>-1){g=c;break}}
-if(g!=='en'){H.style.cssText='background:#070A22;visibility:hidden';setTimeout(function(){H.style.visibility=''},2500);location.replace('/'+(P[g]||g)+'/'+location.search+location.hash);return}}
-/* installed app: start animation once per launch (#intro shows it in a normal browser) */
-var app=n.standalone===true||(w.matchMedia&&matchMedia('(display-mode: standalone)').matches),demo=location.hash==='#intro',seen=null;
-try{seen=sessionStorage.getItem('va-intro');if(app)sessionStorage.setItem('va-intro','1')}catch(e){}
-if(demo||(app&&!seen))d.write('<script src="/assets/app/intro3.js"><\/script>');
-w.addEventListener('appinstalled',function(){['intro3.js','intro3.avif'].forEach(function(f){fetch('/assets/app/'+f).catch(function(){})})});
+if(g!=='en'){go='/'+(P[g]||g)+'/'+location.search+location.hash;
+if(!app){H.style.cssText='background:#070A22;visibility:hidden';setTimeout(function(){H.style.visibility=''},2500);location.replace(go);return}}}
+if(app){w.vaGo=go;if(!go)try{sessionStorage.setItem('va-intro','1')}catch(e){}
+d.write('<script src="/assets/app/intro4.js"><\/script><script>window.vaGo&&location.replace(vaGo)<\/script>')}
+w.addEventListener('appinstalled',function(){['intro4.js','intro3.avif'].forEach(function(f){fetch('/assets/app/'+f).catch(function(){})})});
 })(window,document,navigator)</script>
 <title>Κατασκευή ιστοσελίδων και πράκτορες AI — VA Corporation</title>
 <meta name="description" content="Η VA Corporation είναι στούντιο στη Βιέννη για ιστοσελίδες, πράκτορες AI, chatbots και παιχνίδια. Συνεργαζόμαστε με επιχειρήσεις στην Αυστρία, τη Γερμανία και όλη την Ευρώπη. Landing page: από 440 €.">

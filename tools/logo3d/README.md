@@ -12,7 +12,7 @@ Gold chiselled "VA" on a night planet with a ring of light. Rendered with Blende
     $P $S/seq.py; $P $S/encode.py                  # intro3.avif
 
 Files on the site: `assets/app/logo3-home-*.png` (Android home screen AND loading screen), `logo3-{192,512,1024}.png` (transparent),
-`logo3-apple-180.png` (iPhone), `assets/app/intro3.avif` + `intro3.js`
+`logo3-apple-180.png` (iPhone), `assets/app/intro3.avif` + `intro4.js`
 (start animation, installed app only), `assets/logo.png` (with the name).
 
 * **No box on the loading screen.** Android draws the `maskable` icon there, not the transparent one: Chromium asks for `maskable` first
