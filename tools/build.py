@@ -4,7 +4,7 @@ Run from the repo root:  python3 tools/build.py
 Output: index.html (English, x-default) and <lang>/index.html for every other language,
 plus sitemap.xml with hreflang alternates.
 """
-import re, news, pages, videos, extra, legal, prices, datetime, os, html as _html
+import re, news, pages, videos, extra, legal, prices, datetime, os, html as _html, glob
 
 BASE = "https://vacorpai.com/"
 LANGS = ["en", "de", "es", "it", "fr", "pl", "uk", "ru", "be", "ka", "hy"]
@@ -99,8 +99,8 @@ def logna(l):
 
 def home(tpl, l, arts, pgs):
     h = build(tpl, l).replace("<!--NEWS-->", latest_extra(arts, l) if l in EXTRA else news.latest_block(arts, l))
+    h = h.replace('href="news/"', f'href="/{"" if l in EXTRA else news.prefix(l)}news/"')   # absolute: TikTok shows a language page at the root address
     if l in EXTRA:
-        h = h.replace('href="news/"', 'href="/news/"')
         h = h.replace("</head>", f'<style>[data-l="{l}"]{{display:revert}}</style>\n</head>', 1)
         h = h.replace("OK={en:", "OK={" + l + ":" + repr(EXTRA[l].get("ok", "Copied!")) + ",en:", 1)
     svc, case = pages.home_links(pgs, l)
@@ -161,6 +161,15 @@ def main():
     open("sitemap-pages.xml", "w", encoding="utf-8").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
         + "".join(f"\n  <url><loc>{u}</loc></url>" for u in dict.fromkeys(allurls)) + "\n</urlset>\n")
+    # links on the pages carry no domain: whoever opened www.vacorpai.com stays on www (TikTok stops hops between addresses).
+    # canonical, hreflang, sitemap and structured data keep BASE, the address Google has indexed.
+    for f in glob.glob("**/*.html", recursive=True):
+        if f.startswith(("src/", "tools/", "node_modules/")):
+            continue
+        h = open(f, encoding="utf-8").read()
+        r = re.sub(r'(<a\b[^>]*?\shref=")' + re.escape(BASE), r"\1/", h)
+        if r != h:
+            open(f, "w", encoding="utf-8").write(r)
     print("built", LANGS, "news pages:", len(nentries))
 
 if __name__ == "__main__":

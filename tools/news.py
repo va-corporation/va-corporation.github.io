@@ -48,8 +48,11 @@ def home_url(l):
     return BASE + prefix(l)
 
 
+HAS_NEWS = frozenset(UI)  # languages with their own news section; build.py adds the other languages to UI later
+
+
 def index_url(l):
-    return BASE + prefix(l) + "news/"
+    return BASE + (prefix(l) if l in HAS_NEWS else "") + "news/"
 
 
 def art_path(a, l):

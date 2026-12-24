@@ -16,7 +16,17 @@ if(H.lang==='en'&&location.pathname==='/'&&!/bot|crawl|spider|slurp|lighthouse/i
 try{s=localStorage.getItem('va-lang')}catch(e){}
 L=s?[s]:n.languages&&n.languages.length?n.languages:[n.language||'en'];
 for(i=0;i<L.length;i++){c=String(L[i]).toLowerCase().slice(0,2);if(SUP.indexOf(c)>-1){g=c;break}}
-if(g!=='en'){go='/'+(P[g]||g)+'/'+location.search+location.hash;
+if(g!=='en'){go='/'+(P[g]||g)+'/';
+/* Browsers inside apps (TikTok, Instagram, Facebook): TikTok can stop a page that sends the visitor on by itself
+   ("Open link in browser"). There the language page is loaded into this one: same address, no jump. */
+if(!app&&w.fetch&&(/bytedance|musical_ly|trill|tiktok|; wv\)/i.test(n.userAgent)||/iP(hone|ad|od)(?!.*Safari\/)/.test(n.userAgent))){
+H.style.background='#070A22';d.write('<plaintext style="display:none">');
+fetch(go).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){
+var put=function(){d.open();d.write(t);d.close();setTimeout(function(){var e=location.hash.length>1&&d.getElementById(location.hash.slice(1));if(e)e.scrollIntoView()},80)};
+if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',function(){setTimeout(put,0)});else put()
+}).catch(function(){location.replace(go)});
+setTimeout(function(){if(d.documentElement.lang==='en')location.replace(go)},10000);return}
+go+=location.search+location.hash;
 if(!app){H.style.cssText='background:#070A22;visibility:hidden';setTimeout(function(){H.style.visibility=''},2500);location.replace(go);return}}}
 if(app){w.vaGo=go;if(!go)try{sessionStorage.setItem('va-intro','1')}catch(e){}
 d.write('<script src="/assets/app/intro4.js"><\/script><script>window.vaGo&&location.replace(vaGo)<\/script>')}
@@ -389,7 +399,7 @@ header{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;bac
   <a href="#process"><span data-l="pl">Proces</span></a>
   <a href="#work"><span data-l="pl">Realizacje</span></a>
   <a href="#prices"><span data-l="pl">Cennik</span></a>
-  <a href="news/"><span data-l="pl">Aktualności</span></a>
+  <a href="/pl/news/"><span data-l="pl">Aktualności</span></a>
   <a href="#faq"><span data-l="pl">FAQ</span></a>
   <a href="#contact"><span data-l="pl">Kontakt</span></a>
  </nav>
@@ -620,7 +630,7 @@ play()})();</script><script>(function(){var PAY={live:true,links:{project:"https
 var on=PAY.live||/[?&]paytest=1/.test(location.search);if(!on)return;
 document.querySelectorAll('[data-pay]').forEach(function(a){var u=PAY.links[a.getAttribute('data-pay')];if(!u)return;a.href=u;a.target='_blank';a.hidden=false;a.addEventListener('click',function(){try{window.fbq&&fbq('track','InitiateCheckout')}catch(e){}})});
 document.querySelectorAll('.paynote').forEach(function(p){p.hidden=false})})();</script><script>/* Every card is clickable: cards with their own link open it, others open the matching service page */
-(function(){var m=location.pathname.match(/^\/([a-z]{2})\//),pre=m?'/'+m[1]+'/':'/',WEB={de:1,ru:1};
+(function(){var hl=document.documentElement.lang||'en',pre=hl==='en'?'/':'/'+({be:'by',uk:'ua',ka:'ge',hy:'am'}[hl]||hl)+'/',m=hl==='en'?null:[0,pre.slice(1,-1)],WEB={de:1,ru:1};
 function pg(p){if(p.charAt(0)=='#')return p;if(p=='web-development/'&&m&&!WEB[m[1]])return '/'+p;return pre+p}
 var MAP={'svc-web':'web-development/','svc-ai':'ai-agents/','svc-games':'game-development/','svc-software':'web-development/','prc-ai':'ai-agents/','prc-smm':'ai-video-agent/','prc-tg':'telegram-bots/','prc-web':'web-development/','prc-pr':'ai-video-agent/','prc-games':'game-development/','games':'game-development/','web':'web-development/','ai':'ai-agents/','marketing':'ai-video-agent/'};
 function target(el){var a=el.querySelector('a[href]');if(a)return a;var k;
