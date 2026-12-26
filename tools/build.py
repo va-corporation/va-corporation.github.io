@@ -168,6 +168,9 @@ def main():
             continue
         h = open(f, encoding="utf-8").read()
         r = re.sub(r'(<a\b[^>]*?\shref=")' + re.escape(BASE), r"\1/", h)
+        # footer: company name as the owner asked on 26.12.2026 (name only, no notes)
+        if "BENZOGAMES LTD" not in r:
+            r = re.sub(r"(<span>© \d{4} VA Corporation)(</span>)", r"\1 · BENZOGAMES LTD\2", r, count=1)
         if r != h:
             open(f, "w", encoding="utf-8").write(r)
     print("built", LANGS, "news pages:", len(nentries))
