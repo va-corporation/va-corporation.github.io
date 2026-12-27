@@ -60,7 +60,10 @@
   var a = b.querySelector('a'); a.textContent = TX[3]; a.href = priv;
   b.addEventListener('click', function (ev) {
     var v = ev.target.getAttribute && ev.target.getAttribute('data-a');
-    if (!v) return; set(v); b.remove(); if (v === 'yes') load();
+    if (!v) return; set(v); b.remove(); lift(); if (v === 'yes') load();
   });
-  (document.body ? Promise.resolve() : new Promise(function (r) { addEventListener('DOMContentLoaded', r); })).then(function () { document.body.appendChild(b); });
+  // while the bar is open, the music and chat buttons stand above it (it covers them on phones)
+  function lift() { document.documentElement.style.setProperty('--ckb', b.isConnected && innerWidth < 900 ? (b.offsetHeight + 8) + 'px' : '0px'); }
+  addEventListener('resize', lift);
+  (document.body ? Promise.resolve() : new Promise(function (r) { addEventListener('DOMContentLoaded', r); })).then(function () { document.body.appendChild(b); lift(); });
 })();
