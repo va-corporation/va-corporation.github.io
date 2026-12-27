@@ -53,22 +53,24 @@
      keeps time like a dancer. Speech or a quiet part: a calm human pulse */
   function Beat() {
     var HZ = 100, N = 700, on = new Float32Array(N), sm = new Float32Array(N), B = [1, 3, 8, 24, 72, 200], step = [1, 1, 2, 4, 8], prev = [0, 0, 0, 0, 0], mean = [1, 1, 1, 1, 1];
+    var PN = 55, row = new Float32Array(PN), acc = new Float32Array(PN);      /* 55 tempos from 88 to 146 beats a minute */
     var idx = -1, seen = 0, per = 48, zero = 0, lastP = 0, lastX = 0, sure = 0, votes = 0, look = 0, t0 = -1, calm = 0, phase = 0, was = false;
     function mod(a, p) { return ((a % p) + p) % p; }
     function gap(x, z, p) { return mod(x - z + p / 2, p) - p / 2; }
     function comb(p, x) { var s = 0, n = 0; for (; x >= 0; x -= p) { s += sm[(x + .5) | 0]; n++; } return n ? s / n : 0; }
-    function fit(p, x) { return comb(p, x) * (1 - Math.abs(p - 48.5) * .012); }                                        /* club music is mostly near 124 beats a minute */
     function tempo() {                                                                                                 /* sm[N-1] is now, sm[0] is 7 s ago; the newer, the heavier */
-      var i, p, x, s, m = 0, best = 0, bp = 48, bx = 0, a, b, c;
+      var i, p, x, s, m = 0, best = 0, bp = 48, bx = 0, a, b, c, k = 0, e = 0, e2 = 0, z, cz;
       for (i = 0; i < N; i++) { a = on[(idx + i) % N]; b = on[(idx + 1 + i) % N]; c = on[(idx + 2 + i) % N]; sm[i] = (i && i < N - 1 ? .25 * a + .5 * b + .25 * c : b) * (.55 + .45 * i / N); m += sm[i]; }
-      m /= Math.min(N, seen); if (seen < 260 || !m) return;
-      for (p = 41; p <= 68; p += .5) for (x = 0; x < p; x += 2) if ((s = fit(p, N - 1 - x)) > best) { best = s; bp = p; bx = N - 1 - x; }
-      for (a = bp - .4, b = bx - 2, p = a; p < a + .85; p += .1) for (x = b; x <= b + 4 && x < N; x++) if ((s = fit(p, x)) > best) { best = s; bp = p; bx = x; }
-      s = sure ? fit(per, N - 1 - mod(idx - zero, per)) : 0; a = best / m; bx += idx - N + 1; b = gap(bx, zero, per);
-      votes = a > 2 && Math.abs(bp - lastP) < 1.2 && Math.abs(gap(bx, lastX, bp)) < 6 ? votes + 1 : 0; lastP = bp; lastX = bx;    /* the same answer again and again = music, not speech */
-      if (sure && Math.abs(b) < 6 && Math.abs(bp - per) < 1.2) { zero = bx - b * .6; per += (bp - per) * .4; if (a > 2) sure = 6; else sure--; }     /* follows small changes smoothly */
-      else if (sure ? votes > 1 && best > s * 1.2 : votes > (a > 4.5 ? 0 : 1)) { per = bp; zero = bx; sure = 6; }                      /* the first or another track */
-      else if (sure && s < m * 1.7) sure--;
+      if (seen < 220 || !m) return;
+      for (i = 0; i < PN; i++) { p = 41 + i / 2; for (b = 0, x = 0; x < p; x += 2) { s = comb(p, N - 1 - x); k++; e += s; e2 += s * s; if (s > b) b = s; } row[i] = b; }
+      e /= k; e2 = Math.sqrt(Math.max(1e-9, e2 / k - e * e));                                                             /* z: how far the best comb stands out of all others */
+      for (i = 0; i < PN; i++) { acc[i] += ((row[i] - e) / e2 - acc[i]) * (seen < 700 ? .5 : .3); s = acc[i] - Math.abs(41 + i / 2 - 48.5) * .09; if (s > best) { best = s; bp = 41 + i / 2; } }
+      best = 0; a = bp; for (p = a - .5; p <= a + .51; p += .1) for (x = 0; x < p; x++) if ((s = comb(p, N - 1 - x)) > best) { best = s; bp = p; bx = N - 1 - x; }
+      z = (best - e) / e2; cz = sure ? (comb(per, N - 1 - mod(idx - zero, per)) - e) / e2 : 0; bx += idx - N + 1; b = gap(bx, zero, per);
+      votes = z > 3.4 && Math.abs(bp - lastP) < 1.2 && Math.abs(gap(bx, lastX, bp)) < 6 ? votes + 1 : 0; lastP = bp; lastX = bx;    /* the same answer again and again = music, not speech */
+      if (sure && Math.abs(b) < 6 && Math.abs(bp - per) < 1.2) { zero = bx - b * .6; per += (bp - per) * .4; sure = z > 3.4 ? 6 : sure - 1; }     /* follows small changes smoothly */
+      else if (sure ? votes > 1 && z > cz + 1 : votes > (z > 6 ? 0 : 1)) { per = bp; zero = bx; sure = 6; }                      /* the first or another track */
+      else if (sure && cz < 1.5) sure--;
     }
     function bump(a, up, down) { return a < 0 ? 0 : a < up ? a / up : Math.exp((up - a) / down); }
     /* t: seconds, db: spectrum, late: delay of the loudspeaker. Returns v = push of the heart 0..1, hit = a new beat has begun */
@@ -83,7 +85,7 @@
       if (c > on[now % N]) on[now % N] = c;
       if (now > look) { look = now + 60; tempo(); }
       if (sure) {
-        ph = mod((t - late) * HZ + 5 - zero, per); a = ph < phase || !was; phase = ph; was = true;                                /* starts 50 ms early and peaks on the beat */
+        ph = mod((t - late) * HZ + 5 - zero, per); a = ph < phase - 9 || !was; phase = ph; was = true;                                /* starts 50 ms early and peaks on the beat */
         return { v: bump(ph / HZ, .05, .15), hit: a, beat: true };
       }
       if (was) { calm = t; was = false; phase = 9; }

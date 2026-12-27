@@ -4,7 +4,7 @@ The heart stands in a slot (.rhs) of the page; when the slot is scrolled away, r
 Pictures: assets/radio/heart.webp = first frame of the model (seen before WebGL starts and where there is none), cover.jpg = lock screen."""
 import json, html
 
-VER = "1"   # raise when assets/radio/radio.js changes
+VER = "2"   # raise when assets/radio/radio.js changes
 STATION, SITE = "Ibiza 1 Radio", "https://www.ibiza1radio.com/"
 
 # lang: (word under the heart, turn on, turn off, connecting, no signal)
