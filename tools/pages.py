@@ -3,7 +3,7 @@
 Data: pages/data/<id>.json
 {
   "id": "ai-agents", "path": "ai-agents/",        # URL path under the language prefix
-  "kind": "service" | "case" | "landing" (landing = keyword/city page: footer + related links only, not in the home services list),
+  "kind": "service" | "case" | "extra" (own page, not listed among the services) | "landing" (landing = keyword/city page: footer + related links only, not in the home services list),
   "noindex": true (optional: page stays online but is kept out of Google and the sitemaps),
   body blocks: {"h"}, {"h3"}, {"p"} (with [link](/path/) and **bold**), {"ul": [...]}, {"table": [[head],[row]]}, {"btn","href"}, {"widget": "calc"|"check"};
   prices are tokens like {p:landing}, see tools/prices.py,
@@ -103,12 +103,12 @@ def build_all(langs):
             if t.get("faq"):
                 faq = f'<h2>{e(u["faq"])}</h2><div class="faq">' + "".join(
                     f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in t["faq"]) + "</div>"
-            others = [o for o in pages if o is not p and l in o["i18n"] and not o.get("noindex")]
+            others = [o for o in pages if o is not p and l in o["i18n"] and not o.get("noindex") and o["kind"] != "extra"]
             rel = ('<h2>' + e(u["ours"]) + '</h2><nav class="rel">' + "".join(
                 f'<a href="/{news.prefix(l)}{o["path"]}">{e(o["i18n"][l]["h1"])}<span>{e(u["more"])} →</span></a>' for o in others) + "</nav>") if others else ""
             switch = '<nav class="langs" aria-label="Language">' + "".join(
                 f'<a href="/{news.prefix(o)}{p["path"]}" hreflang="{o}"{" aria-current=\"true\"" if o == l else ""}>{news.LANG_NAME[o]}</a>' for o in have) + "</nav>"
-            section = u["services"] if p["kind"] in ("service", "landing") else u["cases"]
+            section = "Radio" if p["id"] == "radio" else u["services"] if p["kind"] in ("service", "landing") else u["cases"]
             body = (f'<p class="crumbs"><a href="{news.home_url(l)}">{e(u["crumbs"])}</a> › {e(section)}</p>'
                     f'<h1 style="margin-top:14px">{e(t["h1"])}</h1><p class="lead">{e(t["lead"])}</p>{news.contact_buttons(l)}{img}{ext}{blocks}{faq}'
                     f'{news.cta(l)}{rel}{switch}')
@@ -120,7 +120,7 @@ def build_all(langs):
                 graph.append({"@type": "Service", "name": t["h1"], "description": t["desc"], "url": canon, "inLanguage": l,
                               "provider": {"@type": "Organization", "name": "VA Corporation", "url": BASE}, "areaServed": p.get("area", "Worldwide"),
                               **({"offers": {"@type": "Offer", "price": p["price"], "priceCurrency": "EUR"}} if p.get("price") else {})})
-            else:
+            elif p["kind"] == "case":
                 graph.append({"@type": "CreativeWork", "name": t["h1"], "description": t["desc"], "url": canon, "inLanguage": l,
                               "creator": {"@type": "Organization", "name": "VA Corporation", "url": BASE}})
             if t.get("faq"):

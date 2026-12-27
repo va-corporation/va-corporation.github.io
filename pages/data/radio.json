@@ -1,0 +1,889 @@
+{
+ "id": "radio",
+ "path": "radio/",
+ "kind": "extra",
+ "order": 0,
+ "updated": "2026-12-27",
+ "i18n": {
+  "en": {
+   "title": "Radio online: NRJ, Energy, Heart and Ibiza Global Radio live",
+   "desc": "Listen to radio online for free: NRJ (Energy), Heart, Ibiza Global Radio and Metro FM. Direct links to the stations' own live players.",
+   "h1": "Radio online: popular music stations live",
+   "lead": "Pick a station and its own official player opens. No app and no sign-up needed for most of them.",
+   "body": [
+    {
+     "table": [
+      [
+       "Station",
+       "Country",
+       "Music",
+       "Listen"
+      ],
+      [
+       "**Energy (NRJ)**",
+       "Austria",
+       "Chart hits, dance",
+       "[Listen](https://energy.at/radioplayer/)"
+      ],
+      [
+       "**Energy (NRJ)**",
+       "Germany",
+       "Chart hits, dance",
+       "[Listen](https://www.energy.de/)"
+      ],
+      [
+       "**NRJ**",
+       "France",
+       "Chart hits, dance",
+       "[Listen](https://www.nrj.fr/)"
+      ],
+      [
+       "**Heart**",
+       "United Kingdom",
+       "Pop hits",
+       "[Listen](https://www.heart.co.uk/)"
+      ],
+      [
+       "**Ibiza Global Radio**",
+       "Ibiza, Spain",
+       "House, club music",
+       "[Listen](https://www.ibizaglobalradio.com/)"
+      ],
+      [
+       "**Metro FM**",
+       "South Africa",
+       "R&B, hip-hop",
+       "[Listen](https://www.metrofm.co.za/)"
+      ]
+     ]
+    },
+    {
+     "h": "How to turn the radio on"
+    },
+    {
+     "p": "Tap Listen: the station's page opens in a new tab. Press the play button there. Keep the tab open and the music goes on while you work."
+    },
+    {
+     "h": "Which station to choose"
+    },
+    {
+     "p": "NRJ, called Energy in Austria and Germany, plays current hits. Heart is calmer pop from different years. Ibiza Global Radio is the choice for house and beach-club sound."
+    }
+   ],
+   "faq": [
+    [
+     "Is it free?",
+     "The links lead to the stations' free live streams. Stations earn money from advertising."
+    ],
+    [
+     "Are you connected with these stations?",
+     "No. VA Corporation is a web studio in Vienna. We only link to the official players; names belong to their owners."
+    ],
+    [
+     "Can I put a radio on my own website?",
+     "Yes, with permission from the station or with licensed music. We can build the player and explain what is needed."
+    ]
+   ]
+  },
+  "de": {
+   "title": "Radio online hören: NRJ, Energy, Heart, Ibiza Global Radio",
+   "desc": "Radio online kostenlos hören: Energy (NRJ) Österreich und Deutschland, Heart, Ibiza Global Radio, Metro FM. Direkt zum offiziellen Livestream.",
+   "h1": "Radio online hören: beliebte Musiksender live",
+   "lead": "Sender auswählen, der offizielle Player öffnet sich. Meist ohne App und ohne Anmeldung.",
+   "body": [
+    {
+     "table": [
+      [
+       "Sender",
+       "Land",
+       "Musik",
+       "Hören"
+      ],
+      [
+       "**Energy (NRJ)**",
+       "Österreich",
+       "Aktuelle Hits, Dance",
+       "[Anhören](https://energy.at/radioplayer/)"
+      ],
+      [
+       "**Energy (NRJ)**",
+       "Deutschland",
+       "Aktuelle Hits, Dance",
+       "[Anhören](https://www.energy.de/)"
+      ],
+      [
+       "**NRJ**",
+       "Frankreich",
+       "Aktuelle Hits, Dance",
+       "[Anhören](https://www.nrj.fr/)"
+      ],
+      [
+       "**Heart**",
+       "Großbritannien",
+       "Pop-Hits",
+       "[Anhören](https://www.heart.co.uk/)"
+      ],
+      [
+       "**Ibiza Global Radio**",
+       "Ibiza, Spanien",
+       "House, Clubmusik",
+       "[Anhören](https://www.ibizaglobalradio.com/)"
+      ],
+      [
+       "**Metro FM**",
+       "Südafrika",
+       "R&B, Hip-Hop",
+       "[Anhören](https://www.metrofm.co.za/)"
+      ]
+     ]
+    },
+    {
+     "h": "So schalten Sie das Radio ein"
+    },
+    {
+     "p": "Tippen Sie auf „Anhören“: Die Seite des Senders öffnet sich in einem neuen Tab. Dort auf Play drücken. Solange der Tab offen bleibt, läuft die Musik weiter."
+    },
+    {
+     "h": "Welcher Sender passt?"
+    },
+    {
+     "p": "NRJ heißt in Österreich und Deutschland Energy und spielt aktuelle Hits. Heart bringt ruhigeren Pop aus mehreren Jahrzehnten. Ibiza Global Radio passt für House und Beachclub-Sound."
+    }
+   ],
+   "faq": [
+    [
+     "Kostet das etwas?",
+     "Die Links führen zu den kostenlosen Livestreams der Sender. Sie finanzieren sich über Werbung."
+    ],
+    [
+     "Gehören Sie zu diesen Sendern?",
+     "Nein. VA Corporation ist ein Webstudio in Wien. Wir verlinken nur die offiziellen Player, die Namen gehören ihren Inhabern."
+    ],
+    [
+     "Kann ich ein Radio auf meiner Website einbauen?",
+     "Ja, mit Erlaubnis des Senders oder mit lizenzierter Musik. Wir bauen den Player und erklären, was dafür nötig ist."
+    ]
+   ]
+  },
+  "ru": {
+   "title": "Радио онлайн: NRJ (Energy), Heart, Ibiza Global Radio",
+   "desc": "Слушать радио онлайн бесплатно: NRJ (Energy), Heart, Ibiza Global Radio, Metro FM. Прямые ссылки на официальный эфир станций.",
+   "h1": "Радио онлайн: популярные музыкальные станции",
+   "lead": "Выберите станцию, и откроется её официальный плеер. Чаще всего без приложения и регистрации.",
+   "body": [
+    {
+     "table": [
+      [
+       "Станция",
+       "Страна",
+       "Музыка",
+       "Эфир"
+      ],
+      [
+       "**Energy (NRJ)**",
+       "Австрия",
+       "Новые хиты, танцевальная",
+       "[Слушать](https://energy.at/radioplayer/)"
+      ],
+      [
+       "**Energy (NRJ)**",
+       "Германия",
+       "Новые хиты, танцевальная",
+       "[Слушать](https://www.energy.de/)"
+      ],
+      [
+       "**NRJ**",
+       "Франция",
+       "Новые хиты, танцевальная",
+       "[Слушать](https://www.nrj.fr/)"
+      ],
+      [
+       "**Heart**",
+       "Великобритания",
+       "Поп-хиты",
+       "[Слушать](https://www.heart.co.uk/)"
+      ],
+      [
+       "**Ibiza Global Radio**",
+       "Ибица, Испания",
+       "Хаус, клубная",
+       "[Слушать](https://www.ibizaglobalradio.com/)"
+      ],
+      [
+       "**Metro FM**",
+       "ЮАР",
+       "R&B, хип-хоп",
+       "[Слушать](https://www.metrofm.co.za/)"
+      ]
+     ]
+    },
+    {
+     "h": "Как включить радио"
+    },
+    {
+     "p": "Нажмите «Слушать»: страница станции откроется в новой вкладке. Там нажмите кнопку воспроизведения. Пока вкладка открыта, музыка играет."
+    },
+    {
+     "h": "Какую станцию выбрать"
+    },
+    {
+     "p": "NRJ в Австрии и Германии называется Energy, там новые хиты. Heart спокойнее: поп разных лет. Ibiza Global Radio подойдёт, если нужен хаус и звук пляжных клубов."
+    }
+   ],
+   "faq": [
+    [
+     "Это бесплатно?",
+     "Ссылки ведут на бесплатный эфир станций. Зарабатывают они на рекламе."
+    ],
+    [
+     "Вы связаны с этими станциями?",
+     "Нет. VA Corporation — веб-студия в Вене. Мы только даём ссылки на официальные плееры, названия принадлежат их владельцам."
+    ],
+    [
+     "Можно поставить радио на свой сайт?",
+     "Да, с разрешения станции или с лицензионной музыкой. Мы сделаем плеер и подскажем, что для этого нужно."
+    ]
+   ]
+  },
+  "es": {
+   "title": "Radio online: NRJ, Energy, Heart e Ibiza Global Radio",
+   "desc": "Escucha radio online gratis: NRJ (Energy), Heart, Ibiza Global Radio y Metro FM. Enlaces directos a los reproductores oficiales.",
+   "h1": "Radio online: emisoras de música populares en directo",
+   "lead": "Elige una emisora y se abre su reproductor oficial. En la mayoría, sin aplicación ni registro.",
+   "body": [
+    {
+     "table": [
+      [
+       "Emisora",
+       "País",
+       "Música",
+       "Escuchar"
+      ],
+      [
+       "**Energy (NRJ)**",
+       "Austria",
+       "Éxitos actuales, dance",
+       "[Escuchar](https://energy.at/radioplayer/)"
+      ],
+      [
+       "**Energy (NRJ)**",
+       "Alemania",
+       "Éxitos actuales, dance",
+       "[Escuchar](https://www.energy.de/)"
+      ],
+      [
+       "**NRJ**",
+       "Francia",
+       "Éxitos actuales, dance",
+       "[Escuchar](https://www.nrj.fr/)"
+      ],
+      [
+       "**Heart**",
+       "Reino Unido",
+       "Éxitos pop",
+       "[Escuchar](https://www.heart.co.uk/)"
+      ],
+      [
+       "**Ibiza Global Radio**",
+       "Ibiza, España",
+       "House, música de club",
+       "[Escuchar](https://www.ibizaglobalradio.com/)"
+      ],
+      [
+       "**Metro FM**",
+       "Sudáfrica",
+       "R&B, hip-hop",
+       "[Escuchar](https://www.metrofm.co.za/)"
+      ]
+     ]
+    },
+    {
+     "h": "Cómo encender la radio"
+    },
+    {
+     "p": "Pulsa «Escuchar»: la página de la emisora se abre en una pestaña nueva. Dale al botón de reproducir. Mientras la pestaña siga abierta, la música continúa."
+    },
+    {
+     "h": "Qué emisora elegir"
+    },
+    {
+     "p": "NRJ, llamada Energy en Austria y Alemania, pone éxitos actuales. Heart es pop más tranquilo de varias épocas. Ibiza Global Radio es la opción para house y sonido de beach club."
+    }
+   ],
+   "faq": [
+    [
+     "¿Es gratis?",
+     "Los enlaces llevan a las emisiones gratuitas de las emisoras, que viven de la publicidad."
+    ],
+    [
+     "¿Tenéis relación con estas emisoras?",
+     "No. VA Corporation es un estudio web de Viena. Solo enlazamos los reproductores oficiales; los nombres son de sus dueños."
+    ],
+    [
+     "¿Puedo poner una radio en mi web?",
+     "Sí, con permiso de la emisora o con música con licencia. Hacemos el reproductor y explicamos qué hace falta."
+    ]
+   ]
+  },
+  "it": {
+   "title": "Radio online: NRJ, Energy, Heart e Ibiza Global Radio",
+   "desc": "Ascolta la radio online gratis: NRJ (Energy), Heart, Ibiza Global Radio e Metro FM. Link diretti ai player ufficiali.",
+   "h1": "Radio online: stazioni musicali popolari in diretta",
+   "lead": "Scegli una stazione e si apre il suo player ufficiale. Quasi sempre senza app né registrazione.",
+   "body": [
+    {
+     "table": [
+      [
+       "Stazione",
+       "Paese",
+       "Musica",
+       "Ascolta"
+      ],
+      [
+       "**Energy (NRJ)**",
+       "Austria",
+       "Hit attuali, dance",
+       "[Ascolta](https://energy.at/radioplayer/)"
+      ],
+      [
+       "**Energy (NRJ)**",
+       "Germania",
+       "Hit attuali, dance",
+       "[Ascolta](https://www.energy.de/)"
+      ],
+      [
+       "**NRJ**",
+       "Francia",
+       "Hit attuali, dance",
+       "[Ascolta](https://www.nrj.fr/)"
+      ],
+      [
+       "**Heart**",
+       "Regno Unito",
+       "Hit pop",
+       "[Ascolta](https://www.heart.co.uk/)"
+      ],
+      [
+       "**Ibiza Global Radio**",
+       "Ibiza, Spagna",
+       "House, musica da club",
+       "[Ascolta](https://www.ibizaglobalradio.com/)"
+      ],
+      [
+       "**Metro FM**",
+       "Sudafrica",
+       "R&B, hip-hop",
+       "[Ascolta](https://www.metrofm.co.za/)"
+      ]
+     ]
+    },
+    {
+     "h": "Come accendere la radio"
+    },
+    {
+     "p": "Tocca «Ascolta»: la pagina della stazione si apre in una nuova scheda. Lì premi play. Finché la scheda resta aperta, la musica continua."
+    },
+    {
+     "h": "Quale stazione scegliere"
+    },
+    {
+     "p": "NRJ, che in Austria e Germania si chiama Energy, trasmette le hit del momento. Heart è un pop più tranquillo di vari anni. Ibiza Global Radio è perfetta per house e atmosfera da beach club."
+    }
+   ],
+   "faq": [
+    [
+     "È gratis?",
+     "I link portano alle dirette gratuite delle stazioni, che si finanziano con la pubblicità."
+    ],
+    [
+     "Siete legati a queste stazioni?",
+     "No. VA Corporation è uno studio web di Vienna. Inseriamo solo i link ai player ufficiali; i nomi appartengono ai rispettivi titolari."
+    ],
+    [
+     "Posso mettere una radio sul mio sito?",
+     "Sì, con il permesso della stazione o con musica con licenza. Creiamo il player e spieghiamo cosa serve."
+    ]
+   ]
+  },
+  "fr": {
+   "title": "Radio en ligne : NRJ, Energy, Heart et Ibiza Global Radio",
+   "desc": "Écouter la radio en ligne gratuitement : NRJ (Energy), Heart, Ibiza Global Radio, Metro FM. Liens directs vers les lecteurs officiels.",
+   "h1": "Radio en ligne : les stations musicales populaires en direct",
+   "lead": "Choisissez une station, son lecteur officiel s'ouvre. Le plus souvent sans application ni inscription.",
+   "body": [
+    {
+     "table": [
+      [
+       "Station",
+       "Pays",
+       "Musique",
+       "Écouter"
+      ],
+      [
+       "**Energy (NRJ)**",
+       "Autriche",
+       "Hits actuels, dance",
+       "[Écouter](https://energy.at/radioplayer/)"
+      ],
+      [
+       "**Energy (NRJ)**",
+       "Allemagne",
+       "Hits actuels, dance",
+       "[Écouter](https://www.energy.de/)"
+      ],
+      [
+       "**NRJ**",
+       "France",
+       "Hits actuels, dance",
+       "[Écouter](https://www.nrj.fr/)"
+      ],
+      [
+       "**Heart**",
+       "Royaume-Uni",
+       "Hits pop",
+       "[Écouter](https://www.heart.co.uk/)"
+      ],
+      [
+       "**Ibiza Global Radio**",
+       "Ibiza, Espagne",
+       "House, musique de club",
+       "[Écouter](https://www.ibizaglobalradio.com/)"
+      ],
+      [
+       "**Metro FM**",
+       "Afrique du Sud",
+       "R&B, hip-hop",
+       "[Écouter](https://www.metrofm.co.za/)"
+      ]
+     ]
+    },
+    {
+     "h": "Comment lancer la radio"
+    },
+    {
+     "p": "Touchez « Écouter » : la page de la station s'ouvre dans un nouvel onglet. Appuyez-y sur lecture. Tant que l'onglet reste ouvert, la musique continue."
+    },
+    {
+     "h": "Quelle station choisir"
+    },
+    {
+     "p": "NRJ, appelée Energy en Autriche et en Allemagne, passe les hits du moment. Heart propose une pop plus calme de plusieurs époques. Ibiza Global Radio convient pour la house et l'ambiance beach club."
+    }
+   ],
+   "faq": [
+    [
+     "Est-ce gratuit ?",
+     "Les liens mènent aux directs gratuits des stations, financées par la publicité."
+    ],
+    [
+     "Êtes-vous liés à ces stations ?",
+     "Non. VA Corporation est un studio web à Vienne. Nous donnons seulement les liens vers les lecteurs officiels ; les noms appartiennent à leurs propriétaires."
+    ],
+    [
+     "Puis-je mettre une radio sur mon site ?",
+     "Oui, avec l'accord de la station ou avec de la musique sous licence. Nous créons le lecteur et expliquons ce qu'il faut."
+    ]
+   ]
+  },
+  "pl": {
+   "title": "Radio online: NRJ, Energy, Heart i Ibiza Global Radio",
+   "desc": "Słuchaj radia online za darmo: NRJ (Energy), Heart, Ibiza Global Radio, Metro FM. Bezpośrednie linki do oficjalnych odtwarzaczy.",
+   "h1": "Radio online: popularne stacje muzyczne na żywo",
+   "lead": "Wybierz stację, a otworzy się jej oficjalny odtwarzacz. Zwykle bez aplikacji i rejestracji.",
+   "body": [
+    {
+     "table": [
+      [
+       "Stacja",
+       "Kraj",
+       "Muzyka",
+       "Na żywo"
+      ],
+      [
+       "**Energy (NRJ)**",
+       "Austria",
+       "Aktualne hity, dance",
+       "[Słuchaj](https://energy.at/radioplayer/)"
+      ],
+      [
+       "**Energy (NRJ)**",
+       "Niemcy",
+       "Aktualne hity, dance",
+       "[Słuchaj](https://www.energy.de/)"
+      ],
+      [
+       "**NRJ**",
+       "Francja",
+       "Aktualne hity, dance",
+       "[Słuchaj](https://www.nrj.fr/)"
+      ],
+      [
+       "**Heart**",
+       "Wielka Brytania",
+       "Popowe hity",
+       "[Słuchaj](https://www.heart.co.uk/)"
+      ],
+      [
+       "**Ibiza Global Radio**",
+       "Ibiza, Hiszpania",
+       "House, muzyka klubowa",
+       "[Słuchaj](https://www.ibizaglobalradio.com/)"
+      ],
+      [
+       "**Metro FM**",
+       "RPA",
+       "R&B, hip-hop",
+       "[Słuchaj](https://www.metrofm.co.za/)"
+      ]
+     ]
+    },
+    {
+     "h": "Jak włączyć radio"
+    },
+    {
+     "p": "Naciśnij „Słuchaj”: strona stacji otworzy się w nowej karcie. Tam włącz odtwarzanie. Dopóki karta jest otwarta, muzyka gra."
+    },
+    {
+     "h": "Którą stację wybrać"
+    },
+    {
+     "p": "NRJ, w Austrii i Niemczech znane jako Energy, gra aktualne hity. Heart to spokojniejszy pop z różnych lat. Ibiza Global Radio sprawdzi się, gdy chcesz house i klimat klubu na plaży."
+    }
+   ],
+   "faq": [
+    [
+     "Czy to jest darmowe?",
+     "Linki prowadzą do bezpłatnych transmisji stacji, które zarabiają na reklamach."
+    ],
+    [
+     "Czy jesteście związani z tymi stacjami?",
+     "Nie. VA Corporation to studio internetowe w Wiedniu. Podajemy tylko linki do oficjalnych odtwarzaczy, nazwy należą do ich właścicieli."
+    ],
+    [
+     "Czy mogę mieć radio na swojej stronie?",
+     "Tak, za zgodą stacji albo z licencjonowaną muzyką. Zrobimy odtwarzacz i wyjaśnimy, co jest potrzebne."
+    ]
+   ]
+  },
+  "uk": {
+   "title": "Радіо онлайн: NRJ (Energy), Heart, Ibiza Global Radio",
+   "desc": "Слухати радіо онлайн безкоштовно: NRJ (Energy), Heart, Ibiza Global Radio, Metro FM. Прямі посилання на офіційний ефір.",
+   "h1": "Радіо онлайн: популярні музичні станції",
+   "lead": "Оберіть станцію, і відкриється її офіційний плеєр. Здебільшого без застосунку й реєстрації.",
+   "body": [
+    {
+     "table": [
+      [
+       "Станція",
+       "Країна",
+       "Музика",
+       "Ефір"
+      ],
+      [
+       "**Energy (NRJ)**",
+       "Австрія",
+       "Нові хіти, танцювальна",
+       "[Слухати](https://energy.at/radioplayer/)"
+      ],
+      [
+       "**Energy (NRJ)**",
+       "Німеччина",
+       "Нові хіти, танцювальна",
+       "[Слухати](https://www.energy.de/)"
+      ],
+      [
+       "**NRJ**",
+       "Франція",
+       "Нові хіти, танцювальна",
+       "[Слухати](https://www.nrj.fr/)"
+      ],
+      [
+       "**Heart**",
+       "Велика Британія",
+       "Поп-хіти",
+       "[Слухати](https://www.heart.co.uk/)"
+      ],
+      [
+       "**Ibiza Global Radio**",
+       "Ібіца, Іспанія",
+       "Хаус, клубна",
+       "[Слухати](https://www.ibizaglobalradio.com/)"
+      ],
+      [
+       "**Metro FM**",
+       "ПАР",
+       "R&B, хіп-хоп",
+       "[Слухати](https://www.metrofm.co.za/)"
+      ]
+     ]
+    },
+    {
+     "h": "Як увімкнути радіо"
+    },
+    {
+     "p": "Натисніть «Слухати»: сторінка станції відкриється в новій вкладці. Там натисніть кнопку відтворення. Поки вкладка відкрита, музика грає."
+    },
+    {
+     "h": "Яку станцію обрати"
+    },
+    {
+     "p": "NRJ в Австрії та Німеччині називається Energy, там нові хіти. Heart спокійніше: поп різних років. Ibiza Global Radio підійде, якщо потрібен хаус і звук пляжних клубів."
+    }
+   ],
+   "faq": [
+    [
+     "Це безкоштовно?",
+     "Посилання ведуть на безкоштовний ефір станцій. Вони заробляють на рекламі."
+    ],
+    [
+     "Ви пов'язані з цими станціями?",
+     "Ні. VA Corporation — вебстудія у Відні. Ми лише даємо посилання на офіційні плеєри, назви належать їхнім власникам."
+    ],
+    [
+     "Чи можна поставити радіо на свій сайт?",
+     "Так, з дозволу станції або з ліцензійною музикою. Ми зробимо плеєр і підкажемо, що для цього потрібно."
+    ]
+   ]
+  },
+  "be": {
+   "title": "Радыё анлайн: NRJ (Energy), Heart, Ibiza Global Radio",
+   "desc": "Слухаць радыё анлайн бясплатна: NRJ (Energy), Heart, Ibiza Global Radio, Metro FM. Прамыя спасылкі на афіцыйны эфір.",
+   "h1": "Радыё анлайн: папулярныя музычныя станцыі",
+   "lead": "Абярыце станцыю, і адкрыецца яе афіцыйны плэер. Часцей за ўсё без праграмы і рэгістрацыі.",
+   "body": [
+    {
+     "table": [
+      [
+       "Станцыя",
+       "Краіна",
+       "Музыка",
+       "Эфір"
+      ],
+      [
+       "**Energy (NRJ)**",
+       "Аўстрыя",
+       "Новыя хіты, танцавальная",
+       "[Слухаць](https://energy.at/radioplayer/)"
+      ],
+      [
+       "**Energy (NRJ)**",
+       "Германія",
+       "Новыя хіты, танцавальная",
+       "[Слухаць](https://www.energy.de/)"
+      ],
+      [
+       "**NRJ**",
+       "Францыя",
+       "Новыя хіты, танцавальная",
+       "[Слухаць](https://www.nrj.fr/)"
+      ],
+      [
+       "**Heart**",
+       "Вялікабрытанія",
+       "Поп-хіты",
+       "[Слухаць](https://www.heart.co.uk/)"
+      ],
+      [
+       "**Ibiza Global Radio**",
+       "Ібіца, Іспанія",
+       "Хаўс, клубная",
+       "[Слухаць](https://www.ibizaglobalradio.com/)"
+      ],
+      [
+       "**Metro FM**",
+       "ПАР",
+       "R&B, хіп-хоп",
+       "[Слухаць](https://www.metrofm.co.za/)"
+      ]
+     ]
+    },
+    {
+     "h": "Як уключыць радыё"
+    },
+    {
+     "p": "Націсніце «Слухаць»: старонка станцыі адкрыецца ў новай укладцы. Там націсніце кнопку прайгравання. Пакуль укладка адкрыта, музыка грае."
+    },
+    {
+     "h": "Якую станцыю выбраць"
+    },
+    {
+     "p": "NRJ у Аўстрыі і Германіі называецца Energy, там новыя хіты. Heart спакайнейшае: поп розных гадоў. Ibiza Global Radio падыдзе, калі патрэбны хаўс і гук пляжных клубаў."
+    }
+   ],
+   "faq": [
+    [
+     "Гэта бясплатна?",
+     "Спасылкі вядуць на бясплатны эфір станцый. Яны зарабляюць на рэкламе."
+    ],
+    [
+     "Вы звязаныя з гэтымі станцыямі?",
+     "Не. VA Corporation — вэб-студыя ў Вене. Мы толькі даём спасылкі на афіцыйныя плэеры, назвы належаць іх уладальнікам."
+    ],
+    [
+     "Ці можна паставіць радыё на свой сайт?",
+     "Так, з дазволу станцыі або з ліцэнзійнай музыкай. Мы зробім плэер і падкажам, што для гэтага трэба."
+    ]
+   ]
+  },
+  "ka": {
+   "title": "რადიო ონლაინ: NRJ, Energy, Heart, Ibiza Global Radio",
+   "desc": "მოუსმინეთ რადიოს ონლაინ უფასოდ: NRJ (Energy), Heart, Ibiza Global Radio, Metro FM. პირდაპირი ბმულები ოფიციალურ ეთერზე.",
+   "h1": "რადიო ონლაინ: პოპულარული მუსიკალური სადგურები",
+   "lead": "აირჩიეთ სადგური და გაიხსნება მისი ოფიციალური პლეერი. უმეტესად აპლიკაციისა და რეგისტრაციის გარეშე.",
+   "body": [
+    {
+     "table": [
+      [
+       "სადგური",
+       "ქვეყანა",
+       "მუსიკა",
+       "ეთერი"
+      ],
+      [
+       "**Energy (NRJ)**",
+       "ავსტრია",
+       "ახალი ჰიტები, საცეკვაო",
+       "[მოსმენა](https://energy.at/radioplayer/)"
+      ],
+      [
+       "**Energy (NRJ)**",
+       "გერმანია",
+       "ახალი ჰიტები, საცეკვაო",
+       "[მოსმენა](https://www.energy.de/)"
+      ],
+      [
+       "**NRJ**",
+       "საფრანგეთი",
+       "ახალი ჰიტები, საცეკვაო",
+       "[მოსმენა](https://www.nrj.fr/)"
+      ],
+      [
+       "**Heart**",
+       "დიდი ბრიტანეთი",
+       "პოპ-ჰიტები",
+       "[მოსმენა](https://www.heart.co.uk/)"
+      ],
+      [
+       "**Ibiza Global Radio**",
+       "იბიცა, ესპანეთი",
+       "ჰაუსი, კლუბური",
+       "[მოსმენა](https://www.ibizaglobalradio.com/)"
+      ],
+      [
+       "**Metro FM**",
+       "სამხრეთ აფრიკა",
+       "R&B, ჰიპ-ჰოპი",
+       "[მოსმენა](https://www.metrofm.co.za/)"
+      ]
+     ]
+    },
+    {
+     "h": "როგორ ჩავრთოთ რადიო"
+    },
+    {
+     "p": "დააჭირეთ „მოსმენა“-ს: სადგურის გვერდი ახალ ჩანართში გაიხსნება. იქ დააჭირეთ დაკვრის ღილაკს. სანამ ჩანართი ღიაა, მუსიკა უკრავს."
+    },
+    {
+     "h": "რომელი სადგური ავირჩიოთ"
+    },
+    {
+     "p": "NRJ-ს ავსტრიასა და გერმანიაში Energy ჰქვია და ახალ ჰიტებს უშვებს. Heart უფრო მშვიდი პოპია სხვადასხვა წლიდან. Ibiza Global Radio ჰაუსისა და სანაპირო კლუბების ჟღერადობისთვისაა."
+    }
+   ],
+   "faq": [
+    [
+     "უფასოა?",
+     "ბმულები სადგურების უფასო ეთერზე გადადის. ისინი რეკლამით შემოსავლობენ."
+    ],
+    [
+     "დაკავშირებული ხართ ამ სადგურებთან?",
+     "არა. VA Corporation ვებსტუდიაა ვენაში. ჩვენ მხოლოდ ოფიციალურ პლეერებზე ვათავსებთ ბმულებს, სახელები მათ მფლობელებს ეკუთვნის."
+    ],
+    [
+     "შემიძლია რადიო ჩემს საიტზე დავდო?",
+     "დიახ, სადგურის ნებართვით ან ლიცენზირებული მუსიკით. პლეერს გავაკეთებთ და აგიხსნით, რა არის საჭირო."
+    ]
+   ]
+  },
+  "hy": {
+   "title": "Ռադիո առցանց՝ NRJ, Energy, Heart, Ibiza Global Radio",
+   "desc": "Լսեք ռադիո առցանց անվճար՝ NRJ (Energy), Heart, Ibiza Global Radio, Metro FM։ Ուղիղ հղումներ պաշտոնական եթերին։",
+   "h1": "Ռադիո առցանց՝ հայտնի երաժշտական կայաններ",
+   "lead": "Ընտրեք կայանը, և կբացվի նրա պաշտոնական նվագարկիչը։ Հիմնականում առանց հավելվածի և գրանցման։",
+   "body": [
+    {
+     "table": [
+      [
+       "Կայան",
+       "Երկիր",
+       "Երաժշտություն",
+       "Եթեր"
+      ],
+      [
+       "**Energy (NRJ)**",
+       "Ավստրիա",
+       "Նոր հիթեր, պարային",
+       "[Լսել](https://energy.at/radioplayer/)"
+      ],
+      [
+       "**Energy (NRJ)**",
+       "Գերմանիա",
+       "Նոր հիթեր, պարային",
+       "[Լսել](https://www.energy.de/)"
+      ],
+      [
+       "**NRJ**",
+       "Ֆրանսիա",
+       "Նոր հիթեր, պարային",
+       "[Լսել](https://www.nrj.fr/)"
+      ],
+      [
+       "**Heart**",
+       "Մեծ Բրիտանիա",
+       "Փոփ հիթեր",
+       "[Լսել](https://www.heart.co.uk/)"
+      ],
+      [
+       "**Ibiza Global Radio**",
+       "Իբիցա, Իսպանիա",
+       "Հաուս, ակումբային",
+       "[Լսել](https://www.ibizaglobalradio.com/)"
+      ],
+      [
+       "**Metro FM**",
+       "ՀԱՀ",
+       "R&B, հիփ-հոփ",
+       "[Լսել](https://www.metrofm.co.za/)"
+      ]
+     ]
+    },
+    {
+     "h": "Ինչպես միացնել ռադիոն"
+    },
+    {
+     "p": "Սեղմեք «Լսել»․ կայանի էջը կբացվի նոր ներդիրում։ Այնտեղ սեղմեք նվագարկման կոճակը։ Քանի դեռ ներդիրը բաց է, երաժշտությունը հնչում է։"
+    },
+    {
+     "h": "Որ կայանն ընտրել"
+    },
+    {
+     "p": "NRJ-ն Ավստրիայում և Գերմանիայում կոչվում է Energy և հեռարձակում է նոր հիթեր։ Heart-ը ավելի հանգիստ փոփ է տարբեր տարիներից։ Ibiza Global Radio-ն հարմար է հաուսի և լողափնյա ակումբների հնչողության համար։"
+    }
+   ],
+   "faq": [
+    [
+     "Անվճա՞ր է",
+     "Հղումները տանում են կայանների անվճար եթեր։ Նրանք վաստակում են գովազդից։"
+    ],
+    [
+     "Կապվա՞ծ եք այս կայանների հետ",
+     "Ոչ։ VA Corporation-ը վեբ ստուդիա է Վիեննայում։ Մենք միայն հղումներ ենք տալիս պաշտոնական նվագարկիչներին, անվանումները պատկանում են իրենց տերերին։"
+    ],
+    [
+     "Կարո՞ղ եմ ռադիո դնել իմ կայքում",
+     "Այո, կայանի թույլտվությամբ կամ արտոնագրված երաժշտությամբ։ Մենք կպատրաստենք նվագարկիչը և կբացատրենք, թե ինչ է պետք։"
+    ]
+   ]
+  }
+ }
+}

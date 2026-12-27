@@ -109,7 +109,9 @@ def home(tpl, l, arts, pgs):
         h = h.replace("</head>", f'<style>[data-l="{l}"]{{display:revert}}</style>\n</head>', 1)
         h = h.replace("OK={en:", "OK={" + l + ":" + repr(EXTRA[l].get("ok", "Copied!")) + ",en:", 1)
     svc, case = pages.home_links(pgs, l)
-    h = h.replace("{logna}", logna(l)).replace("{orvia}", orvia(l)).replace("<!--SVCLINKS-->", svc).replace("<!--CASELINKS-->", case).replace("<!--WEBLINKS-->", pages.web_links(pgs, l))
+    h = h.replace("{logna}", logna(l)).replace("{orvia}", orvia(l))
+    h = h.replace("{nrj}", "https://www.nrj.fr/" if l == "fr" else "https://energy.at/radioplayer/")
+    h = h.replace("{radio}", f'/{"" if l in EXTRA else news.prefix(l)}radio/').replace("<!--SVCLINKS-->", svc).replace("<!--CASELINKS-->", case).replace("<!--WEBLINKS-->", pages.web_links(pgs, l))
     foot = '<nav class="footlinks">' + "".join(
         f'<a href="/{news.prefix(l)}{p["path"]}">{news.e(p["i18n"][l]["h1"])}</a>' for p in pgs if l in p["i18n"] and not p.get("noindex")) + \
         f'<a href="/{"" if l in EXTRA else news.prefix(l)}news/">{news.e(news.UI[l]["news"])}</a><a href="/{news.prefix(l)}videos/">{news.e(videos.UI[l][0])}</a>' + legal.links(l) + '</nav>'
