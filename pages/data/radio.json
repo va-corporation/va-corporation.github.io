@@ -6,11 +6,40 @@
  "updated": "2026-12-27",
  "i18n": {
   "en": {
-   "title": "Radio online: NRJ, Energy, Heart and Ibiza Global Radio live",
-   "desc": "Listen to radio online for free: NRJ (Energy), Heart, Ibiza Global Radio and Metro FM. Direct links to the stations' own live players.",
-   "h1": "Radio online: popular music stations live",
-   "lead": "Pick a station and its own official player opens. No app and no sign-up needed for most of them.",
+   "title": "Radio online: listen to Ibiza 1 Radio live for free",
+   "desc": "Online radio right on this page: Ibiza 1 Radio, 94.1 FM, dance music from Ibiza around the clock. Tap the golden heart. Free, no app and no sign-up.",
+   "h1": "Radio online: Ibiza 1 Radio live",
+   "lead": "Tap the golden heart and the radio from Ibiza plays right here. The heart beats to the music. Free, no app and no sign-up.",
    "body": [
+    {
+     "widget": "radio"
+    },
+    {
+     "h": "How to listen to the radio here"
+    },
+    {
+     "ul": [
+      "Tap the heart: the live stream starts in a second or two.",
+      "Tap again to turn the radio off.",
+      "Keep scrolling: a small heart stays in the corner and the music goes on.",
+      "No sound? Check the volume and the internet connection, then tap the heart again."
+     ]
+    },
+    {
+     "h": "About the station"
+    },
+    {
+     "p": "Ibiza 1 Radio broadcasts on 94.1 FM on the island of Ibiza and online to the whole world, 24 hours a day. It plays dance music: current hits and DJ sets."
+    },
+    {
+     "p": "The programme and the apps are on the [station's official website](https://www.ibiza1radio.com/)."
+    },
+    {
+     "h": "Other popular radio stations"
+    },
+    {
+     "p": "These stations have their own players. The link opens them in a new tab."
+    },
     {
      "table": [
       [
@@ -58,39 +87,66 @@
      ]
     },
     {
-     "h": "How to turn the radio on"
+     "h": "Radio on your website"
     },
     {
-     "p": "Tap Listen: the station's page opens in a new tab. Press the play button there. Keep the tab open and the music goes on while you work."
-    },
-    {
-     "h": "Which station to choose"
-    },
-    {
-     "p": "NRJ, called Energy in Austria and Germany, plays current hits. Heart is calmer pop from different years. Ibiza Global Radio is the choice for house and beach-club sound."
+     "p": "A button like this also suits the website of a café, a salon or a hotel. We build [websites](/web-development/) in Vienna and for clients across Europe."
     }
    ],
    "faq": [
     [
      "Is it free?",
-     "The links lead to the stations' free live streams. Stations earn money from advertising."
+     "Yes. You only pay for your internet: an hour of radio is about 60 MB."
     ],
     [
-     "Are you connected with these stations?",
-     "No. VA Corporation is a web studio in Vienna. We only link to the official players; names belong to their owners."
+     "Does the radio play with the screen off?",
+     "Usually yes. On a phone the stream goes on when the screen is locked, and you can pause it there. If you close the tab, the radio stops."
+    ],
+    [
+     "Are you connected with Ibiza 1 Radio?",
+     "No. VA Corporation is a web studio in Vienna. The sound comes straight from the station's server; the name and the programme belong to the station."
     ],
     [
      "Can I put a radio on my own website?",
-     "Yes, with permission from the station or with licensed music. We can build the player and explain what is needed."
+     "Yes. A business website needs the station's consent or licensed music. We can build the player and explain what is needed."
     ]
    ]
   },
   "de": {
-   "title": "Radio online hören: NRJ, Energy, Heart, Ibiza Global Radio",
-   "desc": "Radio online kostenlos hören: Energy (NRJ) Österreich und Deutschland, Heart, Ibiza Global Radio, Metro FM. Direkt zum offiziellen Livestream.",
-   "h1": "Radio online hören: beliebte Musiksender live",
-   "lead": "Sender auswählen, der offizielle Player öffnet sich. Meist ohne App und ohne Anmeldung.",
+   "title": "Radio online hören: Ibiza 1 Radio live und kostenlos",
+   "desc": "Radio online hören, direkt auf dieser Seite: Ibiza 1 Radio, 94.1 FM, Dance-Musik aus Ibiza rund um die Uhr. Goldenes Herz antippen. Kostenlos, ohne App.",
+   "h1": "Radio online hören: Ibiza 1 Radio live",
+   "lead": "Tippen Sie auf das goldene Herz, und das Radio aus Ibiza spielt direkt hier. Das Herz schlägt im Takt der Musik. Kostenlos, ohne App und ohne Anmeldung.",
    "body": [
+    {
+     "widget": "radio"
+    },
+    {
+     "h": "So hören Sie hier Radio"
+    },
+    {
+     "ul": [
+      "Auf das Herz tippen: Nach ein, zwei Sekunden läuft der Livestream.",
+      "Noch einmal tippen, und das Radio ist aus.",
+      "Einfach weiterscrollen: Ein kleines Herz bleibt in der Ecke, die Musik läuft weiter.",
+      "Kein Ton? Lautstärke und Internet prüfen, dann noch einmal auf das Herz tippen."
+     ]
+    },
+    {
+     "h": "Über den Sender"
+    },
+    {
+     "p": "Ibiza 1 Radio sendet auf der Insel Ibiza auf 94.1 FM und weltweit im Internet, 24 Stunden am Tag. Gespielt wird Dance-Musik: aktuelle Hits und DJ-Sets."
+    },
+    {
+     "p": "Programm und Apps finden Sie auf der [offiziellen Website des Senders](https://www.ibiza1radio.com/)."
+    },
+    {
+     "h": "Weitere beliebte Radiosender"
+    },
+    {
+     "p": "Diese Sender haben eigene Player. Der Link öffnet sie in einem neuen Tab."
+    },
     {
      "table": [
       [
@@ -138,39 +194,66 @@
      ]
     },
     {
-     "h": "So schalten Sie das Radio ein"
+     "h": "Radio auf Ihrer Website"
     },
     {
-     "p": "Tippen Sie auf „Anhören“: Die Seite des Senders öffnet sich in einem neuen Tab. Dort auf Play drücken. Solange der Tab offen bleibt, läuft die Musik weiter."
-    },
-    {
-     "h": "Welcher Sender passt?"
-    },
-    {
-     "p": "NRJ heißt in Österreich und Deutschland Energy und spielt aktuelle Hits. Heart bringt ruhigeren Pop aus mehreren Jahrzehnten. Ibiza Global Radio passt für House und Beachclub-Sound."
+     "p": "So ein Button passt auch auf die Website eines Cafés, Salons oder Hotels. Wir erstellen [Websites](/de/web-development/) in Wien und für Kunden in ganz Europa."
     }
    ],
    "faq": [
     [
-     "Kostet das etwas?",
-     "Die Links führen zu den kostenlosen Livestreams der Sender. Sie finanzieren sich über Werbung."
+     "Ist das kostenlos?",
+     "Ja. Sie zahlen nur Ihr Internet: Eine Stunde Radio braucht etwa 60 MB."
     ],
     [
-     "Gehören Sie zu diesen Sendern?",
-     "Nein. VA Corporation ist ein Webstudio in Wien. Wir verlinken nur die offiziellen Player, die Namen gehören ihren Inhabern."
+     "Läuft das Radio bei ausgeschaltetem Display?",
+     "In der Regel ja. Auf dem Handy läuft der Stream auch bei gesperrtem Display weiter, dort können Sie ihn pausieren. Wenn Sie den Tab schließen, stoppt das Radio."
+    ],
+    [
+     "Gehören Sie zu Ibiza 1 Radio?",
+     "Nein. VA Corporation ist ein Webstudio in Wien. Der Ton kommt direkt vom Server des Senders; Name und Programm gehören dem Sender."
     ],
     [
      "Kann ich ein Radio auf meiner Website einbauen?",
-     "Ja, mit Erlaubnis des Senders oder mit lizenzierter Musik. Wir bauen den Player und erklären, was dafür nötig ist."
+     "Ja. Für eine geschäftliche Website braucht es die Zustimmung des Senders oder lizenzierte Musik. Wir bauen den Player und erklären, was dafür nötig ist."
     ]
    ]
   },
   "ru": {
-   "title": "Радио онлайн: NRJ (Energy), Heart, Ibiza Global Radio",
-   "desc": "Слушать радио онлайн бесплатно: NRJ (Energy), Heart, Ibiza Global Radio, Metro FM. Прямые ссылки на официальный эфир станций.",
-   "h1": "Радио онлайн: популярные музыкальные станции",
-   "lead": "Выберите станцию, и откроется её официальный плеер. Чаще всего без приложения и регистрации.",
+   "title": "Радио онлайн слушать бесплатно: Ibiza 1 Radio, Ибица",
+   "desc": "Радио онлайн прямо на странице: Ibiza 1 Radio, 94.1 FM, танцевальная музыка с Ибицы круглосуточно. Нажмите на золотое сердце. Бесплатно, без регистрации.",
+   "h1": "Радио онлайн: Ibiza 1 Radio в прямом эфире",
+   "lead": "Нажмите на золотое сердце, и радио с Ибицы заиграет прямо здесь. Сердце бьётся в такт музыке. Бесплатно, без приложения и регистрации.",
    "body": [
+    {
+     "widget": "radio"
+    },
+    {
+     "h": "Как слушать радио на сайте"
+    },
+    {
+     "ul": [
+      "Нажмите на сердце: через секунду-две пойдёт прямой эфир.",
+      "Нажмите ещё раз, и радио выключится.",
+      "Листайте страницу дальше: маленькое сердце останется в углу экрана, музыка не прервётся.",
+      "Не слышно? Проверьте громкость и интернет, потом нажмите на сердце снова."
+     ]
+    },
+    {
+     "h": "Что за станция"
+    },
+    {
+     "p": "Ibiza 1 Radio вещает на острове Ибица на частоте 94.1 FM и на весь мир через интернет, 24 часа в сутки. В эфире танцевальная музыка: новые хиты и сеты диджеев."
+    },
+    {
+     "p": "Программа и приложения есть на [официальном сайте станции](https://www.ibiza1radio.com/)."
+    },
+    {
+     "h": "Другие популярные радиостанции"
+    },
+    {
+     "p": "У этих станций свои плееры. Ссылка откроет их в новой вкладке."
+    },
     {
      "table": [
       [
@@ -218,39 +301,66 @@
      ]
     },
     {
-     "h": "Как включить радио"
+     "h": "Радио на вашем сайте"
     },
     {
-     "p": "Нажмите «Слушать»: страница станции откроется в новой вкладке. Там нажмите кнопку воспроизведения. Пока вкладка открыта, музыка играет."
-    },
-    {
-     "h": "Какую станцию выбрать"
-    },
-    {
-     "p": "NRJ в Австрии и Германии называется Energy, там новые хиты. Heart спокойнее: поп разных лет. Ibiza Global Radio подойдёт, если нужен хаус и звук пляжных клубов."
+     "p": "Такая кнопка подойдёт и сайту кафе, салона или отеля. Мы делаем [сайты под ключ](/ru/web-development/) в Вене и для клиентов по всей Европе."
     }
    ],
    "faq": [
     [
      "Это бесплатно?",
-     "Ссылки ведут на бесплатный эфир станций. Зарабатывают они на рекламе."
+     "Да. Вы платите только за интернет: час радио — это около 60 МБ."
     ],
     [
-     "Вы связаны с этими станциями?",
-     "Нет. VA Corporation — веб-студия в Вене. Мы только даём ссылки на официальные плееры, названия принадлежат их владельцам."
+     "Играет ли радио с выключенным экраном?",
+     "Обычно да. На телефоне эфир продолжается и на заблокированном экране, там же есть пауза. Если закрыть вкладку, радио остановится."
+    ],
+    [
+     "Вы связаны с Ibiza 1 Radio?",
+     "Нет. VA Corporation — веб-студия в Вене. Звук идёт напрямую с сервера станции, название и программа принадлежат ей."
     ],
     [
      "Можно поставить радио на свой сайт?",
-     "Да, с разрешения станции или с лицензионной музыкой. Мы сделаем плеер и подскажем, что для этого нужно."
+     "Да. Для сайта бизнеса нужно согласие станции или лицензионная музыка. Мы сделаем плеер и подскажем, что для этого нужно."
     ]
    ]
   },
   "es": {
-   "title": "Radio online: NRJ, Energy, Heart e Ibiza Global Radio",
-   "desc": "Escucha radio online gratis: NRJ (Energy), Heart, Ibiza Global Radio y Metro FM. Enlaces directos a los reproductores oficiales.",
-   "h1": "Radio online: emisoras de música populares en directo",
-   "lead": "Elige una emisora y se abre su reproductor oficial. En la mayoría, sin aplicación ni registro.",
+   "title": "Radio online en directo: escucha Ibiza 1 Radio gratis",
+   "desc": "Radio online en esta misma página: Ibiza 1 Radio, 94.1 FM, música dance desde Ibiza las 24 horas. Toca el corazón dorado. Gratis, sin aplicación ni registro.",
+   "h1": "Radio online: Ibiza 1 Radio en directo",
+   "lead": "Toca el corazón dorado y la radio de Ibiza suena aquí mismo. El corazón late al ritmo de la música. Gratis, sin aplicación ni registro.",
    "body": [
+    {
+     "widget": "radio"
+    },
+    {
+     "h": "Cómo escuchar la radio aquí"
+    },
+    {
+     "ul": [
+      "Toca el corazón: la emisión en directo empieza en uno o dos segundos.",
+      "Tócalo otra vez para apagar la radio.",
+      "Sigue bajando por la página: un corazón pequeño se queda en la esquina y la música continúa.",
+      "¿No se oye? Comprueba el volumen y la conexión, y toca el corazón de nuevo."
+     ]
+    },
+    {
+     "h": "Sobre la emisora"
+    },
+    {
+     "p": "Ibiza 1 Radio emite en la isla de Ibiza en el 94.1 FM y por internet para todo el mundo, las 24 horas. Pone música dance: éxitos actuales y sesiones de DJ."
+    },
+    {
+     "p": "La programación y las aplicaciones están en la [web oficial de la emisora](https://www.ibiza1radio.com/)."
+    },
+    {
+     "h": "Otras emisoras populares"
+    },
+    {
+     "p": "Estas emisoras tienen su propio reproductor. El enlace lo abre en una pestaña nueva."
+    },
     {
      "table": [
       [
@@ -298,39 +408,66 @@
      ]
     },
     {
-     "h": "Cómo encender la radio"
+     "h": "Radio en tu web"
     },
     {
-     "p": "Pulsa «Escuchar»: la página de la emisora se abre en una pestaña nueva. Dale al botón de reproducir. Mientras la pestaña siga abierta, la música continúa."
-    },
-    {
-     "h": "Qué emisora elegir"
-    },
-    {
-     "p": "NRJ, llamada Energy en Austria y Alemania, pone éxitos actuales. Heart es pop más tranquilo de varias épocas. Ibiza Global Radio es la opción para house y sonido de beach club."
+     "p": "Un botón así también queda bien en la web de una cafetería, un salón o un hotel. Creamos [páginas web](/es/) en Viena y para clientes de toda Europa."
     }
    ],
    "faq": [
     [
      "¿Es gratis?",
-     "Los enlaces llevan a las emisiones gratuitas de las emisoras, que viven de la publicidad."
+     "Sí. Solo pagas tu conexión: una hora de radio gasta unos 60 MB."
     ],
     [
-     "¿Tenéis relación con estas emisoras?",
-     "No. VA Corporation es un estudio web de Viena. Solo enlazamos los reproductores oficiales; los nombres son de sus dueños."
+     "¿Suena con la pantalla apagada?",
+     "Normalmente sí. En el móvil la emisión sigue con la pantalla bloqueada y allí mismo se puede pausar. Si cierras la pestaña, la radio se apaga."
+    ],
+    [
+     "¿Tenéis relación con Ibiza 1 Radio?",
+     "No. VA Corporation es un estudio web de Viena. El sonido llega directamente del servidor de la emisora; el nombre y la programación son suyos."
     ],
     [
      "¿Puedo poner una radio en mi web?",
-     "Sí, con permiso de la emisora o con música con licencia. Hacemos el reproductor y explicamos qué hace falta."
+     "Sí. En la web de un negocio hace falta el permiso de la emisora o música con licencia. Hacemos el reproductor y explicamos qué se necesita."
     ]
    ]
   },
   "it": {
-   "title": "Radio online: NRJ, Energy, Heart e Ibiza Global Radio",
-   "desc": "Ascolta la radio online gratis: NRJ (Energy), Heart, Ibiza Global Radio e Metro FM. Link diretti ai player ufficiali.",
-   "h1": "Radio online: stazioni musicali popolari in diretta",
-   "lead": "Scegli una stazione e si apre il suo player ufficiale. Quasi sempre senza app né registrazione.",
+   "title": "Radio online: ascolta Ibiza 1 Radio in diretta gratis",
+   "desc": "Radio online in questa pagina: Ibiza 1 Radio, 94.1 FM, musica dance da Ibiza 24 ore su 24. Tocca il cuore d'oro. Gratis, senza app né registrazione.",
+   "h1": "Radio online: Ibiza 1 Radio in diretta",
+   "lead": "Tocca il cuore d'oro e la radio di Ibiza suona proprio qui. Il cuore batte a ritmo di musica. Gratis, senza app né registrazione.",
    "body": [
+    {
+     "widget": "radio"
+    },
+    {
+     "h": "Come ascoltare la radio qui"
+    },
+    {
+     "ul": [
+      "Tocca il cuore: la diretta parte in uno o due secondi.",
+      "Toccalo di nuovo per spegnere la radio.",
+      "Continua a scorrere la pagina: un piccolo cuore resta nell'angolo e la musica va avanti.",
+      "Non si sente? Controlla il volume e la connessione, poi tocca di nuovo il cuore."
+     ]
+    },
+    {
+     "h": "La stazione"
+    },
+    {
+     "p": "Ibiza 1 Radio trasmette sull'isola di Ibiza sui 94.1 FM e via internet in tutto il mondo, 24 ore su 24. Suona musica dance: successi del momento e set di DJ."
+    },
+    {
+     "p": "Programmi e app si trovano sul [sito ufficiale della stazione](https://www.ibiza1radio.com/)."
+    },
+    {
+     "h": "Altre stazioni popolari"
+    },
+    {
+     "p": "Queste stazioni hanno un proprio player. Il link lo apre in una nuova scheda."
+    },
     {
      "table": [
       [
@@ -378,39 +515,66 @@
      ]
     },
     {
-     "h": "Come accendere la radio"
+     "h": "La radio sul tuo sito"
     },
     {
-     "p": "Tocca «Ascolta»: la pagina della stazione si apre in una nuova scheda. Lì premi play. Finché la scheda resta aperta, la musica continua."
-    },
-    {
-     "h": "Quale stazione scegliere"
-    },
-    {
-     "p": "NRJ, che in Austria e Germania si chiama Energy, trasmette le hit del momento. Heart è un pop più tranquillo di vari anni. Ibiza Global Radio è perfetta per house e atmosfera da beach club."
+     "p": "Un pulsante così sta bene anche sul sito di un bar, di un salone o di un hotel. Creiamo [siti web](/it/) a Vienna e per clienti in tutta Europa."
     }
    ],
    "faq": [
     [
      "È gratis?",
-     "I link portano alle dirette gratuite delle stazioni, che si finanziano con la pubblicità."
+     "Sì. Paghi solo la tua connessione: un'ora di radio consuma circa 60 MB."
     ],
     [
-     "Siete legati a queste stazioni?",
-     "No. VA Corporation è uno studio web di Vienna. Inseriamo solo i link ai player ufficiali; i nomi appartengono ai rispettivi titolari."
+     "Suona anche con lo schermo spento?",
+     "Di solito sì. Sul telefono la diretta continua con lo schermo bloccato, e lì si può mettere in pausa. Se chiudi la scheda, la radio si ferma."
+    ],
+    [
+     "Siete collegati a Ibiza 1 Radio?",
+     "No. VA Corporation è uno studio web di Vienna. Il suono arriva direttamente dal server della stazione; nome e programmi appartengono alla stazione."
     ],
     [
      "Posso mettere una radio sul mio sito?",
-     "Sì, con il permesso della stazione o con musica con licenza. Creiamo il player e spieghiamo cosa serve."
+     "Sì. Per il sito di un'attività serve il consenso della stazione o musica con licenza. Creiamo il player e spieghiamo cosa serve."
     ]
    ]
   },
   "fr": {
-   "title": "Radio en ligne : NRJ, Energy, Heart et Ibiza Global Radio",
-   "desc": "Écouter la radio en ligne gratuitement : NRJ (Energy), Heart, Ibiza Global Radio, Metro FM. Liens directs vers les lecteurs officiels.",
-   "h1": "Radio en ligne : les stations musicales populaires en direct",
-   "lead": "Choisissez une station, son lecteur officiel s'ouvre. Le plus souvent sans application ni inscription.",
+   "title": "Radio en ligne : écouter Ibiza 1 Radio en direct",
+   "desc": "Radio en ligne, ici même : Ibiza 1 Radio, 94.1 FM, musique dance d'Ibiza 24 h/24. Touchez le cœur doré. Gratuit, sans application ni inscription.",
+   "h1": "Radio en ligne : Ibiza 1 Radio en direct",
+   "lead": "Touchez le cœur doré et la radio d'Ibiza joue ici même. Le cœur bat au rythme de la musique. Gratuit, sans application ni inscription.",
    "body": [
+    {
+     "widget": "radio"
+    },
+    {
+     "h": "Comment écouter la radio ici"
+    },
+    {
+     "ul": [
+      "Touchez le cœur : le direct démarre en une ou deux secondes.",
+      "Touchez-le encore une fois pour éteindre la radio.",
+      "Continuez à faire défiler la page : un petit cœur reste dans le coin et la musique continue.",
+      "Pas de son ? Vérifiez le volume et la connexion, puis touchez à nouveau le cœur."
+     ]
+    },
+    {
+     "h": "La station"
+    },
+    {
+     "p": "Ibiza 1 Radio émet sur l'île d'Ibiza sur 94.1 FM et partout dans le monde par internet, 24 h/24. Au programme, de la musique dance : tubes du moment et sets de DJ."
+    },
+    {
+     "p": "Le programme et les applications sont sur le [site officiel de la station](https://www.ibiza1radio.com/)."
+    },
+    {
+     "h": "D'autres stations populaires"
+    },
+    {
+     "p": "Ces stations ont leur propre lecteur. Le lien l'ouvre dans un nouvel onglet."
+    },
     {
      "table": [
       [
@@ -458,39 +622,66 @@
      ]
     },
     {
-     "h": "Comment lancer la radio"
+     "h": "La radio sur votre site"
     },
     {
-     "p": "Touchez « Écouter » : la page de la station s'ouvre dans un nouvel onglet. Appuyez-y sur lecture. Tant que l'onglet reste ouvert, la musique continue."
-    },
-    {
-     "h": "Quelle station choisir"
-    },
-    {
-     "p": "NRJ, appelée Energy en Autriche et en Allemagne, passe les hits du moment. Heart propose une pop plus calme de plusieurs époques. Ibiza Global Radio convient pour la house et l'ambiance beach club."
+     "p": "Un tel bouton convient aussi au site d'un café, d'un salon ou d'un hôtel. Nous créons des [sites web](/fr/) à Vienne et pour des clients dans toute l'Europe."
     }
    ],
    "faq": [
     [
      "Est-ce gratuit ?",
-     "Les liens mènent aux directs gratuits des stations, financées par la publicité."
+     "Oui. Vous ne payez que votre connexion : une heure de radio consomme environ 60 Mo."
     ],
     [
-     "Êtes-vous liés à ces stations ?",
-     "Non. VA Corporation est un studio web à Vienne. Nous donnons seulement les liens vers les lecteurs officiels ; les noms appartiennent à leurs propriétaires."
+     "La radio joue-t-elle écran éteint ?",
+     "En général oui. Sur téléphone, le direct continue écran verrouillé, et vous pouvez l'y mettre en pause. Si vous fermez l'onglet, la radio s'arrête."
+    ],
+    [
+     "Êtes-vous liés à Ibiza 1 Radio ?",
+     "Non. VA Corporation est un studio web à Vienne. Le son vient directement du serveur de la station ; son nom et ses programmes lui appartiennent."
     ],
     [
      "Puis-je mettre une radio sur mon site ?",
-     "Oui, avec l'accord de la station ou avec de la musique sous licence. Nous créons le lecteur et expliquons ce qu'il faut."
+     "Oui. Pour le site d'une entreprise, il faut l'accord de la station ou de la musique sous licence. Nous créons le lecteur et expliquons ce qu'il faut."
     ]
    ]
   },
   "pl": {
-   "title": "Radio online: NRJ, Energy, Heart i Ibiza Global Radio",
-   "desc": "Słuchaj radia online za darmo: NRJ (Energy), Heart, Ibiza Global Radio, Metro FM. Bezpośrednie linki do oficjalnych odtwarzaczy.",
-   "h1": "Radio online: popularne stacje muzyczne na żywo",
-   "lead": "Wybierz stację, a otworzy się jej oficjalny odtwarzacz. Zwykle bez aplikacji i rejestracji.",
+   "title": "Radio online: słuchaj Ibiza 1 Radio na żywo za darmo",
+   "desc": "Radio online na tej stronie: Ibiza 1 Radio, 94.1 FM, muzyka dance z Ibizy przez całą dobę. Dotknij złotego serca. Za darmo, bez aplikacji i rejestracji.",
+   "h1": "Radio online: Ibiza 1 Radio na żywo",
+   "lead": "Dotknij złotego serca, a radio z Ibizy zagra właśnie tutaj. Serce bije w rytm muzyki. Za darmo, bez aplikacji i rejestracji.",
    "body": [
+    {
+     "widget": "radio"
+    },
+    {
+     "h": "Jak słuchać tu radia"
+    },
+    {
+     "ul": [
+      "Dotknij serca: transmisja ruszy po sekundzie lub dwóch.",
+      "Dotknij jeszcze raz, aby wyłączyć radio.",
+      "Przewijaj stronę dalej: małe serce zostaje w rogu, a muzyka gra.",
+      "Nie słychać? Sprawdź głośność i internet, potem dotknij serca ponownie."
+     ]
+    },
+    {
+     "h": "O stacji"
+    },
+    {
+     "p": "Ibiza 1 Radio nadaje na wyspie Ibiza na 94.1 FM i przez internet na cały świat, 24 godziny na dobę. Gra muzykę dance: aktualne hity i sety didżejów."
+    },
+    {
+     "p": "Program i aplikacje są na [oficjalnej stronie stacji](https://www.ibiza1radio.com/)."
+    },
+    {
+     "h": "Inne popularne stacje"
+    },
+    {
+     "p": "Te stacje mają własne odtwarzacze. Link otwiera je w nowej karcie."
+    },
     {
      "table": [
       [
@@ -538,39 +729,66 @@
      ]
     },
     {
-     "h": "Jak włączyć radio"
+     "h": "Radio na Twojej stronie"
     },
     {
-     "p": "Naciśnij „Słuchaj”: strona stacji otworzy się w nowej karcie. Tam włącz odtwarzanie. Dopóki karta jest otwarta, muzyka gra."
-    },
-    {
-     "h": "Którą stację wybrać"
-    },
-    {
-     "p": "NRJ, w Austrii i Niemczech znane jako Energy, gra aktualne hity. Heart to spokojniejszy pop z różnych lat. Ibiza Global Radio sprawdzi się, gdy chcesz house i klimat klubu na plaży."
+     "p": "Taki przycisk pasuje też do strony kawiarni, salonu czy hotelu. Tworzymy [strony internetowe](/pl/) w Wiedniu i dla klientów w całej Europie."
     }
    ],
    "faq": [
     [
      "Czy to jest darmowe?",
-     "Linki prowadzą do bezpłatnych transmisji stacji, które zarabiają na reklamach."
+     "Tak. Płacisz tylko za internet: godzina radia to około 60 MB."
     ],
     [
-     "Czy jesteście związani z tymi stacjami?",
-     "Nie. VA Corporation to studio internetowe w Wiedniu. Podajemy tylko linki do oficjalnych odtwarzaczy, nazwy należą do ich właścicieli."
+     "Czy radio gra przy wyłączonym ekranie?",
+     "Zwykle tak. W telefonie transmisja trwa także przy zablokowanym ekranie i tam można ją zatrzymać. Po zamknięciu karty radio milknie."
+    ],
+    [
+     "Czy jesteście związani z Ibiza 1 Radio?",
+     "Nie. VA Corporation to studio internetowe z Wiednia. Dźwięk płynie prosto z serwera stacji; nazwa i program należą do niej."
     ],
     [
      "Czy mogę mieć radio na swojej stronie?",
-     "Tak, za zgodą stacji albo z licencjonowaną muzyką. Zrobimy odtwarzacz i wyjaśnimy, co jest potrzebne."
+     "Tak. Na stronie firmy potrzebna jest zgoda stacji albo muzyka z licencją. Zrobimy odtwarzacz i wyjaśnimy, co jest potrzebne."
     ]
    ]
   },
   "uk": {
-   "title": "Радіо онлайн: NRJ (Energy), Heart, Ibiza Global Radio",
-   "desc": "Слухати радіо онлайн безкоштовно: NRJ (Energy), Heart, Ibiza Global Radio, Metro FM. Прямі посилання на офіційний ефір.",
-   "h1": "Радіо онлайн: популярні музичні станції",
-   "lead": "Оберіть станцію, і відкриється її офіційний плеєр. Здебільшого без застосунку й реєстрації.",
+   "title": "Радіо онлайн слухати безкоштовно: Ibiza 1 Radio, Ібіца",
+   "desc": "Радіо онлайн просто на сторінці: Ibiza 1 Radio, 94.1 FM, танцювальна музика з Ібіци цілодобово. Натисніть на золоте серце. Безкоштовно, без реєстрації.",
+   "h1": "Радіо онлайн: Ibiza 1 Radio у прямому ефірі",
+   "lead": "Натисніть на золоте серце, і радіо з Ібіци заграє просто тут. Серце б'ється в такт музиці. Безкоштовно, без застосунку й реєстрації.",
    "body": [
+    {
+     "widget": "radio"
+    },
+    {
+     "h": "Як слухати радіо на сайті"
+    },
+    {
+     "ul": [
+      "Натисніть на серце: за секунду-дві піде прямий ефір.",
+      "Натисніть ще раз, і радіо вимкнеться.",
+      "Гортайте сторінку далі: маленьке серце залишиться в кутку екрана, музика не перерветься.",
+      "Не чути? Перевірте гучність та інтернет, потім натисніть на серце знову."
+     ]
+    },
+    {
+     "h": "Що за станція"
+    },
+    {
+     "p": "Ibiza 1 Radio мовить на острові Ібіца на частоті 94.1 FM і на весь світ через інтернет, 24 години на добу. В ефірі танцювальна музика: нові хіти та сети діджеїв."
+    },
+    {
+     "p": "Програма й застосунки є на [офіційному сайті станції](https://www.ibiza1radio.com/)."
+    },
+    {
+     "h": "Інші популярні радіостанції"
+    },
+    {
+     "p": "Ці станції мають власні плеєри. Посилання відкриє їх у новій вкладці."
+    },
     {
      "table": [
       [
@@ -618,39 +836,66 @@
      ]
     },
     {
-     "h": "Як увімкнути радіо"
+     "h": "Радіо на вашому сайті"
     },
     {
-     "p": "Натисніть «Слухати»: сторінка станції відкриється в новій вкладці. Там натисніть кнопку відтворення. Поки вкладка відкрита, музика грає."
-    },
-    {
-     "h": "Яку станцію обрати"
-    },
-    {
-     "p": "NRJ в Австрії та Німеччині називається Energy, там нові хіти. Heart спокійніше: поп різних років. Ibiza Global Radio підійде, якщо потрібен хаус і звук пляжних клубів."
+     "p": "Така кнопка пасує і сайту кав'ярні, салону чи готелю. Ми створюємо [сайти під ключ](/ua/) у Відні та для клієнтів по всій Європі."
     }
    ],
    "faq": [
     [
      "Це безкоштовно?",
-     "Посилання ведуть на безкоштовний ефір станцій. Вони заробляють на рекламі."
+     "Так. Ви платите лише за інтернет: година радіо — це близько 60 МБ."
     ],
     [
-     "Ви пов'язані з цими станціями?",
-     "Ні. VA Corporation — вебстудія у Відні. Ми лише даємо посилання на офіційні плеєри, назви належать їхнім власникам."
+     "Чи грає радіо з вимкненим екраном?",
+     "Зазвичай так. На телефоні ефір триває і на заблокованому екрані, там же є пауза. Якщо закрити вкладку, радіо зупиниться."
+    ],
+    [
+     "Ви пов'язані з Ibiza 1 Radio?",
+     "Ні. VA Corporation — вебстудія у Відні. Звук іде напряму із сервера станції, назва й програма належать їй."
     ],
     [
      "Чи можна поставити радіо на свій сайт?",
-     "Так, з дозволу станції або з ліцензійною музикою. Ми зробимо плеєр і підкажемо, що для цього потрібно."
+     "Так. Для сайту бізнесу потрібна згода станції або ліцензійна музика. Ми зробимо плеєр і підкажемо, що для цього потрібно."
     ]
    ]
   },
   "be": {
-   "title": "Радыё анлайн: NRJ (Energy), Heart, Ibiza Global Radio",
-   "desc": "Слухаць радыё анлайн бясплатна: NRJ (Energy), Heart, Ibiza Global Radio, Metro FM. Прамыя спасылкі на афіцыйны эфір.",
-   "h1": "Радыё анлайн: папулярныя музычныя станцыі",
-   "lead": "Абярыце станцыю, і адкрыецца яе афіцыйны плэер. Часцей за ўсё без праграмы і рэгістрацыі.",
+   "title": "Радыё анлайн слухаць бясплатна: Ibiza 1 Radio, Ібіца",
+   "desc": "Радыё анлайн проста на старонцы: Ibiza 1 Radio, 94.1 FM, танцавальная музыка з Ібіцы кругласутачна. Націсніце на залатое сэрца. Бясплатна, без рэгістрацыі.",
+   "h1": "Радыё анлайн: Ibiza 1 Radio ў прамым эфіры",
+   "lead": "Націсніце на залатое сэрца, і радыё з Ібіцы зайграе проста тут. Сэрца б'ецца ў такт музыцы. Бясплатна, без праграмы і рэгістрацыі.",
    "body": [
+    {
+     "widget": "radio"
+    },
+    {
+     "h": "Як слухаць радыё на сайце"
+    },
+    {
+     "ul": [
+      "Націсніце на сэрца: праз секунду-дзве пойдзе прамы эфір.",
+      "Націсніце яшчэ раз, і радыё выключыцца.",
+      "Гартайце старонку далей: маленькае сэрца застанецца ў куце экрана, музыка не перапыніцца.",
+      "Не чуваць? Праверце гучнасць і інтэрнэт, потым націсніце на сэрца зноў."
+     ]
+    },
+    {
+     "h": "Што за станцыя"
+    },
+    {
+     "p": "Ibiza 1 Radio вяшчае на востраве Ібіца на частаце 94.1 FM і на ўвесь свет праз інтэрнэт, 24 гадзіны ў суткі. У эфіры танцавальная музыка: новыя хіты і сэты дыджэяў."
+    },
+    {
+     "p": "Расклад і мабільныя праграмы ёсць на [афіцыйным сайце станцыі](https://www.ibiza1radio.com/)."
+    },
+    {
+     "h": "Іншыя папулярныя радыёстанцыі"
+    },
+    {
+     "p": "У гэтых станцый свае плэеры. Спасылка адкрые іх у новай укладцы."
+    },
     {
      "table": [
       [
@@ -698,39 +943,66 @@
      ]
     },
     {
-     "h": "Як уключыць радыё"
+     "h": "Радыё на вашым сайце"
     },
     {
-     "p": "Націсніце «Слухаць»: старонка станцыі адкрыецца ў новай укладцы. Там націсніце кнопку прайгравання. Пакуль укладка адкрыта, музыка грае."
-    },
-    {
-     "h": "Якую станцыю выбраць"
-    },
-    {
-     "p": "NRJ у Аўстрыі і Германіі называецца Energy, там новыя хіты. Heart спакайнейшае: поп розных гадоў. Ibiza Global Radio падыдзе, калі патрэбны хаўс і гук пляжных клубаў."
+     "p": "Такая кнопка пасуе і сайту кавярні, салона ці гатэля. Мы робім [сайты пад ключ](/by/) у Вене і для кліентаў па ўсёй Еўропе."
     }
    ],
    "faq": [
     [
      "Гэта бясплатна?",
-     "Спасылкі вядуць на бясплатны эфір станцый. Яны зарабляюць на рэкламе."
+     "Так. Вы плаціце толькі за інтэрнэт: гадзіна радыё — гэта каля 60 МБ."
     ],
     [
-     "Вы звязаныя з гэтымі станцыямі?",
-     "Не. VA Corporation — вэб-студыя ў Вене. Мы толькі даём спасылкі на афіцыйныя плэеры, назвы належаць іх уладальнікам."
+     "Ці іграе радыё з выключаным экранам?",
+     "Звычайна так. На тэлефоне эфір працягваецца і на заблакаваным экране, там жа ёсць паўза. Калі закрыць укладку, радыё спыніцца."
+    ],
+    [
+     "Вы звязаныя з Ibiza 1 Radio?",
+     "Не. VA Corporation — вэб-студыя ў Вене. Гук ідзе наўпрост з сервера станцыі, назва і праграма належаць ёй."
     ],
     [
      "Ці можна паставіць радыё на свой сайт?",
-     "Так, з дазволу станцыі або з ліцэнзійнай музыкай. Мы зробім плэер і падкажам, што для гэтага трэба."
+     "Так. Для сайта бізнесу патрэбная згода станцыі або ліцэнзійная музыка. Мы зробім плэер і падкажам, што для гэтага трэба."
     ]
    ]
   },
   "ka": {
-   "title": "რადიო ონლაინ: NRJ, Energy, Heart, Ibiza Global Radio",
-   "desc": "მოუსმინეთ რადიოს ონლაინ უფასოდ: NRJ (Energy), Heart, Ibiza Global Radio, Metro FM. პირდაპირი ბმულები ოფიციალურ ეთერზე.",
-   "h1": "რადიო ონლაინ: პოპულარული მუსიკალური სადგურები",
-   "lead": "აირჩიეთ სადგური და გაიხსნება მისი ოფიციალური პლეერი. უმეტესად აპლიკაციისა და რეგისტრაციის გარეშე.",
+   "title": "რადიო ონლაინ: Ibiza 1 Radio პირდაპირ ეთერში",
+   "desc": "რადიო ონლაინ პირდაპირ ამ გვერდზე: Ibiza 1 Radio, 94.1 FM, საცეკვაო მუსიკა იბიცადან მთელი დღე-ღამე. შეეხეთ ოქროს გულს. უფასოდ, რეგისტრაციის გარეშე.",
+   "h1": "რადიო ონლაინ: Ibiza 1 Radio პირდაპირ ეთერში",
+   "lead": "შეეხეთ ოქროს გულს და იბიცის რადიო აქვე ჩაირთვება. გული მუსიკის რიტმში ფეთქავს. უფასოდ, აპლიკაციისა და რეგისტრაციის გარეშე.",
    "body": [
+    {
+     "widget": "radio"
+    },
+    {
+     "h": "როგორ მოვუსმინოთ რადიოს"
+    },
+    {
+     "ul": [
+      "შეეხეთ გულს: ერთ-ორ წამში პირდაპირი ეთერი დაიწყება.",
+      "შეეხეთ კიდევ ერთხელ და რადიო გამოირთვება.",
+      "გააგრძელეთ გვერდის თვალიერება: პატარა გული ეკრანის კუთხეში დარჩება და მუსიკა არ შეწყდება.",
+      "ხმა არ ისმის? შეამოწმეთ ხმის სიმძლავრე და ინტერნეტი, შემდეგ ისევ შეეხეთ გულს."
+     ]
+    },
+    {
+     "h": "სადგურის შესახებ"
+    },
+    {
+     "p": "Ibiza 1 Radio მაუწყებლობს კუნძულ იბიცაზე 94.1 FM სიხშირეზე და ინტერნეტით მთელ მსოფლიოში, 24 საათის განმავლობაში. ეთერშია საცეკვაო მუსიკა: ახალი ჰიტები და დიჯეების სეტები."
+    },
+    {
+     "p": "პროგრამა და აპლიკაციები სადგურის [ოფიციალურ საიტზეა](https://www.ibiza1radio.com/)."
+    },
+    {
+     "h": "სხვა პოპულარული რადიოსადგურები"
+    },
+    {
+     "p": "ამ სადგურებს საკუთარი პლეერები აქვთ. ბმული მათ ახალ ჩანართში გახსნის."
+    },
     {
      "table": [
       [
@@ -778,39 +1050,66 @@
      ]
     },
     {
-     "h": "როგორ ჩავრთოთ რადიო"
+     "h": "რადიო თქვენს საიტზე"
     },
     {
-     "p": "დააჭირეთ „მოსმენა“-ს: სადგურის გვერდი ახალ ჩანართში გაიხსნება. იქ დააჭირეთ დაკვრის ღილაკს. სანამ ჩანართი ღიაა, მუსიკა უკრავს."
-    },
-    {
-     "h": "რომელი სადგური ავირჩიოთ"
-    },
-    {
-     "p": "NRJ-ს ავსტრიასა და გერმანიაში Energy ჰქვია და ახალ ჰიტებს უშვებს. Heart უფრო მშვიდი პოპია სხვადასხვა წლიდან. Ibiza Global Radio ჰაუსისა და სანაპირო კლუბების ჟღერადობისთვისაა."
+     "p": "ასეთი ღილაკი კაფის, სალონის ან სასტუმროს საიტსაც მოუხდება. ვქმნით [საიტებს](/ge/) ვენაში და კლიენტებისთვის მთელ ევროპაში."
     }
    ],
    "faq": [
     [
-     "უფასოა?",
-     "ბმულები სადგურების უფასო ეთერზე გადადის. ისინი რეკლამით შემოსავლობენ."
+     "ეს უფასოა?",
+     "დიახ. იხდით მხოლოდ ინტერნეტში: ერთი საათი რადიო დაახლოებით 60 მბ-ია."
     ],
     [
-     "დაკავშირებული ხართ ამ სადგურებთან?",
-     "არა. VA Corporation ვებსტუდიაა ვენაში. ჩვენ მხოლოდ ოფიციალურ პლეერებზე ვათავსებთ ბმულებს, სახელები მათ მფლობელებს ეკუთვნის."
+     "უკრავს რადიო გამორთული ეკრანით?",
+     "ჩვეულებრივ, კი. ტელეფონზე ეთერი დაბლოკილ ეკრანზეც გრძელდება და იქვე შეგიძლიათ პაუზა. თუ ჩანართს დახურავთ, რადიო გაჩერდება."
+    ],
+    [
+     "დაკავშირებული ხართ Ibiza 1 Radio-სთან?",
+     "არა. VA Corporation ვებსტუდიაა ვენაში. ხმა პირდაპირ სადგურის სერვერიდან მოდის; სახელი და პროგრამა სადგურს ეკუთვნის."
     ],
     [
      "შემიძლია რადიო ჩემს საიტზე დავდო?",
-     "დიახ, სადგურის ნებართვით ან ლიცენზირებული მუსიკით. პლეერს გავაკეთებთ და აგიხსნით, რა არის საჭირო."
+     "დიახ. ბიზნესის საიტს სჭირდება სადგურის თანხმობა ან ლიცენზირებული მუსიკა. პლეერს გავაკეთებთ და აგიხსნით, რა არის საჭირო."
     ]
    ]
   },
   "hy": {
-   "title": "Ռադիո առցանց՝ NRJ, Energy, Heart, Ibiza Global Radio",
-   "desc": "Լսեք ռադիո առցանց անվճար՝ NRJ (Energy), Heart, Ibiza Global Radio, Metro FM։ Ուղիղ հղումներ պաշտոնական եթերին։",
-   "h1": "Ռադիո առցանց՝ հայտնի երաժշտական կայաններ",
-   "lead": "Ընտրեք կայանը, և կբացվի նրա պաշտոնական նվագարկիչը։ Հիմնականում առանց հավելվածի և գրանցման։",
+   "title": "Ռադիո առցանց՝ Ibiza 1 Radio ուղիղ եթերում",
+   "desc": "Ռադիո առցանց հենց այս էջում՝ Ibiza 1 Radio, 94.1 FM, պարային երաժշտություն Իբիցայից շուրջօրյա։ Հպեք ոսկե սրտին։ Անվճար, առանց գրանցման։",
+   "h1": "Ռադիո առցանց՝ Ibiza 1 Radio ուղիղ եթերում",
+   "lead": "Հպեք ոսկե սրտին, և Իբիցայի ռադիոն կնվագի հենց այստեղ։ Սիրտը բաբախում է երաժշտության ռիթմով։ Անվճար, առանց հավելվածի և գրանցման։",
    "body": [
+    {
+     "widget": "radio"
+    },
+    {
+     "h": "Ինչպես լսել ռադիոն այստեղ"
+    },
+    {
+     "ul": [
+      "Հպեք սրտին՝ մեկ-երկու վայրկյանից կսկսվի ուղիղ եթերը։",
+      "Հպեք ևս մեկ անգամ, և ռադիոն կանջատվի։",
+      "Շարունակեք թերթել էջը՝ փոքրիկ սիրտը կմնա էկրանի անկյունում, երաժշտությունը չի ընդհատվի։",
+      "Ձայն չկա՞։ Ստուգեք ձայնի բարձրությունն ու ինտերնետը, ապա նորից հպեք սրտին։"
+     ]
+    },
+    {
+     "h": "Կայանի մասին"
+    },
+    {
+     "p": "Ibiza 1 Radio-ն հեռարձակվում է Իբիցա կղզում 94.1 FM հաճախականությամբ և ինտերնետով ամբողջ աշխարհում՝ օրը 24 ժամ։ Եթերում պարային երաժշտություն է՝ նոր հիթեր և դիջեյների սեթեր։"
+    },
+    {
+     "p": "Ծրագիրն ու հավելվածները կայանի [պաշտոնական կայքում](https://www.ibiza1radio.com/) են։"
+    },
+    {
+     "h": "Այլ հայտնի ռադիոկայաններ"
+    },
+    {
+     "p": "Այս կայաններն ունեն իրենց նվագարկիչները։ Հղումը դրանք կբացի նոր ներդիրում։"
+    },
     {
      "table": [
       [
@@ -858,30 +1157,28 @@
      ]
     },
     {
-     "h": "Ինչպես միացնել ռադիոն"
+     "h": "Ռադիո ձեր կայքում"
     },
     {
-     "p": "Սեղմեք «Լսել»․ կայանի էջը կբացվի նոր ներդիրում։ Այնտեղ սեղմեք նվագարկման կոճակը։ Քանի դեռ ներդիրը բաց է, երաժշտությունը հնչում է։"
-    },
-    {
-     "h": "Որ կայանն ընտրել"
-    },
-    {
-     "p": "NRJ-ն Ավստրիայում և Գերմանիայում կոչվում է Energy և հեռարձակում է նոր հիթեր։ Heart-ը ավելի հանգիստ փոփ է տարբեր տարիներից։ Ibiza Global Radio-ն հարմար է հաուսի և լողափնյա ակումբների հնչողության համար։"
+     "p": "Այսպիսի կոճակը հարմար է նաև սրճարանի, սրահի կամ հյուրանոցի կայքին։ Մենք ստեղծում ենք [կայքեր](/am/) Վիեննայում և ամբողջ Եվրոպայի հաճախորդների համար։"
     }
    ],
    "faq": [
     [
-     "Անվճա՞ր է",
-     "Հղումները տանում են կայանների անվճար եթեր։ Նրանք վաստակում են գովազդից։"
+     "Սա անվճա՞ր է",
+     "Այո։ Վճարում եք միայն ինտերնետի համար՝ մեկ ժամ ռադիոն մոտ 60 ՄԲ է։"
     ],
     [
-     "Կապվա՞ծ եք այս կայանների հետ",
-     "Ոչ։ VA Corporation-ը վեբ ստուդիա է Վիեննայում։ Մենք միայն հղումներ ենք տալիս պաշտոնական նվագարկիչներին, անվանումները պատկանում են իրենց տերերին։"
+     "Ռադիոն նվագո՞ւմ է անջատված էկրանով",
+     "Սովորաբար՝ այո։ Հեռախոսում եթերը շարունակվում է նաև կողպված էկրանով, այնտեղ կարելի է նաև դադար տալ։ Եթե փակեք ներդիրը, ռադիոն կանգ կառնի։"
+    ],
+    [
+     "Դուք կապվա՞ծ եք Ibiza 1 Radio-ի հետ",
+     "Ոչ։ VA Corporation-ը վեբ ստուդիա է Վիեննայում։ Ձայնը գալիս է ուղիղ կայանի սերվերից, անունն ու ծրագիրը պատկանում են կայանին։"
     ],
     [
      "Կարո՞ղ եմ ռադիո դնել իմ կայքում",
-     "Այո, կայանի թույլտվությամբ կամ արտոնագրված երաժշտությամբ։ Մենք կպատրաստենք նվագարկիչը և կբացատրենք, թե ինչ է պետք։"
+     "Այո։ Բիզնեսի կայքի համար պետք է կայանի համաձայնությունը կամ արտոնագրված երաժշտություն։ Մենք կպատրաստենք նվագարկիչը և կբացատրենք, թե ինչ է պետք։"
     ]
    ]
   }

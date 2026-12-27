@@ -5,14 +5,14 @@ Data: pages/data/<id>.json
   "id": "ai-agents", "path": "ai-agents/",        # URL path under the language prefix
   "kind": "service" | "case" | "extra" (own page, not listed among the services) | "landing" (landing = keyword/city page: footer + related links only, not in the home services list),
   "noindex": true (optional: page stays online but is kept out of Google and the sitemaps),
-  body blocks: {"h"}, {"h3"}, {"p"} (with [link](/path/) and **bold**), {"ul": [...]}, {"table": [[head],[row]]}, {"btn","href"}, {"widget": "calc"|"check"};
+  body blocks: {"h"}, {"h3"}, {"p"} (with [link](/path/) and **bold**), {"ul": [...]}, {"table": [[head],[row]]}, {"btn","href"}, {"widget": "calc"|"check"|"radio"};
   prices are tokens like {p:landing}, see tools/prices.py,
   "area": "Vienna" (optional areaServed), "price": "landing" (optional: key from tools/prices.py or a number),
   "image": "/assets/kulak-kombat.jpg" (optional), "link": "https://..." (optional external button),
   "i18n": {lang: {"title", "desc", "h1", "lead", "body": [{"h"}, {"p"}...], "faq": [[q, a], ...], "link_label"?}}
 }
 """
-import json, glob, os, html, re, prices, widgets
+import json, glob, os, html, re, prices, radio, widgets
 import news
 
 e = news.e
@@ -108,9 +108,9 @@ def build_all(langs):
                 f'<a href="/{news.prefix(l)}{o["path"]}">{e(o["i18n"][l]["h1"])}<span>{e(u["more"])} →</span></a>' for o in others) + "</nav>") if others else ""
             switch = '<nav class="langs" aria-label="Language">' + "".join(
                 f'<a href="/{news.prefix(o)}{p["path"]}" hreflang="{o}"{" aria-current=\"true\"" if o == l else ""}>{news.LANG_NAME[o]}</a>' for o in have) + "</nav>"
-            section = "Radio" if p["id"] == "radio" else u["services"] if p["kind"] in ("service", "landing") else u["cases"]
+            section = radio.T[l][0] if p["id"] == "radio" else u["services"] if p["kind"] in ("service", "landing") else u["cases"]
             body = (f'<p class="crumbs"><a href="{news.home_url(l)}">{e(u["crumbs"])}</a> › {e(section)}</p>'
-                    f'<h1 style="margin-top:14px">{e(t["h1"])}</h1><p class="lead">{e(t["lead"])}</p>{news.contact_buttons(l)}{img}{ext}{blocks}{faq}'
+                    f'<h1 style="margin-top:14px">{e(t["h1"])}</h1><p class="lead">{e(t["lead"])}</p>{"" if p["kind"] == "extra" else news.contact_buttons(l)}{img}{ext}{blocks}{faq}'
                     f'{news.cta(l)}{rel}{switch}')
             canon = url(p, l)
             graph = [{"@type": "BreadcrumbList", "itemListElement": [
@@ -129,6 +129,8 @@ def build_all(langs):
             ld = {"@context": "https://schema.org", "@graph": graph}
             h = news.page(l, t["title"], t["desc"], canon, alts, body, ld)
             h = h.replace("</style>", EXTRA_CSS + "</style>", 1)
+            if {"widget": "radio"} in t["body"]:
+                h = h.replace("</style>", radio.CSS + radio.CARD_CSS + "</style>", 1).replace("</body>", radio.SCRIPT + "</body>", 1)
             h = h.replace(f'<a href="{news.index_url(l)}" aria-current="page">', f'<a href="{news.index_url(l)}">', 1)
             if p.get("noindex"):
                 h = h.replace('<link rel="canonical"', '<meta name="robots" content="noindex,follow">\n<link rel="canonical"', 1)
