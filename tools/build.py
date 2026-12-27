@@ -168,6 +168,8 @@ def main():
     open("sitemap-pages.xml", "w", encoding="utf-8").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
         + "".join(f"\n  <url><loc>{u}</loc></url>" for u in dict.fromkeys(allurls)) + "\n</urlset>\n")
+    # languages without their own news: old addresses such as /pt/news/ (Google still remembers them) lead to the English news
+    open("_redirects", "w", encoding="utf-8").write("".join(f"/{c}/news /news/ 301\n/{c}/news/* /news/:splat 301\n" for c in EXTRA))
     # links on the pages carry no domain: whoever opened www.vacorpai.com stays on www (TikTok stops hops between addresses).
     # canonical, hreflang, sitemap and structured data keep BASE, the address Google has indexed.
     for f in glob.glob("**/*.html", recursive=True):
