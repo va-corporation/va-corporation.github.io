@@ -72,8 +72,6 @@
   "A visual 3D workspace where a team of AI agents works side by side — each with its own role.": "Un spațiu de lucru 3D vizual unde o echipă de agenți AI lucrează umăr la umăr — fiecare cu rolul său.",
   "n8n automation agents": "Agenți de automatizare n8n",
   "Workflow agents that connect apps and run business processes automatically.": "Agenți de fluxuri de lucru care conectează aplicații și rulează automat procesele de business.",
-  "Math worksheets for Etsy": "Fișe de matematică pentru Etsy",
-  "Printable math worksheets (calculations up to 20) produced and listed as digital products.": "Fișe de matematică printabile (calcule până la 20), realizate și listate ca produse digitale.",
   "Studio concept": "Concept al studioului",
   "24/7 support agent": "Agent de suport 24/7",
   "Answers customers in any language on the website and in messengers, hands complex cases to people.": "Răspunde clienților în orice limbă pe site și în aplicațiile de mesagerie și transmite cazurile complexe oamenilor.",
@@ -187,7 +185,8 @@
   "Hotel Suite app": "Aplicație pentru apartament de hotel",
   "New project: a web app for a five-star hotel suite with its own guest dashboard. Runs in the browser on phone and computer.": "Proiect nou: o aplicație web pentru un apartament de hotel de cinci stele, cu panou propriu pentru oaspeți. Rulează în browser pe telefon și calculator.",
   "Mafia Online": "Mafia Online",
-  "A website for hand-crafted log homes: 36 designs with prices, a 3D home planner, six languages and one-tap contact by WhatsApp or Telegram.": "Site pentru case din bușteni lucrate manual: 36 de proiecte cu prețuri, planificator de casă 3D, șase limbi și contact pe WhatsApp sau Telegram dintr-o atingere."
+  "A website for hand-crafted log homes: 36 designs with prices, a 3D home planner, six languages and one-tap contact by WhatsApp or Telegram.": "Site pentru case din bușteni lucrate manual: 36 de proiecte cu prețuri, planificator de casă 3D, șase limbi și contact pe WhatsApp sau Telegram dintr-o atingere.",
+  "A website for turnkey smart homes: full prices with installation, a walk through a 3D house, a voice assistant and ten languages.": "Site pentru case inteligente la cheie: prețuri complete cu montaj, o plimbare printr-o casă 3D, asistentă vocală și zece limbi."
  },
  "news": {
   "news": "Știri",

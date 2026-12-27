@@ -72,8 +72,6 @@
   "A visual 3D workspace where a team of AI agents works side by side — each with its own role.": "Vizuális 3D munkatér, ahol MI-ügynökök csapata dolgozik egymás mellett — mindegyik a saját szerepével.",
   "n8n automation agents": "n8n automatizáló ügynökök",
   "Workflow agents that connect apps and run business processes automatically.": "Munkafolyamat-ügynökök, amelyek összekötik az alkalmazásokat és automatikusan futtatják az üzleti folyamatokat.",
-  "Math worksheets for Etsy": "Matematikai feladatlapok az Etsyre",
-  "Printable math worksheets (calculations up to 20) produced and listed as digital products.": "Nyomtatható matematikai feladatlapok (számolás 20-ig), digitális termékként elkészítve és meghirdetve.",
   "Studio concept": "Stúdiókoncepció",
   "24/7 support agent": "Ügyfélszolgálati ügynök 24/7",
   "Answers customers in any language on the website and in messengers, hands complex cases to people.": "Bármilyen nyelven válaszol az ügyfeleknek a weboldalon és az üzenetküldőkben, a bonyolult eseteket embereknek adja át.",
@@ -187,7 +185,8 @@
   "Hotel Suite app": "Alkalmazás szállodai lakosztályhoz",
   "New project: a web app for a five-star hotel suite with its own guest dashboard. Runs in the browser on phone and computer.": "Új projekt: webalkalmazás egy ötcsillagos szálloda lakosztályához, saját vendégfelülettel. Böngészőben fut telefonon és számítógépen.",
   "Mafia Online": "Mafia Online",
-  "A website for hand-crafted log homes: 36 designs with prices, a 3D home planner, six languages and one-tap contact by WhatsApp or Telegram.": "Kézzel ácsolt rönkházak weboldala: 36 terv árakkal, 3D háztervező, hat nyelv és kapcsolat WhatsAppon vagy Telegramon egy érintéssel."
+  "A website for hand-crafted log homes: 36 designs with prices, a 3D home planner, six languages and one-tap contact by WhatsApp or Telegram.": "Kézzel ácsolt rönkházak weboldala: 36 terv árakkal, 3D háztervező, hat nyelv és kapcsolat WhatsAppon vagy Telegramon egy érintéssel.",
+  "A website for turnkey smart homes: full prices with installation, a walk through a 3D house, a voice assistant and ten languages.": "Kulcsrakész okosotthonok weboldala: teljes árak szereléssel, séta egy 3D házban, hangasszisztens és tíz nyelv."
  },
  "news": {
   "news": "Hírek",

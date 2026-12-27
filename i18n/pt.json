@@ -72,8 +72,6 @@
   "A visual 3D workspace where a team of AI agents works side by side — each with its own role.": "Um espaço de trabalho 3D visual onde uma equipa de agentes de IA trabalha lado a lado — cada um com o seu papel.",
   "n8n automation agents": "Agentes de automação n8n",
   "Workflow agents that connect apps and run business processes automatically.": "Agentes de fluxo de trabalho que ligam aplicações e executam processos de negócio automaticamente.",
-  "Math worksheets for Etsy": "Fichas de matemática para a Etsy",
-  "Printable math worksheets (calculations up to 20) produced and listed as digital products.": "Fichas de matemática imprimíveis (contas até 20) produzidas e publicadas como produtos digitais.",
   "Studio concept": "Conceito do estúdio",
   "24/7 support agent": "Agente de suporte 24/7",
   "Answers customers in any language on the website and in messengers, hands complex cases to people.": "Responde a clientes em qualquer idioma no site e nos mensageiros e passa os casos complexos a pessoas.",
@@ -187,7 +185,8 @@
   "Hotel Suite app": "App para suite de hotel",
   "New project: a web app for a five-star hotel suite with its own guest dashboard. Runs in the browser on phone and computer.": "Novo projeto: uma aplicação web para uma suite de hotel de cinco estrelas com painel próprio para hóspedes. Funciona no navegador, no telemóvel e no computador.",
   "Mafia Online": "Mafia Online",
-  "A website for hand-crafted log homes: 36 designs with prices, a 3D home planner, six languages and one-tap contact by WhatsApp or Telegram.": "Site de casas de troncos feitas à mão: 36 projetos com preços, planeador de casas em 3D, seis línguas e contacto por WhatsApp ou Telegram com um toque."
+  "A website for hand-crafted log homes: 36 designs with prices, a 3D home planner, six languages and one-tap contact by WhatsApp or Telegram.": "Site de casas de troncos feitas à mão: 36 projetos com preços, planeador de casas em 3D, seis línguas e contacto por WhatsApp ou Telegram com um toque.",
+  "A website for turnkey smart homes: full prices with installation, a walk through a 3D house, a voice assistant and ten languages.": "Site de casas inteligentes chave na mão: preços completos com instalação, passeio por uma casa em 3D, assistente de voz e dez línguas."
  },
  "news": {
   "news": "Notícias",

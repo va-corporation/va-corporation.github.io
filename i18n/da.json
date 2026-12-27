@@ -72,8 +72,6 @@
   "A visual 3D workspace where a team of AI agents works side by side — each with its own role.": "Et visuelt 3D-arbejdsområde, hvor et team af AI-agenter arbejder side om side — hver med sin rolle.",
   "n8n automation agents": "n8n-automatiseringsagenter",
   "Workflow agents that connect apps and run business processes automatically.": "Workflow-agenter, der forbinder apps og kører forretningsprocesser automatisk.",
-  "Math worksheets for Etsy": "Matematikark til Etsy",
-  "Printable math worksheets (calculations up to 20) produced and listed as digital products.": "Matematikark til print (regning op til 20) produceret og sat til salg som digitale produkter.",
   "Studio concept": "Studiekoncept",
   "24/7 support agent": "Supportagent 24/7",
   "Answers customers in any language on the website and in messengers, hands complex cases to people.": "Svarer kunder på alle sprog på hjemmesiden og i beskedtjenester og sender komplekse sager videre til mennesker.",
@@ -187,7 +185,8 @@
   "Hotel Suite app": "App til hotelsuite",
   "New project: a web app for a five-star hotel suite with its own guest dashboard. Runs in the browser on phone and computer.": "Nyt projekt: en webapp til en suite på et femstjernet hotel med eget gæstepanel. Kører i browseren på telefon og computer.",
   "Mafia Online": "Mafia Online",
-  "A website for hand-crafted log homes: 36 designs with prices, a 3D home planner, six languages and one-tap contact by WhatsApp or Telegram.": "Hjemmeside for håndbyggede bjælkehuse: 36 modeller med priser, 3D-husplanlægger, seks sprog og kontakt via WhatsApp eller Telegram med ét tryk."
+  "A website for hand-crafted log homes: 36 designs with prices, a 3D home planner, six languages and one-tap contact by WhatsApp or Telegram.": "Hjemmeside for håndbyggede bjælkehuse: 36 modeller med priser, 3D-husplanlægger, seks sprog og kontakt via WhatsApp eller Telegram med ét tryk.",
+  "A website for turnkey smart homes: full prices with installation, a walk through a 3D house, a voice assistant and ten languages.": "Hjemmeside for nøglefærdige smarte hjem: fulde priser med montering, en tur gennem et 3D-hus, stemmeassistent og ti sprog."
  },
  "news": {
   "news": "Nyheder",

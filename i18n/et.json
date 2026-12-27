@@ -72,8 +72,6 @@
   "A visual 3D workspace where a team of AI agents works side by side — each with its own role.": "Visuaalne 3D-tööruum, kus AI-agentide meeskond töötab kõrvuti — igaühel oma roll.",
   "n8n automation agents": "n8n automatiseerimisagendid",
   "Workflow agents that connect apps and run business processes automatically.": "Töövoo agendid, mis ühendavad rakendusi ja käitavad äriprotsesse automaatselt.",
-  "Math worksheets for Etsy": "Matemaatika töölehed Etsy jaoks",
-  "Printable math worksheets (calculations up to 20) produced and listed as digital products.": "Prinditavad matemaatika töölehed (arvutamine 20 piires), loodud ja müügil digitaalsete toodetena.",
   "Studio concept": "Stuudio kontseptsioon",
   "24/7 support agent": "Tugiagent 24/7",
   "Answers customers in any language on the website and in messengers, hands complex cases to people.": "Vastab klientidele mis tahes keeles veebilehel ja sõnumirakendustes ning annab keerulised juhtumid inimestele üle.",
@@ -187,7 +185,8 @@
   "Hotel Suite app": "Hotellisviidi rakendus",
   "New project: a web app for a five-star hotel suite with its own guest dashboard. Runs in the browser on phone and computer.": "Uus projekt: veebirakendus viietärnihotelli sviidile koos külaliste töölauaga. Töötab brauseris telefonis ja arvutis.",
   "Mafia Online": "Mafia Online",
-  "A website for hand-crafted log homes: 36 designs with prices, a 3D home planner, six languages and one-tap contact by WhatsApp or Telegram.": "Käsitöö-palkmajade veebileht: 36 projekti hindadega, 3D-majaplaneerija, kuus keelt ja kontakt WhatsAppis või Telegramis ühe puudutusega."
+  "A website for hand-crafted log homes: 36 designs with prices, a 3D home planner, six languages and one-tap contact by WhatsApp or Telegram.": "Käsitöö-palkmajade veebileht: 36 projekti hindadega, 3D-majaplaneerija, kuus keelt ja kontakt WhatsAppis või Telegramis ühe puudutusega.",
+  "A website for turnkey smart homes: full prices with installation, a walk through a 3D house, a voice assistant and ten languages.": "Võtmed-kätte nutikodude veebileht: täishinnad koos paigaldusega, jalutuskäik 3D-majas, hääleassistent ja kümme keelt."
  },
  "news": {
   "news": "Uudised",

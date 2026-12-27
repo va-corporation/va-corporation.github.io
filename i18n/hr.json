@@ -72,8 +72,6 @@
   "A visual 3D workspace where a team of AI agents works side by side — each with its own role.": "Vizualni 3D radni prostor u kojem tim AI agenata radi rame uz rame — svaki sa svojom ulogom.",
   "n8n automation agents": "n8n agenti za automatizaciju",
   "Workflow agents that connect apps and run business processes automatically.": "Agenti tijeka rada koji povezuju aplikacije i automatski pokreću poslovne procese.",
-  "Math worksheets for Etsy": "Matematički radni listići za Etsy",
-  "Printable math worksheets (calculations up to 20) produced and listed as digital products.": "Matematički radni listići za ispis (računanje do 20) izrađeni i ponuđeni kao digitalni proizvodi.",
   "Studio concept": "Koncept studija",
   "24/7 support agent": "Agent podrške 24/7",
   "Answers customers in any language on the website and in messengers, hands complex cases to people.": "Odgovara klijentima na bilo kojem jeziku na webu i u messengerima te složene slučajeve prosljeđuje ljudima.",
@@ -187,7 +185,8 @@
   "Hotel Suite app": "Aplikacija za hotelski apartman",
   "New project: a web app for a five-star hotel suite with its own guest dashboard. Runs in the browser on phone and computer.": "Novi projekt: web-aplikacija za apartman u hotelu s pet zvjezdica s vlastitom pločom za goste. Radi u pregledniku na mobitelu i računalu.",
   "Mafia Online": "Mafia Online",
-  "A website for hand-crafted log homes: 36 designs with prices, a 3D home planner, six languages and one-tap contact by WhatsApp or Telegram.": "Web-stranica ručno tesanih brvnara: 36 projekata s cijenama, 3D planer kuće, šest jezika i kontakt putem WhatsAppa ili Telegrama jednim dodirom."
+  "A website for hand-crafted log homes: 36 designs with prices, a 3D home planner, six languages and one-tap contact by WhatsApp or Telegram.": "Web-stranica ručno tesanih brvnara: 36 projekata s cijenama, 3D planer kuće, šest jezika i kontakt putem WhatsAppa ili Telegrama jednim dodirom.",
+  "A website for turnkey smart homes: full prices with installation, a walk through a 3D house, a voice assistant and ten languages.": "Web-stranica pametnih kuća po sistemu ključ u ruke: pune cijene s montažom, šetnja 3D kućom, glasovna asistentica i deset jezika."
  },
  "news": {
   "news": "Vijesti",

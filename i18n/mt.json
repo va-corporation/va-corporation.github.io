@@ -72,8 +72,6 @@
   "A visual 3D workspace where a team of AI agents works side by side — each with its own role.": "Spazju tax-xogħol viżwali 3D fejn tim ta' aġenti tal-AI jaħdem ħdejn xulxin — kull wieħed bir-rwol tiegħu.",
   "n8n automation agents": "Aġenti tal-awtomazzjoni n8n",
   "Workflow agents that connect apps and run business processes automatically.": "Aġenti tal-workflow li jgħaqqdu l-apps u jħaddmu proċessi tan-negozju awtomatikament.",
-  "Math worksheets for Etsy": "Worksheets tal-matematika għal Etsy",
-  "Printable math worksheets (calculations up to 20) produced and listed as digital products.": "Worksheets tal-matematika li jistgħu jiġu stampati (kalkoli sa 20), prodotti u elenkati bħala prodotti diġitali.",
   "Studio concept": "Kunċett tal-istudjo",
   "24/7 support agent": "Aġent tal-appoġġ 24/7",
   "Answers customers in any language on the website and in messengers, hands complex cases to people.": "Iwieġeb lill-klijenti bi kwalunkwe lingwa fuq il-websajt u fil-messenġers, u jgħaddi l-każijiet kumplessi lin-nies.",
@@ -187,7 +185,8 @@
   "Hotel Suite app": "App għal suite ta' lukanda",
   "New project: a web app for a five-star hotel suite with its own guest dashboard. Runs in the browser on phone and computer.": "Proġett ġdid: app tal-web għal suite f'lukanda b'ħames stilel bil-pannell tagħha għall-mistednin. Taħdem fil-browser fuq it-telefon u l-kompjuter.",
   "Mafia Online": "Mafia Online",
-  "A website for hand-crafted log homes: 36 designs with prices, a 3D home planner, six languages and one-tap contact by WhatsApp or Telegram.": "Websajt għal djar taz-zkuk maħduma bl-idejn: 36 disinn bil-prezzijiet, planner tad-dar fi 3D, sitt lingwi u kuntatt fuq WhatsApp jew Telegram b'tektika waħda."
+  "A website for hand-crafted log homes: 36 designs with prices, a 3D home planner, six languages and one-tap contact by WhatsApp or Telegram.": "Websajt għal djar taz-zkuk maħduma bl-idejn: 36 disinn bil-prezzijiet, planner tad-dar fi 3D, sitt lingwi u kuntatt fuq WhatsApp jew Telegram b'tektika waħda.",
+  "A website for turnkey smart homes: full prices with installation, a walk through a 3D house, a voice assistant and ten languages.": "Websajt għal djar intelliġenti lesti minn kollox: prezzijiet sħaħ bl-installazzjoni, mixja f'dar 3D, assistent bil-vuċi u għaxar lingwi."
  },
  "news": {
   "news": "Aħbarijiet",

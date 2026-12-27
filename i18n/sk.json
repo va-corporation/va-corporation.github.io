@@ -72,8 +72,6 @@
   "A visual 3D workspace where a team of AI agents works side by side — each with its own role.": "Vizuálny 3D pracovný priestor, kde tím AI agentov pracuje bok po boku — každý so svojou rolou.",
   "n8n automation agents": "Automatizační agenti n8n",
   "Workflow agents that connect apps and run business processes automatically.": "Workflow agenti, ktorí prepájajú aplikácie a automaticky spúšťajú firemné procesy.",
-  "Math worksheets for Etsy": "Pracovné listy z matematiky pre Etsy",
-  "Printable math worksheets (calculations up to 20) produced and listed as digital products.": "Tlačiteľné pracovné listy z matematiky (počítanie do 20) vytvorené a ponúkané ako digitálne produkty.",
   "Studio concept": "Koncept štúdia",
   "24/7 support agent": "Podporný agent 24/7",
   "Answers customers in any language on the website and in messengers, hands complex cases to people.": "Odpovedá zákazníkom v akomkoľvek jazyku na webe aj v messengeroch a zložité prípady odovzdáva ľuďom.",
@@ -187,7 +185,8 @@
   "Hotel Suite app": "Aplikácia pre hotelové apartmá",
   "New project: a web app for a five-star hotel suite with its own guest dashboard. Runs in the browser on phone and computer.": "Nový projekt: webová aplikácia pre apartmán v päťhviezdičkovom hoteli s vlastným panelom pre hostí. Funguje v prehliadači na telefóne aj počítači.",
   "Mafia Online": "Mafia Online",
-  "A website for hand-crafted log homes: 36 designs with prices, a 3D home planner, six languages and one-tap contact by WhatsApp or Telegram.": "Web ručne tesaných zrubov: 36 projektov s cenami, 3D plánovač domu, šesť jazykov a kontakt cez WhatsApp alebo Telegram jedným ťuknutím."
+  "A website for hand-crafted log homes: 36 designs with prices, a 3D home planner, six languages and one-tap contact by WhatsApp or Telegram.": "Web ručne tesaných zrubov: 36 projektov s cenami, 3D plánovač domu, šesť jazykov a kontakt cez WhatsApp alebo Telegram jedným ťuknutím.",
+  "A website for turnkey smart homes: full prices with installation, a walk through a 3D house, a voice assistant and ten languages.": "Web inteligentných domácností na kľúč: kompletné ceny s montážou, prechádzka 3D domom, hlasová asistentka a desať jazykov."
  },
  "news": {
   "news": "Novinky",

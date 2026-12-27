@@ -72,8 +72,6 @@
   "A visual 3D workspace where a team of AI agents works side by side — each with its own role.": "Vizuali 3D darbo erdvė, kurioje DI agentų komanda dirba petys į petį — kiekvienas su savo vaidmeniu.",
   "n8n automation agents": "n8n automatizavimo agentai",
   "Workflow agents that connect apps and run business processes automatically.": "Darbo eigų agentai, kurie sujungia programas ir automatiškai vykdo verslo procesus.",
-  "Math worksheets for Etsy": "Matematikos darbo lapai Etsy",
-  "Printable math worksheets (calculations up to 20) produced and listed as digital products.": "Spausdinami matematikos darbo lapai (skaičiavimas iki 20), sukurti ir parduodami kaip skaitmeniniai produktai.",
   "Studio concept": "Studijos koncepcija",
   "24/7 support agent": "Pagalbos agentas 24/7",
   "Answers customers in any language on the website and in messengers, hands complex cases to people.": "Atsako klientams bet kuria kalba svetainėje ir pokalbių programose, sudėtingus atvejus perduoda žmonėms.",
@@ -187,7 +185,8 @@
   "Hotel Suite app": "Viešbučio apartamentų programa",
   "New project: a web app for a five-star hotel suite with its own guest dashboard. Runs in the browser on phone and computer.": "Naujas projektas: žiniatinklio programa penkių žvaigždučių viešbučio apartamentams su svečių skydeliu. Veikia naršyklėje telefone ir kompiuteryje.",
   "Mafia Online": "Mafia Online",
-  "A website for hand-crafted log homes: 36 designs with prices, a 3D home planner, six languages and one-tap contact by WhatsApp or Telegram.": "Rankų darbo rąstinių namų svetainė: 36 projektai su kainomis, 3D namo planuoklė, šešios kalbos ir ryšys per „WhatsApp“ ar „Telegram“ vienu palietimu."
+  "A website for hand-crafted log homes: 36 designs with prices, a 3D home planner, six languages and one-tap contact by WhatsApp or Telegram.": "Rankų darbo rąstinių namų svetainė: 36 projektai su kainomis, 3D namo planuoklė, šešios kalbos ir ryšys per „WhatsApp“ ar „Telegram“ vienu palietimu.",
+  "A website for turnkey smart homes: full prices with installation, a walk through a 3D house, a voice assistant and ten languages.": "Išmaniųjų namų „iki rakto“ svetainė: visos kainos su montavimu, pasivaikščiojimas po 3D namą, balso asistentė ir dešimt kalbų."
  },
  "news": {
   "news": "Naujienos",

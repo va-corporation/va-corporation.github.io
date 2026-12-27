@@ -72,8 +72,6 @@
   "A visual 3D workspace where a team of AI agents works side by side — each with its own role.": "Vizuāla 3D darba telpa, kur MI aģentu komanda strādā plecu pie pleca — katrs ar savu lomu.",
   "n8n automation agents": "n8n automatizācijas aģenti",
   "Workflow agents that connect apps and run business processes automatically.": "Darbplūsmu aģenti, kas savieno lietotnes un automātiski izpilda biznesa procesus.",
-  "Math worksheets for Etsy": "Matemātikas darba lapas Etsy",
-  "Printable math worksheets (calculations up to 20) produced and listed as digital products.": "Izdrukājamas matemātikas darba lapas (rēķināšana līdz 20), izveidotas un piedāvātas kā digitāli produkti.",
   "Studio concept": "Studijas koncepcija",
   "24/7 support agent": "Atbalsta aģents 24/7",
   "Answers customers in any language on the website and in messengers, hands complex cases to people.": "Atbild klientiem jebkurā valodā mājaslapā un ziņapmaiņas lietotnēs un sarežģītus gadījumus nodod cilvēkiem.",
@@ -187,7 +185,8 @@
   "Hotel Suite app": "Viesnīcas apartamentu lietotne",
   "New project: a web app for a five-star hotel suite with its own guest dashboard. Runs in the browser on phone and computer.": "Jauns projekts: tīmekļa lietotne piecu zvaigžņu viesnīcas apartamentiem ar viesu paneli. Darbojas pārlūkā telefonā un datorā.",
   "Mafia Online": "Mafia Online",
-  "A website for hand-crafted log homes: 36 designs with prices, a 3D home planner, six languages and one-tap contact by WhatsApp or Telegram.": "Roku darba guļbūvju mājaslapa: 36 projekti ar cenām, mājas 3D plānotājs, sešas valodas un saziņa WhatsApp vai Telegram ar vienu pieskārienu."
+  "A website for hand-crafted log homes: 36 designs with prices, a 3D home planner, six languages and one-tap contact by WhatsApp or Telegram.": "Roku darba guļbūvju mājaslapa: 36 projekti ar cenām, mājas 3D plānotājs, sešas valodas un saziņa WhatsApp vai Telegram ar vienu pieskārienu.",
+  "A website for turnkey smart homes: full prices with installation, a walk through a 3D house, a voice assistant and ten languages.": "Viedo māju „līdz atslēgai” mājaslapa: pilnas cenas ar montāžu, pastaiga pa 3D māju, balss asistente un desmit valodas."
  },
  "news": {
   "news": "Jaunumi",
