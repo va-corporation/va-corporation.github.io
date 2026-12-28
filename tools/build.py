@@ -111,7 +111,7 @@ def home(tpl, l, arts, pgs):
     svc, case = pages.home_links(pgs, l)
     h = h.replace("{logna}", logna(l)).replace("{orvia}", orvia(l))
     h = h.replace("/*HEARTCSS*/", radio.CSS.strip(), 1).replace("<!--HEART-->", radio.heart(l), 1).replace("<!--HEARTJS-->", radio.SCRIPT, 1)
-    h = h.replace("{radio}", f'/{"" if l in EXTRA else news.prefix(l)}radio/').replace("<!--SVCLINKS-->", svc).replace("<!--CASELINKS-->", case).replace("<!--WEBLINKS-->", pages.web_links(pgs, l))
+    h = h.replace("{radiova}", radio.site(l)).replace("{radio}", f'/{"" if l in EXTRA else news.prefix(l)}radio/').replace("<!--SVCLINKS-->", svc).replace("<!--CASELINKS-->", case).replace("<!--WEBLINKS-->", pages.web_links(pgs, l))
     foot = '<nav class="footlinks">' + "".join(
         f'<a href="/{news.prefix(l)}{p["path"]}">{news.e(p["i18n"][l]["h1"])}</a>' for p in pgs if l in p["i18n"] and not p.get("noindex")) + \
         f'<a href="/{"" if l in EXTRA else news.prefix(l)}news/">{news.e(news.UI[l]["news"])}</a><a href="/{news.prefix(l)}videos/">{news.e(videos.UI[l][0])}</a>' + legal.links(l) + '</nav>'

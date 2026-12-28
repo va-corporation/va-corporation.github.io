@@ -212,7 +212,7 @@ def page(lang, title, desc, canon, alternates, body, ld, ogtype="website", news_
 <main class="wrap">
 {body}
 </main>
-<footer><div class="wrap"><span>© {datetime.date.today().year} VA Corporation</span><span>AI agents · Games · Software</span><span><a href="/{"" if lang == "en" else (prefix(lang) if lang in ("de", "ru") else "")}terms/">Terms</a> · <a href="/{"" if lang == "en" else (prefix(lang) if lang in ("de", "ru") else "")}privacy/">Privacy</a></span></div></footer>
+<footer><div class="wrap"><span>© {datetime.date.today().year} VA Corporation</span><span>AI agents · Games · Software</span><span><a href="/{prefix(lang) if lang in HAS_NEWS else ""}radio/">Radio VA</a> · <a href="/{"" if lang == "en" else (prefix(lang) if lang in ("de", "ru") else "")}terms/">Terms</a> · <a href="/{"" if lang == "en" else (prefix(lang) if lang in ("de", "ru") else "")}privacy/">Privacy</a></span></div></footer>
 <script src="/track.js?v=4" defer></script></body>
 </html>
 """
