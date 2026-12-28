@@ -21,7 +21,7 @@ What we have built:
 
 ## Newsletter
 - Sign-up block above the footer (en, de, ru) and its section of the privacy policy: `tools/newsletter.py`; the form is sent by `assets/nl.js`.
-- Addresses live in Brevo (account benzogamesltd@gmail.com, form and list "VA Corporation newsletter") and are added only after the click in the confirmation e-mail. The page language arrives in the field LANG.
+- Addresses live in Brevo (account benzogamesltd@gmail.com, form and list "VA Corporation newsletter") and are added only after the click in the confirmation e-mail (template "VA Corporation: confirm newsletter"); then `newsletter-ok/` opens, in the browser's language, edited by hand. The page language arrives in the field LANG.
 
 ## App (PWA)
 - The site installs as a phone app: `manifest.webmanifest`, `sw.js`, `offline.html`, icons in `assets/app/`.
