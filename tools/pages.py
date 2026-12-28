@@ -123,6 +123,8 @@ def build_all(langs):
             elif p["kind"] == "case":
                 graph.append({"@type": "CreativeWork", "name": t["h1"], "description": t["desc"], "url": canon, "inLanguage": l,
                               "creator": {"@type": "Organization", "name": "VA Corporation", "url": BASE}})
+            if p["id"] == "radio":
+                graph.append(radio.ld(l, BASE))
             if t.get("faq"):
                 graph.append({"@type": "FAQPage", "mainEntity": [
                     {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in t["faq"]]})

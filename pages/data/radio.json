@@ -3,12 +3,12 @@
  "path": "radio/",
  "kind": "extra",
  "order": 0,
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "i18n": {
   "en": {
-   "title": "Radio online: listen to Radio VA free, around the clock",
+   "title": "Radio VA: online radio, listen live for free 24/7",
    "desc": "Radio VA: online radio with four AI DJs. Lounge, deep house, electro house and techno around the clock. Free, in your browser, no sign-up.",
-   "h1": "Radio online: Radio VA",
+   "h1": "Radio VA: online radio",
    "lead": "Our own radio: sea, sun and music around the clock. Tap the golden heart and the live show opens. Free, no app and no sign-up.",
    "body": [
     {
@@ -49,6 +49,10 @@
    ],
    "faq": [
     [
+     "What is Radio VA?",
+     "Radio VA is the online radio of VA Corporation from Vienna: four AI DJs, lounge, deep house, electro house and techno around the clock."
+    ],
+    [
      "Is it free?",
      "Yes. You only pay for your own internet."
     ],
@@ -67,9 +71,9 @@
    ]
   },
   "de": {
-   "title": "Radio online hören: Radio VA kostenlos rund um die Uhr",
+   "title": "Radio VA: Radio online hören, kostenlos rund um die Uhr",
    "desc": "Radio VA: Online-Radio mit vier KI-DJs. Lounge, Deep House, Electro House und Techno rund um die Uhr. Kostenlos im Browser, ohne Anmeldung.",
-   "h1": "Radio online hören: Radio VA",
+   "h1": "Radio VA: Radio online hören",
    "lead": "Unser eigenes Radio: Meer, Sonne und Musik rund um die Uhr. Tippen Sie auf das goldene Herz, und die Live-Sendung öffnet sich. Kostenlos, ohne App und ohne Anmeldung.",
    "body": [
     {
@@ -110,6 +114,10 @@
    ],
    "faq": [
     [
+     "Was ist Radio VA?",
+     "Radio VA ist das Online-Radio von VA Corporation aus Wien: vier KI-DJs, Lounge, Deep House, Electro House und Techno rund um die Uhr."
+    ],
+    [
      "Ist das kostenlos?",
      "Ja. Sie zahlen nur Ihren eigenen Internetzugang."
     ],
@@ -128,9 +136,9 @@
    ]
   },
   "ru": {
-   "title": "Радио онлайн слушать бесплатно: Radio VA круглые сутки",
+   "title": "Radio VA: радио онлайн, слушать бесплатно круглые сутки",
    "desc": "Radio VA: радио онлайн с четырьмя ИИ-диджеями. Лаунж, дипхаус, электрохаус и техно круглые сутки. Бесплатно, в браузере, без регистрации.",
-   "h1": "Радио онлайн: Radio VA",
+   "h1": "Radio VA: радио онлайн",
    "lead": "Наше собственное радио: море, солнце и музыка круглые сутки. Нажмите на золотое сердце, и откроется прямой эфир. Бесплатно, без приложения и регистрации.",
    "body": [
     {
@@ -171,6 +179,10 @@
    ],
    "faq": [
     [
+     "Что такое Radio VA?",
+     "Radio VA (Радио ВА): онлайн-радио VA Corporation из Вены. Четыре ИИ-диджея, лаунж, дипхаус, электрохаус и техно круглые сутки."
+    ],
+    [
      "Это бесплатно?",
      "Да. Вы платите только за свой интернет."
     ],
@@ -189,9 +201,9 @@
    ]
   },
   "es": {
-   "title": "Radio online gratis: escucha Radio VA las 24 horas",
+   "title": "Radio VA: radio online gratis, escucha las 24 horas",
    "desc": "Radio VA: radio online con cuatro DJ de inteligencia artificial. Lounge, deep house, electro house y techno las 24 horas. Gratis, en el navegador, sin registro.",
-   "h1": "Radio online: Radio VA",
+   "h1": "Radio VA: radio online",
    "lead": "Nuestra propia radio: mar, sol y música las 24 horas. Toca el corazón dorado y se abre la emisión en directo. Gratis, sin aplicación ni registro.",
    "body": [
     {
@@ -232,6 +244,10 @@
    ],
    "faq": [
     [
+     "¿Qué es Radio VA?",
+     "Radio VA es la radio online de VA Corporation, desde Viena: cuatro DJ de IA, lounge, deep house, electro house y techno las 24 horas."
+    ],
+    [
      "¿Es gratis?",
      "Sí. Solo pagas tu propia conexión a internet."
     ],
@@ -250,9 +266,9 @@
    ]
   },
   "it": {
-   "title": "Radio online gratis: ascolta Radio VA 24 ore su 24",
+   "title": "Radio VA: radio online gratis, ascolta 24 ore su 24",
    "desc": "Radio VA: radio online con quattro DJ di intelligenza artificiale. Lounge, deep house, electro house e techno 24 ore su 24. Gratis, nel browser.",
-   "h1": "Radio online: Radio VA",
+   "h1": "Radio VA: radio online",
    "lead": "La nostra radio: mare, sole e musica 24 ore su 24. Tocca il cuore d'oro e si apre la diretta. Gratis, senza app né registrazione.",
    "body": [
     {
@@ -293,6 +309,10 @@
    ],
    "faq": [
     [
+     "Che cos'è Radio VA?",
+     "Radio VA è la radio online di VA Corporation, da Vienna: quattro DJ IA, lounge, deep house, electro house e techno 24 ore su 24."
+    ],
+    [
      "È gratis?",
      "Sì. Paghi solo la tua connessione a internet."
     ],
@@ -311,9 +331,9 @@
    ]
   },
   "fr": {
-   "title": "Radio en ligne gratuite : écoutez Radio VA 24 h/24",
+   "title": "Radio VA : radio en ligne gratuite, à écouter 24 h/24",
    "desc": "Radio VA : radio en ligne avec quatre DJ créés par l'IA. Lounge, deep house, electro house et techno 24 h/24. Gratuit, dans le navigateur, sans inscription.",
-   "h1": "Radio en ligne : Radio VA",
+   "h1": "Radio VA : radio en ligne",
    "lead": "Notre propre radio : la mer, le soleil et de la musique 24 h/24. Touchez le cœur doré et le direct s'ouvre. Gratuit, sans application ni inscription.",
    "body": [
     {
@@ -354,6 +374,10 @@
    ],
    "faq": [
     [
+     "Qu'est-ce que Radio VA ?",
+     "Radio VA est la radio en ligne de VA Corporation, depuis Vienne : quatre DJ IA, lounge, deep house, electro house et techno 24 h/24."
+    ],
+    [
      "Est-ce gratuit ?",
      "Oui. Vous ne payez que votre propre connexion internet."
     ],
@@ -372,9 +396,9 @@
    ]
   },
   "pl": {
-   "title": "Radio online za darmo: słuchaj Radio VA przez całą dobę",
+   "title": "Radio VA: radio online za darmo, słuchaj przez całą dobę",
    "desc": "Radio VA: radio online z czworgiem didżejów AI. Lounge, deep house, electro house i techno przez całą dobę. Za darmo, w przeglądarce, bez rejestracji.",
-   "h1": "Radio online: Radio VA",
+   "h1": "Radio VA: radio online",
    "lead": "Nasze własne radio: morze, słońce i muzyka przez całą dobę. Dotknij złotego serca, a otworzy się transmisja na żywo. Za darmo, bez aplikacji i rejestracji.",
    "body": [
     {
@@ -415,6 +439,10 @@
    ],
    "faq": [
     [
+     "Czym jest Radio VA?",
+     "Radio VA to radio online VA Corporation z Wiednia: czworo didżejów AI, lounge, deep house, electro house i techno przez całą dobę."
+    ],
+    [
      "Czy to jest darmowe?",
      "Tak. Płacisz tylko za własny internet."
     ],
@@ -433,9 +461,9 @@
    ]
   },
   "uk": {
-   "title": "Радіо онлайн слухати безкоштовно: Radio VA цілодобово",
+   "title": "Radio VA: радіо онлайн, слухати безкоштовно цілодобово",
    "desc": "Radio VA: радіо онлайн із чотирма AI-діджеями. Лаунж, дипхаус, електрохаус і техно цілодобово. Безкоштовно, у браузері, без реєстрації.",
-   "h1": "Радіо онлайн: Radio VA",
+   "h1": "Radio VA: радіо онлайн",
    "lead": "Наше власне радіо: море, сонце й музика цілодобово. Натисніть на золоте серце, і відкриється прямий ефір. Безкоштовно, без застосунку й реєстрації.",
    "body": [
     {
@@ -476,6 +504,10 @@
    ],
    "faq": [
     [
+     "Що таке Radio VA?",
+     "Radio VA (Радіо ВА): онлайн-радіо VA Corporation з Відня. Чотири AI-діджеї, лаунж, дипхаус, електрохаус і техно цілодобово."
+    ],
+    [
      "Це безкоштовно?",
      "Так. Ви платите лише за свій інтернет."
     ],
@@ -494,9 +526,9 @@
    ]
   },
   "be": {
-   "title": "Радыё анлайн слухаць бясплатна: Radio VA кругласутачна",
+   "title": "Radio VA: радыё анлайн, слухаць бясплатна кругласутачна",
    "desc": "Radio VA: радыё анлайн з чатырма AI-дыджэямі. Лаўнж, дып-хаўс, электра-хаўс і тэхна кругласутачна. Бясплатна, у браўзеры, без рэгістрацыі.",
-   "h1": "Радыё анлайн: Radio VA",
+   "h1": "Radio VA: радыё анлайн",
    "lead": "Наша ўласнае радыё: мора, сонца і музыка кругласутачна. Націсніце на залатое сэрца, і адкрыецца прамы эфір. Бясплатна, без праграмы і рэгістрацыі.",
    "body": [
     {
@@ -537,6 +569,10 @@
    ],
    "faq": [
     [
+     "Што такое Radio VA?",
+     "Radio VA (Радыё ВА): анлайн-радыё VA Corporation з Вены. Чатыры AI-дыджэі, лаўнж, дып-хаўс, электра-хаўс і тэхна кругласутачна."
+    ],
+    [
      "Гэта бясплатна?",
      "Так. Вы плаціце толькі за свой інтэрнэт."
     ],
@@ -555,9 +591,9 @@
    ]
   },
   "ka": {
-   "title": "რადიო ონლაინ უფასოდ: Radio VA მთელი დღე-ღამე",
+   "title": "Radio VA: რადიო ონლაინ უფასოდ, მთელი დღე-ღამე",
    "desc": "Radio VA: ონლაინ რადიო ოთხი AI დიჯეით. ლაუნჯი, დიპ ჰაუსი, ელექტრო ჰაუსი და ტექნო მთელი დღე-ღამე. უფასოდ, ბრაუზერში, რეგისტრაციის გარეშე.",
-   "h1": "რადიო ონლაინ: Radio VA",
+   "h1": "Radio VA: რადიო ონლაინ",
    "lead": "ჩვენი საკუთარი რადიო: ზღვა, მზე და მუსიკა მთელი დღე-ღამე. შეეხეთ ოქროს გულს და პირდაპირი ეთერი გაიხსნება. უფასოდ, აპლიკაციისა და რეგისტრაციის გარეშე.",
    "body": [
     {
@@ -598,6 +634,10 @@
    ],
    "faq": [
     [
+     "რა არის Radio VA?",
+     "Radio VA არის VA Corporation-ის ონლაინ რადიო ვენიდან: ოთხი AI დიჯეი, ლაუნჯი, დიპ ჰაუსი, ელექტრო ჰაუსი და ტექნო მთელი დღე-ღამე."
+    ],
+    [
      "ეს უფასოა?",
      "დიახ. იხდით მხოლოდ საკუთარ ინტერნეტში."
     ],
@@ -616,9 +656,9 @@
    ]
   },
   "hy": {
-   "title": "Ռադիո առցանց անվճար՝ Radio VA շուրջօրյա",
+   "title": "Radio VA՝ ռադիո առցանց անվճար, շուրջօրյա",
    "desc": "Radio VA՝ առցանց ռադիո չորս AI դիջեյներով։ Լաունջ, դիփ հաուս, էլեկտրո հաուս և տեխնո շուրջօրյա։ Անվճար, բրաուզերում, առանց գրանցման։",
-   "h1": "Ռադիո առցանց՝ Radio VA",
+   "h1": "Radio VA՝ ռադիո առցանց",
    "lead": "Մեր սեփական ռադիոն՝ ծով, արև և երաժշտություն շուրջօրյա։ Հպեք ոսկե սրտին, և կբացվի ուղիղ եթերը։ Անվճար, առանց հավելվածի և գրանցման։",
    "body": [
     {
@@ -658,6 +698,10 @@
     }
    ],
    "faq": [
+    [
+     "Ի՞նչ է Radio VA-ն",
+     "Radio VA-ն VA Corporation-ի առցանց ռադիոն է Վիեննայից՝ չորս AI դիջեյ, լաունջ, դիփ հաուս, էլեկտրո հաուս և տեխնո շուրջօրյա։"
+    ],
     [
      "Սա անվճա՞ր է",
      "Այո։ Վճարում եք միայն ձեր ինտերնետի համար։"

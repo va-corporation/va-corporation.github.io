@@ -89,6 +89,12 @@ CARD_CSS = """
 e = lambda s: html.escape(s, quote=True)
 
 
+def ld(l, base):
+    """Structured data for search engines: what "Radio VA" is and where it plays."""
+    return {"@type": "RadioBroadcastService", "name": "Radio VA", "broadcastDisplayName": "Radio VA", "alternateName": ["Радио ВА", "RadioVA", "VA Radio"],
+            "url": site(l), "inLanguage": ["ru", "en", "de"], "provider": {"@type": "Organization", "name": "VA Corporation", "url": base}}
+
+
 def heart(l, name="Radio VA"):
     ring = f'<svg class="rr" viewBox="0 0 100 101" aria-hidden="true"><path d="{RING}"/></svg>'
     return (f'<div class="rhs"><div class="rh notranslate" id="rh"><a href="{site(l)}" target="_blank" rel="noopener" aria-label="{e(T[l][1])}">'
