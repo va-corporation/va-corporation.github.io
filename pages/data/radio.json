@@ -6,1179 +6,673 @@
  "updated": "2026-12-27",
  "i18n": {
   "en": {
-   "title": "Radio online: listen to Ibiza 1 Radio live for free",
-   "desc": "Online radio right on this page: Ibiza 1 Radio, 94.1 FM, dance music from Ibiza around the clock. Tap the golden heart. Free, no app and no sign-up.",
-   "h1": "Radio online: Ibiza 1 Radio live",
-   "lead": "Tap the golden heart and the radio from Ibiza plays right here. The heart beats to the music. Free, no app and no sign-up.",
+   "title": "Radio online: listen to Radio VA free, around the clock",
+   "desc": "Radio VA: online radio with four AI DJs. Lounge, deep house, electro house and techno around the clock. Free, in your browser, no sign-up.",
+   "h1": "Radio online: Radio VA",
+   "lead": "Our own radio: sea, sun and music around the clock. Tap the golden heart and the live show opens. Free, no app and no sign-up.",
    "body": [
     {
      "widget": "radio"
     },
     {
-     "h": "How to listen to the radio here"
+     "h": "Four DJs, four channels"
+    },
+    {
+     "p": "Pick the music for your mood. A photo opens its channel straight away."
+    },
+    {
+     "widget": "djs"
+    },
+    {
+     "h": "How the show works"
     },
     {
      "ul": [
-      "Tap the heart: the live stream starts in a second or two.",
-      "Tap again to turn the radio off.",
-      "Keep scrolling: a small heart stays in the corner and the music goes on.",
-      "No sound? Check the volume and the internet connection, then tap the heart again."
+      "The show runs around the clock on Vienna time, and everyone hears the same thing.",
+      "The DJs speak English, German and Russian. You switch the language on the radio page.",
+      "Music, sea and breeze each have their own volume.",
+      "Every five minutes the DJ says a few words, every ten minutes there is a short advert."
      ]
     },
     {
-     "h": "About the station"
+     "h": "Where the music comes from"
     },
     {
-     "p": "Ibiza 1 Radio broadcasts on 94.1 FM on the island of Ibiza and online to the whole world, 24 hours a day. It plays dance music: current hits and DJ sets."
+     "p": "We wrote the music of the three club channels especially for Radio VA. Katishka plays the Open Lo-Fi collection, which its author released into the public domain (CC0)."
     },
     {
-     "p": "The programme and the apps are on the [station's official website](https://www.ibiza1radio.com/)."
+     "h": "Who made the radio"
     },
     {
-     "h": "Other popular radio stations"
-    },
-    {
-     "p": "These stations have their own players. The link opens them in a new tab."
-    },
-    {
-     "table": [
-      [
-       "Station",
-       "Country",
-       "Music",
-       "Listen"
-      ],
-      [
-       "**Energy (NRJ)**",
-       "Austria",
-       "Chart hits, dance",
-       "[Listen](https://energy.at/radioplayer/)"
-      ],
-      [
-       "**Energy (NRJ)**",
-       "Germany",
-       "Chart hits, dance",
-       "[Listen](https://www.energy.de/)"
-      ],
-      [
-       "**NRJ**",
-       "France",
-       "Chart hits, dance",
-       "[Listen](https://www.nrj.fr/)"
-      ],
-      [
-       "**Heart**",
-       "United Kingdom",
-       "Pop hits",
-       "[Listen](https://www.heart.co.uk/)"
-      ],
-      [
-       "**Ibiza Global Radio**",
-       "Ibiza, Spain",
-       "House, club music",
-       "[Listen](https://www.ibizaglobalradio.com/)"
-      ],
-      [
-       "**Metro FM**",
-       "South Africa",
-       "R&B, hip-hop",
-       "[Listen](https://www.metrofm.co.za/)"
-      ]
-     ]
-    },
-    {
-     "h": "Radio on your website"
-    },
-    {
-     "p": "A button like this also suits the website of a café, a salon or a hotel. We build [websites](/web-development/) in Vienna and for clients across Europe."
+     "p": "We made Radio VA ourselves: the website, the DJs' voices, the pictures and the music of the club channels. We also build [websites](/web-development/) and [AI agents](/ai-agents/) for business."
     }
    ],
    "faq": [
     [
      "Is it free?",
-     "Yes. You only pay for your internet: an hour of radio is about 60 MB."
+     "Yes. You only pay for your own internet."
     ],
     [
-     "Does the radio play with the screen off?",
-     "Usually yes. On a phone the stream goes on when the screen is locked, and you can pause it there. If you close the tab, the radio stops."
+     "Do I need an app?",
+     "No. The radio plays right in the browser of your phone, tablet or computer."
     ],
     [
-     "Are you connected with Ibiza 1 Radio?",
-     "No. VA Corporation is a web studio in Vienna. The sound comes straight from the station's server; the name and the programme belong to the station."
+     "Are the DJs real people?",
+     "No, they are artificial intelligence. The voices of Katishka, Marisol, Volt and Nord are synthesized, and a neural network drew the portraits."
     ],
     [
-     "Can I put a radio on my own website?",
-     "Yes. A business website needs the station's consent or licensed music. We can build the player and explain what is needed."
+     "Can you make a radio like this for my business?",
+     "Tell us what you have in mind: a café, a hotel, a shop or a brand. We will say what is possible and what it costs."
     ]
    ]
   },
   "de": {
-   "title": "Radio online hören: Ibiza 1 Radio live und kostenlos",
-   "desc": "Radio online hören, direkt auf dieser Seite: Ibiza 1 Radio, 94.1 FM, Dance-Musik aus Ibiza rund um die Uhr. Goldenes Herz antippen. Kostenlos, ohne App.",
-   "h1": "Radio online hören: Ibiza 1 Radio live",
-   "lead": "Tippen Sie auf das goldene Herz, und das Radio aus Ibiza spielt direkt hier. Das Herz schlägt im Takt der Musik. Kostenlos, ohne App und ohne Anmeldung.",
+   "title": "Radio online hören: Radio VA kostenlos rund um die Uhr",
+   "desc": "Radio VA: Online-Radio mit vier KI-DJs. Lounge, Deep House, Electro House und Techno rund um die Uhr. Kostenlos im Browser, ohne Anmeldung.",
+   "h1": "Radio online hören: Radio VA",
+   "lead": "Unser eigenes Radio: Meer, Sonne und Musik rund um die Uhr. Tippen Sie auf das goldene Herz, und die Live-Sendung öffnet sich. Kostenlos, ohne App und ohne Anmeldung.",
    "body": [
     {
      "widget": "radio"
     },
     {
-     "h": "So hören Sie hier Radio"
+     "h": "Vier DJs, vier Kanäle"
+    },
+    {
+     "p": "Wählen Sie die Musik zur Stimmung. Ein Foto öffnet gleich den passenden Kanal."
+    },
+    {
+     "widget": "djs"
+    },
+    {
+     "h": "So läuft die Sendung"
     },
     {
      "ul": [
-      "Auf das Herz tippen: Nach ein, zwei Sekunden läuft der Livestream.",
-      "Noch einmal tippen, und das Radio ist aus.",
-      "Einfach weiterscrollen: Ein kleines Herz bleibt in der Ecke, die Musik läuft weiter.",
-      "Kein Ton? Lautstärke und Internet prüfen, dann noch einmal auf das Herz tippen."
+      "Die Sendung läuft rund um die Uhr nach Wiener Zeit, und alle hören dasselbe.",
+      "Die DJs sprechen Deutsch, Englisch und Russisch. Die Sprache wechseln Sie auf der Radioseite.",
+      "Musik, Meer und Brise haben je einen eigenen Lautstärkeregler.",
+      "Alle fünf Minuten sagt der DJ ein paar Worte, alle zehn Minuten läuft ein kurzer Werbespot."
      ]
     },
     {
-     "h": "Über den Sender"
+     "h": "Woher die Musik kommt"
     },
     {
-     "p": "Ibiza 1 Radio sendet auf der Insel Ibiza auf 94.1 FM und weltweit im Internet, 24 Stunden am Tag. Gespielt wird Dance-Musik: aktuelle Hits und DJ-Sets."
+     "p": "Die Musik der drei Clubkanäle haben wir eigens für Radio VA geschrieben. Bei Katishka läuft die Sammlung Open Lo-Fi, die ihr Autor als gemeinfrei (CC0) freigegeben hat."
     },
     {
-     "p": "Programm und Apps finden Sie auf der [offiziellen Website des Senders](https://www.ibiza1radio.com/)."
+     "h": "Wer das Radio gemacht hat"
     },
     {
-     "h": "Weitere beliebte Radiosender"
-    },
-    {
-     "p": "Diese Sender haben eigene Player. Der Link öffnet sie in einem neuen Tab."
-    },
-    {
-     "table": [
-      [
-       "Sender",
-       "Land",
-       "Musik",
-       "Hören"
-      ],
-      [
-       "**Energy (NRJ)**",
-       "Österreich",
-       "Aktuelle Hits, Dance",
-       "[Anhören](https://energy.at/radioplayer/)"
-      ],
-      [
-       "**Energy (NRJ)**",
-       "Deutschland",
-       "Aktuelle Hits, Dance",
-       "[Anhören](https://www.energy.de/)"
-      ],
-      [
-       "**NRJ**",
-       "Frankreich",
-       "Aktuelle Hits, Dance",
-       "[Anhören](https://www.nrj.fr/)"
-      ],
-      [
-       "**Heart**",
-       "Großbritannien",
-       "Pop-Hits",
-       "[Anhören](https://www.heart.co.uk/)"
-      ],
-      [
-       "**Ibiza Global Radio**",
-       "Ibiza, Spanien",
-       "House, Clubmusik",
-       "[Anhören](https://www.ibizaglobalradio.com/)"
-      ],
-      [
-       "**Metro FM**",
-       "Südafrika",
-       "R&B, Hip-Hop",
-       "[Anhören](https://www.metrofm.co.za/)"
-      ]
-     ]
-    },
-    {
-     "h": "Radio auf Ihrer Website"
-    },
-    {
-     "p": "So ein Button passt auch auf die Website eines Cafés, Salons oder Hotels. Wir erstellen [Websites](/de/web-development/) in Wien und für Kunden in ganz Europa."
+     "p": "Radio VA haben wir selbst gemacht: die Website, die Stimmen der DJs, die Bilder und die Musik der Clubkanäle. Genauso erstellen wir [Websites](/de/web-development/) und [KI-Agenten](/de/ai-agents/) für Unternehmen."
     }
    ],
    "faq": [
     [
      "Ist das kostenlos?",
-     "Ja. Sie zahlen nur Ihr Internet: Eine Stunde Radio braucht etwa 60 MB."
+     "Ja. Sie zahlen nur Ihren eigenen Internetzugang."
     ],
     [
-     "Läuft das Radio bei ausgeschaltetem Display?",
-     "In der Regel ja. Auf dem Handy läuft der Stream auch bei gesperrtem Display weiter, dort können Sie ihn pausieren. Wenn Sie den Tab schließen, stoppt das Radio."
+     "Brauche ich eine App?",
+     "Nein. Das Radio spielt direkt im Browser auf Handy, Tablet oder Computer."
     ],
     [
-     "Gehören Sie zu Ibiza 1 Radio?",
-     "Nein. VA Corporation ist ein Webstudio in Wien. Der Ton kommt direkt vom Server des Senders; Name und Programm gehören dem Sender."
+     "Sind die DJs echte Menschen?",
+     "Nein, sie sind künstliche Intelligenz. Die Stimmen von Katishka, Marisol, Volt und Nord sind synthetisch, die Porträts hat ein neuronales Netz gezeichnet."
     ],
     [
-     "Kann ich ein Radio auf meiner Website einbauen?",
-     "Ja. Für eine geschäftliche Website braucht es die Zustimmung des Senders oder lizenzierte Musik. Wir bauen den Player und erklären, was dafür nötig ist."
+     "Können Sie so ein Radio auch für mein Unternehmen machen?",
+     "Schreiben Sie uns, was Sie vorhaben: Café, Hotel, Geschäft oder Marke. Wir sagen Ihnen, was möglich ist und was es kostet."
     ]
    ]
   },
   "ru": {
-   "title": "Радио онлайн слушать бесплатно: Ibiza 1 Radio, Ибица",
-   "desc": "Радио онлайн прямо на странице: Ibiza 1 Radio, 94.1 FM, танцевальная музыка с Ибицы круглосуточно. Нажмите на золотое сердце. Бесплатно, без регистрации.",
-   "h1": "Радио онлайн: Ibiza 1 Radio в прямом эфире",
-   "lead": "Нажмите на золотое сердце, и радио с Ибицы заиграет прямо здесь. Сердце бьётся в такт музыке. Бесплатно, без приложения и регистрации.",
+   "title": "Радио онлайн слушать бесплатно: Radio VA круглые сутки",
+   "desc": "Radio VA: радио онлайн с четырьмя ИИ-диджеями. Лаунж, дипхаус, электрохаус и техно круглые сутки. Бесплатно, в браузере, без регистрации.",
+   "h1": "Радио онлайн: Radio VA",
+   "lead": "Наше собственное радио: море, солнце и музыка круглые сутки. Нажмите на золотое сердце, и откроется прямой эфир. Бесплатно, без приложения и регистрации.",
    "body": [
     {
      "widget": "radio"
     },
     {
-     "h": "Как слушать радио на сайте"
+     "h": "Четыре диджея, четыре канала"
+    },
+    {
+     "p": "Выберите музыку под настроение. Фотография сразу открывает нужный канал."
+    },
+    {
+     "widget": "djs"
+    },
+    {
+     "h": "Как устроен эфир"
     },
     {
      "ul": [
-      "Нажмите на сердце: через секунду-две пойдёт прямой эфир.",
-      "Нажмите ещё раз, и радио выключится.",
-      "Листайте страницу дальше: маленькое сердце останется в углу экрана, музыка не прервётся.",
-      "Не слышно? Проверьте громкость и интернет, потом нажмите на сердце снова."
+      "Эфир идёт круглые сутки по венскому времени, и все слышат одно и то же.",
+      "Диджеи говорят по-русски, по-английски и по-немецки. Язык переключается на странице радио.",
+      "Громкость музыки, моря и бриза настраивается отдельно.",
+      "Каждые пять минут диджей говорит пару слов, каждые десять минут звучит короткая реклама."
      ]
     },
     {
-     "h": "Что за станция"
+     "h": "Откуда музыка"
     },
     {
-     "p": "Ibiza 1 Radio вещает на острове Ибица на частоте 94.1 FM и на весь мир через интернет, 24 часа в сутки. В эфире танцевальная музыка: новые хиты и сеты диджеев."
+     "p": "Музыку трёх клубных каналов мы написали специально для Radio VA. У Katishka звучит коллекция Open Lo-Fi, которую автор передал в общественное достояние (CC0)."
     },
     {
-     "p": "Программа и приложения есть на [официальном сайте станции](https://www.ibiza1radio.com/)."
+     "h": "Кто сделал радио"
     },
     {
-     "h": "Другие популярные радиостанции"
-    },
-    {
-     "p": "У этих станций свои плееры. Ссылка откроет их в новой вкладке."
-    },
-    {
-     "table": [
-      [
-       "Станция",
-       "Страна",
-       "Музыка",
-       "Эфир"
-      ],
-      [
-       "**Energy (NRJ)**",
-       "Австрия",
-       "Новые хиты, танцевальная",
-       "[Слушать](https://energy.at/radioplayer/)"
-      ],
-      [
-       "**Energy (NRJ)**",
-       "Германия",
-       "Новые хиты, танцевальная",
-       "[Слушать](https://www.energy.de/)"
-      ],
-      [
-       "**NRJ**",
-       "Франция",
-       "Новые хиты, танцевальная",
-       "[Слушать](https://www.nrj.fr/)"
-      ],
-      [
-       "**Heart**",
-       "Великобритания",
-       "Поп-хиты",
-       "[Слушать](https://www.heart.co.uk/)"
-      ],
-      [
-       "**Ibiza Global Radio**",
-       "Ибица, Испания",
-       "Хаус, клубная",
-       "[Слушать](https://www.ibizaglobalradio.com/)"
-      ],
-      [
-       "**Metro FM**",
-       "ЮАР",
-       "R&B, хип-хоп",
-       "[Слушать](https://www.metrofm.co.za/)"
-      ]
-     ]
-    },
-    {
-     "h": "Радио на вашем сайте"
-    },
-    {
-     "p": "Такая кнопка подойдёт и сайту кафе, салона или отеля. Мы делаем [сайты под ключ](/ru/web-development/) в Вене и для клиентов по всей Европе."
+     "p": "Radio VA сделали мы сами: сайт, голоса диджеев, картинки и музыку клубных каналов. Так же мы делаем [сайты](/ru/web-development/) и [ИИ-агентов](/ru/ai-agents/) для бизнеса."
     }
    ],
    "faq": [
     [
      "Это бесплатно?",
-     "Да. Вы платите только за интернет: час радио — это около 60 МБ."
+     "Да. Вы платите только за свой интернет."
     ],
     [
-     "Играет ли радио с выключенным экраном?",
-     "Обычно да. На телефоне эфир продолжается и на заблокированном экране, там же есть пауза. Если закрыть вкладку, радио остановится."
+     "Нужно ли приложение?",
+     "Нет. Радио играет прямо в браузере телефона, планшета или компьютера."
     ],
     [
-     "Вы связаны с Ibiza 1 Radio?",
-     "Нет. VA Corporation — веб-студия в Вене. Звук идёт напрямую с сервера станции, название и программа принадлежат ей."
+     "Диджеи настоящие?",
+     "Нет, это искусственный интеллект. Голоса Katishka, Marisol, Volt и Nord синтезированы, портреты нарисовала нейросеть."
     ],
     [
-     "Можно поставить радио на свой сайт?",
-     "Да. Для сайта бизнеса нужно согласие станции или лицензионная музыка. Мы сделаем плеер и подскажем, что для этого нужно."
+     "Можно сделать такое радио для моего бизнеса?",
+     "Напишите нам, что вы задумали: кафе, отель, магазин или бренд. Ответим, что получится и сколько это стоит."
     ]
    ]
   },
   "es": {
-   "title": "Radio online en directo: escucha Ibiza 1 Radio gratis",
-   "desc": "Radio online en esta misma página: Ibiza 1 Radio, 94.1 FM, música dance desde Ibiza las 24 horas. Toca el corazón dorado. Gratis, sin aplicación ni registro.",
-   "h1": "Radio online: Ibiza 1 Radio en directo",
-   "lead": "Toca el corazón dorado y la radio de Ibiza suena aquí mismo. El corazón late al ritmo de la música. Gratis, sin aplicación ni registro.",
+   "title": "Radio online gratis: escucha Radio VA las 24 horas",
+   "desc": "Radio VA: radio online con cuatro DJ de inteligencia artificial. Lounge, deep house, electro house y techno las 24 horas. Gratis, en el navegador, sin registro.",
+   "h1": "Radio online: Radio VA",
+   "lead": "Nuestra propia radio: mar, sol y música las 24 horas. Toca el corazón dorado y se abre la emisión en directo. Gratis, sin aplicación ni registro.",
    "body": [
     {
      "widget": "radio"
     },
     {
-     "h": "Cómo escuchar la radio aquí"
+     "h": "Cuatro DJ, cuatro canales"
+    },
+    {
+     "p": "Elige la música según tu ánimo. Cada foto abre directamente su canal."
+    },
+    {
+     "widget": "djs"
+    },
+    {
+     "h": "Cómo funciona la emisión"
     },
     {
      "ul": [
-      "Toca el corazón: la emisión en directo empieza en uno o dos segundos.",
-      "Tócalo otra vez para apagar la radio.",
-      "Sigue bajando por la página: un corazón pequeño se queda en la esquina y la música continúa.",
-      "¿No se oye? Comprueba el volumen y la conexión, y toca el corazón de nuevo."
+      "La emisión suena las 24 horas con la hora de Viena, y todos oyen lo mismo.",
+      "Los DJ hablan inglés, alemán y ruso. El idioma se cambia en la página de la radio.",
+      "La música, el mar y la brisa tienen cada uno su propio volumen.",
+      "Cada cinco minutos el DJ dice unas palabras y cada diez suena un anuncio corto."
      ]
     },
     {
-     "h": "Sobre la emisora"
+     "h": "De dónde viene la música"
     },
     {
-     "p": "Ibiza 1 Radio emite en la isla de Ibiza en el 94.1 FM y por internet para todo el mundo, las 24 horas. Pone música dance: éxitos actuales y sesiones de DJ."
+     "p": "La música de los tres canales de club la escribimos especialmente para Radio VA. Katishka pone la colección Open Lo-Fi, que su autor cedió al dominio público (CC0)."
     },
     {
-     "p": "La programación y las aplicaciones están en la [web oficial de la emisora](https://www.ibiza1radio.com/)."
+     "h": "Quién hizo la radio"
     },
     {
-     "h": "Otras emisoras populares"
-    },
-    {
-     "p": "Estas emisoras tienen su propio reproductor. El enlace lo abre en una pestaña nueva."
-    },
-    {
-     "table": [
-      [
-       "Emisora",
-       "País",
-       "Música",
-       "Escuchar"
-      ],
-      [
-       "**Energy (NRJ)**",
-       "Austria",
-       "Éxitos actuales, dance",
-       "[Escuchar](https://energy.at/radioplayer/)"
-      ],
-      [
-       "**Energy (NRJ)**",
-       "Alemania",
-       "Éxitos actuales, dance",
-       "[Escuchar](https://www.energy.de/)"
-      ],
-      [
-       "**NRJ**",
-       "Francia",
-       "Éxitos actuales, dance",
-       "[Escuchar](https://www.nrj.fr/)"
-      ],
-      [
-       "**Heart**",
-       "Reino Unido",
-       "Éxitos pop",
-       "[Escuchar](https://www.heart.co.uk/)"
-      ],
-      [
-       "**Ibiza Global Radio**",
-       "Ibiza, España",
-       "House, música de club",
-       "[Escuchar](https://www.ibizaglobalradio.com/)"
-      ],
-      [
-       "**Metro FM**",
-       "Sudáfrica",
-       "R&B, hip-hop",
-       "[Escuchar](https://www.metrofm.co.za/)"
-      ]
-     ]
-    },
-    {
-     "h": "Radio en tu web"
-    },
-    {
-     "p": "Un botón así también queda bien en la web de una cafetería, un salón o un hotel. Creamos [páginas web](/es/) en Viena y para clientes de toda Europa."
+     "p": "Radio VA la hicimos nosotros: la web, las voces de los DJ, las imágenes y la música de los canales de club. También creamos [páginas web](/es/) y [agentes de IA](/es/ai-agents/) para empresas."
     }
    ],
    "faq": [
     [
      "¿Es gratis?",
-     "Sí. Solo pagas tu conexión: una hora de radio gasta unos 60 MB."
+     "Sí. Solo pagas tu propia conexión a internet."
     ],
     [
-     "¿Suena con la pantalla apagada?",
-     "Normalmente sí. En el móvil la emisión sigue con la pantalla bloqueada y allí mismo se puede pausar. Si cierras la pestaña, la radio se apaga."
+     "¿Necesito una aplicación?",
+     "No. La radio suena directamente en el navegador del móvil, la tableta o el ordenador."
     ],
     [
-     "¿Tenéis relación con Ibiza 1 Radio?",
-     "No. VA Corporation es un estudio web de Viena. El sonido llega directamente del servidor de la emisora; el nombre y la programación son suyos."
+     "¿Los DJ son personas reales?",
+     "No, son inteligencia artificial. Las voces de Katishka, Marisol, Volt y Nord son sintéticas y los retratos los dibujó una red neuronal."
     ],
     [
-     "¿Puedo poner una radio en mi web?",
-     "Sí. En la web de un negocio hace falta el permiso de la emisora o música con licencia. Hacemos el reproductor y explicamos qué se necesita."
+     "¿Podéis hacer una radio así para mi negocio?",
+     "Cuéntanos tu idea: una cafetería, un hotel, una tienda o una marca. Te diremos qué es posible y cuánto cuesta."
     ]
    ]
   },
   "it": {
-   "title": "Radio online: ascolta Ibiza 1 Radio in diretta gratis",
-   "desc": "Radio online in questa pagina: Ibiza 1 Radio, 94.1 FM, musica dance da Ibiza 24 ore su 24. Tocca il cuore d'oro. Gratis, senza app né registrazione.",
-   "h1": "Radio online: Ibiza 1 Radio in diretta",
-   "lead": "Tocca il cuore d'oro e la radio di Ibiza suona proprio qui. Il cuore batte a ritmo di musica. Gratis, senza app né registrazione.",
+   "title": "Radio online gratis: ascolta Radio VA 24 ore su 24",
+   "desc": "Radio VA: radio online con quattro DJ di intelligenza artificiale. Lounge, deep house, electro house e techno 24 ore su 24. Gratis, nel browser.",
+   "h1": "Radio online: Radio VA",
+   "lead": "La nostra radio: mare, sole e musica 24 ore su 24. Tocca il cuore d'oro e si apre la diretta. Gratis, senza app né registrazione.",
    "body": [
     {
      "widget": "radio"
     },
     {
-     "h": "Come ascoltare la radio qui"
+     "h": "Quattro DJ, quattro canali"
+    },
+    {
+     "p": "Scegli la musica per il tuo umore. Ogni foto apre subito il suo canale."
+    },
+    {
+     "widget": "djs"
+    },
+    {
+     "h": "Come funziona la diretta"
     },
     {
      "ul": [
-      "Tocca il cuore: la diretta parte in uno o due secondi.",
-      "Toccalo di nuovo per spegnere la radio.",
-      "Continua a scorrere la pagina: un piccolo cuore resta nell'angolo e la musica va avanti.",
-      "Non si sente? Controlla il volume e la connessione, poi tocca di nuovo il cuore."
+      "La diretta va in onda 24 ore su 24 con l'ora di Vienna, e tutti sentono la stessa cosa.",
+      "I DJ parlano inglese, tedesco e russo. La lingua si cambia nella pagina della radio.",
+      "Musica, mare e brezza hanno ciascuno il proprio volume.",
+      "Ogni cinque minuti il DJ dice qualche parola, ogni dieci minuti passa una breve pubblicità."
      ]
     },
     {
-     "h": "La stazione"
+     "h": "Da dove viene la musica"
     },
     {
-     "p": "Ibiza 1 Radio trasmette sull'isola di Ibiza sui 94.1 FM e via internet in tutto il mondo, 24 ore su 24. Suona musica dance: successi del momento e set di DJ."
+     "p": "La musica dei tre canali club l'abbiamo scritta apposta per Radio VA. Katishka suona la raccolta Open Lo-Fi, che l'autore ha rilasciato nel pubblico dominio (CC0)."
     },
     {
-     "p": "Programmi e app si trovano sul [sito ufficiale della stazione](https://www.ibiza1radio.com/)."
+     "h": "Chi ha fatto la radio"
     },
     {
-     "h": "Altre stazioni popolari"
-    },
-    {
-     "p": "Queste stazioni hanno un proprio player. Il link lo apre in una nuova scheda."
-    },
-    {
-     "table": [
-      [
-       "Stazione",
-       "Paese",
-       "Musica",
-       "Ascolta"
-      ],
-      [
-       "**Energy (NRJ)**",
-       "Austria",
-       "Hit attuali, dance",
-       "[Ascolta](https://energy.at/radioplayer/)"
-      ],
-      [
-       "**Energy (NRJ)**",
-       "Germania",
-       "Hit attuali, dance",
-       "[Ascolta](https://www.energy.de/)"
-      ],
-      [
-       "**NRJ**",
-       "Francia",
-       "Hit attuali, dance",
-       "[Ascolta](https://www.nrj.fr/)"
-      ],
-      [
-       "**Heart**",
-       "Regno Unito",
-       "Hit pop",
-       "[Ascolta](https://www.heart.co.uk/)"
-      ],
-      [
-       "**Ibiza Global Radio**",
-       "Ibiza, Spagna",
-       "House, musica da club",
-       "[Ascolta](https://www.ibizaglobalradio.com/)"
-      ],
-      [
-       "**Metro FM**",
-       "Sudafrica",
-       "R&B, hip-hop",
-       "[Ascolta](https://www.metrofm.co.za/)"
-      ]
-     ]
-    },
-    {
-     "h": "La radio sul tuo sito"
-    },
-    {
-     "p": "Un pulsante così sta bene anche sul sito di un bar, di un salone o di un hotel. Creiamo [siti web](/it/) a Vienna e per clienti in tutta Europa."
+     "p": "Radio VA l'abbiamo fatta noi: il sito, le voci dei DJ, le immagini e la musica dei canali club. Creiamo anche [siti web](/it/) e [agenti IA](/it/ai-agents/) per le aziende."
     }
    ],
    "faq": [
     [
      "È gratis?",
-     "Sì. Paghi solo la tua connessione: un'ora di radio consuma circa 60 MB."
+     "Sì. Paghi solo la tua connessione a internet."
     ],
     [
-     "Suona anche con lo schermo spento?",
-     "Di solito sì. Sul telefono la diretta continua con lo schermo bloccato, e lì si può mettere in pausa. Se chiudi la scheda, la radio si ferma."
+     "Serve un'app?",
+     "No. La radio suona direttamente nel browser del telefono, del tablet o del computer."
     ],
     [
-     "Siete collegati a Ibiza 1 Radio?",
-     "No. VA Corporation è uno studio web di Vienna. Il suono arriva direttamente dal server della stazione; nome e programmi appartengono alla stazione."
+     "I DJ sono persone vere?",
+     "No, sono intelligenza artificiale. Le voci di Katishka, Marisol, Volt e Nord sono sintetiche e i ritratti li ha disegnati una rete neurale."
     ],
     [
-     "Posso mettere una radio sul mio sito?",
-     "Sì. Per il sito di un'attività serve il consenso della stazione o musica con licenza. Creiamo il player e spieghiamo cosa serve."
+     "Potete fare una radio così per la mia attività?",
+     "Raccontaci la tua idea: un bar, un hotel, un negozio o un marchio. Ti diremo cosa si può fare e quanto costa."
     ]
    ]
   },
   "fr": {
-   "title": "Radio en ligne : écouter Ibiza 1 Radio en direct",
-   "desc": "Radio en ligne, ici même : Ibiza 1 Radio, 94.1 FM, musique dance d'Ibiza 24 h/24. Touchez le cœur doré. Gratuit, sans application ni inscription.",
-   "h1": "Radio en ligne : Ibiza 1 Radio en direct",
-   "lead": "Touchez le cœur doré et la radio d'Ibiza joue ici même. Le cœur bat au rythme de la musique. Gratuit, sans application ni inscription.",
+   "title": "Radio en ligne gratuite : écoutez Radio VA 24 h/24",
+   "desc": "Radio VA : radio en ligne avec quatre DJ créés par l'IA. Lounge, deep house, electro house et techno 24 h/24. Gratuit, dans le navigateur, sans inscription.",
+   "h1": "Radio en ligne : Radio VA",
+   "lead": "Notre propre radio : la mer, le soleil et de la musique 24 h/24. Touchez le cœur doré et le direct s'ouvre. Gratuit, sans application ni inscription.",
    "body": [
     {
      "widget": "radio"
     },
     {
-     "h": "Comment écouter la radio ici"
+     "h": "Quatre DJ, quatre chaînes"
+    },
+    {
+     "p": "Choisissez la musique selon votre humeur. Chaque photo ouvre directement sa chaîne."
+    },
+    {
+     "widget": "djs"
+    },
+    {
+     "h": "Comment fonctionne le direct"
     },
     {
      "ul": [
-      "Touchez le cœur : le direct démarre en une ou deux secondes.",
-      "Touchez-le encore une fois pour éteindre la radio.",
-      "Continuez à faire défiler la page : un petit cœur reste dans le coin et la musique continue.",
-      "Pas de son ? Vérifiez le volume et la connexion, puis touchez à nouveau le cœur."
+      "Le direct tourne 24 h/24 à l'heure de Vienne, et tout le monde entend la même chose.",
+      "Les DJ parlent anglais, allemand et russe. La langue se change sur la page de la radio.",
+      "La musique, la mer et la brise ont chacune leur volume.",
+      "Toutes les cinq minutes, le DJ dit quelques mots ; toutes les dix minutes passe une courte publicité."
      ]
     },
     {
-     "h": "La station"
+     "h": "D'où vient la musique"
     },
     {
-     "p": "Ibiza 1 Radio émet sur l'île d'Ibiza sur 94.1 FM et partout dans le monde par internet, 24 h/24. Au programme, de la musique dance : tubes du moment et sets de DJ."
+     "p": "Nous avons écrit la musique des trois chaînes club spécialement pour Radio VA. Katishka passe la collection Open Lo-Fi, que son auteur a versée au domaine public (CC0)."
     },
     {
-     "p": "Le programme et les applications sont sur le [site officiel de la station](https://www.ibiza1radio.com/)."
+     "h": "Qui a fait la radio"
     },
     {
-     "h": "D'autres stations populaires"
-    },
-    {
-     "p": "Ces stations ont leur propre lecteur. Le lien l'ouvre dans un nouvel onglet."
-    },
-    {
-     "table": [
-      [
-       "Station",
-       "Pays",
-       "Musique",
-       "Écouter"
-      ],
-      [
-       "**Energy (NRJ)**",
-       "Autriche",
-       "Hits actuels, dance",
-       "[Écouter](https://energy.at/radioplayer/)"
-      ],
-      [
-       "**Energy (NRJ)**",
-       "Allemagne",
-       "Hits actuels, dance",
-       "[Écouter](https://www.energy.de/)"
-      ],
-      [
-       "**NRJ**",
-       "France",
-       "Hits actuels, dance",
-       "[Écouter](https://www.nrj.fr/)"
-      ],
-      [
-       "**Heart**",
-       "Royaume-Uni",
-       "Hits pop",
-       "[Écouter](https://www.heart.co.uk/)"
-      ],
-      [
-       "**Ibiza Global Radio**",
-       "Ibiza, Espagne",
-       "House, musique de club",
-       "[Écouter](https://www.ibizaglobalradio.com/)"
-      ],
-      [
-       "**Metro FM**",
-       "Afrique du Sud",
-       "R&B, hip-hop",
-       "[Écouter](https://www.metrofm.co.za/)"
-      ]
-     ]
-    },
-    {
-     "h": "La radio sur votre site"
-    },
-    {
-     "p": "Un tel bouton convient aussi au site d'un café, d'un salon ou d'un hôtel. Nous créons des [sites web](/fr/) à Vienne et pour des clients dans toute l'Europe."
+     "p": "Nous avons fait Radio VA nous-mêmes : le site, les voix des DJ, les images et la musique des chaînes club. Nous créons aussi des [sites web](/fr/) et des [agents IA](/fr/ai-agents/) pour les entreprises."
     }
    ],
    "faq": [
     [
      "Est-ce gratuit ?",
-     "Oui. Vous ne payez que votre connexion : une heure de radio consomme environ 60 Mo."
+     "Oui. Vous ne payez que votre propre connexion internet."
     ],
     [
-     "La radio joue-t-elle écran éteint ?",
-     "En général oui. Sur téléphone, le direct continue écran verrouillé, et vous pouvez l'y mettre en pause. Si vous fermez l'onglet, la radio s'arrête."
+     "Faut-il une application ?",
+     "Non. La radio joue directement dans le navigateur du téléphone, de la tablette ou de l'ordinateur."
     ],
     [
-     "Êtes-vous liés à Ibiza 1 Radio ?",
-     "Non. VA Corporation est un studio web à Vienne. Le son vient directement du serveur de la station ; son nom et ses programmes lui appartiennent."
+     "Les DJ sont-ils de vraies personnes ?",
+     "Non, c'est de l'intelligence artificielle. Les voix de Katishka, Marisol, Volt et Nord sont synthétiques, et un réseau de neurones a dessiné les portraits."
     ],
     [
-     "Puis-je mettre une radio sur mon site ?",
-     "Oui. Pour le site d'une entreprise, il faut l'accord de la station ou de la musique sous licence. Nous créons le lecteur et expliquons ce qu'il faut."
+     "Pouvez-vous créer une radio comme celle-ci pour mon entreprise ?",
+     "Dites-nous votre idée : un café, un hôtel, un magasin ou une marque. Nous vous dirons ce qui est possible et combien cela coûte."
     ]
    ]
   },
   "pl": {
-   "title": "Radio online: słuchaj Ibiza 1 Radio na żywo za darmo",
-   "desc": "Radio online na tej stronie: Ibiza 1 Radio, 94.1 FM, muzyka dance z Ibizy przez całą dobę. Dotknij złotego serca. Za darmo, bez aplikacji i rejestracji.",
-   "h1": "Radio online: Ibiza 1 Radio na żywo",
-   "lead": "Dotknij złotego serca, a radio z Ibizy zagra właśnie tutaj. Serce bije w rytm muzyki. Za darmo, bez aplikacji i rejestracji.",
+   "title": "Radio online za darmo: słuchaj Radio VA przez całą dobę",
+   "desc": "Radio VA: radio online z czworgiem didżejów AI. Lounge, deep house, electro house i techno przez całą dobę. Za darmo, w przeglądarce, bez rejestracji.",
+   "h1": "Radio online: Radio VA",
+   "lead": "Nasze własne radio: morze, słońce i muzyka przez całą dobę. Dotknij złotego serca, a otworzy się transmisja na żywo. Za darmo, bez aplikacji i rejestracji.",
    "body": [
     {
      "widget": "radio"
     },
     {
-     "h": "Jak słuchać tu radia"
+     "h": "Czworo didżejów, cztery kanały"
+    },
+    {
+     "p": "Wybierz muzykę do nastroju. Zdjęcie od razu otwiera właściwy kanał."
+    },
+    {
+     "widget": "djs"
+    },
+    {
+     "h": "Jak działa audycja"
     },
     {
      "ul": [
-      "Dotknij serca: transmisja ruszy po sekundzie lub dwóch.",
-      "Dotknij jeszcze raz, aby wyłączyć radio.",
-      "Przewijaj stronę dalej: małe serce zostaje w rogu, a muzyka gra.",
-      "Nie słychać? Sprawdź głośność i internet, potem dotknij serca ponownie."
+      "Audycja trwa całą dobę według czasu wiedeńskiego i wszyscy słyszą to samo.",
+      "Didżeje mówią po angielsku, niemiecku i rosyjsku. Język zmienia się na stronie radia.",
+      "Muzyka, morze i bryza mają osobną regulację głośności.",
+      "Co pięć minut didżej mówi kilka słów, co dziesięć minut leci krótka reklama."
      ]
     },
     {
-     "h": "O stacji"
+     "h": "Skąd jest muzyka"
     },
     {
-     "p": "Ibiza 1 Radio nadaje na wyspie Ibiza na 94.1 FM i przez internet na cały świat, 24 godziny na dobę. Gra muzykę dance: aktualne hity i sety didżejów."
+     "p": "Muzykę trzech kanałów klubowych napisaliśmy specjalnie dla Radio VA. U Katishki gra kolekcja Open Lo-Fi, którą autor przekazał do domeny publicznej (CC0)."
     },
     {
-     "p": "Program i aplikacje są na [oficjalnej stronie stacji](https://www.ibiza1radio.com/)."
+     "h": "Kto zrobił radio"
     },
     {
-     "h": "Inne popularne stacje"
-    },
-    {
-     "p": "Te stacje mają własne odtwarzacze. Link otwiera je w nowej karcie."
-    },
-    {
-     "table": [
-      [
-       "Stacja",
-       "Kraj",
-       "Muzyka",
-       "Na żywo"
-      ],
-      [
-       "**Energy (NRJ)**",
-       "Austria",
-       "Aktualne hity, dance",
-       "[Słuchaj](https://energy.at/radioplayer/)"
-      ],
-      [
-       "**Energy (NRJ)**",
-       "Niemcy",
-       "Aktualne hity, dance",
-       "[Słuchaj](https://www.energy.de/)"
-      ],
-      [
-       "**NRJ**",
-       "Francja",
-       "Aktualne hity, dance",
-       "[Słuchaj](https://www.nrj.fr/)"
-      ],
-      [
-       "**Heart**",
-       "Wielka Brytania",
-       "Popowe hity",
-       "[Słuchaj](https://www.heart.co.uk/)"
-      ],
-      [
-       "**Ibiza Global Radio**",
-       "Ibiza, Hiszpania",
-       "House, muzyka klubowa",
-       "[Słuchaj](https://www.ibizaglobalradio.com/)"
-      ],
-      [
-       "**Metro FM**",
-       "RPA",
-       "R&B, hip-hop",
-       "[Słuchaj](https://www.metrofm.co.za/)"
-      ]
-     ]
-    },
-    {
-     "h": "Radio na Twojej stronie"
-    },
-    {
-     "p": "Taki przycisk pasuje też do strony kawiarni, salonu czy hotelu. Tworzymy [strony internetowe](/pl/) w Wiedniu i dla klientów w całej Europie."
+     "p": "Radio VA zrobiliśmy sami: stronę, głosy didżejów, obrazy i muzykę kanałów klubowych. Tworzymy też [strony internetowe](/pl/) i [agentów AI](/pl/ai-agents/) dla firm."
     }
    ],
    "faq": [
     [
      "Czy to jest darmowe?",
-     "Tak. Płacisz tylko za internet: godzina radia to około 60 MB."
+     "Tak. Płacisz tylko za własny internet."
     ],
     [
-     "Czy radio gra przy wyłączonym ekranie?",
-     "Zwykle tak. W telefonie transmisja trwa także przy zablokowanym ekranie i tam można ją zatrzymać. Po zamknięciu karty radio milknie."
+     "Czy potrzebna jest aplikacja?",
+     "Nie. Radio gra prosto w przeglądarce telefonu, tabletu lub komputera."
     ],
     [
-     "Czy jesteście związani z Ibiza 1 Radio?",
-     "Nie. VA Corporation to studio internetowe z Wiednia. Dźwięk płynie prosto z serwera stacji; nazwa i program należą do niej."
+     "Czy didżeje to prawdziwi ludzie?",
+     "Nie, to sztuczna inteligencja. Głosy Katishki, Marisol, Volta i Norda są syntetyczne, a portrety narysowała sieć neuronowa."
     ],
     [
-     "Czy mogę mieć radio na swojej stronie?",
-     "Tak. Na stronie firmy potrzebna jest zgoda stacji albo muzyka z licencją. Zrobimy odtwarzacz i wyjaśnimy, co jest potrzebne."
+     "Czy zrobicie takie radio dla mojej firmy?",
+     "Napisz, co masz na myśli: kawiarnia, hotel, sklep czy marka. Powiemy, co da się zrobić i ile to kosztuje."
     ]
    ]
   },
   "uk": {
-   "title": "Радіо онлайн слухати безкоштовно: Ibiza 1 Radio, Ібіца",
-   "desc": "Радіо онлайн просто на сторінці: Ibiza 1 Radio, 94.1 FM, танцювальна музика з Ібіци цілодобово. Натисніть на золоте серце. Безкоштовно, без реєстрації.",
-   "h1": "Радіо онлайн: Ibiza 1 Radio у прямому ефірі",
-   "lead": "Натисніть на золоте серце, і радіо з Ібіци заграє просто тут. Серце б'ється в такт музиці. Безкоштовно, без застосунку й реєстрації.",
+   "title": "Радіо онлайн слухати безкоштовно: Radio VA цілодобово",
+   "desc": "Radio VA: радіо онлайн із чотирма AI-діджеями. Лаунж, дипхаус, електрохаус і техно цілодобово. Безкоштовно, у браузері, без реєстрації.",
+   "h1": "Радіо онлайн: Radio VA",
+   "lead": "Наше власне радіо: море, сонце й музика цілодобово. Натисніть на золоте серце, і відкриється прямий ефір. Безкоштовно, без застосунку й реєстрації.",
    "body": [
     {
      "widget": "radio"
     },
     {
-     "h": "Як слухати радіо на сайті"
+     "h": "Чотири діджеї, чотири канали"
+    },
+    {
+     "p": "Оберіть музику під настрій. Фотографія одразу відкриває потрібний канал."
+    },
+    {
+     "widget": "djs"
+    },
+    {
+     "h": "Як влаштований ефір"
     },
     {
      "ul": [
-      "Натисніть на серце: за секунду-дві піде прямий ефір.",
-      "Натисніть ще раз, і радіо вимкнеться.",
-      "Гортайте сторінку далі: маленьке серце залишиться в кутку екрана, музика не перерветься.",
-      "Не чути? Перевірте гучність та інтернет, потім натисніть на серце знову."
+      "Ефір триває цілодобово за віденським часом, і всі чують те саме.",
+      "Діджеї говорять англійською, німецькою та російською. Мова перемикається на сторінці радіо.",
+      "Гучність музики, моря та бризу налаштовується окремо.",
+      "Кожні п'ять хвилин діджей каже кілька слів, кожні десять хвилин звучить коротка реклама."
      ]
     },
     {
-     "h": "Що за станція"
+     "h": "Звідки музика"
     },
     {
-     "p": "Ibiza 1 Radio мовить на острові Ібіца на частоті 94.1 FM і на весь світ через інтернет, 24 години на добу. В ефірі танцювальна музика: нові хіти та сети діджеїв."
+     "p": "Музику трьох клубних каналів ми написали спеціально для Radio VA. У Katishka звучить колекція Open Lo-Fi, яку автор передав у суспільне надбання (CC0)."
     },
     {
-     "p": "Програма й застосунки є на [офіційному сайті станції](https://www.ibiza1radio.com/)."
+     "h": "Хто зробив радіо"
     },
     {
-     "h": "Інші популярні радіостанції"
-    },
-    {
-     "p": "Ці станції мають власні плеєри. Посилання відкриє їх у новій вкладці."
-    },
-    {
-     "table": [
-      [
-       "Станція",
-       "Країна",
-       "Музика",
-       "Ефір"
-      ],
-      [
-       "**Energy (NRJ)**",
-       "Австрія",
-       "Нові хіти, танцювальна",
-       "[Слухати](https://energy.at/radioplayer/)"
-      ],
-      [
-       "**Energy (NRJ)**",
-       "Німеччина",
-       "Нові хіти, танцювальна",
-       "[Слухати](https://www.energy.de/)"
-      ],
-      [
-       "**NRJ**",
-       "Франція",
-       "Нові хіти, танцювальна",
-       "[Слухати](https://www.nrj.fr/)"
-      ],
-      [
-       "**Heart**",
-       "Велика Британія",
-       "Поп-хіти",
-       "[Слухати](https://www.heart.co.uk/)"
-      ],
-      [
-       "**Ibiza Global Radio**",
-       "Ібіца, Іспанія",
-       "Хаус, клубна",
-       "[Слухати](https://www.ibizaglobalradio.com/)"
-      ],
-      [
-       "**Metro FM**",
-       "ПАР",
-       "R&B, хіп-хоп",
-       "[Слухати](https://www.metrofm.co.za/)"
-      ]
-     ]
-    },
-    {
-     "h": "Радіо на вашому сайті"
-    },
-    {
-     "p": "Така кнопка пасує і сайту кав'ярні, салону чи готелю. Ми створюємо [сайти під ключ](/ua/) у Відні та для клієнтів по всій Європі."
+     "p": "Radio VA ми зробили самі: сайт, голоси діджеїв, картинки й музику клубних каналів. Так само ми створюємо [сайти](/ua/) та [AI-агентів](/ua/ai-agents/) для бізнесу."
     }
    ],
    "faq": [
     [
      "Це безкоштовно?",
-     "Так. Ви платите лише за інтернет: година радіо — це близько 60 МБ."
+     "Так. Ви платите лише за свій інтернет."
     ],
     [
-     "Чи грає радіо з вимкненим екраном?",
-     "Зазвичай так. На телефоні ефір триває і на заблокованому екрані, там же є пауза. Якщо закрити вкладку, радіо зупиниться."
+     "Чи потрібен застосунок?",
+     "Ні. Радіо грає просто в браузері телефона, планшета чи комп'ютера."
     ],
     [
-     "Ви пов'язані з Ibiza 1 Radio?",
-     "Ні. VA Corporation — вебстудія у Відні. Звук іде напряму із сервера станції, назва й програма належать їй."
+     "Діджеї справжні?",
+     "Ні, це штучний інтелект. Голоси Katishka, Marisol, Volt і Nord синтезовані, портрети намалювала нейромережа."
     ],
     [
-     "Чи можна поставити радіо на свій сайт?",
-     "Так. Для сайту бізнесу потрібна згода станції або ліцензійна музика. Ми зробимо плеєр і підкажемо, що для цього потрібно."
+     "Чи можна зробити таке радіо для мого бізнесу?",
+     "Напишіть, що ви задумали: кафе, готель, магазин чи бренд. Відповімо, що вийде і скільки це коштує."
     ]
    ]
   },
   "be": {
-   "title": "Радыё анлайн слухаць бясплатна: Ibiza 1 Radio, Ібіца",
-   "desc": "Радыё анлайн проста на старонцы: Ibiza 1 Radio, 94.1 FM, танцавальная музыка з Ібіцы кругласутачна. Націсніце на залатое сэрца. Бясплатна, без рэгістрацыі.",
-   "h1": "Радыё анлайн: Ibiza 1 Radio ў прамым эфіры",
-   "lead": "Націсніце на залатое сэрца, і радыё з Ібіцы зайграе проста тут. Сэрца б'ецца ў такт музыцы. Бясплатна, без праграмы і рэгістрацыі.",
+   "title": "Радыё анлайн слухаць бясплатна: Radio VA кругласутачна",
+   "desc": "Radio VA: радыё анлайн з чатырма AI-дыджэямі. Лаўнж, дып-хаўс, электра-хаўс і тэхна кругласутачна. Бясплатна, у браўзеры, без рэгістрацыі.",
+   "h1": "Радыё анлайн: Radio VA",
+   "lead": "Наша ўласнае радыё: мора, сонца і музыка кругласутачна. Націсніце на залатое сэрца, і адкрыецца прамы эфір. Бясплатна, без праграмы і рэгістрацыі.",
    "body": [
     {
      "widget": "radio"
     },
     {
-     "h": "Як слухаць радыё на сайце"
+     "h": "Чатыры дыджэі, чатыры каналы"
+    },
+    {
+     "p": "Выберыце музыку пад настрой. Фотаздымак адразу адкрывае патрэбны канал."
+    },
+    {
+     "widget": "djs"
+    },
+    {
+     "h": "Як уладкаваны эфір"
     },
     {
      "ul": [
-      "Націсніце на сэрца: праз секунду-дзве пойдзе прамы эфір.",
-      "Націсніце яшчэ раз, і радыё выключыцца.",
-      "Гартайце старонку далей: маленькае сэрца застанецца ў куце экрана, музыка не перапыніцца.",
-      "Не чуваць? Праверце гучнасць і інтэрнэт, потым націсніце на сэрца зноў."
+      "Эфір ідзе кругласутачна па венскім часе, і ўсе чуюць адно і тое ж.",
+      "Дыджэі гавораць па-руску, па-англійску і па-нямецку. Мова пераключаецца на старонцы радыё.",
+      "Гучнасць музыкі, мора і брызу наладжваецца асобна.",
+      "Кожныя пяць хвілін дыджэй гаворыць пару слоў, кожныя дзесяць хвілін гучыць кароткая рэклама."
      ]
     },
     {
-     "h": "Што за станцыя"
+     "h": "Адкуль музыка"
     },
     {
-     "p": "Ibiza 1 Radio вяшчае на востраве Ібіца на частаце 94.1 FM і на ўвесь свет праз інтэрнэт, 24 гадзіны ў суткі. У эфіры танцавальная музыка: новыя хіты і сэты дыджэяў."
+     "p": "Музыку трох клубных каналаў мы напісалі спецыяльна для Radio VA. У Katishka гучыць калекцыя Open Lo-Fi, якую аўтар перадаў у грамадскі набытак (CC0)."
     },
     {
-     "p": "Расклад і мабільныя праграмы ёсць на [афіцыйным сайце станцыі](https://www.ibiza1radio.com/)."
+     "h": "Хто зрабіў радыё"
     },
     {
-     "h": "Іншыя папулярныя радыёстанцыі"
-    },
-    {
-     "p": "У гэтых станцый свае плэеры. Спасылка адкрые іх у новай укладцы."
-    },
-    {
-     "table": [
-      [
-       "Станцыя",
-       "Краіна",
-       "Музыка",
-       "Эфір"
-      ],
-      [
-       "**Energy (NRJ)**",
-       "Аўстрыя",
-       "Новыя хіты, танцавальная",
-       "[Слухаць](https://energy.at/radioplayer/)"
-      ],
-      [
-       "**Energy (NRJ)**",
-       "Германія",
-       "Новыя хіты, танцавальная",
-       "[Слухаць](https://www.energy.de/)"
-      ],
-      [
-       "**NRJ**",
-       "Францыя",
-       "Новыя хіты, танцавальная",
-       "[Слухаць](https://www.nrj.fr/)"
-      ],
-      [
-       "**Heart**",
-       "Вялікабрытанія",
-       "Поп-хіты",
-       "[Слухаць](https://www.heart.co.uk/)"
-      ],
-      [
-       "**Ibiza Global Radio**",
-       "Ібіца, Іспанія",
-       "Хаўс, клубная",
-       "[Слухаць](https://www.ibizaglobalradio.com/)"
-      ],
-      [
-       "**Metro FM**",
-       "ПАР",
-       "R&B, хіп-хоп",
-       "[Слухаць](https://www.metrofm.co.za/)"
-      ]
-     ]
-    },
-    {
-     "h": "Радыё на вашым сайце"
-    },
-    {
-     "p": "Такая кнопка пасуе і сайту кавярні, салона ці гатэля. Мы робім [сайты пад ключ](/by/) у Вене і для кліентаў па ўсёй Еўропе."
+     "p": "Radio VA мы зрабілі самі: сайт, галасы дыджэяў, карцінкі і музыку клубных каналаў. Гэтак жа мы робім [сайты](/by/) і [AI-агентаў](/by/ai-agents/) для бізнесу."
     }
    ],
    "faq": [
     [
      "Гэта бясплатна?",
-     "Так. Вы плаціце толькі за інтэрнэт: гадзіна радыё — гэта каля 60 МБ."
+     "Так. Вы плаціце толькі за свой інтэрнэт."
     ],
     [
-     "Ці іграе радыё з выключаным экранам?",
-     "Звычайна так. На тэлефоне эфір працягваецца і на заблакаваным экране, там жа ёсць паўза. Калі закрыць укладку, радыё спыніцца."
+     "Ці патрэбная праграма?",
+     "Не. Радыё іграе проста ў браўзеры тэлефона, планшэта ці камп'ютара."
     ],
     [
-     "Вы звязаныя з Ibiza 1 Radio?",
-     "Не. VA Corporation — вэб-студыя ў Вене. Гук ідзе наўпрост з сервера станцыі, назва і праграма належаць ёй."
+     "Дыджэі сапраўдныя?",
+     "Не, гэта штучны інтэлект. Галасы Katishka, Marisol, Volt і Nord сінтэзаваныя, партрэты намалявала нейрасетка."
     ],
     [
-     "Ці можна паставіць радыё на свой сайт?",
-     "Так. Для сайта бізнесу патрэбная згода станцыі або ліцэнзійная музыка. Мы зробім плэер і падкажам, што для гэтага трэба."
+     "Ці можна зрабіць такое радыё для майго бізнесу?",
+     "Напішыце, што вы задумалі: кафэ, гатэль, крама ці брэнд. Адкажам, што атрымаецца і колькі гэта каштуе."
     ]
    ]
   },
   "ka": {
-   "title": "რადიო ონლაინ: Ibiza 1 Radio პირდაპირ ეთერში",
-   "desc": "რადიო ონლაინ პირდაპირ ამ გვერდზე: Ibiza 1 Radio, 94.1 FM, საცეკვაო მუსიკა იბიცადან მთელი დღე-ღამე. შეეხეთ ოქროს გულს. უფასოდ, რეგისტრაციის გარეშე.",
-   "h1": "რადიო ონლაინ: Ibiza 1 Radio პირდაპირ ეთერში",
-   "lead": "შეეხეთ ოქროს გულს და იბიცის რადიო აქვე ჩაირთვება. გული მუსიკის რიტმში ფეთქავს. უფასოდ, აპლიკაციისა და რეგისტრაციის გარეშე.",
+   "title": "რადიო ონლაინ უფასოდ: Radio VA მთელი დღე-ღამე",
+   "desc": "Radio VA: ონლაინ რადიო ოთხი AI დიჯეით. ლაუნჯი, დიპ ჰაუსი, ელექტრო ჰაუსი და ტექნო მთელი დღე-ღამე. უფასოდ, ბრაუზერში, რეგისტრაციის გარეშე.",
+   "h1": "რადიო ონლაინ: Radio VA",
+   "lead": "ჩვენი საკუთარი რადიო: ზღვა, მზე და მუსიკა მთელი დღე-ღამე. შეეხეთ ოქროს გულს და პირდაპირი ეთერი გაიხსნება. უფასოდ, აპლიკაციისა და რეგისტრაციის გარეშე.",
    "body": [
     {
      "widget": "radio"
     },
     {
-     "h": "როგორ მოვუსმინოთ რადიოს"
+     "h": "ოთხი დიჯეი, ოთხი არხი"
+    },
+    {
+     "p": "აირჩიეთ მუსიკა განწყობის მიხედვით. ფოტო პირდაპირ საჭირო არხს ხსნის."
+    },
+    {
+     "widget": "djs"
+    },
+    {
+     "h": "როგორ მუშაობს ეთერი"
     },
     {
      "ul": [
-      "შეეხეთ გულს: ერთ-ორ წამში პირდაპირი ეთერი დაიწყება.",
-      "შეეხეთ კიდევ ერთხელ და რადიო გამოირთვება.",
-      "გააგრძელეთ გვერდის თვალიერება: პატარა გული ეკრანის კუთხეში დარჩება და მუსიკა არ შეწყდება.",
-      "ხმა არ ისმის? შეამოწმეთ ხმის სიმძლავრე და ინტერნეტი, შემდეგ ისევ შეეხეთ გულს."
+      "ეთერი მთელი დღე-ღამე ვენის დროით მიდის და ყველა ერთსა და იმავეს ისმენს.",
+      "დიჯეები ინგლისურად, გერმანულად და რუსულად საუბრობენ. ენა რადიოს გვერდზე იცვლება.",
+      "მუსიკის, ზღვისა და ნიავის ხმა ცალ-ცალკე რეგულირდება.",
+      "ყოველ ხუთ წუთში დიჯეი რამდენიმე სიტყვას ამბობს, ყოველ ათ წუთში მოკლე რეკლამა გადის."
      ]
     },
     {
-     "h": "სადგურის შესახებ"
+     "h": "საიდან არის მუსიკა"
     },
     {
-     "p": "Ibiza 1 Radio მაუწყებლობს კუნძულ იბიცაზე 94.1 FM სიხშირეზე და ინტერნეტით მთელ მსოფლიოში, 24 საათის განმავლობაში. ეთერშია საცეკვაო მუსიკა: ახალი ჰიტები და დიჯეების სეტები."
+     "p": "სამი კლუბური არხის მუსიკა სპეციალურად Radio VA-სთვის დავწერეთ. Katishka უკრავს კოლექციას Open Lo-Fi, რომელიც ავტორმა საზოგადოებრივ საკუთრებაში (CC0) გადასცა."
     },
     {
-     "p": "პროგრამა და აპლიკაციები სადგურის [ოფიციალურ საიტზეა](https://www.ibiza1radio.com/)."
+     "h": "ვინ შექმნა რადიო"
     },
     {
-     "h": "სხვა პოპულარული რადიოსადგურები"
-    },
-    {
-     "p": "ამ სადგურებს საკუთარი პლეერები აქვთ. ბმული მათ ახალ ჩანართში გახსნის."
-    },
-    {
-     "table": [
-      [
-       "სადგური",
-       "ქვეყანა",
-       "მუსიკა",
-       "ეთერი"
-      ],
-      [
-       "**Energy (NRJ)**",
-       "ავსტრია",
-       "ახალი ჰიტები, საცეკვაო",
-       "[მოსმენა](https://energy.at/radioplayer/)"
-      ],
-      [
-       "**Energy (NRJ)**",
-       "გერმანია",
-       "ახალი ჰიტები, საცეკვაო",
-       "[მოსმენა](https://www.energy.de/)"
-      ],
-      [
-       "**NRJ**",
-       "საფრანგეთი",
-       "ახალი ჰიტები, საცეკვაო",
-       "[მოსმენა](https://www.nrj.fr/)"
-      ],
-      [
-       "**Heart**",
-       "დიდი ბრიტანეთი",
-       "პოპ-ჰიტები",
-       "[მოსმენა](https://www.heart.co.uk/)"
-      ],
-      [
-       "**Ibiza Global Radio**",
-       "იბიცა, ესპანეთი",
-       "ჰაუსი, კლუბური",
-       "[მოსმენა](https://www.ibizaglobalradio.com/)"
-      ],
-      [
-       "**Metro FM**",
-       "სამხრეთ აფრიკა",
-       "R&B, ჰიპ-ჰოპი",
-       "[მოსმენა](https://www.metrofm.co.za/)"
-      ]
-     ]
-    },
-    {
-     "h": "რადიო თქვენს საიტზე"
-    },
-    {
-     "p": "ასეთი ღილაკი კაფის, სალონის ან სასტუმროს საიტსაც მოუხდება. ვქმნით [საიტებს](/ge/) ვენაში და კლიენტებისთვის მთელ ევროპაში."
+     "p": "Radio VA ჩვენ თვითონ შევქმენით: საიტი, დიჯეების ხმები, სურათები და კლუბური არხების მუსიკა. ასევე ვქმნით [საიტებს](/ge/) და [AI აგენტებს](/ge/ai-agents/) ბიზნესისთვის."
     }
    ],
    "faq": [
     [
      "ეს უფასოა?",
-     "დიახ. იხდით მხოლოდ ინტერნეტში: ერთი საათი რადიო დაახლოებით 60 მბ-ია."
+     "დიახ. იხდით მხოლოდ საკუთარ ინტერნეტში."
     ],
     [
-     "უკრავს რადიო გამორთული ეკრანით?",
-     "ჩვეულებრივ, კი. ტელეფონზე ეთერი დაბლოკილ ეკრანზეც გრძელდება და იქვე შეგიძლიათ პაუზა. თუ ჩანართს დახურავთ, რადიო გაჩერდება."
+     "აპლიკაცია საჭიროა?",
+     "არა. რადიო პირდაპირ ტელეფონის, პლანშეტის ან კომპიუტერის ბრაუზერში უკრავს."
     ],
     [
-     "დაკავშირებული ხართ Ibiza 1 Radio-სთან?",
-     "არა. VA Corporation ვებსტუდიაა ვენაში. ხმა პირდაპირ სადგურის სერვერიდან მოდის; სახელი და პროგრამა სადგურს ეკუთვნის."
+     "დიჯეები ნამდვილი ადამიანები არიან?",
+     "არა, ეს ხელოვნური ინტელექტია. Katishka-ს, Marisol-ის, Volt-ისა და Nord-ის ხმები სინთეზირებულია, პორტრეტები კი ნეიროქსელმა დახატა."
     ],
     [
-     "შემიძლია რადიო ჩემს საიტზე დავდო?",
-     "დიახ. ბიზნესის საიტს სჭირდება სადგურის თანხმობა ან ლიცენზირებული მუსიკა. პლეერს გავაკეთებთ და აგიხსნით, რა არის საჭირო."
+     "შეგიძლიათ ასეთი რადიო ჩემი ბიზნესისთვისაც შექმნათ?",
+     "მოგვწერეთ, რა გაქვთ ჩაფიქრებული: კაფე, სასტუმრო, მაღაზია თუ ბრენდი. გიპასუხებთ, რა არის შესაძლებელი და რა ღირს."
     ]
    ]
   },
   "hy": {
-   "title": "Ռադիո առցանց՝ Ibiza 1 Radio ուղիղ եթերում",
-   "desc": "Ռադիո առցանց հենց այս էջում՝ Ibiza 1 Radio, 94.1 FM, պարային երաժշտություն Իբիցայից շուրջօրյա։ Հպեք ոսկե սրտին։ Անվճար, առանց գրանցման։",
-   "h1": "Ռադիո առցանց՝ Ibiza 1 Radio ուղիղ եթերում",
-   "lead": "Հպեք ոսկե սրտին, և Իբիցայի ռադիոն կնվագի հենց այստեղ։ Սիրտը բաբախում է երաժշտության ռիթմով։ Անվճար, առանց հավելվածի և գրանցման։",
+   "title": "Ռադիո առցանց անվճար՝ Radio VA շուրջօրյա",
+   "desc": "Radio VA՝ առցանց ռադիո չորս AI դիջեյներով։ Լաունջ, դիփ հաուս, էլեկտրո հաուս և տեխնո շուրջօրյա։ Անվճար, բրաուզերում, առանց գրանցման։",
+   "h1": "Ռադիո առցանց՝ Radio VA",
+   "lead": "Մեր սեփական ռադիոն՝ ծով, արև և երաժշտություն շուրջօրյա։ Հպեք ոսկե սրտին, և կբացվի ուղիղ եթերը։ Անվճար, առանց հավելվածի և գրանցման։",
    "body": [
     {
      "widget": "radio"
     },
     {
-     "h": "Ինչպես լսել ռադիոն այստեղ"
+     "h": "Չորս դիջեյ, չորս ալիք"
+    },
+    {
+     "p": "Ընտրեք երաժշտությունը ըստ տրամադրության։ Լուսանկարը միանգամից բացում է իր ալիքը։"
+    },
+    {
+     "widget": "djs"
+    },
+    {
+     "h": "Ինչպես է աշխատում եթերը"
     },
     {
      "ul": [
-      "Հպեք սրտին՝ մեկ-երկու վայրկյանից կսկսվի ուղիղ եթերը։",
-      "Հպեք ևս մեկ անգամ, և ռադիոն կանջատվի։",
-      "Շարունակեք թերթել էջը՝ փոքրիկ սիրտը կմնա էկրանի անկյունում, երաժշտությունը չի ընդհատվի։",
-      "Ձայն չկա՞։ Ստուգեք ձայնի բարձրությունն ու ինտերնետը, ապա նորից հպեք սրտին։"
+      "Եթերը շուրջօրյա է՝ Վիեննայի ժամով, և բոլորը լսում են նույնը։",
+      "Դիջեյները խոսում են անգլերեն, գերմաներեն և ռուսերեն։ Լեզուն փոխվում է ռադիոյի էջում։",
+      "Երաժշտության, ծովի և զեփյուռի ձայնը կարգավորվում է առանձին։",
+      "Հինգ րոպեն մեկ դիջեյը մի քանի խոսք է ասում, տասը րոպեն մեկ հնչում է կարճ գովազդ։"
      ]
     },
     {
-     "h": "Կայանի մասին"
+     "h": "Որտեղից է երաժշտությունը"
     },
     {
-     "p": "Ibiza 1 Radio-ն հեռարձակվում է Իբիցա կղզում 94.1 FM հաճախականությամբ և ինտերնետով ամբողջ աշխարհում՝ օրը 24 ժամ։ Եթերում պարային երաժշտություն է՝ նոր հիթեր և դիջեյների սեթեր։"
+     "p": "Երեք ակումբային ալիքների երաժշտությունը գրել ենք հատուկ Radio VA-ի համար։ Katishka-ի մոտ հնչում է Open Lo-Fi հավաքածուն, որը հեղինակը հանձնել է հանրային սեփականության (CC0)։"
     },
     {
-     "p": "Ծրագիրն ու հավելվածները կայանի [պաշտոնական կայքում](https://www.ibiza1radio.com/) են։"
+     "h": "Ով է ստեղծել ռադիոն"
     },
     {
-     "h": "Այլ հայտնի ռադիոկայաններ"
-    },
-    {
-     "p": "Այս կայաններն ունեն իրենց նվագարկիչները։ Հղումը դրանք կբացի նոր ներդիրում։"
-    },
-    {
-     "table": [
-      [
-       "Կայան",
-       "Երկիր",
-       "Երաժշտություն",
-       "Եթեր"
-      ],
-      [
-       "**Energy (NRJ)**",
-       "Ավստրիա",
-       "Նոր հիթեր, պարային",
-       "[Լսել](https://energy.at/radioplayer/)"
-      ],
-      [
-       "**Energy (NRJ)**",
-       "Գերմանիա",
-       "Նոր հիթեր, պարային",
-       "[Լսել](https://www.energy.de/)"
-      ],
-      [
-       "**NRJ**",
-       "Ֆրանսիա",
-       "Նոր հիթեր, պարային",
-       "[Լսել](https://www.nrj.fr/)"
-      ],
-      [
-       "**Heart**",
-       "Մեծ Բրիտանիա",
-       "Փոփ հիթեր",
-       "[Լսել](https://www.heart.co.uk/)"
-      ],
-      [
-       "**Ibiza Global Radio**",
-       "Իբիցա, Իսպանիա",
-       "Հաուս, ակումբային",
-       "[Լսել](https://www.ibizaglobalradio.com/)"
-      ],
-      [
-       "**Metro FM**",
-       "ՀԱՀ",
-       "R&B, հիփ-հոփ",
-       "[Լսել](https://www.metrofm.co.za/)"
-      ]
-     ]
-    },
-    {
-     "h": "Ռադիո ձեր կայքում"
-    },
-    {
-     "p": "Այսպիսի կոճակը հարմար է նաև սրճարանի, սրահի կամ հյուրանոցի կայքին։ Մենք ստեղծում ենք [կայքեր](/am/) Վիեննայում և ամբողջ Եվրոպայի հաճախորդների համար։"
+     "p": "Radio VA-ն ստեղծել ենք ինքներս՝ կայքը, դիջեյների ձայները, նկարներն ու ակումբային ալիքների երաժշտությունը։ Մենք ստեղծում ենք նաև [կայքեր](/am/) և [AI գործակալներ](/am/ai-agents/) բիզնեսի համար։"
     }
    ],
    "faq": [
     [
      "Սա անվճա՞ր է",
-     "Այո։ Վճարում եք միայն ինտերնետի համար՝ մեկ ժամ ռադիոն մոտ 60 ՄԲ է։"
+     "Այո։ Վճարում եք միայն ձեր ինտերնետի համար։"
     ],
     [
-     "Ռադիոն նվագո՞ւմ է անջատված էկրանով",
-     "Սովորաբար՝ այո։ Հեռախոսում եթերը շարունակվում է նաև կողպված էկրանով, այնտեղ կարելի է նաև դադար տալ։ Եթե փակեք ներդիրը, ռադիոն կանգ կառնի։"
+     "Հավելված պե՞տք է",
+     "Ոչ։ Ռադիոն նվագում է հենց հեռախոսի, պլանշետի կամ համակարգչի բրաուզերում։"
     ],
     [
-     "Դուք կապվա՞ծ եք Ibiza 1 Radio-ի հետ",
-     "Ոչ։ VA Corporation-ը վեբ ստուդիա է Վիեննայում։ Ձայնը գալիս է ուղիղ կայանի սերվերից, անունն ու ծրագիրը պատկանում են կայանին։"
+     "Դիջեյներն իրակա՞ն են",
+     "Ոչ, դա արհեստական բանականություն է։ Katishka-ի, Marisol-ի, Volt-ի և Nord-ի ձայները սինթեզված են, դիմանկարները նկարել է նեյրոնային ցանցը։"
     ],
     [
-     "Կարո՞ղ եմ ռադիո դնել իմ կայքում",
-     "Այո։ Բիզնեսի կայքի համար պետք է կայանի համաձայնությունը կամ արտոնագրված երաժշտություն։ Մենք կպատրաստենք նվագարկիչը և կբացատրենք, թե ինչ է պետք։"
+     "Կարո՞ղ եք այսպիսի ռադիո ստեղծել իմ բիզնեսի համար",
+     "Գրեք մեզ, թե ինչ եք մտածել՝ սրճարան, հյուրանոց, խանութ կամ բրենդ։ Կպատասխանենք, թե ինչ է հնարավոր և որքան արժե։"
     ]
    ]
   }

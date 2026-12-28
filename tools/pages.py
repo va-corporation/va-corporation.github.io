@@ -5,7 +5,7 @@ Data: pages/data/<id>.json
   "id": "ai-agents", "path": "ai-agents/",        # URL path under the language prefix
   "kind": "service" | "case" | "extra" (own page, not listed among the services) | "landing" (landing = keyword/city page: footer + related links only, not in the home services list),
   "noindex": true (optional: page stays online but is kept out of Google and the sitemaps),
-  body blocks: {"h"}, {"h3"}, {"p"} (with [link](/path/) and **bold**), {"ul": [...]}, {"table": [[head],[row]]}, {"btn","href"}, {"widget": "calc"|"check"|"radio"};
+  body blocks: {"h"}, {"h3"}, {"p"} (with [link](/path/) and **bold**), {"ul": [...]}, {"table": [[head],[row]]}, {"btn","href"}, {"widget": "calc"|"check"|"radio"|"djs"};
   prices are tokens like {p:landing}, see tools/prices.py,
   "area": "Vienna" (optional areaServed), "price": "landing" (optional: key from tools/prices.py or a number),
   "image": "/assets/kulak-kombat.jpg" (optional), "link": "https://..." (optional external button),
@@ -130,7 +130,7 @@ def build_all(langs):
             h = news.page(l, t["title"], t["desc"], canon, alts, body, ld)
             h = h.replace("</style>", EXTRA_CSS + "</style>", 1)
             if {"widget": "radio"} in t["body"]:
-                h = h.replace("</style>", radio.CSS + radio.CARD_CSS + "</style>", 1).replace("</body>", radio.SCRIPT + "</body>", 1)
+                h = h.replace("</style>", radio.CSS + radio.CARD_CSS + "</style>", 1).replace("</body>", radio.SCRIPT + "</body>", 1).replace("assets/og.jpg", "assets/radio/share.jpg")
             h = h.replace(f'<a href="{news.index_url(l)}" aria-current="page">', f'<a href="{news.index_url(l)}">', 1)
             if p.get("noindex"):
                 h = h.replace('<link rel="canonical"', '<meta name="robots" content="noindex,follow">\n<link rel="canonical"', 1)

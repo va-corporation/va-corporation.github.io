@@ -1,4 +1,4 @@
-"""Small interactive blocks for service pages: {"widget": "calc"} (price calculator), {"widget": "check"} (free website check), {"widget": "radio"} (golden heart, Ibiza 1 Radio)."""
+"""Small interactive blocks for service pages: {"widget": "calc"} (price calculator), {"widget": "check"} (free website check), {"widget": "radio"} (golden heart, Radio VA), {"widget": "djs"} (its four DJs)."""
 import json, radio
 from prices import PRICES, fmt
 
@@ -34,4 +34,4 @@ def check(l):
             f'window.gtag&&gtag("event","generate_lead",{{method:"site_check"}});window.open("https://wa.me/34641387122?text="+encodeURIComponent({json.dumps(hello, ensure_ascii=False)}+document.getElementById("u").value.trim()),"_blank","noopener")}})</script>')
 
 
-WIDGETS = {"calc": calc, "check": check, "radio": radio.card}
+WIDGETS = {"calc": calc, "check": check, "radio": radio.card, "djs": radio.djs}
