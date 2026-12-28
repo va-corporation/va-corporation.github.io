@@ -1,8 +1,14 @@
 # VA Corporation
 
-Website: https://va-corporation.github.io
+Web studio in Vienna: websites, AI agents, chatbots and browser games.
 
-AI agents · Games · Software
+**Website:** https://www.vacorpai.com/
+
+What we have built:
+- [Mafia Online](https://benzogames.com/) — a free browser party game with 13 roles, friends or bots ([role guide](https://benzogames.com/en/roles/), [how many Mafia per table](https://benzogames.com/en/how-many-mafia/))
+- [LOGNA](https://logna.online/en) — hand-cut log houses with a 3D planner
+- [ORVIA](https://orviahome.online/en/) — a smart home configurator with a walk-through 3D house
+- [Radio VA](https://radio.vacorpai.com/) — an internet radio with an AI host
 
 ## News / blog (`/news/`)
 - One JSON file per article in `news/data/YYYY-MM-DD-<slug>.json` (format documented at the top of `tools/news.py`).
