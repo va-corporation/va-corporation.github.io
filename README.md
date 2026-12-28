@@ -19,6 +19,10 @@ What we have built:
 - `videos/data.json` — newest first; format at the top of `tools/videos.py`. The daily reel task prepends each published reel (media hosted in benzogamesltd-ops/va-media via GitHub Pages) and runs `tools/build.py`.
 - The home page shows the 3 newest reels; `/<lang>/videos/` lists all with VideoObject schema.
 
+## Newsletter
+- Sign-up block above the footer (en, de, ru) and its section of the privacy policy: `tools/newsletter.py`; the form is sent by `assets/nl.js`.
+- Addresses live in Brevo (account benzogamesltd@gmail.com, form and list "VA Corporation newsletter") and are added only after the click in the confirmation e-mail. The page language arrives in the field LANG.
+
 ## App (PWA)
 - The site installs as a phone app: `manifest.webmanifest`, `sw.js`, `offline.html`, icons in `assets/app/`.
 - The manifest link and service-worker registration live in `src/site.html` and `tools/news.py` (`page()`), so `tools/build.py` keeps them on every page.

@@ -5,7 +5,7 @@ Data below is plain text: each section is (heading, [paragraphs]).
 TODO for the owner: legal entity name and postal address (Impressum) — fill COMPANY when known.
 """
 import os, datetime
-import news
+import news, newsletter
 
 e = news.e
 BASE = news.BASE
@@ -121,6 +121,8 @@ PRIVACY = {
 ],
 }
 
+for _l, _s in newsletter.PRIVACY.items():  # the newsletter section lives next to the form
+    PRIVACY[_l].insert(3, _s)
 DOCS = {"terms": TERMS, "privacy": PRIVACY}
 LANGS = ["en", "de", "ru"]
 
@@ -148,7 +150,7 @@ def build_all():
                     f'<p class="lead">{e(u[0])}: {UPDATED}</p>{body}{other}</article>')
             canon = BASE + path(doc, l)
             ld = {"@context": "https://schema.org", "@type": "WebPage", "name": TITLES[doc][l], "url": canon, "inLanguage": l, "dateModified": UPDATED}
-            h = news.page(l, f"{TITLES[doc][l]} — VA Corporation", TITLES[doc][l], canon, alts, html, ld)
+            h = news.page(l, f"{TITLES[doc][l]} — VA Corporation", TITLES[doc][l], canon, alts, html, ld, sign_up=False)
             h = h.replace(f'<a href="{news.index_url(l)}" aria-current="page">', f'<a href="{news.index_url(l)}">', 1)
             out = path(doc, l) + "index.html"
             os.makedirs(os.path.dirname(out), exist_ok=True)

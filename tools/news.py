@@ -16,6 +16,7 @@ Text is plain (HTML is escaped). Names from news/links.json (+ the article's "li
 (gold links, first mention per article/language, longest name first, whole words only) — keep names in Latin script. Run tools/build.py — it calls this module.
 """
 import json, os, glob, html, datetime
+import newsletter
 
 BASE = "https://vacorpai.com/"
 PATH = {"be": "by", "uk": "ua", "ka": "ge", "hy": "am"}
@@ -169,7 +170,8 @@ def fit(text, n):
     return cut + "…"
 
 
-def page(lang, title, desc, canon, alternates, body, ld, ogtype="website", news_vt=False):
+def page(lang, title, desc, canon, alternates, body, ld, ogtype="website", news_vt=False, sign_up=True):
+    nl = newsletter.block(lang) if sign_up else ""
     u = UI[lang]
     for suf in (" — VA Corporation", " | VA Corporation"):  # drop the brand suffix when the title is too long
         if len(title) > 65 and title.endswith(suf):
@@ -200,7 +202,7 @@ def page(lang, title, desc, canon, alternates, body, ld, ogtype="website", news_
 <link rel="apple-touch-icon" href="/assets/app/logo3-apple-180.png"><link rel="icon" type="image/png" sizes="512x512" href="/assets/app/tile-512.png"><link rel="icon" type="image/png" sizes="192x192" href="/assets/app/tile-192.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <script>if('serviceWorker' in navigator)addEventListener('load',function(){{navigator.serviceWorker.register('/sw.js').catch(function(){{}})}})</script>
-<style>{CSS}{VT_CSS if news_vt else ""}</style>
+<style>{CSS}{VT_CSS if news_vt else ""}{newsletter.CSS if nl else ""}</style>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
 <body>
@@ -212,8 +214,8 @@ def page(lang, title, desc, canon, alternates, body, ld, ogtype="website", news_
 <main class="wrap">
 {body}
 </main>
-<footer><div class="wrap"><span>© {datetime.date.today().year} VA Corporation</span><span>AI agents · Games · Software</span><span><a href="/{prefix(lang) if lang in HAS_NEWS else ""}radio/">Radio VA</a> · <a href="/{"" if lang == "en" else (prefix(lang) if lang in ("de", "ru") else "")}terms/">Terms</a> · <a href="/{"" if lang == "en" else (prefix(lang) if lang in ("de", "ru") else "")}privacy/">Privacy</a></span></div></footer>
-<script src="/track.js?v=4" defer></script></body>
+{nl}<footer><div class="wrap"><span>© {datetime.date.today().year} VA Corporation</span><span>AI agents · Games · Software</span><span><a href="/{prefix(lang) if lang in HAS_NEWS else ""}radio/">Radio VA</a> · <a href="/{"" if lang == "en" else (prefix(lang) if lang in ("de", "ru") else "")}terms/">Terms</a> · <a href="/{"" if lang == "en" else (prefix(lang) if lang in ("de", "ru") else "")}privacy/">Privacy</a></span></div></footer>
+{newsletter.SCRIPT if nl else ""}<script src="/track.js?v=4" defer></script></body>
 </html>
 """
 
