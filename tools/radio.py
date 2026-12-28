@@ -6,7 +6,7 @@ radio-va.webp, beach*.webp and dj-*.webp come from the radio site, share.jpg = p
 import html
 
 VER = "1"   # raise when assets/radio/heart.js changes
-SITE = "https://radio-va.benzogamesltd.workers.dev/"
+SITE = "https://radio.vacorpai.com/"   # the old address radio-va.benzogamesltd.workers.dev keeps working too
 
 
 def site(l):
