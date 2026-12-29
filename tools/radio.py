@@ -96,9 +96,8 @@ def ld(l, base):
 
 
 def heart(l, name="Radio VA"):
-    # on every page language the heart opens the English radio page (owner, 29.12.2026)
     ring = f'<svg class="rr" viewBox="0 0 100 101" aria-hidden="true"><path d="{RING}"/></svg>'
-    return (f'<div class="rhs"><div class="rh notranslate" id="rh"><a href="{SITE}en/" target="_blank" rel="noopener" aria-label="{e(T[l][1])}">'
+    return (f'<div class="rhs"><div class="rh notranslate" id="rh"><a href="{site(l)}" target="_blank" rel="noopener" aria-label="{e(T[l][1])}">'
             f'<span class="rb"><i class="rg"></i>{ring}{ring}<img src="/assets/radio/heart.webp?v={VER}" alt="" width="480" height="442"><canvas aria-hidden="true"></canvas></span>'
             f'<span class="rl">{e(name)}</span></a></div></div>')
 
